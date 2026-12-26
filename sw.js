@@ -7,19 +7,19 @@
 //   The question data keeps stable names but is scoped to the build by the cache name itself: a new
 //   build starts an empty cache and refetches, so within a build the cached copy is always the
 //   right one and needs no request at all.
-const CACHE = 'erd313-v257';
-const CORE = ["./","./main.js?v=257","./main.css?v=257","./chunk-M2LNCUF7.js","./chunk-LY5TTIIH.js","./data/index.csv","./manifest.json"];
+const CACHE = 'erd313-v261';
+const CORE = ["./","./main.js?v=261","./main.css?v=261","./chunk-M2LNCUF7.js","./chunk-LY5TTIIH.js","./data/index.csv","./manifest.json"];
 
 // A sign-in return, a magic link, a recovery link: never cached, never answered from a cache. These
 // are one-time secrets, and a cached copy of one is a link that has already been used.
 const AUTH_PARAMS = ['code', 'error', 'error_code', 'error_description', 'token_hash', 'type', 'access_token', 'refresh_token'];
 
 self.addEventListener('install', (e) => {
-  // Taking over at once, for now. The safer arrangement - the new worker waits until a visible update
-  // bar asks for the swap - is Phase 7 section 2, and it lands in the same build that adds that bar:
-  // a worker that waits with no bar to press means a student keeps testing an old bundle and thinks
-  // nothing changed. The message handler below is already here for that build.
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
+  // The new worker waits. Swapping the bundle out from under an open page is how a form submits into
+  // a page that no longer exists; the page shows an update bar, and the bar sends SKIP_WAITING when
+  // he taps it. The bar and this line are one change: a waiting worker with no bar to press means he
+  // keeps testing an old bundle and reports the same bug twice.
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)));
 });
 
 self.addEventListener('message', (e) => {
