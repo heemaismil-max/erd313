@@ -7,12 +7,24 @@
 //   The question data keeps stable names but is scoped to the build by the cache name itself: a new
 //   build starts an empty cache and refetches, so within a build the cached copy is always the
 //   right one and needs no request at all.
-const CACHE = 'erd313-v223';
-const CORE = ["./","./main.js?v=223","./main.css?v=223","./data/index.csv"];
+const CACHE = 'erd313-v224';
+const CORE = ["./","./main.js?v=224","./main.css?v=224","./chunk-M2LNCUF7.js","./chunk-UH6DJE24.js","./data/index.csv","./manifest.json"];
+
+// A sign-in return, a magic link, a recovery link: never cached, never answered from a cache. These
+// are one-time secrets, and a cached copy of one is a link that has already been used.
+const AUTH_PARAMS = ['code', 'error', 'error_code', 'error_description', 'token_hash', 'type', 'access_token', 'refresh_token'];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
+  // The new worker waits instead of taking over: swapping the bundle out from under an open page is
+  // what makes a form submit into a page that no longer exists. The page asks for the swap when it
+  // is safe (see the message handler and the update bar).
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)));
 });
+
+self.addEventListener('message', (e) => {
+  if (e.data === 'SKIP_WAITING' || (e.data && e.data.type === 'SKIP_WAITING')) self.skipWaiting();
+});
+
 self.addEventListener('activate', (e) => {
   // The origin is shared with other sites: only our own old caches are removed.
   e.waitUntil(caches.keys()
@@ -26,16 +38,19 @@ const versioned = (url) => /\?v=/.test(url.search) || /-[A-Z0-9]{8}\.[a-z0-9]+$/
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   // Only our own files, never the accounts server, and never a sign-in return address.
-  if (e.request.method !== 'GET' || !url.href.startsWith(self.registration.scope) || url.searchParams.has('code')) return;
+  if (e.request.method !== 'GET' || !url.href.startsWith(self.registration.scope)) return;
+  if (AUTH_PARAMS.some((p) => url.searchParams.has(p))) return;
 
   if (e.request.mode === 'navigate') {
     e.respondWith(fetch(e.request).then((res) => {
       if (res.ok) {
+        // One copy of the shell, under './': storing the answer under each path it was asked for
+        // filled the cache with the same HTML once per route.
         const copy = res.clone();
-        e.waitUntil(caches.open(CACHE).then((c) => c.put(e.request, copy)));
+        e.waitUntil(caches.open(CACHE).then((c) => c.put('./', copy)).catch(() => {}));
       }
       return res;
-    }).catch(() => caches.match(e.request).then((hit) => hit || caches.match('./'))));
+    }).catch(() => caches.match('./').then((hit) => hit || Response.error())));
     return;
   }
 
@@ -43,7 +58,7 @@ self.addEventListener('fetch', (e) => {
     const hit = await cache.match(e.request);
     if (hit && (versioned(url) || url.pathname.includes('/data/'))) return hit;
     const fresh = fetch(e.request).then((res) => {
-      if (res && res.ok) return cache.put(e.request, res.clone()).then(() => res);
+      if (res && res.ok) return cache.put(e.request, res.clone()).then(() => res).catch(() => res);
       return res;
     }).catch(() => null);
     if (hit) { e.waitUntil(fresh); return hit; }
