@@ -15,10 +15,6 @@
     <link rel="icon" href="/erd313/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/erd313/icon-192.png" />
     <link rel="manifest" href="/erd313/manifest.json" />
-    <!-- The numbers the stats screen needs, fetched while the bundle is still downloading:
-         on a slow connection that is the difference between two waits and one. -->
-    <link rel="preload" href="/erd313/data/index.csv" as="fetch" crossorigin="anonymous" />
-    <link rel="stylesheet" href="/erd313/main.css?v=224" />
     <!-- The link card, for when he sends it on WhatsApp. Not for search engines: robots.txt
          disallows everything and the site is meant to be private. -->
     <meta property="og:type" content="website" />
@@ -34,12 +30,17 @@
     <meta name="twitter:description" content="Every lecture of the block with its slides, the practice questions with answers, quizzes and formatives, cards and past papers." />
     <meta name="twitter:image" content="https://heemaismil-max.github.io/erd313/og.png" />
       <link rel="modulepreload" href="/erd313/chunk-M2LNCUF7.js" />
-    <link rel="modulepreload" href="/erd313/chunk-UH6DJE24.js" />
+    <link rel="modulepreload" href="/erd313/chunk-LY5TTIIH.js" />
 </head>
   <body>
     <a class="skip" href="#root">Skip to content</a>
     <style>.boot-static{margin:0;padding:22px 18px;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#3d4a46}</style>
     <div id="root" tabindex="-1"><p class="boot-static">Opening ERD 313…</p></div>
-    <script type="module" src="/erd313/main.js?v=224"></script>
+    <!-- This page is served for every path with no file behind it, so it is also the page a shared
+         deep link lands on. It must not start the app: the app would fetch the question index and
+         register the service worker against the deep path, and then the real page would do it all
+         again. redirect.js turns the path into the hash route and nothing else. -->
+    <script src="/erd313/redirect.js"></script>
+    <noscript><p class="boot-static"><a href="/erd313/erd313/">Open Block ERD 313</a></p></noscript>
   </body>
 </html>

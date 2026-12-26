@@ -100,8 +100,16 @@ if m_sw and vs_html and (m_sw.group(1) not in vs_html):
 # 5. Check for unreferenced/stale JS files in root
 import re as _re
 js_files = {p.name: p.read_text(encoding="utf-8", errors="ignore") for p in ROOT.glob("*.js")}
+# A page can load a script that main.js never mentions: 404.html loads redirect.js. Those count as
+# reachable, or the gate reports a file that is doing its job as an orphan.
+entry_scripts = set()
+for page in ("index.html", "404.html"):
+    fp = ROOT / page
+    if fp.exists():
+        for name in re.findall(r'src="[^"]*?([A-Za-z0-9_-]+\.js)', fp.read_text(encoding="utf-8")):
+            entry_scripts.add(name)
 if "main.js" in js_files:
-    seen, queue = set(), ["main.js"]
+    seen, queue = set(), sorted(entry_scripts | {"main.js"})
     ref_re = _re.compile(r"""['"](?:\.\/)?([A-Za-z0-9_-]+\.js)(?:\?[^'"]*)?['"]""")
     while queue:
         cur = queue.pop(0)
