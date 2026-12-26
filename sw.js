@@ -7,8 +7,8 @@
 //   The question data keeps stable names but is scoped to the build by the cache name itself: a new
 //   build starts an empty cache and refetches, so within a build the cached copy is always the
 //   right one and needs no request at all.
-const CACHE = 'erd313-v195';
-const CORE = ["./","./main.js?v=195","./main.css?v=195","./data/index.csv","./data/slim.csv","./AccountPage-AESNH5RS.js","./PrivacyPage-GCOD576U.js","./Save-3BOWZD5P.js","./Exam-3MRG6W4Q.js","./Paper-DRHI7NEG.js","./chunk-DVC2FWBY.js","./chunk-QPCYBGEW.js","./Model3D-4XGQC2LG.js","./browse-KITQF4WJ.js","./chunk-NESNRUKT.js","./keep-GYJNNVGZ.js","./progress-EUMFFSPV.js","./chunk-BEVNHL54.js","./chunk-3ND6K52S.js","./Print-LAE65UJK.js","./chunk-FFBL2JH4.js","./Week-63VEH2UA.js","./chunk-67G4NXXJ.js","./chunk-DOYRBQIC.js","./chunk-KSA6SP4K.js","./Certs-CCJJEJJR.js","./chunk-QEMXF4YU.js","./chunk-FZ7ZLWYV.js","./chunk-5NE6FDX4.js"];
+const CACHE = 'erd313-v201';
+const CORE = ["./","./main.js?v=201","./main.css?v=201","./data/index.csv"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
