@@ -7,8 +7,8 @@
 //   The question data keeps stable names but is scoped to the build by the cache name itself: a new
 //   build starts an empty cache and refetches, so within a build the cached copy is always the
 //   right one and needs no request at all.
-const CACHE = 'erd313-v209';
-const CORE = ["./","./main.js?v=209","./main.css?v=209","./data/index.csv"];
+const CACHE = 'erd313-v210';
+const CORE = ["./","./main.js?v=210","./main.css?v=210","./data/index.csv"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
