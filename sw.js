@@ -7,8 +7,8 @@
 //   The question data keeps stable names but is scoped to the build by the cache name itself: a new
 //   build starts an empty cache and refetches, so within a build the cached copy is always the
 //   right one and needs no request at all.
-const CACHE = 'erd313-v244';
-const CORE = ["./","./main.js?v=244","./main.css?v=244","./chunk-M2LNCUF7.js","./chunk-LY5TTIIH.js","./data/index.csv","./manifest.json"];
+const CACHE = 'erd313-v248';
+const CORE = ["./","./main.js?v=248","./main.css?v=248","./chunk-M2LNCUF7.js","./chunk-LY5TTIIH.js","./data/index.csv","./manifest.json"];
 
 // A sign-in return, a magic link, a recovery link: never cached, never answered from a cache. These
 // are one-time secrets, and a cached copy of one is a link that has already been used.
