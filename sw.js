@@ -1,6 +1,6 @@
 // Network first, so a new build is never hidden; the cache answers only when offline.
-const CACHE = 'erd313-v140';
-const CORE = ["./","./main.js?v=140","./main.css","./data/index.csv","./data/slim.csv","./Model3D-MYWPRR4L.js","./chunk-EQNTMEXM.js"];
+const CACHE = 'erd313-v141';
+const CORE = ["./","./main.js?v=141","./main.css","./data/index.csv","./data/slim.csv","./Model3D-MYWPRR4L.js","./chunk-EQNTMEXM.js"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
