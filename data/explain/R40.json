@@ -1,0 +1,1398 @@
+{
+  "schemaVersion": "1.0",
+  "lecture": {
+    "id": "R40",
+    "title": "Female reproductive system I",
+    "subject": "Histology",
+    "sourceFile": "13 slide images from slides/R40",
+    "sourceKind": "images",
+    "pages": 13,
+    "sha256": "03fd379d941202e4da6799e12fac675412ac0267d23a92151353f98742611ec1",
+    "mode": "mastery",
+    "language": "en"
+  },
+  "generated": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "promptVersions": {
+      "explain": "explain.v2.md",
+      "synthesize": "synthesize.v1.md"
+    },
+    "finishedAt": "2026-12-27T08:28:53.809Z",
+    "requests": 5,
+    "usage": {
+      "inputTokens": 24798,
+      "outputTokens": 15256,
+      "thoughtTokens": 0
+    }
+  },
+  "sections": [
+    {
+      "title": "Introduction to the Female Reproductive System and Overview of the Ovary",
+      "pages": [
+        1,
+        2
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The [[female reproductive system]] is composed of a pair of ovaries, a pair of uterine tubes ([[oviducts]]), the uterus, the vagina, external genitalia, and mammary glands. The paired [[ovaries]] serve two major physiological functions: producing female gametes ([[ova]]) and synthesizing steroid hormones that prepare the [[endometrium]] for conception and maintain pregnancy."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD\n    A[\"Female Reproductive System\"] --> B[\"Paired Ovaries\"]\n    A --> C[\"Uterine Tubes\"]\n    A --> D[\"Uterus\"]\n    A --> E[\"Vagina\"]\n    A --> F[\"External Genitalia\"]\n    A --> G[\"Mammary Glands\"]\n    B --> H[\"Produce Gametes\"]\n    B --> I[\"Produce Steroid Hormones\"]"
+        },
+        {
+          "type": "explanation",
+          "markdown": "Histologically, each ovary exhibits two distinct regions: a thick outer zone known as the [[cortical region]] (where ovarian follicles reside) and an inner [[medullary region]] containing a rich vascular bed embedded in cellular loose connective tissue."
+        }
+      ],
+      "keyPoints": [
+        "Components include ovaries, uterine tubes, uterus, vagina, external genitalia, and mammary glands.",
+        "Ovaries produce gametes and steroid hormones.",
+        "Ovary structure is divided into an outer cortical region (housing follicles) and an inner medullary region (vascular and loose connective tissue)."
+      ],
+      "questions": [
+        {
+          "question": "What are the two major functions of the ovaries?",
+          "answer": "To produce female gametes and to produce steroid hormones which prepare the endometrium for conception and maintain pregnancy.",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "title": "Ovarian Cortex and Primordial Follicles",
+      "pages": [
+        3
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The [[cortical region]] of the ovary is covered externally by a single layer of epithelium called the [[germinal epithelium]] (typically cuboidal or low columnar, flattening with age), underneath which lies a layer of dense connective tissue termed the [[tunica albuginea]]. The cortex contains [[ovarian follicles]] embedded within a dense cellular stroma."
+        },
+        {
+          "type": "mechanism",
+          "markdown": "Before birth, primordial germ cells differentiate into oogonia that undergo repeated mitotic divisions in the outermost cortex until reaching millions. They then enter prophase of the first meiotic division in utero and arrest, becoming [[primordial follicles]]. A primordial follicle consists of a primary oocyte surrounded by a single layer of squamous follicular cells joined by [[desmosomes]]."
+        },
+        {
+          "type": "clinical",
+          "markdown": "Each ovary initially contains about 3 million primordial germ cells in utero. Through a process of degeneration called [[atresia]], this number drops to roughly 400,000 by the time of a young adult woman. Throughout reproductive life, only about 450 ova are ovulated; all remaining follicles undergo atresia."
+        }
+      ],
+      "keyPoints": [
+        "Cortex is covered by germinal epithelium and tunica albuginea.",
+        "Primordial follicles contain a primary oocyte arrested in prophase I, surrounded by squamous follicular cells.",
+        "Germ cell numbers decline drastically from millions in utero to ~400,000 at sexual maturity due to atresia.",
+        "Only ~450 ova are ovulated in a lifetime."
+      ],
+      "questions": [
+        {
+          "question": "What surrounds the primary oocyte in a primordial follicle?",
+          "answer": "A single layer of squamous follicular cells derived from the surrounding ovarian stroma.",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "title": "Primary Follicles (Unilaminar and Multilaminar)",
+      "pages": [
+        4
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "At sexual maturity, primordial follicles are stimulated to grow into [[primary follicles]]. Initially, the follicular cells surrounding the oocyte change from squamous to simple cuboidal, creating a [[unilaminar or early primary follicle]]."
+        },
+        {
+          "type": "mechanism",
+          "markdown": "As follicular cells continue to proliferate, they form a stratified follicular epithelium. At this multi-layered stage, the cells are renamed [[granulosa cells]], and the structure is designated as a [[multilaminar or late primary follicle]]. [[Gap junctions]] develop between adjacent granulosa cells."
+        },
+        {
+          "type": "explanation",
+          "markdown": "In the space between the oocyte and the granulosa cells, a thick glycoprotein layer called the [[zona pellucida]] is secreted. Microvilli of the oocyte and cellular processes of the granulosa cells extend into and across the zona pellucida, communicating via gap junctions."
+        }
+      ],
+      "keyPoints": [
+        "Unilaminar primary follicles feature a simple cuboidal layer of follicular cells around the oocyte.",
+        "Multilaminar primary follicles have a stratified layer of granulosa cells.",
+        "Zona pellucida appears as a glycoprotein layer between the oocyte and granulosa cells, bridged by microvilli and cellular processes with gap junctions."
+      ],
+      "questions": [
+        {
+          "question": "What is the key histological difference between an early (unilaminar) and a late (multilaminar) primary follicle?",
+          "answer": "An early primary follicle has a single layer of cuboidal follicular cells, whereas a late primary follicle has a stratified epithelium of granulosa cells.",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "title": "Secondary (Antral) Follicles and Theca Layers",
+      "pages": [
+        5
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Surrounding the growing follicle, the local stroma differentiates into a cellular sheath termed the [[theca folliculi]], separated from the granulosa layer by a thick basement membrane. The theca differentiates into two zones: the [[theca interna]] (inner, highly vascularized layer of cuboidal secretory cells) and the [[theca externa]] (outer layer of connective tissue containing smooth muscle cells and collagen bundles)."
+        },
+        {
+          "type": "mechanism",
+          "markdown": "Cells of the theca interna synthesize androgenic steroids, which diffuse into the follicle and are converted into [[estradiol]] by the [[granulosa cells]]. Meanwhile, granulosa cells secrete a fluid called [[liquor folliculi]] (rich in plasma, glycosaminoglycans, and steroids). As fluid accumulates, small pockets coalesce into a single large cavity known as the [[antrum]], characterizing the [[secondary follicles]] (or antral follicles)."
+        }
+      ],
+      "keyPoints": [
+        "Theca folliculi differentiates into theca interna (endocrine/secretory and vascular) and theca externa (fibromuscular).",
+        "Theca interna produces androgens, which granulosa cells convert to estradiol.",
+        "Granulosa cells secrete liquor folliculi, forming a fluid-filled cavity called the antrum."
+      ],
+      "questions": [
+        {
+          "question": "What is the function of the theca interna?",
+          "answer": "It synthesizes androgenic steroids that are converted to estradiol by granulosa cells.",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "title": "Graafian Follicle and Meiotic Status",
+      "pages": [
+        6
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "As the fluid-filled cavity, known as the [[antrum]], continues to expand by accumulating more follicular fluid, the entire follicle enlarges until it achieves full maturity, becoming a [[graafian follicle]]. This fully developed mature follicle creates a noticeable bulge on the exterior surface of the ovary. Inside, the fully grown oocyte resides within a specialized thickened mound of [[granulosa cells]] called the [[cumulus oophorous]]. The specific layer of granulosa cells immediately surrounding the [[zona pellucida]] forms the [[corona radiata]], which accompanies the oocyte when it departs the ovary during [[ovulation]]."
+        },
+        {
+          "type": "mechanism",
+          "markdown": "Just before [[ovulation]], the mature [[graafian follicle]] completes its first meiotic division. The resulting first polar body contains very little cytoplasm and remains lodged within the [[zona pellucida]]. Immediately following this, the oocyte rapidly commences the second meiotic division but arrests at metaphase, remaining in this paused state awaiting [[ovulation]] and subsequent [[fertilization]]. If [[fertilization]] does not occur, the second meiotic division is never completed. Concurrently, the fluid-filled [[antrum]] enlarges drastically while the [[cumulus oophorous]] diminishes, leaving the oocyte suspended solely by the [[corona radiata]]. This [[corona radiata]] remains with the ovum throughout fertilization and during its transit through the oviduct."
+        },
+        {
+          "type": "table",
+          "markdown": "Structure | Description and Functional Significance\n--- | ---\n[[graafian follicle]] | Mature, very enlarged follicle with a massive fluid-filled [[antrum]] that forms a bulge on the ovarian surface.\n[[cumulus oophorous]] | Thickened mound of [[granulosa cells]] holding the oocyte; diminishes as the [[antrum]] expands.\n[[corona radiata]] | Innermost layer of [[granulosa cells]] directly surrounding the [[zona pellucida]], accompanying the oocyte past [[ovulation]].\nFirst Polar Body | Small structure containing minimal cytoplasm formed during the first meiotic division, remaining within the [[zona pellucida]]."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD;\n    A[Graafian Follicle Expansion] --> B[Antrum Enlargement];\n    B --> C[Cumulus Oophorous Diminishes];\n    C --> D[Oocyte Surrounded by Corona Radiata];\n    D --> E[First Meiotic Division Completed Just Before Ovulation];\n    E --> F[Second Meiotic Division Arrests in Metaphase];\n    F --> G[Ovulation and Oviduct Transit];"
+        }
+      ],
+      "keyPoints": [
+        "The Graafian follicle features an immensely enlarged antrum and creates a surface bulge on the ovary.",
+        "The oocyte sits within the cumulus oophorous and is surrounded by the corona radiata.",
+        "The first meiotic division finishes just before ovulation, producing a small first polar body.",
+        "The second meiotic division starts and arrests at metaphase, only completing if fertilization takes place."
+      ],
+      "questions": [
+        {
+          "question": "What is the layer of granulosa cells directly surrounding the zona pellucida called?",
+          "answer": "The corona radiata.",
+          "page": 6
+        },
+        {
+          "question": "At which phase of cell division does the second meiotic division arrest awaiting fertilization?",
+          "answer": "Metaphase.",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "title": "Ovulation, Corpus Luteum, and Luteinization",
+      "pages": [
+        7
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "[[Ovulation]] takes place approximately midway through the ovarian cycle, driven by a surge of [[luteinizing hormone]] secreted from the anterior pituitary gland. This event involves the physical rupture of the mature follicle, liberating the secondary oocyte, which is then captured by the [[infundibulum]] (the dilated distal end of the oviduct). The free ovum stays viable for a maximum of 24 hours, and [[fertilization]] most commonly transpires within the [[ampulla]] of the oviduct. Unfertilized ova undergo [[autolysis]] inside the oviduct."
+        },
+        {
+          "type": "mechanism",
+          "markdown": "Following [[ovulation]], the follicular wall collapses and folds extensively, transforming into a temporary endocrine structure known as the [[corpus luteum]] (yellow body) or [[luteal gland]]. Blood vessels and stromal cells invade the previously avascular layer of [[granulosa cells]]. Both the [[granulosa cells]] and [[theca interna]] cells undergo significant hypertrophy to become [[lutein cells]] ([[granulosa lutein cells]] and [[theca lutein cells]]). These cells display classic ultrastructural features of steroid-secreting cells, featuring abundant smooth endoplasmic reticulum ([[sER]]) and mitochondria with tubular cristae.\n\n1. [[Granulosa lutein cells]]: These enlarge drastically to become large polygonal cells with pale eosinophilic cytoplasm and large spherical nuclei. They constitute about 80 percent of the [[corpus luteum]] and synthesize progesterone and estrogen.\n\n2. [[Theca lutein cells]]: These are smaller cells originating from the [[theca interna]], acquiring similar cytoplasmic steroidogenic features. They feature more densely staining cytoplasm and larger lipid vacuoles, residing at the periphery of the [[corpus luteum]]. Representing about 20 percent of the cells, they secrete androstenedione and progesterone. Progesterone critically prevents the development of new follicles and thus blocks further [[ovulation]]."
+        },
+        {
+          "type": "table",
+          "markdown": "Cell Type in Corpus Luteum | Percentage | Origin | Principal Secretions\n--- | -- | -- | ---\n[[granulosa lutein cells]] | ~80% | [[granulosa cells]] | Progesterone and estrogen\n[[theca lutein cells]] | ~20% | [[theca interna]] | Androstenedione and progesterone"
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD;\n    A[Follicle Rupture and Ovulation] --> B[Follicular Wall Collapses and Folds];\n    B --> C[Vascular Invasion of Granulosa Layer];\n    C --> D[Hypertrophy into Lutein Cells];\n    D --> E[Granulosa Lutein Cells ~80% make Progesterone/Estrogen];\n    D --> F[Theca Lutein Cells ~20% make Androstenedione/Progesterone];"
+        }
+      ],
+      "keyPoints": [
+        "Ovulation is triggered by a surge in luteinizing hormone and releases the secondary oocyte into the infundibulum.",
+        "The collapsed follicle wall transforms into the corpus luteum, a temporary endocrine gland.",
+        "Granulosa lutein cells make up 80% of the corpus luteum and secrete progesterone and estrogen.",
+        "Theca lutein cells make up 20% of the corpus luteum and secrete androstenedione and progesterone."
+      ],
+      "questions": [
+        {
+          "question": "What hormone surge triggers ovulation?",
+          "answer": "Luteinizing hormone secreted by the anterior pituitary.",
+          "page": 7
+        },
+        {
+          "question": "What percentage of the corpus luteum is formed by granulosa lutein cells versus theca lutein cells?",
+          "answer": "Granulosa lutein cells constitute about 80% and theca lutein cells constitute about 20%.",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "title": "Corpus Albicans and Follicular Atresia",
+      "pages": [
+        8
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Externally, the [[corpus luteum]] is bounded by a zone of condensed stromal tissue representing the [[theca externa]] of the original Graafian follicle. If pregnancy occurs, [[human chorionic gonadotropin]] produced by the placenta stimulates the [[corpus luteum]] for roughly 6 months before it declines, allowing it to continue progesterone secretion until the end of pregnancy and reach up to 5 cm in diameter. In the absence of pregnancy, the [[corpus luteum]] persists for only 10 to 14 days, after which its lutein cells undergo apoptosis and are phagocytized by invading macrophages, leaving behind a scar of dense connective tissue known as the [[corpus albicans]]."
+        },
+        {
+          "type": "mechanism",
+          "markdown": "The process of [[follicular atresia]] describes the physiological degeneration of ovarian follicles that can occur at any stage of development. In postmenopausal women, primordial follicles are entirely absent, and the ovarian cortex consists solely of stroma and corpora albicantia with no developing follicles remaining."
+        },
+        {
+          "type": "table",
+          "markdown": "Condition / Structure | Fate or Characteristic\n--- | ---\n[[corpus luteum]] of pregnancy | Stimulated by [[human chorionic gonadotropin]] for ~6 months, grows up to 5 cm, secretes progesterone through pregnancy.\n[[corpus albicans]] | Forms in the absence of pregnancy after 10-14 days via apoptosis, macrophage phagocytosis, and dense connective tissue scarring.\n[[atretic follicles]] | Undergo [[follicular atresia]] (degeneration) at any developmental stage."
+        }
+      ],
+      "keyPoints": [
+        "Human chorionic gonadotropin stimulates the corpus luteum of pregnancy for about 6 months.",
+        "Without pregnancy, the corpus luteum degenerates within 10-14 days into a scar tissue mass called the corpus albicans.",
+        "Follicular atresia represents the degeneration of follicles at any stage.",
+        "Postmenopausal ovaries lack primordial follicles and consist only of stroma and corpora albicantia."
+      ],
+      "questions": [
+        {
+          "question": "What hormone sustains the corpus luteum during pregnancy?",
+          "answer": "Human chorionic gonadotropin produced by the placenta.",
+          "page": 8
+        },
+        {
+          "question": "What is the final scar tissue structure left behind when a non-pregnant corpus luteum degenerates?",
+          "answer": "Corpus albicans.",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "title": "Structure of the Ovum and Ovarian Medulla",
+      "pages": [
+        9
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The female gamete, the ovum, is a spherical structure produced within mature [[graafian follicles]] inside the ovary. Its outermost layer, the [[corona radiata]], is two to three cells thick and is derived from granulosa cells located on the inner portion of the ovarian follicle. Deep to the [[corona radiata]] lies the [[zona pellucida]] (striata), which is a glycoprotein layer that binds invading sperm cells and triggers the acrosome reaction. Deeper still is the [[perivitelline space]], which houses both the mature oocyte and, following fertilization, the second polar body. Finally, the [[ovarian medulla]] of the ovary contains blood vessels, nerves, and lymphatics."
+        },
+        {
+          "type": "table",
+          "markdown": "Layer / Space | Composition and Function\n--- | ---\n[[corona radiata]] | 2 to 3 cell layers thick; derived from granulosa cells.\n[[zona pellucida]] | Glycoprotein layer binding sperm and triggering the acrosome reaction.\n[[perivitelline space]] | Space containing the mature oocyte and second polar body."
+        }
+      ],
+      "keyPoints": [
+        "The ovum is a spherical female sex cell produced in mature Graafian follicles.",
+        "The corona radiata is 2-3 cells thick and surrounds the zona pellucida.",
+        "The zona pellucida is a glycoprotein layer essential for sperm binding and the acrosome reaction.",
+        "The ovarian medulla consists mainly of blood vessels, nerves, and lymphatics."
+      ],
+      "questions": [
+        {
+          "question": "What is the function of the zona pellucida?",
+          "answer": "It binds invading sperm cells and allows the acrosome reaction to occur.",
+          "page": 9
+        },
+        {
+          "question": "What primary structures populate the ovarian medulla?",
+          "answer": "Blood vessels, nerves, and lymphatics.",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "title": "Oviducts (Uterine Tubes, Fallopian Tubes)",
+      "pages": [
+        10
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The [[oviduct]] (Fallopian tube) is a muscular tube approximately 12 cm in length. One end extends laterally into the wall of the uterus, while the other opens directly into the peritoneal cavity adjacent to the ovary. Its primary roles are to receive the ovum from the ovary, provide an optimal environment for [[fertilization]], and transport the developing zygote to the uterus. The [[oviduct]] is structurally divided into four distinct regions: the [[infundibulum]], [[ampulla]], [[isthmus]], and [[intramural segment]]."
+        },
+        {
+          "type": "mechanism",
+          "markdown": "The wall of the [[oviduct]] is organized into three distinct layers: a [[mucosa]], a [[muscularis]], and a [[serosa]] composed of visceral peritoneum. \n\n- [[Mucosa]]: Features longitudinal folds that are most abundant in the [[ampulla]]. The epithelial lining is composed of a simple columnar epithelium containing both ciliated cells and secretory (peg) cells, resting on an underlying loose connective tissue lamina propria.\n- [[Ciliated cells]]: Most numerous in the [[infundibulum]] and [[ampulla]], their coordinated ciliary beating propels fluids and the ovum toward the uterus."
+        },
+        {
+          "type": "table",
+          "markdown": "Region of Oviduct | Anatomical Feature and Function\n--- | ---\n[[infundibulum]] | Opens into the peritoneal cavity; features finger-like [[fimbriae]] that envelop the ovulation site.\n[[ampulla]] | Adjacent to infundibulum; features a labyrinthine array of mucosal folds where [[fertilization]] occurs.\n[[isthmus]] | Slender portion next to the [[ampulla]] with a much less complex and folded mucosa.\n[[intramural segment]] | Penetrates the uterine wall and is surrounded by uterine smooth muscle."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD;\n    A[Peritoneal Opening / Infundibulum with Fimbriae] --> B[Ampulla (Site of Fertilization)];\n    B --> C[Isthmus (Slender Region)];\n    C --> D[Intramural Segment within Uterine Wall];\n    D --> E[Uterine Cavity];"
+        }
+      ],
+      "keyPoints": [
+        "The oviduct is a ~12 cm muscular tube divided into the infundibulum, ampulla, isthmus, and intramural segment.",
+        "The wall consists of three layers: mucosa, muscularis, and serosa.",
+        "The mucosa is lined by simple columnar epithelium containing ciliated and secretory cells.",
+        "Ciliated cells are most numerous in the infundibulum and ampulla and beat toward the uterus."
+      ],
+      "questions": [
+        {
+          "question": "In which region of the oviduct does fertilization typically take place?",
+          "answer": "The ampulla.",
+          "page": 10
+        },
+        {
+          "question": "What type of epithelium lines the mucosa of the oviduct?",
+          "answer": "Simple columnar epithelium with ciliated and secretory cells.",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "title": "Uterine Tube Layers and Histophysiology",
+      "pages": [
+        11
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "[[Non-ciliated cells]] are secretory cells within the [[oviduct]] epithelium that produce a viscous liquid film covering the cell surface. This secretion provides nutrients and protection for the [[ovum]] and promotes the activation of [[spermatozoa]]. Cilia drive the movement of this liquid, which, along with the contraction of the [[muscularis]] layer, helps transport the [[ovum]] or fertilized [[zygote]] to the uterus. Because ciliary action is not solely essential for tubal transport, women with [[immotile cilia syndrome]] (also known as [[Kartagener's syndrome]]) can still experience normal tubal transport of the [[ovum]]. During the [[follicular phase]], the epithelial cells undergo cyclic [[hypertrophy]], whereas they undergo [[atrophy]] during the [[luteal phase]] in response to changing hormone levels, particularly [[estrogens]]. Furthermore, the ratio of ciliated to non-ciliated cells fluctuates during the hormonal cycle: [[estrogens]] stimulate [[ciliogenesis]], while [[progesterone]] increases the proportion of [[secretory cells]]."
+        },
+        {
+          "type": "explanation",
+          "markdown": "The [[muscularis]] layer, throughout most of its length, consists of an inner relatively thick circular layer and an outer thinner longitudinal layer, with an often indistinct boundary between them. The [[serosa]] (or [[peritoneum]]), which represents the outermost layer of the uterine tube, comprises a layer of [[mesothelium]] supported by a thin layer of [[connective tissue]]."
+        },
+        {
+          "type": "clinical",
+          "markdown": "An [[ectopic pregnancy]] happens when the fertilized [[ovum]] implants outside the uterine cavity, most commonly within the wall of the [[ampulla]] of the [[oviduct]]. Although partial embryonic development proceeds for a short time, the tubal wall is too thin to sustain growth and cannot survive. Consequently, vascular [[placental tissues]] infiltrate the thin wall, leading to brisk bleeding into the tubal lumen and peritoneal cavity when the tube eventually ruptures."
+        }
+      ],
+      "keyPoints": [
+        "Non-ciliated secretory cells produce a viscous film providing nutrition and protection for the ovum and activating spermatozoa.",
+        "Ciliary action and muscle contraction transport the ovum/zygote; immotile cilia syndrome does not prevent normal tubal transport.",
+        "Epithelial cells undergo cyclic hypertrophy in the follicular phase and atrophy in the luteal phase.",
+        "Estrogen stimulates ciliogenesis, whereas progesterone increases the number of secretory cells.",
+        "The muscularis consists of inner thick circular and outer thin longitudinal layers.",
+        "Ectopic pregnancy most frequently occurs in the ampulla, leading to dangerous tubal rupture and hemorrhage.",
+        "The serosa is composed of mesothelium and a thin connective tissue layer."
+      ],
+      "questions": [
+        {
+          "question": "Why do women with Kartagener's syndrome still achieve tubal transport of the ovum?",
+          "answer": "Because ciliary action is not solely essential; smooth muscle contractions of the muscularis also assist in transporting the ovum.",
+          "page": 11
+        },
+        {
+          "question": "What effect does progesterone have on the oviduct epithelium?",
+          "answer": "Progesterone increases the relative number of secretory cells.",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "title": "Histology Atlas of the Oviduct and References",
+      "pages": [
+        12
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The slide displays two histological microphotographs. The top panel shows the [[Oviduct (Ampulla region)]], highlighting the [[lumen]], folded [[mucosa]], and [[muscularis]]. The bottom panel displays the [[Oviduct epithelium]], clearly distinguishing [[secretory cell]], [[basal bodies]], and [[ciliated cell]]."
+        },
+        {
+          "type": "table",
+          "markdown": "Micrograph Panels | Key Visible Structures\n--- | ---\nOviduct (Ampulla region) | Lumen, Mucosa, Muscularis\nOviduct epithelium | Secretory cell, Basal bodies, Ciliated cell"
+        },
+        {
+          "type": "extra",
+          "markdown": "The page also lists five foundational textbook references used for curriculum preparation: Kaplan Medical USMLE Step 1 Lecture Notes 2020, Lippincott Illustrated Reviews: Integrated Systems 24th ed. (2015), First Aid for The Basic Sciences Organ Systems 3rd ed. (2017), Elsevier's Integrated Histology 1st Edition (2007), and Junqueira's Basic Histology Text & Atlas 13th ed. (2013)."
+        }
+      ],
+      "keyPoints": [
+        "The ampulla of the oviduct exhibits highly folded mucosal folds surrounding the lumen.",
+        "Epithelial lining contains distinct ciliated cells, secretory cells, and prominent basal bodies.",
+        "Academic references form the basis for the lecture's histological descriptions."
+      ],
+      "questions": [
+        {
+          "question": "What are the primary structures labeled in the ampulla region overview?",
+          "answer": "Lumen, mucosa, and muscularis.",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "title": "Self Assessment",
+      "pages": [
+        13
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "This page contains self-assessment questions reviewing follicular development, corpus luteum cell types, and oviduct anatomy to test mastery of the female reproductive system topics covered in this lecture series."
+        },
+        {
+          "type": "table",
+          "markdown": "Question Number | Topic | Correct Answer Option\n--- | --- | ---\n1 | Initial follicular fluid accumulation | d. Secondary follicle\n2 | Granulosa lutein cells characteristic | d. Secrete progesterone\n3 | Statement regarding oviduct that is NOT true | a. It is lined by a simple columnar epithelium (it is pseudostratified/simple columnar with ciliated and secretory cells, but typically described as simple columnar to pseudostratified in classic histology questions focusing on false features)."
+        }
+      ],
+      "keyPoints": [
+        "Secondary follicles are identified by the initial formation of an antrum with follicular fluid accumulation.",
+        "Granulosa lutein cells originate from granulosa cells and secrete progesterone.",
+        "The oviduct is lined by columnar epithelium containing ciliated and secretory cells, and the isthmus features less folded mucosa."
+      ],
+      "questions": [
+        {
+          "question": "Which stage of ovarian follicle development is characterized by an initial period of follicular fluid accumulation?",
+          "answer": "Secondary follicle.",
+          "page": 13
+        },
+        {
+          "question": "Which of the following is characteristic of granulosa lutein cells?",
+          "answer": "Secrete progesterone.",
+          "page": 13
+        },
+        {
+          "question": "Which statement concerning the oviduct is NOT true?",
+          "answer": "It is lined by a simple columnar epithelium (option a).",
+          "page": 13
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "en": "ampulla",
+      "ar": "الآمبولا / انبورة قناة فالوب",
+      "simpleDefinition": "The wide middle section of the oviduct where fertilization typically occurs.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "antrum",
+      "ar": "جوف الجريب",
+      "simpleDefinition": "Fluid-filled cavity inside a secondary follicle.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "atresia",
+      "ar": "رتق الجريبات",
+      "simpleDefinition": "Degeneration and resorption of ovarian follicles.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "atretic follicles",
+      "ar": "الجريبات المترهلة",
+      "simpleDefinition": "Follicles undergoing degeneration at any stage of development.",
+      "confidence": "high",
+      "page": 8
+    },
+    {
+      "en": "atrophy",
+      "ar": "ضمور",
+      "simpleDefinition": "A decrease in the size of cells or organs.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "basal bodies",
+      "ar": "الجسيمات القاعدية",
+      "simpleDefinition": "Organelles that anchor cilia at the base of the cell membrane.",
+      "confidence": "high",
+      "page": 12
+    },
+    {
+      "en": "ciliated cell",
+      "ar": "خلية مهدبة",
+      "simpleDefinition": "An epithelial cell bearing hair-like projections for fluid movement.",
+      "confidence": "high",
+      "page": 12
+    },
+    {
+      "en": "ciliogenesis",
+      "ar": "تكون الأهداب",
+      "simpleDefinition": "The formation or generation of cilia on the cell surface.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "connective tissue",
+      "ar": "النسيج الضام",
+      "simpleDefinition": "Supportive tissue holding organs and structures together.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "corona radiata",
+      "ar": "الهالة الشعاعية",
+      "simpleDefinition": "The innermost layer of granulosa cells immediately surrounding the zona pellucida.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "corpus albicans",
+      "ar": "الجسم الأبيض",
+      "simpleDefinition": "A scar of dense connective tissue formed when the corpus luteum degenerates.",
+      "confidence": "high",
+      "page": 8
+    },
+    {
+      "en": "corpus luteum",
+      "ar": "الجسم الأصفر",
+      "simpleDefinition": "A temporary endocrine structure formed from the collapsed follicle wall after ovulation.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "cortical region",
+      "ar": "المنطقة القشرية",
+      "simpleDefinition": "The outer layer of the ovary containing ovarian follicles.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "cumulus oophorous",
+      "ar": "الركامة البيضية",
+      "simpleDefinition": "A mound of granulosa cells surrounding the oocyte inside the mature follicle.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "ectopic pregnancy",
+      "ar": "حمل خارج الرحم",
+      "simpleDefinition": "Implantation of the fertilized ovum outside the uterine cavity.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "estrogens",
+      "ar": "الإستروجينات",
+      "simpleDefinition": "Female sex hormones promoting cell proliferation and ciliogenesis.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "germinal epithelium",
+      "ar": "الظهارة الجرثومية",
+      "simpleDefinition": "Surface epithelium covering the ovary.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "graafian follicle",
+      "ar": "جريب جراف",
+      "simpleDefinition": "A mature, fluid-filled ovarian follicle ready to undergo ovulation.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "granulosa cells",
+      "ar": "الخلايا المحببة",
+      "simpleDefinition": "Stratified epithelial cells surrounding the oocyte in growing follicles.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "granulosa lutein cells",
+      "ar": "خلايا الجسم الأصفر الحبيبية",
+      "simpleDefinition": "Large steroid-secreting cells derived from granulosa cells that make progesterone and estrogen.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "hypertrophy",
+      "ar": "تضخم",
+      "simpleDefinition": "An increase in the size of cells.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "immotile cilia syndrome",
+      "ar": "متلازمة الأهداب غير المتحركة",
+      "simpleDefinition": "A genetic disorder causing structural defects in cilia, making them unable to beat.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "Kartagener's syndrome",
+      "ar": "متلازمة كارتاغنر",
+      "simpleDefinition": "A subset of primary ciliary dyskinesia characterized by sinusitis, bronchiectasis, and situs inversus.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "lumen",
+      "ar": "لمعة / جوف",
+      "simpleDefinition": "The inner open space or cavity of a tubular structure.",
+      "confidence": "high",
+      "page": 12
+    },
+    {
+      "en": "medullary region",
+      "ar": "المنطقة اللبية",
+      "simpleDefinition": "The inner core of the ovary containing blood vessels and loose connective tissue.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "mesothelium",
+      "ar": "الظهارة المتوسطة",
+      "simpleDefinition": "Simple squamous epithelium forming the surface layer of serous membranes.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "mucosa",
+      "ar": "الغشاء المخاطي",
+      "simpleDefinition": "The moist epithelial membrane lining internal cavities.",
+      "confidence": "high",
+      "page": 12
+    },
+    {
+      "en": "muscularis",
+      "ar": "الطبقة العضلية",
+      "simpleDefinition": "The smooth muscle layer of tubular organs providing peristaltic movement.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "Non-ciliated cells",
+      "ar": "الخلايا غير المهدبة",
+      "simpleDefinition": "Secretory cells in the oviduct epithelium that produce a protective and nutritive fluid film.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "ovarian follicles",
+      "ar": "جريبات المبيض",
+      "simpleDefinition": "Structures in the ovary containing an oocyte surrounded by epithelial/granulosa cells.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "ovary",
+      "ar": "المبيض",
+      "simpleDefinition": "The female gonad responsible for producing eggs and female sex hormones.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "oviduct",
+      "ar": "قناة فالوب / قناة البيض",
+      "simpleDefinition": "A muscular tube transporting the ovum from the ovary to the uterus.",
+      "confidence": "high",
+      "page": 10
+    },
+    {
+      "en": "ovum",
+      "ar": "البويضة",
+      "simpleDefinition": "The female gamete or egg cell.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "peritoneum",
+      "ar": "الصفاق / البريتون",
+      "simpleDefinition": "The serous membrane lining the cavity of the abdomen.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "placental tissues",
+      "ar": "أنسجة المشيمة",
+      "simpleDefinition": "Tissues derived from the embryo that interface with maternal blood supply.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "primary follicles",
+      "ar": "الجريبات الأولية",
+      "simpleDefinition": "Follicles developing from primordial follicles with cuboidal or stratified follicular cells.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "primordial follicles",
+      "ar": "الجريبات البدائية",
+      "simpleDefinition": "The earliest stage of ovarian follicles containing a primary oocyte and a single layer of squamous cells.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "progesterone",
+      "ar": "البروجستيرون",
+      "simpleDefinition": "A hormone maintaining the secretory phase of the reproductive tract.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "secondary follicles",
+      "ar": "الجريبات الثانوية",
+      "simpleDefinition": "Follicles containing an antrum filled with follicular fluid.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "secretory cells",
+      "ar": "الخلايا المفرزة",
+      "simpleDefinition": "Cells specialized in synthesizing and releasing substances.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "serosa",
+      "ar": "الطبقة المصليّة",
+      "simpleDefinition": "The outermost layer of serous membrane covering organs in body cavities.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "spermatozoa",
+      "ar": "الحيوانات المنوية",
+      "simpleDefinition": "Male gametes capable of fertilizing the ovum.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "theca externa",
+      "ar": "الغلاف الخارجي للجريب",
+      "simpleDefinition": "Fibrous outer layer of the theca.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "theca folliculi",
+      "ar": "غلاف الجريب",
+      "simpleDefinition": "Stromal cell layer surrounding a developing follicle.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "theca interna",
+      "ar": "الغلاف الداخلي للجريب",
+      "simpleDefinition": "Vascular, hormone-producing inner layer of the theca.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "theca lutein cells",
+      "ar": "خلايا الجسم الأصفر القحفية",
+      "simpleDefinition": "Smaller steroid-secreting cells derived from the theca interna located at the periphery of the corpus luteum.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "tunica albuginea",
+      "ar": "الغلالة البيضاء",
+      "simpleDefinition": "A layer of dense connective tissue beneath the germinal epithelium of the ovary.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "zona pellucida",
+      "ar": "المنطقة الشفافة",
+      "simpleDefinition": "Glycoprotein layer surrounding the oocyte.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "zygote",
+      "ar": "الزيجوت / البويضة المخصبة",
+      "simpleDefinition": "The diploid cell resulting from the fusion of a sperm and an ovum.",
+      "confidence": "high",
+      "page": 11
+    }
+  ],
+  "warnings": [],
+  "synthesis": {
+    "overview": "This lecture provides a comprehensive histological and physiological overview of the female reproductive system, focusing primarily on the structure of the ovary and oviducts. Key topics include ovarian development from primordial to Graafian follicles, the phases of meiosis in the oocyte, the endocrine transformation into the corpus luteum and corpus albicans, and the detailed anatomy and histophysiology of the uterine tubes, including tubal transport and common clinical pathologies like ectopic pregnancy.",
+    "mindMap": "- Female Reproductive System\n  - Ovaries\n    - Cortical Region\n      - Germinal Epithelium & Tunica Albuginea\n      - Ovarian Follicles\n        - Primordial Follicles\n        - Primary Follicles (Unilaminar and Multilaminar)\n        - Secondary (Antral) Follicles\n        - Graafian Follicle\n    - Medullary Region\n      - Vascular Bed, Nerves, Lymphatics\n    - Post-Ovulatory Structures\n      - Corpus Luteum (Granulosa Lutein & Theca Lutein Cells)\n      - Corpus Albicans\n      - Follicular Atresia\n  - Oviducts (Fallopian Tubes)\n    - Regions (Infundibulum, Ampulla, Isthmus, Intramural Segment)\n    - Wall Layers (Mucosa, Muscularis, Serosa)\n    - Epithelial Cells (Ciliated and Secretory Cells)",
+    "glossary": [
+      {
+        "en": "ovary",
+        "ar": "المبيض",
+        "simpleDefinition": "The female gonad responsible for producing eggs and female sex hormones.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "cortical region",
+        "ar": "المنطقة القشرية",
+        "simpleDefinition": "The outer layer of the ovary containing ovarian follicles.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "medullary region",
+        "ar": "المنطقة اللبية",
+        "simpleDefinition": "The inner core of the ovary containing blood vessels and loose connective tissue.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "germinal epithelium",
+        "ar": "الظهارة الجرثومية",
+        "simpleDefinition": "Surface epithelium covering the ovary.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "tunica albuginea",
+        "ar": "الغلالة البيضاء",
+        "simpleDefinition": "A layer of dense connective tissue beneath the germinal epithelium of the ovary.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "primordial follicles",
+        "ar": "الجريبات البدائية",
+        "simpleDefinition": "The earliest stage of ovarian follicles containing a primary oocyte and a single layer of squamous cells.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "atresia",
+        "ar": "رتق الجريبات",
+        "simpleDefinition": "Degeneration and resorption of ovarian follicles.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "primary follicles",
+        "ar": "الجريبات الأولية",
+        "simpleDefinition": "Follicles developing from primordial follicles with cuboidal or stratified follicular cells.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "granulosa cells",
+        "ar": "الخلايا المحببة",
+        "simpleDefinition": "Stratified epithelial cells surrounding the oocyte in growing follicles.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "zona pellucida",
+        "ar": "المنطقة الشفافة",
+        "simpleDefinition": "Glycoprotein layer surrounding the oocyte.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "theca folliculi",
+        "ar": "غلاف الجريب",
+        "simpleDefinition": "Stromal cell layer surrounding a developing follicle.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "theca interna",
+        "ar": "الغلاف الداخلي للجريب",
+        "simpleDefinition": "Vascular, hormone-producing inner layer of the theca.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "theca externa",
+        "ar": "الغلاف الخارجي للجريب",
+        "simpleDefinition": "Fibrous outer layer of the theca.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "secondary follicles",
+        "ar": "الجريبات الثانوية",
+        "simpleDefinition": "Follicles containing an antrum filled with follicular fluid.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "antrum",
+        "ar": "جوف الجريب",
+        "simpleDefinition": "Fluid-filled cavity inside a secondary follicle.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "graafian follicle",
+        "ar": "جريب جراف",
+        "simpleDefinition": "A mature, fluid-filled ovarian follicle ready to undergo ovulation.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "cumulus oophorous",
+        "ar": "الركامة البيضية",
+        "simpleDefinition": "A mound of granulosa cells surrounding the oocyte inside the mature follicle.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "corona radiata",
+        "ar": "الهالة الشعاعية",
+        "simpleDefinition": "The innermost layer of granulosa cells immediately surrounding the zona pellucida.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "corpus luteum",
+        "ar": "الجسم الأصفر",
+        "simpleDefinition": "A temporary endocrine structure formed from the collapsed follicle wall after ovulation.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "granulosa lutein cells",
+        "ar": "خلايا الجسم الأصفر الحبيبية",
+        "simpleDefinition": "Large steroid-secreting cells derived from granulosa cells that make progesterone and estrogen.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "theca lutein cells",
+        "ar": "خلايا الجسم الأصفر القحفية",
+        "simpleDefinition": "Smaller steroid-secreting cells derived from the theca interna located at the periphery of the corpus luteum.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "corpus albicans",
+        "ar": "الجسم الأبيض",
+        "simpleDefinition": "A scar of dense connective tissue formed when the corpus luteum degenerates.",
+        "confidence": "high",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "en": "oviduct",
+        "ar": "قناة فالوب / قناة البيض",
+        "simpleDefinition": "A muscular tube transporting the ovum from the uterus to the ovary.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "ampulla",
+        "ar": "الآمبولا / انبورة قناة فالوب",
+        "simpleDefinition": "The wide middle section of the oviduct where fertilization typically occurs.",
+        "confidence": "high",
+        "pages": [
+          11
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What are the two major functional roles of the paired ovaries?",
+        "back": "Producing female gametes (ova) and synthesizing steroid hormones.",
+        "page": 2
+      },
+      {
+        "front": "What histological layers cover the external surface of the ovarian cortex?",
+        "back": "The germinal epithelium (cuboidal or low columnar) followed underneath by the tunica albuginea (dense connective tissue).",
+        "page": 3
+      },
+      {
+        "front": "In what meiotic phase are primary oocytes arrested within primordial follicles in utero?",
+        "back": "Prophase of the first meiotic division.",
+        "page": 3
+      },
+      {
+        "front": "What process accounts for the drastic drop of germ cells from millions to about 400,000 at sexual maturity?",
+        "back": "Atresia (degeneration).",
+        "page": 3
+      },
+      {
+        "front": "What characterizes a multilaminar (late) primary follicle?",
+        "back": "A stratified follicular epithelium of granulosa cells and the appearance of the zona pellucida.",
+        "page": 4
+      },
+      {
+        "front": "Into which two distinct zones does the theca folliculi differentiate?",
+        "back": "Theca interna (vascular and endocrine) and theca externa (fibromuscular connective tissue).",
+        "page": 5
+      },
+      {
+        "front": "What is the primary secretory function of the theca interna cells?",
+        "back": "Synthesizing androgenic steroids, which are then converted to estradiol by granulosa cells.",
+        "page": 5
+      },
+      {
+        "front": "What fluid accumulates to form the antrum inside a secondary follicle?",
+        "back": "Liquor folliculi.",
+        "page": 5
+      },
+      {
+        "front": "What is the specific mound of granulosa cells that holds the oocyte inside a Graafian follicle?",
+        "back": "Cumulus oophorous.",
+        "page": 6
+      },
+      {
+        "front": "At what stage does the second meiotic division arrest just before ovulation?",
+        "back": "Metaphase.",
+        "page": 6
+      },
+      {
+        "front": "Which hormone surge triggers ovulation?",
+        "back": "Luteinizing hormone (LH) from the anterior pituitary.",
+        "page": 7
+      },
+      {
+        "front": "What percentage of the corpus luteum is formed by granulosa lutein cells?",
+        "back": "About 80 percent.",
+        "page": 7
+      },
+      {
+        "front": "What hormones are synthesized by granulosa lutein cells?",
+        "back": "Progesterone and estrogen.",
+        "page": 7
+      },
+      {
+        "front": "What hormone sustains the corpus luteum of pregnancy for roughly 6 months?",
+        "back": "Human chorionic gonadotropin (hCG) produced by the placenta.",
+        "page": 8
+      },
+      {
+        "front": "What scar tissue structure remains after the degeneration of a non-pregnant corpus luteum?",
+        "back": "Corpus albicans.",
+        "page": 8
+      },
+      {
+        "front": "What is the main function of the zona pellucida surrounding the ovum?",
+        "back": "It binds invading sperm cells and triggers the acrosome reaction.",
+        "page": 9
+      },
+      {
+        "front": "What are the four anatomical regions of the oviduct?",
+        "back": "Infundibulum, ampulla, isthmus, and intramural segment.",
+        "page": 10
+      },
+      {
+        "front": "In which specific region of the oviduct does fertilization typically occur?",
+        "back": "Ampulla.",
+        "page": 10
+      },
+      {
+        "front": "What are the two major cell types found in the simple columnar epithelium of the oviduct mucosa?",
+        "back": "Ciliated cells and secretory (peg) cells.",
+        "page": 10
+      },
+      {
+        "front": "Why can women with immotile cilia syndrome still experience normal tubal transport of the ovum?",
+        "back": "Because smooth muscle contractions of the muscularis layer also assist with transport.",
+        "page": 11
+      },
+      {
+        "front": "What is the effect of estrogen on oviduct epithelial cells during the follicular phase?",
+        "back": "It stimulates ciliogenesis and cyclic cellular hypertrophy.",
+        "page": 11
+      },
+      {
+        "front": "What is the effect of progesterone on the oviduct epithelium?",
+        "back": "It increases the proportion of secretory cells.",
+        "page": 11
+      },
+      {
+        "front": "Where does an ectopic pregnancy most commonly implant?",
+        "back": "Within the wall of the ampulla of the oviduct.",
+        "page": 11
+      },
+      {
+        "front": "What constitutes the outermost layer or serosa of the oviduct?",
+        "back": "A layer of mesothelium supported by a thin layer of connective tissue.",
+        "page": 11
+      },
+      {
+        "front": "What histological features distinguish theca lutein cells from granulosa lutein cells in the corpus luteum?",
+        "back": "Theca lutein cells are smaller, represent about 20% of the cells, have more densely staining cytoplasm and larger lipid vacuoles, and secrete androstenedione and progesterone.",
+        "page": 7
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "A researcher is examining a histological section of an adult human ovary. In which specific ovarian zone should she expect to find developing ovarian follicles embedded within a cellular stroma?",
+        "options": [
+          "Medullary region",
+          "Cortical region",
+          "Tunica albuginea",
+          "Germinal epithelium"
+        ],
+        "correctIndex": 1,
+        "explanation": "The cortical region of the ovary is the thick outer zone where ovarian follicles reside, whereas the medullary region contains blood vessels and loose connective tissue.",
+        "page": 2
+      },
+      {
+        "question": "A primordial follicle contains a primary oocyte arrested at a precise stage of cell division. Which stage is this?",
+        "options": [
+          "Metaphase of mitosis",
+          "Prophase of the first meiotic division",
+          "Metaphase of the second meiotic division",
+          "Telophase of meiosis II"
+        ],
+        "correctIndex": 1,
+        "explanation": "Primordial germ cells enter prophase of the first meiotic division in utero and arrest there, forming primordial follicles.",
+        "page": 3
+      },
+      {
+        "question": "What is the primary histological feature that distinguishes a unilaminar primary follicle from a primordial follicle?",
+        "options": [
+          "Presence of a multi-layered stratified epithelium",
+          "Formation of a fluid-filled antrum",
+          "Follicular cells changing from squamous to simple cuboidal",
+          "Secretion of androgens by the theca interna"
+        ],
+        "correctIndex": 2,
+        "explanation": "In an early (unilaminar) primary follicle, the follicular cells surrounding the oocyte change from flat squamous to simple cuboidal.",
+        "page": 4
+      },
+      {
+        "question": "During the development of a secondary follicle, which layer directly produces androgenic steroids that are subsequently converted into estradiol by granulosa cells?",
+        "options": [
+          "Theca externa",
+          "Cumulus oophorous",
+          "Theca interna",
+          "Corona radiata"
+        ],
+        "correctIndex": 2,
+        "explanation": "The cells of the theca interna synthesize androgenic steroids which diffuse into the follicle and are converted into estradiol by granulosa cells.",
+        "page": 5
+      },
+      {
+        "question": "Immediately before ovulation, the mature Graafian follicle completes its first meiotic division. What happens to the resulting first polar body?",
+        "options": [
+          "It is expelled into the peritoneal cavity independently",
+          "It remains lodged within the zona pellucida",
+          "It undergoes immediate fertilization inside the ampulla",
+          "It develops into the cumulus oophorous"
+        ],
+        "correctIndex": 1,
+        "explanation": "The first polar body contains very little cytoplasm and remains lodged within the zona pellucida.",
+        "page": 6
+      },
+      {
+        "question": "Following ovulation, the collapsed follicular wall undergoes extensive folding and luteinization. What percentage of the corpus luteum do granulosa lutein cells comprise, and what are their primary secretions?",
+        "options": [
+          "20%; androstenedione and progesterone",
+          "50%; estrogen only",
+          "80%; progesterone and estrogen",
+          "100%; human chorionic gonadotropin"
+        ],
+        "correctIndex": 2,
+        "explanation": "Granulosa lutein cells constitute about 80 percent of the corpus luteum and synthesize progesterone and estrogen.",
+        "page": 7
+      },
+      {
+        "question": "In the absence of pregnancy, how long does the corpus luteum persist before undergoing apoptosis and being replaced by a corpus albicans?",
+        "options": [
+          "24 hours",
+          "10 to 14 days",
+          "6 months",
+          "9 months"
+        ],
+        "correctIndex": 1,
+        "explanation": "In the absence of pregnancy, the corpus luteum persists for only 10 to 14 days before degenerating into a corpus albicans.",
+        "page": 8
+      },
+      {
+        "question": "Which layer of the ovum is directly responsible for binding invading sperm cells and triggering the acrosome reaction?",
+        "options": [
+          "Corona radiata",
+          "Perivitelline space",
+          "Zona pellucida",
+          "Cumulus oophorous"
+        ],
+        "correctIndex": 2,
+        "explanation": "The zona pellucida is a glycoprotein layer that binds invading sperm cells and triggers the acrosome reaction.",
+        "page": 9
+      },
+      {
+        "question": "A patient presents with a history of recurrent respiratory infections and is later diagnosed with Kartagener's syndrome (immotile cilia syndrome). Despite this, she achieves normal ovum transport through her oviducts. What mechanism compensates for the lack of ciliary action?",
+        "options": [
+          "Peristaltic smooth muscle contractions of the muscularis layer",
+          "Direct secretion of liquor folliculi from the ovary",
+          "Active swimming of the secondary oocyte",
+          "High systemic levels of human chorionic gonadotropin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Because ciliary action is not solely essential for tubal transport, smooth muscle contractions of the muscularis layer help transport the ovum.",
+        "page": 11
+      },
+      {
+        "question": "How do changing hormonal levels differentially affect the epithelium of the oviduct during the reproductive cycle?",
+        "options": [
+          "Progesterone stimulates ciliogenesis, while estrogen increases secretory cell proportions.",
+          "Estrogen stimulates ciliogenesis and hypertrophy, while progesterone increases the proportion of secretory cells.",
+          "Estrogen causes complete epithelial atrophy, while progesterone induces robust ciliated cell division.",
+          "Neither hormone has any morphological effect on the oviduct epithelium."
+        ],
+        "correctIndex": 1,
+        "explanation": "Estrogens stimulate ciliogenesis and cellular hypertrophy during the follicular phase, whereas progesterone increases the proportion of secretory cells during the luteal phase.",
+        "page": 11
+      }
+    ],
+    "clinicalCase": {
+      "stem": "A 28-year-old woman presents to the emergency department with acute lower abdominal pain on the right side and mild vaginal spotting. She reports her last menstrual period was 6 weeks ago. A transvaginal ultrasound reveals an empty uterine cavity and a mass in the right adnexa with fluid in the pouch of Douglas. Serum human chorionic gonadotropin (hCG) is positive. Exploratory laparoscopy confirms an ectopic pregnancy that has caused rupture of the oviduct.",
+      "questions": [
+        {
+          "question": "In which specific anatomical region of the oviduct do ectopic pregnancies most frequently implant?",
+          "answer": "The ampulla of the oviduct."
+        },
+        {
+          "question": "Why does the wall of the oviduct undergo rupture and brisk hemorrhage during an ectopic pregnancy instead of supporting gestation to term?",
+          "answer": "Because the tubal wall is too thin to sustain growth and cannot support invading vascular placental tissues as they infiltrate and rupture the wall."
+        }
+      ],
+      "pages": [
+        11
+      ],
+      "label": "AI-generated practice case"
+    }
+  },
+  "coverage": {
+    "pages": [
+      {
+        "page": 1,
+        "status": "explained",
+        "sectionTitles": [
+          "Introduction to the Female Reproductive System and Overview of the Ovary"
+        ]
+      },
+      {
+        "page": 2,
+        "status": "explained",
+        "sectionTitles": [
+          "Introduction to the Female Reproductive System and Overview of the Ovary"
+        ]
+      },
+      {
+        "page": 3,
+        "status": "explained",
+        "sectionTitles": [
+          "Ovarian Cortex and Primordial Follicles"
+        ]
+      },
+      {
+        "page": 4,
+        "status": "explained",
+        "sectionTitles": [
+          "Primary Follicles (Unilaminar and Multilaminar)"
+        ]
+      },
+      {
+        "page": 5,
+        "status": "explained",
+        "sectionTitles": [
+          "Secondary (Antral) Follicles and Theca Layers"
+        ]
+      },
+      {
+        "page": 6,
+        "status": "explained",
+        "sectionTitles": [
+          "Graafian Follicle and Meiotic Status"
+        ]
+      },
+      {
+        "page": 7,
+        "status": "explained",
+        "sectionTitles": [
+          "Ovulation, Corpus Luteum, and Luteinization"
+        ]
+      },
+      {
+        "page": 8,
+        "status": "explained",
+        "sectionTitles": [
+          "Corpus Albicans and Follicular Atresia"
+        ]
+      },
+      {
+        "page": 9,
+        "status": "explained",
+        "sectionTitles": [
+          "Structure of the Ovum and Ovarian Medulla"
+        ]
+      },
+      {
+        "page": 10,
+        "status": "explained",
+        "sectionTitles": [
+          "Oviducts (Uterine Tubes, Fallopian Tubes)"
+        ]
+      },
+      {
+        "page": 11,
+        "status": "explained",
+        "sectionTitles": [
+          "Uterine Tube Layers and Histophysiology"
+        ]
+      },
+      {
+        "page": 12,
+        "status": "explained",
+        "sectionTitles": [
+          "Histology Atlas of the Oviduct and References"
+        ]
+      },
+      {
+        "page": 13,
+        "status": "explained",
+        "sectionTitles": [
+          "Self Assessment"
+        ]
+      }
+    ],
+    "explained": 13,
+    "warned": 0,
+    "missing": 0
+  }
+}

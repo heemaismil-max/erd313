@@ -1,0 +1,1543 @@
+{
+  "schemaVersion": "1.0",
+  "lecture": {
+    "id": "R45",
+    "title": "Male reproductive physiology",
+    "subject": "Physiology",
+    "sourceFile": "12 slide images from slides/R45",
+    "sourceKind": "images",
+    "pages": 12,
+    "sha256": "6c30af5a70b916d571b17fb05034dcfdf071026284113a5eec29283b78211233",
+    "mode": "mastery",
+    "language": "en"
+  },
+  "generated": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "promptVersions": {
+      "explain": "explain.v2.md",
+      "synthesize": "synthesize.v1.md"
+    },
+    "finishedAt": "2026-12-27T08:30:37.646Z",
+    "requests": 4,
+    "usage": {
+      "inputTokens": 22774,
+      "outputTokens": 16745,
+      "thoughtTokens": 0
+    }
+  },
+  "sections": [
+    {
+      "title": "Introduction to Gonads and Spermatogenesis",
+      "pages": [
+        1,
+        2
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The primary sex organs of the male are the [[testes]]. Their main functions are the production of sperms through [[spermatogenesis]] and the secretion of male sex hormones ([[androgens]]), with [[testosterone]] being the primary testicular hormone. Spermatogenesis occurs in the [[seminiferous tubule]], begins at puberty, and continues throughout remaining life. The complete process takes about 74 days and is entirely dependent on high [[testosterone]] levels."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD\n    A[\"Primordial germ cell\"] -->|Enters testis| B[\"Spermatogonia (2n)\"]\n    B -->|Proliferation by mitosis| C[\"Primary spermatocyte (2n)\"]\n    C -->|Meiotic division I| D[\"Secondary spermatocytes (n)\"]\n    D -->|Meiotic division II| E[\"Spermatids (n)\"]\n    E -->|Differentiation/Spermiogenesis| F[\"Mature spermatozoa (n)\"]"
+        },
+        {
+          "type": "explanation",
+          "markdown": "The steps of spermatogenesis involve three distinct phases: \n1. **Proliferation**: Spermatogonia (2n) multiply by [[mitosis]] and enlarge to form primary spermatocytes (2n). \n2. **Division**: Primary spermatocytes undergo 1st meiotic division to form secondary spermatocytes (n), which then undergo 2nd meiotic division to form spermatids (n). \n3. **Differentiation (Spermiogenesis)**: Round spermatids elongate to form elongated spermatids and finally mature spermatozoa."
+        }
+      ],
+      "keyPoints": [
+        "Gonads produce sperms and secrete testosterone.",
+        "Spermatogenesis occurs in seminiferous tubules, begins at puberty, lasts ~74 days, and needs high testosterone.",
+        "Phases: Proliferation (mitosis), Division (meiosis I and II), and Differentiation/Spermiogenesis."
+      ],
+      "questions": [
+        {
+          "question": "Where does spermatogenesis take place and how long does it last?",
+          "answer": "It takes place in the seminiferous tubules and lasts about 74 days.",
+          "page": 1
+        },
+        {
+          "question": "What is the difference between spermatids and spermatozoa in terms of differentiation?",
+          "answer": "Round spermatids undergo differentiation (spermiogenesis) to elongate and become mature spermatozoa.",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "title": "Spermatogenesis Details and Sertoli Cells",
+      "pages": [
+        3,
+        4
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "[[Sertoli cells]] provide critical support for spermatogenesis. Their functions include: \n1. Providing a suitable environment by secreting nutrient fluid. \n2. Secreting [[Androgen-binding protein]] (ABP), which increases [[testosterone]] concentration in the testis; [[Inhibin hormone]], which inhibits [[FSH]]; [[Mullerian inhibitory factor]] during embryonic life; and [[Estrogen]] (formed from testosterone). \n3. Forming the [[blood-testes barrier (BTB)]] via [[tight junctions]] between neighboring [[Sertoli cells]]."
+        },
+        {
+          "type": "table",
+          "markdown": "| Function of BTB | Clinical/Physiological Significance |\n|---|---|\n| Separation from immune system | Prevents immune response against antigenic germ cells, avoiding anti-sperm antibodies and autoimmune orchitis |\n| Maintenance of lumen composition | Selective transport of ions and small molecules creates a controlled chemical microenvironment |\n| Barrier against toxins | Prevents toxic substances in blood from disrupting spermatogenesis |"
+        },
+        {
+          "type": "explanation",
+          "markdown": "Additionally, [[Sertoli cells]] have [[phagocytic activity]] to remove damaged germ cells."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD\n    A[\"Sertoli cell functions\"] --> B[\"Nutrient fluid secretion\"]\n    A --> C[\"Secretion: ABP, Inhibin, Mullerian factor, Estrogen\"]\n    A --> D[\"Blood-Testes Barrier (BTB)\"]\n    A --> E[\"Phagocytic activity (remove damaged cells)\"]\n    D --> F[\"Prevents autoimmune orchitis\"]\n    D --> G[\"Maintains tubular microenvironment\"]\n    D --> H[\"Blocks blood toxins\"]"
+        }
+      ],
+      "keyPoints": [
+        "Sertoli cells secrete nutrient fluid, ABP, inhibin, Mullerian inhibitory factor, and estrogen.",
+        "Blood-testes barrier (BTB) formed by tight junctions protects sperm from the immune system and toxins.",
+        "Sertoli cells have phagocytic activity to clear damaged germ cells."
+      ],
+      "questions": [
+        {
+          "question": "What is the clinical consequence of breaking the blood-testes barrier?",
+          "answer": "Antigenic products of germ cell division would enter circulation, generate anti-sperm antibodies, and cause autoimmune orchitis (inflammation of testes).",
+          "page": 4
+        },
+        {
+          "question": "What does Inhibin hormone secreted by Sertoli cells do?",
+          "answer": "It inhibits FSH secretion.",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "title": "Factors Affecting Spermatogenesis",
+      "pages": [
+        5
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Spermatogenesis is regulated by multiple hormonal factors:\n1. **[[Testosterone]]**: During fetal life, interstitial cells are stimulated by placental [[HCG]] to produce moderate testosterone through fetal development and 10+ weeks post-birth. Production stops in childhood, then rises rapidly at puberty under anterior pituitary [[gonadotropic hormones]] and decreases beyond age 50-60. It binds to androgen receptors on [[Sertoli cells]] and is essential for all steps of spermatogenesis.\n2. **[[LH]]**: Secreted by basophil cells of anterior pituitary; binds to LH receptors on [[Leydig cells]] to stimulate testosterone secretion.\n3. **[[FSH]]**: Secreted by basophil cells of anterior pituitary; binds to FSH receptors on [[Sertoli cells]], stimulating them to convert some testosterone into estrogen, produce [[androgen-binding protein]] and inhibin, and induce androgen receptor expression.\n4. **[[Estrogen]]**: Formed by [[Sertoli cells]], essential for [[spermiogenesis]].\n5. **Thyroid and Growth hormones**: Necessary for testicular metabolic functions; in [[pituitary dwarfs]], spermatogenesis is severely deficient or absent, causing infertility."
+        },
+        {
+          "type": "extra",
+          "markdown": "Background: [[Leydig cells]] reside in the interstitial space between the seminiferous tubules and are the primary source of circulating androgens in males, driven by pituitary [[LH]]. [[Sertoli cells]] reside inside the seminiferous tubules, providing structural and nutritional support governed by [[FSH]] and local [[testosterone]]."
+        }
+      ],
+      "keyPoints": [
+        "Testosterone is driven by fetal HCG, then pauses in childhood, rising sharply at puberty.",
+        "LH stimulates Leydig cells to produce testosterone.",
+        "FSH stimulates Sertoli cells to support spermatogenesis and express androgen receptors.",
+        "Estrogen from Sertoli cells is essential for spermiogenesis.",
+        "Thyroid and growth hormones are required for normal testicular metabolism."
+      ],
+      "questions": [
+        {
+          "question": "What is the specific target of LH in the male reproductive system?",
+          "answer": "LH binds to LH receptors on Leydig cells to stimulate testosterone secretion.",
+          "page": 5
+        },
+        {
+          "question": "What happens to spermatogenesis in pituitary dwarfs?",
+          "answer": "It is severely deficient or absent due to a lack of necessary thyroid and growth hormones, causing infertility.",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "title": "Non-Hormonal Factors Affecting Spermatogenesis and Cryptorchidism",
+      "pages": [
+        6
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "[[Spermatogenesis]] requires a temperature 2 to 5 degrees Celsius lower than the core body temperature. The body achieves this through specific non-hormonal mechanisms: a) Testicles are suspended outside the body within the [[scrotum]] for continuous cooling via air currents. b) The [[cremasteric muscle]] and [[dartos muscle]] in the scrotal wall respond to temperature fluctuations by contracting or relaxing, moving the testes closer to or further away from the trunk. c) A [[countercurrent heat exchange]] system exists between the testicular vessels, where warm arterial blood running toward the testes is cooled by the cooler venous blood returning from them."
+        },
+        {
+          "type": "clinical",
+          "markdown": "[[Cryptorchidism]] is the failure of one or both testes to descend from the abdominal cavity into the [[scrotum]] around the time of birth. Causes include: a) [[Genetic]] predisposition or familial history. b) [[Hormonal]] deficiencies, specifically decreased androgen synthesis due to enzymatic blocks or poorly formed testes unable to secrete enough [[testosterone]]. c) [[Anatomical abnormalities]] such as abdominal wall defects. d) Low birth weight and preterm birth. e) Maternal health complications including diabetes, obesity, and [[preeclampsia]]. f) Environmental exposures to chemicals like [[pesticides]], or substances like [[alcohol]] and [[tobacco]] during pregnancy which interfere with normal embryonic development."
+        }
+      ],
+      "keyPoints": [
+        "Spermatogenesis requires a temperature 2-5 degrees lower than body temperature.",
+        "Scrotum, cremasteric and dartos muscles, and countercurrent testicular vessels maintain optimal temperature.",
+        "Cryptorchidism is the failure of testicular descent from the abdomen to the scrotum.",
+        "Causes of cryptorchidism include genetic, hormonal, anatomical, maternal, low birth weight, and environmental factors."
+      ],
+      "questions": [
+        {
+          "question": "What is the physiological reason for the external location of the testes?",
+          "answer": "Spermatogenesis requires a temperature 2 to 5 degrees Celsius lower than body temperature, which is achieved by scrotal location, muscular adjustments, and countercurrent vascular heat exchange.",
+          "page": 6
+        },
+        {
+          "question": "Define cryptorchidism and list three of its main causes.",
+          "answer": "Cryptorchidism is the failure of the testis to descend from the abdomen into the scrotum at birth. Causes include genetic factors, hormonal deficiencies (low androgen synthesis), anatomical defects, low birth weight, maternal diabetes/obesity, and environmental toxins.",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "title": "Pathology of Cryptorchidism, Dietary Factors, Radiation, and Accessory Sex Glands",
+      "pages": [
+        7
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Persistent cryptorchidism causes the tubular epithelium to undergo degeneration, inhibiting [[spermatogenesis]], impairing [[Sertoli cells]], and potentially damaging [[Leydig cells]]. This leads to infertility in bilateral cases and significantly increases the risk of [[testicular cancer]]. Furthermore, proper [[diet]] is essential for reproductive function, requiring adequate [[proteins]] and specific [[vitamins]] including [[Vitamin E]], [[Vitamin B12]], [[folic acid]], [[Vitamin A]], and [[Vitamin C]]. Atomic radiation, large doses of X-rays, hypoxia, systemic infections like mumps virus, and toxins can similarly inhibit spermatogenesis."
+        },
+        {
+          "type": "explanation",
+          "markdown": "The accessory sex organs have distinct functions: The [[epididymis]] consists of a head, body, and tail. Spermatozoa leave the testis immotile and incapable of binding an egg; they achieve complete maturation (gaining fertilizing ability and [[motility]]) inside the [[epididymis]], where most sperms are also stored. The [[seminal vesicles]] are sac-like glands providing the majority of the [[semen]] volume (60%). Their secretion is rich in [[fructose]] to nourish sperm, alongside [[prostaglandins]] and [[fibrinogen]]. The [[prostate gland]] secretes a fluid rich in calcium, citrate, and phosphate ions that also nourish sperm."
+        }
+      ],
+      "keyPoints": [
+        "Cryptorchidism leads to tubular degeneration, impaired Sertoli and Leydig cells, infertility, and high cancer risk.",
+        "Proteins and vitamins E, B12, folic acid, A, and C are crucial for spermatogenesis.",
+        "Epididymis stores sperm and is the site of functional maturation and acquisition of motility.",
+        "Seminal vesicles contribute 60% of semen volume, secreting fructose, prostaglandins, and fibrinogen.",
+        "Prostate gland secretes ions (calcium, citrate, phosphate) to nourish sperm."
+      ],
+      "questions": [
+        {
+          "question": "What are the long-term consequences of untreated bilateral cryptorchidism?",
+          "answer": "Tubular epithelial degeneration, impaired spermatogenesis, infertility, and an increased risk of testicular cancer.",
+          "page": 7
+        },
+        {
+          "question": "What are the functional roles of the epididymis regarding spermatozoa?",
+          "answer": "The epididymis serves as the site for sperm storage, functional maturation, acquisition of motility, and development of fertilizing ability.",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "title": "Secretions of Accessory Glands, Semen Characteristics, and Spermatogenesis Inhibitors",
+      "pages": [
+        8
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The prostate gland and other accessory glands produce specialized enzymes and fluids: The prostate secretes a [[clotting enzyme]] that clots the fibrinogen from the seminal vesicle, aiding sperm retention in the female [[vaginal fornix]], and it secretes [[profibrinolysin]] which dissolves the seminal clot to restore sperm motility after 15 to 30 minutes. The prostate also secretes an [[alkaline milky fluid]] (pH 7.5) comprising about 30% of seminal volume, which neutralizes the acidic [[vaginal secretion]]. [[Bulbourethral glands]] provide mucoid lubrication during sexual acts. [[Semen]] is the ejaculated fluid containing only about 10% sperm, with the bulk contributed by seminal vesicles (60%) and the prostate (~30%). Normal characteristics include: volume of about 3 ml, white milky appearance, alkaline pH (7.2 - 7.8), sperm count of 35-200 million/mL, and >50% sperm motility within 1 hour post-ejaculation. [[Oligospermia]] is defined as a sperm count less than 15 million/mL, resulting in infertility."
+        },
+        {
+          "type": "clinical",
+          "markdown": "Spermatogenesis can be impaired by excessive heat, anabolic steroids (androgenic drugs used to increase muscle strength, which suppress endogenous [[testosterone]]), illicit drugs like amphetamines and cocaine, lead poisoning, and [[antibodies]] against sperm."
+        }
+      ],
+      "keyPoints": [
+        "Prostate secretes clotting enzymes (acting on seminal vesicle fibrinogen) and profibrinolysin (dissolves clots after 15-30 mins).",
+        "Prostatic alkaline fluid (pH 7.5) constitutes 30% of semen and neutralizes vaginal acidity.",
+        "Bulbourethral glands secrete mucus for lubrication.",
+        "Normal semen: ~3 ml volume, milky, pH 7.2-7.8, count 35-200 million/mL, >50% motility.",
+        "Oligospermia is a sperm count < 15 million/mL causing infertility.",
+        "Excess heat, anabolic steroids, illicit drugs, lead, and antibodies inhibit spermatogenesis."
+      ],
+      "questions": [
+        {
+          "question": "What is the clinical definition of oligospermia and its consequence?",
+          "answer": "Oligospermia is a sperm count of less than 15 million/mL, and it results in infertility.",
+          "page": 8
+        },
+        {
+          "question": "What is the function of prostatic profibrinolysin in semen?",
+          "answer": "It dissolves the seminal clot formed by prostatic clotting enzymes after 15 to 30 minutes, helping to restore sperm motility.",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "title": "Male Sex Hormones and Physiological Effects of Testosterone",
+      "pages": [
+        9
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Male sex hormones are collectively called [[androgens]], which include [[testosterone]], [[dihydrotestosterone]], and [[androstenedione]]. They are synthesized primarily by the [[interstitial cells of Leydig]] from cholesterol under the stimulatory control of [[pituitary LH]]. Testosterone exerts profound physiological [[masculinizing effects]]. In primary sex organs during fetal life (7th to 8th month of gestation), testosterone plays a crucial role in testicular descent into the [[scrotum]]; at puberty and adulthood, all steps of [[spermatogenesis]] depend on testosterone. In secondary sex organs, fetal testosterone promotes the formation of male sexual organs (prostate, seminal vesicles, male genital ducts, penis, scrotum) and causes the secretion of [[Mullerian Inhibiting Factor (MIF)]] to suppress female genital organ formation; at puberty, it causes growth and maintenance of internal and external genitalia."
+        },
+        {
+          "type": "explanation",
+          "markdown": "Testosterone also drives the development of secondary sexual characteristics at puberty: a) On hair distribution: triangular pubic hair with apex pointing to the umbilicus, and receding scalp hair or baldness. b) On skin: increased thickness and sebaceous gland secretions leading to [[acne]]. c) On voice: enlargement of the larynx and thickening of vocal cords resulting in a deep, [[low pitched voice]]. d) On body configuration: broad shoulders and a narrow elongated pelvis. e) On behavior: aggressive, active attitude and heightened sexual interest."
+        }
+      ],
+      "keyPoints": [
+        "Androgens include testosterone, dihydrotestosterone, and androstenedione, synthesized by Leydig cells under LH control.",
+        "Fetal testosterone drives testicular descent and development of male internal/external genitalia while MIF inhibits female ducts.",
+        "Testosterone is essential for spermatogenesis at puberty and adulthood.",
+        "Secondary sex characteristics include masculine hair patterns, acne, deep voice, broad shoulders, and aggressive/active behavior."
+      ],
+      "questions": [
+        {
+          "question": "Which cells synthesize testosterone and what pituitary hormone controls this process?",
+          "answer": "Testosterone is synthesized by the interstitial cells of Leydig under the control of pituitary Luteinizing Hormone (LH).",
+          "page": 9
+        },
+        {
+          "question": "What role does testosterone play during fetal development?",
+          "answer": "It directs testicular descent into the scrotum, stimulates the formation of male sex organs and ducts, and triggers Mullerian Inhibiting Factor (MIF) to inhibit female genital organs.",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "title": "Metabolic Effects of Testosterone and Hormonal Control of Male Reproduction",
+      "pages": [
+        10
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Testosterone acts as a very potent anabolic hormone increasing protein formation: a) In muscle, it increases muscle mass, causing it to double at puberty. b) In bones, it causes thickening and elongation through protein anabolism alongside calcium salt deposition, culminating in a growth spurt and subsequent [[closure of epiphysis]]. c) It increases [[RBCs production]] by directly stimulating [[erythropoietin]] secretion and indirectly raising the metabolic rate. d) It increases the [[Basal Metabolic Rate (BMR)]] as an indirect result of enhanced protein synthesis and heightened cellular enzymatic activities. e) It promotes weak sodium and water retention by increasing sodium reabsorption in the distal renal tubules."
+        },
+        {
+          "type": "explanation",
+          "markdown": "The [[hypothalamic-pituitary-testicular axis]] governs male reproduction: [[GnRH]] is secreted in a pulsatile manner by the hypothalamus, which stimulates [[basophil cells]] of the [[anterior pituitary]] to secrete [[FSH]] and [[LH]]. [[Luteinizing Hormone (LH)]] binds to receptors on [[Leydig cells]] to stimulate [[testosterone]] production; testosterone then diffuses into the seminiferous tubules and binds to androgen receptors on [[Sertoli cells]], which is essential for all steps of spermatogenesis. Concurrently, [[Follicle Stimulating Hormone (FSH)]] binds to its receptors on the [[Sertoli cells]]."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD; A[\"Hypothalamus: Secretes GnRH\"] --> B[\"Anterior Pituitary: Basophil cells secrete FSH & LH\"]; B --> C[\"LH binds Leydig Cells -> Produces Testosterone\"]; B --> D[\"FSH binds Sertoli Cells\"]; C --> E[\"Testosterone acts on Seminiferous Tubules / Sertoli Cells (Essential for Spermatogenesis)\"];"
+        }
+      ],
+      "keyPoints": [
+        "Testosterone has potent anabolic effects: increases muscle mass, bone thickening/growth spurt, epiphyseal closure, and BMR.",
+        "Testosterone stimulates erythropoietin secretion (increasing RBCs) and causes mild sodium and water retention in kidney tubules.",
+        "Hypothalamus secretes GnRH, stimulating anterior pituitary basophils to release FSH and LH.",
+        "LH stimulates Leydig cells to produce testosterone, which acts alongside FSH on Sertoli cells to drive spermatogenesis."
+      ],
+      "questions": [
+        {
+          "question": "How does testosterone affect red blood cell production and basal metabolic rate?",
+          "answer": "It directly stimulates erythropoietin secretion to increase RBCs (and indirectly via increased metabolic rate), and it increases BMR by enhancing protein anabolism and cellular enzyme activities.",
+          "page": 10
+        },
+        {
+          "question": "Trace the hormonal pathway from the hypothalamus to the target cells within the testes.",
+          "answer": "The hypothalamus secretes GnRH, stimulating the anterior pituitary to release FSH and LH. LH stimulates Leydig cells to produce testosterone, which acts on Sertoli cells along with FSH to support spermatogenesis.",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "title": "Sertoli Cells and Male Puberty",
+      "pages": [
+        11
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "[[Sertoli cells]] play a critical role in hormonal regulation and spermatogenesis. They induce the expression of [[androgen receptor]]s, which increases the responsiveness of target tissues to androgens. Furthermore, [[Sertoli cells]] secrete agents that stimulate spermatogenesis and produce [[androgen-binding protein]] (ABP) along with [[inhibin]]."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD;\n    Hypothalamus[\"Hypothalamus\"] -->|GnRH| AnteriorPituitary[\"Anterior pituitary\"]\n    AnteriorPituitary -->|FSH| SertoliCell[\"Sertoli cell\"]\n    AnteriorPituitary -->|LH| LeydigCells[\"Leydig cells\"]\n    LeydigCells -->|Testosterone (T)| SecondaryEffects[\"To body for secondary effects\"]\n    LeydigCells -->|Testosterone (T)| SertoliCell\n    SertoliCell -->|Androgen-binding protein (ABP)| ABP[\"Androgen-binding protein (ABP)\"]\n    SertoliCell -->|Inhibin| Inhibin[\"Inhibin\"]\n    Inhibin -.->|Negative feedback| AnteriorPituitary\n    Testosterone -.->|Negative feedback| Hypothalamus\n    Testosterone -.->|Negative feedback| AnteriorPituitary"
+        },
+        {
+          "type": "explanation",
+          "markdown": "Figure (3) illustrates the hormonal control of male reproductive function. It outlines how the [[hypothalamus]] secretes [[GnRH]], which stimulates the [[anterior pituitary]] to release [[FSH]] and [[LH]]. [[LH]] acts on [[Leydig cells]] to produce [[testosterone (T)]], whereas [[FSH]] acts on [[Sertoli cells]]. Both [[inhibin]] and [[testosterone]] exert negative feedback control on the pituitary and hypothalamus."
+        },
+        {
+          "type": "explanation",
+          "markdown": "[[Male puberty]] is defined as the period during which reproductive organs mature and reproduction becomes possible. It encompasses physiological, morphological, and behavioural changes. The typical onset of puberty is between 12 to 16 years in boys. At this stage, the [[hypothalamus]] begins to secrete [[Gonadotrophin Releasing Hormone]] ([[GnRH]]), which in turn induces the [[anterior pituitary]] to produce [[LH]] and [[FSH]], leading to an increase in [[testosterone]]."
+        }
+      ],
+      "keyPoints": [
+        "Sertoli cells increase androgen receptor expression, stimulate spermatogenesis, and produce androgen-binding protein and inhibin.",
+        "Male puberty is the period of reproductive organ maturation, occurring between 12 to 16 years of age.",
+        "Hypothalamic GnRH stimulates anterior pituitary release of LH and FSH, increasing testosterone production."
+      ],
+      "questions": [
+        {
+          "question": "What are the primary hormonal products of Sertoli cells mentioned on page 11?",
+          "answer": "Androgen-binding protein (ABP) and inhibin.",
+          "page": 11
+        },
+        {
+          "question": "What triggers the onset of puberty in boys according to the lecture?",
+          "answer": "Secretion of GnRH by the hypothalamus, leading to LH and FSH production and increased testosterone.",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "title": "Changes in Puberty in Male and Clinical Correlates",
+      "pages": [
+        12
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "During [[male puberty]], several physical and hormonal changes occur. First, external and internal [[genitalia]] enlarge, and accessory glands start to secrete. Second, the development of secondary sexual characters takes place driven by [[testosterone]]."
+        },
+        {
+          "type": "clinical",
+          "markdown": "The first physiological event that occurs in puberty is the increase in [[adrenal androgen]] secretion stimulated by [[ACTH]], which results in the appearance of pubic and axillary hairs. [[Precocious puberty]] refers to the early development of secondary sex characters. Conversely, [[hypogonadism]] is defined as decreased functional activity of the testes, which can be due to primary testicular failure or secondary pituitary or hypothalamic abnormalities."
+        }
+      ],
+      "keyPoints": [
+        "External and internal genitalia enlarge and glands secrete during puberty.",
+        "Development of secondary sexual characters is driven by testosterone.",
+        "Increased adrenal androgen secretion by ACTH is the first event in puberty, leading to pubic and axillary hair growth.",
+        "Precocious puberty is early secondary sex character development, while hypogonadism involves decreased testicular function."
+      ],
+      "questions": [
+        {
+          "question": "What is the very first event that occurs in puberty?",
+          "answer": "Increases adrenal androgen secretion by ACTH, leading to the appearance of pubic and axillary hairs.",
+          "page": 12
+        },
+        {
+          "question": "Define hypogonadism in the context of male reproduction.",
+          "answer": "Decreased functional activity of testes due to primary testicular failure or secondary pituitary/hypothalamic abnormalities.",
+          "page": 12
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "en": "adrenal androgen",
+      "ar": "أندروجينات الكظرية",
+      "simpleDefinition": "Androgen hormones produced by the adrenal cortex.",
+      "confidence": "high",
+      "page": 12
+    },
+    {
+      "en": "androgen receptor",
+      "ar": "مستقبل الأندروجين",
+      "simpleDefinition": "A nuclear receptor that binds androgens like testosterone to mediate their effects.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "Androgen-binding protein",
+      "ar": "البروتين المرتبط بالهرمون الذكري",
+      "simpleDefinition": "A protein that binds testosterone to keep its concentration high in the testis.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "Androgens",
+      "ar": "الهرمونات الذكرية",
+      "simpleDefinition": "Male sex hormones, primarily testosterone.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Blood-testes barrier (BTB)",
+      "ar": "حاجز الدم والخصية",
+      "simpleDefinition": "A tight junction barrier separating blood from the seminiferous tubule lumen.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "cremasteric muscle",
+      "ar": "العضلة المشمرة",
+      "simpleDefinition": "A muscle that elevates or lowers the testes to regulate temperature.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "cryptorchidism",
+      "ar": "خصية معلقة",
+      "simpleDefinition": "Failure of one or both testes to descend into the scrotum.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "dartos muscle",
+      "ar": "عضلة السلخ",
+      "simpleDefinition": "Smooth muscle in the scrotal skin that wrinkles the skin in response to cold.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "epididymis",
+      "ar": "البربخ",
+      "simpleDefinition": "A coiled tube attached to the testis where sperm mature and are stored.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "Estrogen",
+      "ar": "استروجين",
+      "simpleDefinition": "Sex hormone formed from testosterone by Sertoli cells, essential for spermiogenesis.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "FSH",
+      "ar": "هرمون تحفيز الجريب",
+      "simpleDefinition": "Pituitary hormone acting on Sertoli cells to support spermatogenesis.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "GnRH",
+      "ar": "الهرمون المبرز لموجهة الغدد التناسلية",
+      "simpleDefinition": "Hypothalamic hormone that stimulates the release of FSH and LH.",
+      "confidence": "high",
+      "page": 10
+    },
+    {
+      "en": "Gonadotropic hormones",
+      "ar": "الهرمونات المنشطة للمناسل",
+      "simpleDefinition": "Pituitary hormones (LH and FSH) regulating gonadal function.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "HCG",
+      "ar": "موجة موجهة الغدد التناسلية المشيمية",
+      "simpleDefinition": "Placental hormone that stimulates fetal testosterone production.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "Hypogonadism",
+      "ar": "قصور الغدد التناسلية",
+      "simpleDefinition": "A condition where the testes produce little or no hormones or sperm.",
+      "confidence": "high",
+      "page": 12
+    },
+    {
+      "en": "inhibin",
+      "ar": "إنهيبين",
+      "simpleDefinition": "A hormone secreted by Sertoli cells that inhibits FSH secretion from the anterior pituitary.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "Inhibin hormone",
+      "ar": "هرمون الإنهيبين",
+      "simpleDefinition": "A hormone that inhibits FSH secretion.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "interstitial cells of Leydig",
+      "ar": "خلايا ليديغ البينية",
+      "simpleDefinition": "Testicular cells that produce testosterone in response to LH.",
+      "confidence": "high",
+      "page": 9
+    },
+    {
+      "en": "Leydig cells",
+      "ar": "خلايا ليديغ",
+      "simpleDefinition": "Interstitial cells in the testis producing testosterone.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "LH",
+      "ar": "الهرمون الملوتن",
+      "simpleDefinition": "Pituitary hormone stimulating Leydig cells to secrete testosterone.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "Mitosis",
+      "ar": "انقسام متساوي",
+      "simpleDefinition": "Cell division that results in two identical daughter cells.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "Mullerian inhibitory factor",
+      "ar": "عامل تثبيط مولر",
+      "simpleDefinition": "A factor secreted during embryonic life to prevent female duct development.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "oligospermia",
+      "ar": "قلة النطف",
+      "simpleDefinition": "A low sperm count below 15 million/mL causing infertility.",
+      "confidence": "high",
+      "page": 8
+    },
+    {
+      "en": "Phagocytic activity",
+      "ar": "نشاط بلعمي",
+      "simpleDefinition": "The ability of cells to engulf and digest cellular debris or damaged cells.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "Pituitary dwarfs",
+      "ar": "قزمية النخامية",
+      "simpleDefinition": "Individuals with growth hormone deficiency affecting overall development.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "Precocious puberty",
+      "ar": "البلوغ المبكر",
+      "simpleDefinition": "The appearance of physical and hormonal signs of puberty at an abnormally early age.",
+      "confidence": "high",
+      "page": 12
+    },
+    {
+      "en": "prostate gland",
+      "ar": "غدة البروستاتا",
+      "simpleDefinition": "A gland contributing alkaline fluid, enzymes, and ions to semen.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "scrotum",
+      "ar": "كيس الصفن",
+      "simpleDefinition": "The external pouch containing the testes that provides a cooler environment.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "seminal vesicles",
+      "ar": "الحويصلات المنوية",
+      "simpleDefinition": "Glands that produce the majority of seminal fluid rich in fructose.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "Seminiferous tubule",
+      "ar": "الأنبوب المنوي",
+      "simpleDefinition": "The site inside the testes where sperm production occurs.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Sertoli cells",
+      "ar": "خلايا سيرتولي",
+      "simpleDefinition": "Somatic cells in the seminiferous tubules that support developing sperm.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "Spermatogenesis",
+      "ar": "تكون الحيوانات المنوية",
+      "simpleDefinition": "The process of forming mature spermatozoa from germ cells.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Testes",
+      "ar": "الخصيتان",
+      "simpleDefinition": "The primary male sex organs that produce sperm and testosterone.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Testosterone",
+      "ar": "تيستوستيرون",
+      "simpleDefinition": "The primary male sex hormone.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Tight junctions",
+      "ar": "الوصلات المحكمة",
+      "simpleDefinition": "Intercellular connections that seal neighboring cells together.",
+      "confidence": "high",
+      "page": 4
+    }
+  ],
+  "warnings": [
+    {
+      "page": 3,
+      "issue": "The phrase 'are dependable on' on page 1 is grammatically unconventional; it should be 'depend on'."
+    }
+  ],
+  "synthesis": {
+    "overview": "This lecture covers male reproductive physiology, detailing the anatomy of the testes, the stages and hormonal regulation of spermatogenesis, the crucial functions of Sertoli and Leydig cells, the non-hormonal and temperature requirements for sperm production, accessory sex gland functions, semen characteristics, and the physiological effects of androgens such as testosterone during development and puberty.",
+    "mindMap": "- Male Reproductive Physiology\n  - Gonads and Spermatogenesis\n    - Testes functions (Sperm production and testosterone secretion)\n    - Seminiferous tubules (Site of spermatogenesis, takes ~74 days)\n    - Phases (Proliferation by mitosis, Division by meiosis I & II, Differentiation/Spermiogenesis)\n  - Sertoli Cells and Blood-Testes Barrier\n    - Secretions (Nutrient fluid, ABP, Inhibin, Mullerian inhibitory factor, Estrogen)\n    - Blood-Testes Barrier (Tight junctions, immune isolation, toxin protection)\n    - Phagocytic activity\n  - Regulation of Spermatogenesis\n    - Hormonal factors (Testosterone, LH, FSH, Estrogen, Thyroid/Growth hormones)\n    - Non-hormonal factors (Scrotal temperature control 2-5 degrees lower, cremasteric/dartos muscles, countercurrent heat exchange)\n    - Pathology (Cryptorchidism, dietary factors, radiation, drugs, anabolic steroids)\n  - Accessory Sex Glands and Semen\n    - Epididymis (Sperm maturation and motility storage)\n    - Seminal vesicles (60% volume, fructose, prostaglandins, fibrinogen)\n    - Prostate gland (Alkaline fluid, clotting enzymes, profibrinolysin, ions)\n    - Bulbourethral glands (Mucoid lubrication)\n    - Semen characteristics and Oligospermia (< 15 million/mL)\n  - Male Sex Hormones and Puberty\n    - Androgens (Testosterone, Dihydrotestosterone, Androstenedione)\n    - Physiological and metabolic effects of testosterone (Anabolic, muscle/bone growth, BMR, RBC production)\n    - Hypothalamic-pituitary-testicular axis (GnRH, FSH, LH)\n    - Male puberty (Onset 12-16 years, hypothalamic GnRH release, secondary sex characteristics, adrenal androgens)",
+    "glossary": [
+      {
+        "en": "testes",
+        "ar": "الخصيتان",
+        "simpleDefinition": "The primary male sex organs that produce sperm and testosterone.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "spermatogenesis",
+        "ar": "تكون الحيوانات المنوية",
+        "simpleDefinition": "The process of forming mature spermatozoa from germ cells.",
+        "confidence": "high",
+        "pages": [
+          1,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "en": "androgens",
+        "ar": "الهرمونات الذكرية",
+        "simpleDefinition": "Male sex hormones, primarily testosterone.",
+        "confidence": "high",
+        "pages": [
+          1,
+          9
+        ]
+      },
+      {
+        "en": "testosterone",
+        "ar": "تيستوستيرون",
+        "simpleDefinition": "The primary male sex hormone.",
+        "confidence": "high",
+        "pages": [
+          1,
+          3,
+          5,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "en": "seminiferous tubule",
+        "ar": "الأنبوب المنوي",
+        "simpleDefinition": "The site inside the testes where sperm production occurs.",
+        "confidence": "high",
+        "pages": [
+          1,
+          5,
+          10
+        ]
+      },
+      {
+        "en": "mitosis",
+        "ar": "انقسام متساوي",
+        "simpleDefinition": "Cell division that results in two identical daughter cells.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "Sertoli cells",
+        "ar": "خلايا سيرتولي",
+        "simpleDefinition": "Somatic cells in the seminiferous tubules that support developing sperm.",
+        "confidence": "high",
+        "pages": [
+          3,
+          4,
+          5,
+          7,
+          10,
+          11
+        ]
+      },
+      {
+        "en": "Androgen-binding protein",
+        "ar": "البروتين المرتبط بالهرمون الذكري",
+        "simpleDefinition": "A protein that binds testosterone to keep its concentration high in the testis.",
+        "confidence": "high",
+        "pages": [
+          3,
+          5,
+          11
+        ]
+      },
+      {
+        "en": "Inhibin hormone",
+        "ar": "هرمون الإنهيبين",
+        "simpleDefinition": "A hormone that inhibits FSH secretion.",
+        "confidence": "high",
+        "pages": [
+          3,
+          5,
+          11
+        ]
+      },
+      {
+        "en": "Mullerian inhibitory factor",
+        "ar": "عامل تثبيط مولر",
+        "simpleDefinition": "A factor secreted during embryonic life to prevent female duct development.",
+        "confidence": "high",
+        "pages": [
+          4,
+          9
+        ]
+      },
+      {
+        "en": "Estrogen",
+        "ar": "استروجين",
+        "simpleDefinition": "Sex hormone formed from testosterone by Sertoli cells, essential for spermiogenesis.",
+        "confidence": "high",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "en": "blood-testes barrier (BTB)",
+        "ar": "حاجز الدم والخصية",
+        "simpleDefinition": "A tight junction barrier separating blood from the seminiferous tubule lumen.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "tight junctions",
+        "ar": "الوصلات المحكمة",
+        "simpleDefinition": "Intercellular connections that seal neighboring cells together.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "phagocytic activity",
+        "ar": "نشاط بلعمي",
+        "simpleDefinition": "The ability of cells to engulf and digest cellular debris or damaged cells.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "HCG",
+        "ar": "موجة موجهة الغدد التناسلية المشيمية",
+        "simpleDefinition": "Placental hormone that stimulates fetal testosterone production.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "gonadotropic hormones",
+        "ar": "الهرمونات المنشطة للمناسل",
+        "simpleDefinition": "Pituitary hormones (LH and FSH) regulating gonadal function.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "LH",
+        "ar": "الهرمون الملوتن",
+        "simpleDefinition": "Pituitary hormone stimulating Leydig cells to secrete testosterone.",
+        "confidence": "high",
+        "pages": [
+          5,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "en": "FSH",
+        "ar": "هرمون تحفيز الجريب",
+        "simpleDefinition": "Pituitary hormone acting on Sertoli cells to support spermatogenesis.",
+        "confidence": "high",
+        "pages": [
+          3,
+          5,
+          10,
+          11
+        ]
+      },
+      {
+        "en": "pituitary dwarfs",
+        "ar": "قزمية النخامية",
+        "simpleDefinition": "Individuals with growth hormone deficiency affecting overall development.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "Leydig cells",
+        "ar": "خلايا ليديغ",
+        "simpleDefinition": "Interstitial cells in the testis producing testosterone.",
+        "confidence": "high",
+        "pages": [
+          5,
+          7,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "en": "scrotum",
+        "ar": "كيس الصفن",
+        "simpleDefinition": "The external pouch containing the testes that provides a cooler environment.",
+        "confidence": "high",
+        "pages": [
+          6,
+          9
+        ]
+      },
+      {
+        "en": "cremasteric muscle",
+        "ar": "العضلة المشمرة",
+        "simpleDefinition": "A muscle that elevates or lowers the testes to regulate temperature.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "dartos muscle",
+        "ar": "عضلة السلخ",
+        "simpleDefinition": "Smooth muscle in the scrotal skin that wrinkles the skin in response to cold.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "countercurrent heat exchange",
+        "ar": "تبادل الحرارة المعاكس",
+        "simpleDefinition": "Vascular mechanism where cooler venous blood cools warm incoming arterial blood.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "cryptorchidism",
+        "ar": "خصية معلقة",
+        "simpleDefinition": "Failure of one or both testes to descend into the scrotum.",
+        "confidence": "high",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      {
+        "en": "epididymis",
+        "ar": "البربخ",
+        "simpleDefinition": "A coiled tube attached to the testis where sperm mature and are stored.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "seminal vesicles",
+        "ar": "الحويصلات المنوية",
+        "simpleDefinition": "Glands that produce the majority of seminal fluid rich in fructose.",
+        "confidence": "high",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      {
+        "en": "prostate gland",
+        "ar": "غدة البروستاتا",
+        "simpleDefinition": "A gland contributing alkaline fluid, enzymes, and ions to semen.",
+        "confidence": "high",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      {
+        "en": "clotting enzyme",
+        "ar": "إنزيم التخثر",
+        "simpleDefinition": "Prostatic enzyme that clots seminal vesicle fibrinogen to retain sperm.",
+        "confidence": "high",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "en": "profibrinolysin",
+        "ar": "بروفيبرينوليزين",
+        "simpleDefinition": "Enzyme secreted by the prostate that dissolves the seminal clot.",
+        "confidence": "high",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "en": "alkaline milky fluid",
+        "ar": "سائل قلبي حليبي",
+        "simpleDefinition": "Basic fluid secreted by the prostate to neutralize vaginal acidity.",
+        "confidence": "high",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "en": "bulbourethral glands",
+        "ar": "الغدد البصلية الإحليلية",
+        "simpleDefinition": "Glands providing mucoid lubrication during sexual acts.",
+        "confidence": "high",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "en": "semen",
+        "ar": "السائل المنوي",
+        "simpleDefinition": "The ejaculated fluid containing sperm and accessory gland secretions.",
+        "confidence": "high",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      {
+        "en": "oligospermia",
+        "ar": "قلة النطف",
+        "simpleDefinition": "A low sperm count below 15 million/mL causing infertility.",
+        "confidence": "high",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "en": "dihydrotestosterone",
+        "ar": "ثنائي هيدروتستوستيرون",
+        "simpleDefinition": "A potent androgen derived from testosterone.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "androstenedione",
+        "ar": "أندروستينديون",
+        "simpleDefinition": "An androgenic steroid hormone produced by adrenal glands and gonads.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "interstitial cells of Leydig",
+        "ar": "خلايا ليديغ البينية",
+        "simpleDefinition": "Testicular cells that produce testosterone in response to LH.",
+        "confidence": "high",
+        "pages": [
+          9,
+          10
+        ]
+      },
+      {
+        "en": "acne",
+        "ar": "حب الشباب",
+        "simpleDefinition": "Skin condition caused by increased sebaceous gland secretions under androgen action.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "low pitched voice",
+        "ar": "صوت خشن عميق",
+        "simpleDefinition": "A deep voice resulting from vocal cord thickening and larynx enlargement.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "closure of epiphysis",
+        "ar": "انغلاق المشاش",
+        "simpleDefinition": "The hardening of bone growth plates halting further linear bone growth.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "RBCs production",
+        "ar": "إنتاج كريات الدم الحمراء",
+        "simpleDefinition": "The synthesis of red blood cells, stimulated by erythropoietin.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "erythropoietin",
+        "ar": "إريثروبويتين",
+        "simpleDefinition": "Hormone that stimulates red blood cell production.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "Basal Metabolic Rate (BMR)",
+        "ar": "معدل الأيض الأساسي",
+        "simpleDefinition": "The rate of energy expenditure by the body at rest.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "hypothalamic-pituitary-testicular axis",
+        "ar": "محور تحت المهاد والنخامية والخصية",
+        "simpleDefinition": "The hormonal feedback loop controlling male reproductive functions.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "GnRH",
+        "ar": "الهرمون المبرز لموجهة الغدد التناسلية",
+        "simpleDefinition": "Hypothalamic hormone that stimulates the release of FSH and LH.",
+        "confidence": "high",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      {
+        "en": "basophil cells",
+        "ar": "الخلايا الأساسية (القاعدية للنخامية)",
+        "simpleDefinition": "Cells in the anterior pituitary that secrete gonadotropic hormones.",
+        "confidence": "high",
+        "pages": [
+          5,
+          10
+        ]
+      },
+      {
+        "en": "anterior pituitary",
+        "ar": "الغدة النخامية الأمامية",
+        "simpleDefinition": "The front portion of the pituitary gland releasing FSH and LH.",
+        "confidence": "high",
+        "pages": [
+          5,
+          10,
+          11
+        ]
+      },
+      {
+        "en": "androgen receptor",
+        "ar": "مستقبل الأندروجين",
+        "simpleDefinition": "A nuclear receptor that binds androgens like testosterone to mediate their effects.",
+        "confidence": "high",
+        "pages": [
+          11
+        ]
+      },
+      {
+        "en": "inhibin",
+        "ar": "إنهيبين",
+        "simpleDefinition": "A hormone secreted by Sertoli cells that inhibits FSH secretion from the anterior pituitary.",
+        "confidence": "high",
+        "pages": [
+          11
+        ]
+      },
+      {
+        "en": "male puberty",
+        "ar": "البلوغ عند الذكور",
+        "simpleDefinition": "The period during which reproductive organs mature and reproduction becomes possible.",
+        "confidence": "high",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      {
+        "en": "genitalia",
+        "ar": "الأعضاء التناسلية",
+        "simpleDefinition": "Internal and external reproductive organs.",
+        "confidence": "high",
+        "pages": [
+          12
+        ]
+      },
+      {
+        "en": "adrenal androgen",
+        "ar": "أندروجينات الكظرية",
+        "simpleDefinition": "Androgen hormones produced by the adrenal cortex.",
+        "confidence": "high",
+        "pages": [
+          12
+        ]
+      },
+      {
+        "en": "ACTH",
+        "ar": "الهرمون الموجه لقشر الكظر",
+        "simpleDefinition": "Anterior pituitary hormone stimulating the adrenal cortex.",
+        "confidence": "high",
+        "pages": [
+          12
+        ]
+      },
+      {
+        "en": "precocious puberty",
+        "ar": "البلوغ المبكر",
+        "simpleDefinition": "The appearance of physical and hormonal signs of puberty at an abnormally early age.",
+        "confidence": "high",
+        "pages": [
+          12
+        ]
+      },
+      {
+        "en": "hypogonadism",
+        "ar": "قصور الغدد التناسلية",
+        "simpleDefinition": "A condition where the testes produce little or no hormones or sperm.",
+        "confidence": "high",
+        "pages": [
+          12
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "Where does spermatogenesis take place, and how long does a complete cycle last?",
+        "back": "It takes place in the seminiferous tubules and lasts about 74 days.",
+        "page": 1
+      },
+      {
+        "front": "What are the three main phases of spermatogenesis?",
+        "back": "1. Proliferation (mitosis), 2. Division (meiosis I and II), 3. Differentiation (spermiogenesis).",
+        "page": 2
+      },
+      {
+        "front": "What substances are secreted by Sertoli cells?",
+        "back": "Nutrient fluid, Androgen-binding protein (ABP), Inhibin, Mullerian inhibitory factor, and Estrogen.",
+        "page": 3
+      },
+      {
+        "front": "What is the clinical significance of the blood-testes barrier (BTB)?",
+        "back": "It isolates germ cells from the immune system to prevent anti-sperm antibody formation and autoimmune orchitis, maintains tubular composition, and blocks blood toxins.",
+        "page": 4
+      },
+      {
+        "front": "What is the function of LH in male reproductive physiology?",
+        "back": "LH binds to LH receptors on Leydig cells to stimulate testosterone secretion.",
+        "page": 5
+      },
+      {
+        "front": "What are the roles of FSH when it binds to its receptors on Sertoli cells?",
+        "back": "It stimulates Sertoli cells to convert testosterone to estrogen, produce androgen-binding protein and inhibin, and induce androgen receptor expression.",
+        "page": 5
+      },
+      {
+        "front": "Why must the testes be located outside the body cavity in the scrotum?",
+        "back": "Spermatogenesis requires a temperature 2 to 5 degrees Celsius lower than core body temperature.",
+        "page": 6
+      },
+      {
+        "front": "What is cryptorchidism?",
+        "back": "The failure of one or both testes to descend from the abdominal cavity into the scrotum around birth.",
+        "page": 6
+      },
+      {
+        "front": "What are the long-term consequences of untreated bilateral cryptorchidism?",
+        "back": "Tubular epithelial degeneration, impaired spermatogenesis, infertility, and a significantly increased risk of testicular cancer.",
+        "page": 7
+      },
+      {
+        "front": "Where do spermatozoa gain their motility and fertilizing ability?",
+        "back": "Inside the epididymis, where they also undergo functional maturation and are stored.",
+        "page": 7
+      },
+      {
+        "front": "What percentage of semen volume is contributed by the seminal vesicles, and what is its key chemical component?",
+        "back": "Seminal vesicles contribute about 60% of semen volume and their secretion is rich in fructose.",
+        "page": 7
+      },
+      {
+        "front": "What is the function of prostatic profibrinolysin in semen?",
+        "back": "It dissolves the seminal clot formed by prostatic clotting enzymes after 15 to 30 minutes to restore sperm motility.",
+        "page": 8
+      },
+      {
+        "front": "What is the clinical definition of oligospermia?",
+        "back": "A sperm count of less than 15 million/mL, which results in infertility.",
+        "page": 8
+      },
+      {
+        "front": "Which cells synthesize testosterone, and what hormone controls this?",
+        "back": "Testosterone is synthesized by the interstitial cells of Leydig under the stimulatory control of pituitary LH.",
+        "page": 9
+      },
+      {
+        "front": "What role does testosterone play during fetal development?",
+        "back": "It drives testicular descent into the scrotum, promotes male sex organ development, and triggers Mullerian Inhibiting Factor (MIF) to suppress female genital ducts.",
+        "page": 9
+      },
+      {
+        "front": "What are the secondary sex characteristics induced by testosterone at puberty regarding hair and skin?",
+        "back": "Triangular pubic hair with an apex pointing to the umbilicus, receding scalp hair/baldness, increased skin thickness, and sebaceous gland secretions leading to acne.",
+        "page": 9
+      },
+      {
+        "front": "How does testosterone affect red blood cell production?",
+        "back": "It directly stimulates erythropoietin secretion and indirectly raises the metabolic rate to increase RBC production.",
+        "page": 10
+      },
+      {
+        "front": "Trace the axis governing male reproduction from hypothalamus to testes.",
+        "back": "The hypothalamus secretes GnRH -> Anterior pituitary basophils secrete FSH and LH -> LH stimulates Leydig cells to produce testosterone -> Testosterone and FSH act on Sertoli cells for spermatogenesis.",
+        "page": 10
+      },
+      {
+        "front": "What are the primary hormonal products of Sertoli cells?",
+        "back": "Androgen-binding protein (ABP) and inhibin.",
+        "page": 11
+      },
+      {
+        "front": "What is the typical age range for the onset of male puberty, and what triggers it?",
+        "back": "Ages 12 to 16 years, triggered by the hypothalamus beginning to secrete Gonadotropin Releasing Hormone (GnRH).",
+        "page": 11
+      },
+      {
+        "front": "What is the very first physiological event that occurs during male puberty?",
+        "back": "An increase in adrenal androgen secretion stimulated by ACTH, leading to the appearance of pubic and axillary hairs.",
+        "page": 12
+      },
+      {
+        "front": "Define precocious puberty and hypogonadism.",
+        "back": "Precocious puberty is the early development of secondary sex characters, while hypogonadism is decreased functional activity of the testes.",
+        "page": 12
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "A 25-year-old male undergoes a testicular biopsy that reveals normal spermatogonia but a complete arrest of meiosis and failure to form secondary spermatocytes. Which anatomical compartment within the testis is primarily failing to support this specific meiotic transition?",
+        "options": [
+          "Interstitial space containing Leydig cells",
+          "Seminiferous tubular epithelium supported by Sertoli cells",
+          "Prostatic acinar epithelium",
+          "Epididymal duct lining"
+        ],
+        "correctIndex": 1,
+        "explanation": "Spermatogenesis, including meiotic divisions, takes place entirely within the seminiferous tubules under the structural and nutritional support of Sertoli cells.",
+        "page": 1
+      },
+      {
+        "question": "A researcher is studying the microenvironment of the seminiferous tubules. She notes that an intact barrier prevents circulating immunoglobulins from reacting with surface antigens on developing germ cells. Which cellular feature establishes this specific protection?",
+        "options": [
+          "Desmosomes between adjacent Leydig cells",
+          "Gap junctions linking spermatids",
+          "Tight junctions between neighboring Sertoli cells",
+          "Endothelial fenestrations of testicular capillaries"
+        ],
+        "correctIndex": 2,
+        "explanation": "The blood-testes barrier is formed by tight junctions between neighboring Sertoli cells, preventing an immune response against antigenic germ cells.",
+        "page": 4
+      },
+      {
+        "question": "A patient with a pituitary tumor selectively loses basophil cells in the anterior pituitary while other cell types remain unaffected. Which of the following laboratory findings is most expected?",
+        "options": [
+          "Elevated LH and FSH levels",
+          "Markedly decreased LH, FSH, and reduced testosterone production",
+          "Increased Leydig cell proliferation",
+          "Unaligned estrogen spikes from Leydig cells"
+        ],
+        "correctIndex": 1,
+        "explanation": "Basophil cells of the anterior pituitary secrete FSH and LH. Loss of these cells leads to decreased gonadotropins and consequently reduced testosterone production by Leydig cells.",
+        "page": 5
+      },
+      {
+        "question": "An infant is born with bilateral testes remaining within the abdominal cavity. If left uncorrected, which long-term complication is most directly linked to the persistent abdominal temperature?",
+        "options": [
+          "Permanent overproduction of testosterone by hyperplastic Leydig cells",
+          "Tubular epithelial degeneration, impaired spermatogenesis, and increased cancer risk",
+          "Permanent hypertrophy of the cremasteric muscle",
+          "Immediate atrophy of the anterior pituitary gland"
+        ],
+        "correctIndex": 1,
+        "explanation": "Persistent cryptorchidism exposes testes to core body temperature, causing tubular epithelium degeneration, impaired spermatogenesis, infertility, and increased cancer risk.",
+        "page": 7
+      },
+      {
+        "question": "Shortly after ejaculation, human semen forms a solid coagulum that helps retain sperm within the female reproductive tract. Which component is responsible for creating this initial clot?",
+        "options": [
+          "Prostatic clotting enzymes acting on seminal vesicle fibrinogen",
+          "Seminal vesicle fructose interacting with bulbourethral mucus",
+          "Profibrinolysin secreted directly by the epididymis",
+          "Testosterone surge within the vaginal fornix"
+        ],
+        "correctIndex": 0,
+        "explanation": "The prostate secretes a clotting enzyme that clots the fibrinogen contributed by the seminal vesicle, aiding sperm retention.",
+        "page": 8
+      },
+      {
+        "question": "A semen analysis report for an infertile 30-year-old male shows a sperm count of 8 million/mL with normal motility and volume. How is this condition classified?",
+        "options": [
+          "Azoospermia",
+          "Oligospermia",
+          "Normospermia",
+          "Aspermia"
+        ],
+        "correctIndex": 1,
+        "explanation": "Oligospermia is clinically defined as a sperm count of less than 15 million/mL, which results in infertility.",
+        "page": 8
+      },
+      {
+        "question": "During a lecture on endocrine pharmacology, a medical student learns that testosterone administration increases muscle mass and bone thickness. Through what fundamental mechanism does testosterone achieve these anabolic tissue changes?",
+        "options": [
+          "Decreasing protein anabolism and increasing cellular catabolism",
+          "Enhancing protein formation and cellular enzymatic activities",
+          "Inhibiting erythropoietin secretion",
+          "Blocking sodium and water reabsorption in renal tubules"
+        ],
+        "correctIndex": 1,
+        "explanation": "Testosterone acts as a potent anabolic hormone by increasing protein formation and enhancing cellular enzymatic activities in muscles and bones.",
+        "page": 10
+      },
+      {
+        "question": "A patient presents with delayed puberty and is found to have normal anterior pituitary hormone secretion but a primary hypothalamic defect. Which releasing hormone is primarily deficient in this patient?",
+        "options": [
+          "Thyrotropin-releasing hormone (TRH)",
+          "Corticotropin-releasing hormone (CRH)",
+          "Gonadotropin-releasing hormone (GnRH)",
+          "Growth hormone-releasing hormone (GHRH)"
+        ],
+        "correctIndex": 2,
+        "explanation": "The hypothalamus secretes GnRH, which stimulates the anterior pituitary to release FSH and LH, governing the axis responsible for male puberty.",
+        "page": 10
+      },
+      {
+        "question": "A 10-year-old boy presents with the early appearance of pubic and axillary hair. Endocrinological workup reveals an isolated increase in adrenal androgen secretion driven by ACTH, preceding full gonadal axis activation. What is this clinical event characteristic of?",
+        "options": [
+          "Complete central precocious puberty",
+          "The very first physiological event of normal puberty",
+          "Primary testicular failure",
+          "Complete androgen insensitivity syndrome"
+        ],
+        "correctIndex": 1,
+        "explanation": "The first physiological event that occurs in puberty is the increase in adrenal androgen secretion stimulated by ACTH, resulting in pubic and axillary hair appearance.",
+        "page": 12
+      },
+      {
+        "question": "A patient with hypogonadism is evaluated. The clinician notes that hypogonadism can stem from primary testicular failure or secondary abnormalities. Which structures are involved in secondary hypogonadism?",
+        "options": [
+          "Seminiferous tubules and Leydig cells only",
+          "Pituitary or hypothalamic abnormalities",
+          "Bulbourethral and seminal vesicle glands",
+          "Epididymis and ductus deferens"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hypogonadism is defined as decreased functional activity of the testes, which can be due to primary testicular failure or secondary pituitary or hypothalamic abnormalities.",
+        "page": 12
+      }
+    ],
+    "clinicalCase": {
+      "stem": "A 22-year-old male is evaluated at the fertility clinic for primary infertility. He reports normal libido and normal secondary sexual characteristics, but semen analysis reveals a sperm count of 4 million/mL (oligospermia) with normal seminal volume and pH. Physical examination reveals bilateral testes that are small and located high in the inguinal canals, having never descended into the scrotum.",
+      "questions": [
+        {
+          "question": "What is the medical term for the failure of the testes to descend into the scrotum, and why does this condition cause oligospermia and infertility?",
+          "answer": "The condition is cryptorchidism. It causes oligospermia and infertility because spermatogenesis requires a temperature 2 to 5 degrees Celsius lower than core body temperature, and persistent higher abdominal temperature leads to tubular epithelial degeneration."
+        },
+        {
+          "question": "Aside from infertility, what major long-term malignancy risk is significantly increased in this patient due to his condition?",
+          "answer": "An increased risk of testicular cancer."
+        },
+        {
+          "question": "If a hormonal profile were ordered for this patient, which pituitary hormones stimulate the normal testicular cells (Leydig and Sertoli cells) that are impaired in cryptorchidism?",
+          "answer": "Luteinizing Hormone (LH) stimulates Leydig cells to produce testosterone, and Follicle Stimulating Hormone (FSH) stimulates Sertoli cells to support spermatogenesis."
+        }
+      ],
+      "pages": [
+        5,
+        6,
+        7
+      ],
+      "label": "AI-generated practice case"
+    }
+  },
+  "coverage": {
+    "pages": [
+      {
+        "page": 1,
+        "status": "explained",
+        "sectionTitles": [
+          "Introduction to Gonads and Spermatogenesis"
+        ]
+      },
+      {
+        "page": 2,
+        "status": "explained",
+        "sectionTitles": [
+          "Introduction to Gonads and Spermatogenesis"
+        ]
+      },
+      {
+        "page": 3,
+        "status": "explained",
+        "sectionTitles": [
+          "Spermatogenesis Details and Sertoli Cells"
+        ]
+      },
+      {
+        "page": 4,
+        "status": "explained",
+        "sectionTitles": [
+          "Spermatogenesis Details and Sertoli Cells"
+        ]
+      },
+      {
+        "page": 5,
+        "status": "explained",
+        "sectionTitles": [
+          "Factors Affecting Spermatogenesis"
+        ]
+      },
+      {
+        "page": 6,
+        "status": "explained",
+        "sectionTitles": [
+          "Non-Hormonal Factors Affecting Spermatogenesis and Cryptorchidism"
+        ]
+      },
+      {
+        "page": 7,
+        "status": "explained",
+        "sectionTitles": [
+          "Pathology of Cryptorchidism, Dietary Factors, Radiation, and Accessory Sex Glands"
+        ]
+      },
+      {
+        "page": 8,
+        "status": "explained",
+        "sectionTitles": [
+          "Secretions of Accessory Glands, Semen Characteristics, and Spermatogenesis Inhibitors"
+        ]
+      },
+      {
+        "page": 9,
+        "status": "explained",
+        "sectionTitles": [
+          "Male Sex Hormones and Physiological Effects of Testosterone"
+        ]
+      },
+      {
+        "page": 10,
+        "status": "explained",
+        "sectionTitles": [
+          "Metabolic Effects of Testosterone and Hormonal Control of Male Reproduction"
+        ]
+      },
+      {
+        "page": 11,
+        "status": "explained",
+        "sectionTitles": [
+          "Sertoli Cells and Male Puberty"
+        ]
+      },
+      {
+        "page": 12,
+        "status": "explained",
+        "sectionTitles": [
+          "Changes in Puberty in Male and Clinical Correlates"
+        ]
+      }
+    ],
+    "explained": 12,
+    "warned": 0,
+    "missing": 0
+  }
+}

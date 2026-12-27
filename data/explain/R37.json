@@ -1,0 +1,1353 @@
+{
+  "schemaVersion": "1.0",
+  "lecture": {
+    "id": "R37",
+    "title": "Anatomy of the female reproductive system",
+    "subject": "Anatomy",
+    "sourceFile": "12 slide images from slides/R37",
+    "sourceKind": "images",
+    "pages": 12,
+    "sha256": "7008bc21b431c35312fe07d4d5aabe0624c2be5d7cde9d0ba78469b301ad1ee1",
+    "mode": "mastery",
+    "language": "en"
+  },
+  "generated": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "promptVersions": {
+      "explain": "explain.v2.md",
+      "synthesize": "synthesize.v1.md"
+    },
+    "finishedAt": "2026-12-27T08:20:18.579Z",
+    "requests": 5,
+    "usage": {
+      "inputTokens": 23397,
+      "outputTokens": 14847,
+      "thoughtTokens": 0
+    }
+  },
+  "sections": [
+    {
+      "title": "Introduction to the Female Reproductive System and Anatomy of the Ovary",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The female reproductive system is anatomically divided into internal genital organs, which include the [[ovaries]], [[uterine tubes]], [[uterus]], and [[vagina]], and external genital organs ([[vulva]]), each possessing specialized structures and functions essential for reproduction. Page 1 outlines the learning objectives and reference books, and presents Figure 1, which illustrates the female internal genital organs with the following labels: Suspensory ligament of ovary, Uterine tube, Round ligament of uterus, Fundus of uterus, Isthmus, Ampulla, Infundibulum, Fimbriae, Corpus albicans, Corpus luteum, Follicle, Right ovary, Folds of uterine tube, Ligament of ovary, Body of uterus, Myometrium, Endometrium, Internal os, Cervix of uterus, Cervical canal with palmate folds, Vaginal cervix, Lateral fornix of vagina, External os, Vagina, Vaginal wall, Left ovary, and Surface projection of the uterus. Page 2 details the [[ovary]], which is the primary female sex organ. It is almond-shaped measuring 3 by 2 cm and is smooth before puberty. It lies in the lateral wall of the pelvis near the fimbriated end of the [[uterine tube]], attached to the posterior layer of the broad ligament by the [[mesovarium]] (containing the ovarian neurovascular bundle), to the pelvis wall by the [[suspensory ligament of the ovary]], and to the [[uterus]] by the ovarian round ligament. Note that the neurovascular bundle of the ovary passes over the pelvic inlet, crosses the external iliac vessels, reaches the ovary via the suspenory ligament of the ovary, and finally enters the [[hilum of the ovary]] via the mesovarium. The arterial supply comes from the [[ovarian artery]], a branch of the abdominal aorta. Venous drainage occurs via the right ovarian vein draining into the inferior vena cava, and the left ovarian vein draining into the left renal vein. Lymphatic drainage goes into the lateral aortic (lumbar) [[lymph nodes]]. Clinically, the [[ureter]] courses just medial to the suspensory ligament of the ovary and must be protected when ligating the ovarian vessels. Page 3 presents Figure 2 (Uterus and broad ligament, posterior view) with labels: Suspensory ligament of ovary, Mesosalpinx of broad ligament, ligament of ovary, Fundus of uterus, Uterine tube, Fimbriae, Right ovary, Mesovarium of broad ligament, Round ligament of uterus, Mesometrium, Right ureter, Uterosacral ligament, Vagina, Vaginal wall, Cervix of uterus, Recto-uterine pouch, Uterosacral ligament, Ureteric fold, Cut edge of peritoneum (mesometrium), Mesometrium of broad ligament, Left ovary, and Mesosalpinx. Page 3 also presents Figure 3 (Pelvic viscera and perineum in female, sagittal section) with labels: Ureter, Recto-uterine fold, Recto-uterine pouch, Vagina, Vesico-uterine pouch, Median umbilical fold, Medial umbilical fold, Lateral umbilical fold, Inferior epigastric artery, Round ligament of uterus, Broad ligament, and Left ovary."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD\n    A[Abdominal Aorta] -->|Ovarian Artery| B[Ovary]\n    B -->|Right Ovarian Vein| C[Inferior Vena Cava]\n    B -->|Left Ovarian Vein| D[Left Renal Vein]\n    B -->|Lymphatics| E[Lateral Aortic Lumbar Lymph Nodes]"
+        }
+      ],
+      "keyPoints": [
+        "The female reproductive system is divided into internal and external genital organs.",
+        "The ovary is almond-shaped (3 x 2 cm), acts as the primary female sex organ, and is smooth before puberty.",
+        "Ovarian arterial supply arises directly from the abdominal aorta as the ovarian artery.",
+        "The right ovarian vein drains into the inferior vena cava, while the left ovarian vein drains into the left renal vein.",
+        "The ureter runs medially to the suspensory ligament of the ovary and is at risk during vascular ligation."
+      ],
+      "questions": [
+        {
+          "question": "Where does the left ovarian vein drain?",
+          "answer": "Into the left renal vein.",
+          "page": 2
+        },
+        {
+          "question": "What anatomical structure lies just medial to the suspensory ligament of the ovary and must be protected during surgery?",
+          "answer": "The ureter.",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "title": "Anatomy of the Uterine Tube and Uterus",
+      "pages": [
+        4,
+        5
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Page 4 covers the [[uterine tube]] (also known as oviduct or salpinx), which runs in the free border of the [[broad ligament]] and is about 10 cm long. Its parts include the [[infundibulum]] (featuring projecting [[fimbriae]]), the [[ampulla]] (which is the usual site of fertilization), the [[isthmus]], and the interstitial ([[intramural]]) part. Ova released into the peritoneal cavity are swept into the uterine tube infundibulum near the ovary by the finger-like projections (fimbriae). Its arterial supply comes from the [[uterine artery]] (a branch of the internal iliac artery) and the [[ovarian artery]] (branch of the abdominal aorta). Venous drainage is via the uterine vein (drains into the internal iliac vein) and the ovarian vein (right to inferior vena cava, left to left renal vein). Lymphatics drain into the lateral aortic lumbar lymph nodes. Clinically, if implantation of the fertilized ovum occurs in the uterine tube, it causes an [[ectopic pregnancy]], leading to tube rupture and profuse bleeding from the uterine and ovarian arteries. Page 5 details the [[uterus]], a hollow thick-walled muscular organ. Its parts include the [[fundus]] (convex, located superiorly to the uterine tubes, and covered by peritoneum) and the [[body]] (separated from the cervix by a narrower [[isthmus]], with anterior and posterior surfaces covered by peritoneum and two lateral borders). The anterior (vesical) surface of the body lies on the superior surface of the [[urinary bladder]], while the posterior (intestinal) surface is related to the sigmoid colon and coils of the ileum. The [[cervix]] extends to the anterior wall of the [[vagina]], dividing into vaginal and supravaginal portions, and opens via the [[external os]]; the back of the supravaginal portion is covered by peritoneum. Page 5 also displays Figure 4 (Blood supply of the uterus and the uterine tubes) showing labels: Ovarian artery and vein in suspensory ligament of ovary, Uterine tube, Fimbriae, Right ovary, Ovarian branch of uterine artery and vein, Ligament of ovary, Uterine artery, Right ureter, Uterine vein, Uterosacral ligament, Vaginal artery, Vaginal wall, Vagina, Cervix of uterus, Uterosacral ligament, Uterine artery and vein, Left ureter, Cut edge of peritoneum (mesometrium), Mesometrium of broad ligament, Left ovary, Ovarian artery and vein, Mesosalpinx of broad ligament, Fundus of uterus, and Tubal branch of uterine artery and vein."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD\n    A[Uterine Tube Parts] --> B[Infundibulum with Fimbriae]\n    A --> C[Ampulla - Site of Fertilization]\n    A --> D[Isthmus]\n    A --> E[Interstitial Intramural Part]"
+        }
+      ],
+      "keyPoints": [
+        "The uterine tube is about 10 cm long and runs in the free border of the broad ligament.",
+        "Fertilization typically occurs in the ampulla of the uterine tube.",
+        "Ectopic pregnancy in the uterine tube can cause rupture and life-threatening hemorrhage from the supplying arteries.",
+        "The uterus is a hollow, thick-walled muscular organ comprising the fundus, body, and cervix.",
+        "The anterior surface of the uterine body lies on the urinary bladder, whereas the posterior surface relates to the sigmoid colon and ileum."
+      ],
+      "questions": [
+        {
+          "question": "What is the usual site of fertilization within the uterine tube?",
+          "answer": "The ampulla.",
+          "page": 4
+        },
+        {
+          "question": "Which organ lies in direct relation to the anterior (vesical) surface of the body of the uterus?",
+          "answer": "The urinary bladder.",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "title": "Uterine Cavity, Position, Supports, Blood Supply, and Lymphatic Drainage",
+      "pages": [
+        6
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The [[uterine cavity]] appears as a slit in the sagittal section and is triangular in the coronal section. The [[cervical canal]] is fusiform, bounded by the internal os and the external os, and displays folds known as [[arbor vitae uteri]]. Normally, the uterus is [[anteverted]] and [[anteflexed]]: the long axis of the uterus is bent forward at about a 90-degree angle to the vagina ([[anteversion of the uterus]]), and the long axis of the uterine body is bent forward at the internal os relative to the cervix ([[anteflexion of the uterus]]). With an empty bladder, the uterus lies almost horizontally."
+        },
+        {
+          "type": "explanation",
+          "markdown": "Supports of the uterus include the [[sacrocervical ligament|sacrocervical]], [[pubocervical ligament|pubocervical]], and [[Mackenrodt's ligament|Mackenrodt's (cardinal or transverse) ligaments]], the pelvic diaphragm (levator ani and coccygeus muscles), the urogenital diaphragm, and the [[perineal body]]. Note that the broad ligament does not support the uterus. The arterial supply comes from the [[uterine artery]] (a branch of the [[internal iliac artery]]), which crosses above the [[ureter]] below the root of the broad ligament, ascends close to the lateral border of the uterus between the layers of the broad ligament, and anastomoses with branches of the [[ovarian artery]]. Venous drainage is via the [[uterine vein]], which drains into the [[internal iliac vein]]."
+        }
+      ],
+      "keyPoints": [
+        "Uterine cavity is a slit in sagittal and triangular in coronal section.",
+        "Cervical canal is fusiform with arbor vitae uteri.",
+        "Normal position is anteverted and anteflexed, forming a ~90-degree angle with the vagina.",
+        "Uterine supports include pubocervical, sacrocervical, cardinal ligaments, pelvic and urogenital diaphragms, and perineal body; the broad ligament offers no support.",
+        "Uterine artery crosses superior to the ureter and anastomoses with the ovarian artery."
+      ],
+      "questions": [
+        {
+          "question": "What is the normal position of the uterus?",
+          "answer": "Anteverted and anteflexed, lying in an almost horizontal plane when the bladder is empty.",
+          "page": 6
+        },
+        {
+          "question": "Which major ligament does not provide support to the uterus?",
+          "answer": "The broad ligament.",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "title": "Clinical Correlations, Abnormal Uterine Positions, and Broad Ligament Anatomy",
+      "pages": [
+        7,
+        8
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Lymphatic drainage from the uterus flows to [[lumbar lymph nodes|lumbar (lateral aortic)]], [[iliac lymph nodes]], and [[sacral lymph nodes]]. Clinically, the [[ureter]] passes inferior to the [[uterine artery]] (1-2 cm from the cervix, summarized as 'water under the bridge') and must be protected during surgery. Abnormal positions include [[retroversion]], where the fundus and body are bent backward into the rectouterine pouch ([[pouch of Douglas]]), and [[retroflexion]], where the body is additionally bent backward on the cervix. Weakness in supports causes [[uterine prolapse]]."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD;\n    A[\"Axis of uterine body\"] --> B[\"Angle of anteflexion\"]\n    B --> C[\"Axis of cervix\"]\n    C --> D[\"Angle of anteversion\"]\n    D --> E[\"Axis of vagina\"]"
+        },
+        {
+          "type": "table",
+          "markdown": "| Part / Content | Description |\n|---|---|\n| Broad Ligament Parts | Mesosalpinx, Mesometrium, Mesovarium, Suspensory ligament of the ovary |\n| Broad Ligament Contents | Uterine tubes, Uterine vessels, Terminal parts of ovarian vessels, Round ligament of the ovary, Round ligament of the uterus, Embryonic remnants of mesonephros, Sympathetic/parasympathetic fibers, Lymphatics, Extraperitoneal connective tissue |"
+        },
+        {
+          "type": "extra",
+          "markdown": "Embryonic remnants of the mesonephros found within the broad ligament include structures like the epoophoron and paroophoron, representing vestigial urinary/reproductive tubules."
+        }
+      ],
+      "keyPoints": [
+        "Uterine lymph drains to lumbar, iliac, and sacral nodes.",
+        "Ureter is inferior to the uterine artery ('water under the bridge').",
+        "Retroversion and retroflexion describe backward bending of the uterus.",
+        "Broad ligament consists of mesosalpinx, mesometrium, mesovarium, and suspensory ligament, and contains 9 distinct structures."
+      ],
+      "questions": [
+        {
+          "question": "What is the anatomical relationship between the ureter and the uterine artery near the cervix?",
+          "answer": "The ureter passes inferior to the uterine artery (water under the bridge).",
+          "page": 7
+        },
+        {
+          "question": "Name two parts of the broad ligament.",
+          "answer": "Mesosalpinx and mesometrium (among others).",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "title": "Anatomy of the Vagina",
+      "pages": [
+        9
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The [[vagina]] is a fibromuscular tubular canal connecting the uterus with the vestibule. Its orifice opens into the vestibule immediately behind the [[urethra]] and is partly closed by the [[hymen]] in virgins. The anterior wall measures about 7.5 cm in length and relates to the urinary bladder and urethra, while the posterior wall is about 9 cm long; its upper fourth is covered by the peritoneum of the rectovaginal ([[Douglas]]) pouch, its middle two-fourths relate to the rectum, and its lower fourth is separated from the anal canal by the [[perineal body]]. It has [[4 fornices]] (anterior, posterior, and two lateral) surrounding the vaginal portion of the cervix."
+        },
+        {
+          "type": "explanation",
+          "markdown": "Arterial supply to the vagina is provided by the [[uterine arteries]], [[vaginal arteries]], and [[internal pudendal artery]]. Venous drainage is via [[vaginal veins]] draining into the [[internal iliac vein]]. Lymphatic drainage goes to the [[iliac lymph nodes]], [[sacral lymph nodes]], and [[superficial inguinal lymph nodes]]."
+        }
+      ],
+      "keyPoints": [
+        "Vagina is a 7.5 cm anterior and 9 cm posterior fibromuscular canal.",
+        "Contains four fornices (anterior, posterior, two lateral).",
+        "Anterior wall relates to bladder/urethra; posterior wall relates to rectovaginal pouch, rectum, and perineal body.",
+        "Blood supplied by uterine, vaginal, and internal pudendal arteries; lymphatic drainage to iliac, sacral, and superficial inguinal nodes."
+      ],
+      "questions": [
+        {
+          "question": "How many fornices does the vagina possess and what are they?",
+          "answer": "Four fornices: anterior, posterior, and two lateral.",
+          "page": 9
+        },
+        {
+          "question": "What structure separates the lower fourth of the posterior vaginal wall from the anal canal?",
+          "answer": "The perineal body.",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "title": "The Female External Genitalia (Vulva)",
+      "pages": [
+        10
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The [[vulva]] includes the [[mons pubis]], [[labia majora]], [[labia minora]], [[clitoris]], [[vaginal vestibule]], and [[greater vestibular glands|greater vestibular (Bartholin's) glands]]. The mons pubis consists of hairy skin and fatty tissue over the pubis. The labia majora are homologous to the male scrotum, forming skin and fatty folds extending from the mons pubis. The labia minora are two small hairless folds medial to the labia majora extending from the [[clitoris]]. The clitoris is homologous to the male penis, contains two [[erectile tissue]] masses, and is not traversed by the urethra."
+        },
+        {
+          "type": "explanation",
+          "markdown": "The vaginal vestibule is the interval between the labia minora receiving the urethral and vaginal orifices. The greater vestibular ([[Bartholin's]]) glands are paired mucus-secreting glands lying under cover of the posterior parts of the bulb of the vestibule and labia majora, homologous to the [[bulbourethral glands]] in males, with ducts opening close to the lateral sides of the vaginal orifice."
+        }
+      ],
+      "keyPoints": [
+        "Vulva comprises mons pubis, labia majora/minora, clitoris, vestibule, and Bartholin's glands.",
+        "Labia majora are homologous to the scrotum; labia minora are hairless folds medial to them.",
+        "Clitoris is homologous to the penis, contains erectile tissue, and is separate from the urethra.",
+        "Greater vestibular (Bartholin's) glands are homologous to male bulbourethral glands and secrete mucus into the vestibule."
+      ],
+      "questions": [
+        {
+          "question": "What is the male homologue of the labia majora?",
+          "answer": "The scrotum.",
+          "page": 10
+        },
+        {
+          "question": "Where do the ducts of the greater vestibular glands open?",
+          "answer": "Close to the lateral sides of the vaginal orifice in the vestibule.",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "title": "Structure, Location, and Blood Supply of the Female Breast",
+      "pages": [
+        11
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The female breast [[structure]] is composed of the [[mammary gland]], surrounding fibrofatty tissue, and overlying skin, as referenced in Figures 8 and 9. Slightly below the center of the breast, the skin shows a prominence known as the [[nipple]]. The nipple is encircled by a pigmented area of skin called the [[areola]], which contains sebaceous glands. The mammary gland itself is a non-capsulated gland containing 15-20 [[lobe]]s that open via 15-20 [[lactiferous duct]]s into the nipple. These lobes are separated from one another by interlobar fibrous and fatty tissue."
+        },
+        {
+          "type": "explanation",
+          "markdown": "Regarding its [[location]], the mammary gland lies superficial to the [[pectoralis major]] and [[serratus anterior]] muscles. It extends vertically from the second to the sixth rib and horizontally from the [[sternum]] to the [[midaxillary line]]. An extension called the [[axillary tail]] reaches diagonally from the superior lateral quadrant of the gland into the [[axilla]]. Furthermore, the mammary gland is separated from the deep fascia covering the underlying muscles by a loose areolar tissue layer known as the [[retromammary space]] or [[submammary space]], which permits the breast to move freely over the underlying tissue."
+        },
+        {
+          "type": "explanation",
+          "markdown": "The arterial supply to the breast comes from three primary sources: the [[internal thoracic artery]] (also known as the internal mammary artery and originating from the [[subclavian artery]]), the [[lateral thoracic artery]] (a branch of the [[axillary artery]]), and the [[thoracoacromial artery]] (another branch of the axillary artery). The [[venous drainage]] is carried out by the internal thoracic vein and the [[axillary vein]]."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD\n    A[Mammary Gland Arterial Supply] --> B[Internal thoracic artery]\n    A --> C[Lateral thoracic artery]\n    A --> D[Thoracoacromial artery]\n    B --> E[Subclavian artery]\n    C --> F[Axillary artery]\n    D --> F\n    G[Venous Drainage] --> H[Internal thoracic vein]\n    G --> I[Axillary vein]"
+        }
+      ],
+      "keyPoints": [
+        "The mammary gland is non-capsulated, containing 15-20 lobes and lactiferous ducts opening into the nipple.",
+        "The gland lies on the pectoralis major and serratus anterior muscles, between the 2nd and 6th ribs and sternum to midaxillary line.",
+        "The retromammary space provides mobility over deep fascia.",
+        "Arterial supply: internal thoracic, lateral thoracic, and thoracoacromial arteries.",
+        "Venous drainage: internal thoracic and axillary veins."
+      ],
+      "questions": [
+        {
+          "question": "What is the structural composition and ductal organization of the mammary gland?",
+          "answer": "It is a non-capsulated gland formed of 15-20 lobes that open by 15-20 lactiferous ducts into the nipple, surrounded by fibrofatty tissue and skin.",
+          "page": 11
+        },
+        {
+          "question": "What plane of tissue allows the breast to remain mobile over the underlying muscles?",
+          "answer": "The loose areolar tissue known as the retromammary or submammary space.",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "title": "Lymphatic Drainage and Clinical Correlations of the Female Breast",
+      "pages": [
+        12
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Lymphatic drainage of the breast is critical for understanding cancer metastasis. The central and lateral parts of the gland drain 75% of the [[lymph]] into the [[anterior axillary lymph nodes]] (pectoral nodes). The upper part drains into the [[apical group]] of the axillary lymph nodes. The medial part drains into the [[internal thoracic nodes]] (parasternal nodes) on both sides. In addition, the inferio-medial part [[anastomose]]s with subdiaphragmatic (abdominal) lymphatics, and some lymphatics from the medial part anastomose with lymphatics of the opposite breast."
+        },
+        {
+          "type": "clinical",
+          "markdown": "In cases of [[breast carcinoma]], the interlobar fibrous strands (suspensory ligaments) may contract, leading to dimpling or pitting of the overlying skin, a clinical sign known as [[Peau d'orange]] (French for orange peel). Furthermore, invasion of the retromammary or submammary space by a breast carcinoma can lead to [[fixation]] of the breast to the underlying chest wall muscles and fascia."
+        },
+        {
+          "type": "table",
+          "markdown": "| Breast Region | Lymphatic Drainage Destination |\n|---|---||\n| Central and Lateral parts (75%) | Anterior (pectoral) axillary lymph nodes |\n| Upper part | Apical group of axillary lymph nodes |\n| Medial part | Internal thoracic (parasternal) nodes of both sides |\n| Inferio-medial part | Subdiaphragmatic (abdominal) lymphatics |\n| Medial part (partial) | Lymphatics of the opposite breast |"
+        },
+        {
+          "type": "explanation",
+          "markdown": "Figure 8 illustrates the anterior view of the breast, showing the [[pectoral branch of thoraco-acromial artery]], [[internal thoracic artery]], [[left parasternal lymphatic vessel]], [[left subclavian (lymphatic) trunk]], [[apical axillary nodes]], [[central axillary nodes]], [[lateral axillary nodes]], [[subscapular axillary nodes]], [[pectoral axillary nodes]], [[drains to opposite side]], [[drains into abdominal lymphatics]], [[parasternal nodes]], [[mammary branches of internal thoracic artery]], [[sixth thoracic intercostal nerve]], [[fourth thoracic intercostal nerve]], [[second thoracic intercostal nerve]], [[areola]], and [[pectoralis major]] muscle. Figure 9 depicts a sagittal section showing the [[pectoralis minor]], [[pectoralis major]], [[axillary process]], [[suspensory ligament]], [[axilla]], [[nipple]], [[lactiferous sinuses]], [[lactiferous ducts]], [[secretory lobules of mammary gland]], [[intercostal muscles]], [[Rib VI]], [[Rib II]], [[deep (pectoral) fascia]], and [[retromammary (submammary) space]]."
+        }
+      ],
+      "keyPoints": [
+        "75% of lymph (central/lateral parts) drains to anterior axillary nodes.",
+        "Upper part drains to apical axillary nodes; medial part drains to bilateral internal thoracic nodes.",
+        "Inferio-medial lymphatics connect with subdiaphragmatic lymphatics; medial lymphatics cross to the opposite breast.",
+        "Contraction of interlobar fibrous strands in breast carcinoma produces Peau d'orange.",
+        "Retromammary space invasion by cancer causes fixation to underlying tissue."
+      ],
+      "questions": [
+        {
+          "question": "Where does the majority (75%) of the breast lymphatic fluid drain?",
+          "answer": "Into the anterior (pectoral) axillary lymph nodes.",
+          "page": 12
+        },
+        {
+          "question": "What causes the 'Peau d'orange' appearance in breast carcinoma?",
+          "answer": "Contraction of the interlobar fibrous strands leading to pitting of the overlying skin.",
+          "page": 12
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "en": "4 fornices",
+      "ar": "الأقبية الأربعة",
+      "simpleDefinition": "Recesses formed at the top of the vagina around the cervix.",
+      "confidence": "high",
+      "page": 9
+    },
+    {
+      "en": "Ampulla",
+      "ar": "أمبولة قناة الرحم",
+      "simpleDefinition": "The wide middle section of the uterine tube where fertilization usually takes place.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "anteflexed",
+      "ar": "منثن للأمام",
+      "simpleDefinition": "Bent forward upon itself at the level of the internal os.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "anteflexion of the uterus",
+      "ar": "انثناء الرحم للأمام",
+      "simpleDefinition": "The forward angle between the uterine body and cervix.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "anteversion of the uterus",
+      "ar": "انحراف الرحم للأمام",
+      "simpleDefinition": "The forward angle between the uterus and the vagina.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "anteverted",
+      "ar": "مائل للأمام",
+      "simpleDefinition": "Tipped forward relative to the vagina.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "arbor vitae uteri",
+      "ar": "شجرة حياة الرحم",
+      "simpleDefinition": "Fold-like mucosal patterns inside the cervical canal.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "areola",
+      "ar": "هالة الثدي",
+      "simpleDefinition": "The pigmented circular area of skin surrounding the nipple.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "axillary tail",
+      "ar": "ذيل إبطي",
+      "simpleDefinition": "An extension of breast tissue reaching towards the axilla.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "Broad ligament",
+      "ar": "الرباط العريض",
+      "simpleDefinition": "A broad fold of peritoneum connecting the sides of the uterus to the pelvic wall.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "bulbourethral glands",
+      "ar": "غدتا كوبر (الغدد البصرية الإحليلية)",
+      "simpleDefinition": "Male accessory glands homologous to Bartholin's glands.",
+      "confidence": "high",
+      "page": 10
+    },
+    {
+      "en": "cervical canal",
+      "ar": "قناة عنق الرحم",
+      "simpleDefinition": "The canal connecting the uterine cavity to the vagina.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "Cervix",
+      "ar": "عنق الرحم",
+      "simpleDefinition": "The lower, narrow portion of the uterus opening into the vagina.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "clitoris",
+      "ar": "البظر",
+      "simpleDefinition": "Erectile female genital organ.",
+      "confidence": "high",
+      "page": 10
+    },
+    {
+      "en": "Ectopic pregnancy",
+      "ar": "حمل خارج الرحم",
+      "simpleDefinition": "Implantation of the fertilized ovum outside the uterine cavity, commonly in the uterine tube.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "greater vestibular glands",
+      "ar": "الغدد الدهليزية الكبرى (غدد بارثولين)",
+      "simpleDefinition": "Mucus-secreting glands near the vaginal opening.",
+      "confidence": "high",
+      "page": 10
+    },
+    {
+      "en": "hymen",
+      "ar": "غشاء البارة",
+      "simpleDefinition": "Membrane partially covering the vaginal opening.",
+      "confidence": "high",
+      "page": 9
+    },
+    {
+      "en": "iliac lymph nodes",
+      "ar": "العقد اللمفوية الحرقفية",
+      "simpleDefinition": "Lymph nodes associated with the iliac vessels.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "Infundibulum",
+      "ar": "قمع قناة الرحم",
+      "simpleDefinition": "The funnel-shaped lateral end of the uterine tube bearing fimbriae.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "internal iliac artery",
+      "ar": "الشريان الحرقفي الغائر",
+      "simpleDefinition": "Pelvic branch of the common iliac artery.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "internal iliac vein",
+      "ar": "الوريد الحرقفي الغائر",
+      "simpleDefinition": "Pelvic vein receiving venous drainage from organs.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "internal pudendal artery",
+      "ar": "الشريان الفرجي الغائر",
+      "simpleDefinition": "Branch supplying the perineum and external genitalia.",
+      "confidence": "high",
+      "page": 9
+    },
+    {
+      "en": "labia majora",
+      "ar": "الشفرين الكبيرين",
+      "simpleDefinition": "Outer skin folds of the external genitalia.",
+      "confidence": "high",
+      "page": 10
+    },
+    {
+      "en": "labia minora",
+      "ar": "الشفرين الصغيرين",
+      "simpleDefinition": "Inner hairless skin folds flanking the vaginal vestibule.",
+      "confidence": "high",
+      "page": 10
+    },
+    {
+      "en": "lactiferous duct",
+      "ar": "قناة لبنية",
+      "simpleDefinition": "Ducts that convey milk from the lobes of the mammary gland to the nipple.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "lumbar lymph nodes",
+      "ar": "العقد اللمفوية القطنية",
+      "simpleDefinition": "Lymph nodes located near the aorta in the lumbar region.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "Mackenrodt's ligament",
+      "ar": "رباط ماكنرود (الرباط الأساسي)",
+      "simpleDefinition": "Transverse cervical ligament supporting the uterus and cervix.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "mammary gland",
+      "ar": "غدة ثديية",
+      "simpleDefinition": "The milk-producing gland of the female breast.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "Mesovarium",
+      "ar": "مساق المبيض",
+      "simpleDefinition": "The portion of the broad ligament of the uterus that suspends the ovary.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "mons pubis",
+      "ar": "جبل العانة",
+      "simpleDefinition": "Fatty rounded eminence over the pubic symphysis.",
+      "confidence": "high",
+      "page": 10
+    },
+    {
+      "en": "nipple",
+      "ar": "حلمة",
+      "simpleDefinition": "A small pigmented projection near the center of the breast where lactiferous ducts open.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "ovarian artery",
+      "ar": "شريان المبيض",
+      "simpleDefinition": "Arterial supply originating from the abdominal aorta to the ovary.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "Ovary",
+      "ar": "المبيض",
+      "simpleDefinition": "The primary female sex organ that produces oocytes and hormones.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "Peau d'orange",
+      "ar": "جلد البرتقال",
+      "simpleDefinition": "Dimpled skin appearance over the breast resembling an orange peel due to lymphatic edema and fibrous strand contraction.",
+      "confidence": "high",
+      "page": 12
+    },
+    {
+      "en": "perineal body",
+      "ar": "الجسم العجاني",
+      "simpleDefinition": "Fibromuscular node at the center of the perineum.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "pouch of Douglas",
+      "ar": "جيب دوغلاس",
+      "simpleDefinition": "Rectouterine pouch between the uterus and rectum.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "pubocervical ligament",
+      "ar": "الرباط العاني العُنقي",
+      "simpleDefinition": "Ligament anchoring the cervix to the pubis.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "retroflexion",
+      "ar": "انثناء للخلف",
+      "simpleDefinition": "Uterine body bent backward relative to the cervix.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "retromammary space",
+      "ar": "الفراغ خلف الثدي",
+      "simpleDefinition": "A loose areolar tissue plane between the breast and deep pectoral fascia allowing mobility.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "retroversion",
+      "ar": "انحراف للخلف",
+      "simpleDefinition": "Uterus tilted backward toward the rectum.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "sacral lymph nodes",
+      "ar": "العقد اللمفوية العجزية",
+      "simpleDefinition": "Lymph nodes situated on the anterior surface of the sacrum.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "sacrocervical ligament",
+      "ar": "الرباط العجزي العُنقي",
+      "simpleDefinition": "Ligament connecting the sacrum to the cervix.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "superficial inguinal lymph nodes",
+      "ar": "العقد اللمفوية الإربية السطحية",
+      "simpleDefinition": "Lymph nodes located in the groin area.",
+      "confidence": "high",
+      "page": 9
+    },
+    {
+      "en": "Suspensory ligament of the ovary",
+      "ar": "الرباط المعلق للمبيض",
+      "simpleDefinition": "A fold of peritoneum that carries the ovarian vessels and nerves to the pelvic brim.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "ureter",
+      "ar": "الحالب",
+      "simpleDefinition": "Tube carrying urine from kidney to bladder.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "uterine artery",
+      "ar": "الشريان الرحمي",
+      "simpleDefinition": "Main arterial supply to the uterus.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "uterine cavity",
+      "ar": "جوف الرحم",
+      "simpleDefinition": "The interior cavity inside the body of the uterus.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "uterine prolapse",
+      "ar": "هبوط الرحم",
+      "simpleDefinition": "Descent of the uterus down into or outside the vaginal canal.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "Uterine tube",
+      "ar": "قناة فالوب / قناة الرحم",
+      "simpleDefinition": "The muscular tube extending from the uterus toward the ovary, serving as the site of fertilization.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "uterine vein",
+      "ar": "وريد الرحم",
+      "simpleDefinition": "Vein draining the uterus.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "Uterus",
+      "ar": "الرحم",
+      "simpleDefinition": "A hollow muscular organ in the female pelvis where fetal development occurs.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "vagina",
+      "ar": "المهبل",
+      "simpleDefinition": "Muscular canal from uterus to external genitalia.",
+      "confidence": "high",
+      "page": 9
+    },
+    {
+      "en": "vaginal arteries",
+      "ar": "شرايين المهبل",
+      "simpleDefinition": "Arteries supplying blood to the vaginal walls.",
+      "confidence": "high",
+      "page": 9
+    },
+    {
+      "en": "vaginal veins",
+      "ar": "أوردة المهبل",
+      "simpleDefinition": "Veins draining blood from the vagina.",
+      "confidence": "high",
+      "page": 9
+    },
+    {
+      "en": "vaginal vestibule",
+      "ar": "دهليز المهبل",
+      "simpleDefinition": "Cleft enclosed by the labia minora containing urethral and vaginal openings.",
+      "confidence": "high",
+      "page": 10
+    },
+    {
+      "en": "vulva",
+      "ar": "الفرج",
+      "simpleDefinition": "External female genitalia.",
+      "confidence": "high",
+      "page": 10
+    }
+  ],
+  "warnings": [],
+  "synthesis": {
+    "overview": "This lecture covers the complete anatomy of the female reproductive system, including internal and external genitalia. It details the structure, relationships, vascular supply, and lymphatic drainage of the ovaries, uterine tubes, uterus, vagina, and female breast. In addition, it reviews clinical correlations such as ectopic pregnancy, surgical hazards involving the ureter, abnormal uterine positions, and key signs of breast carcinoma.",
+    "mindMap": "- Female Reproductive System\n  - Internal Genital Organs\n    - Ovary\n      - Structure & Location\n      - Blood Supply & Lymphatics\n    - Uterine Tube\n      - Parts (Infundibulum, Ampulla, Isthmus, Intramural)\n      - Clinical Relevance (Ectopic Pregnancy)\n    - Uterus\n      - Parts (Fundus, Body, Cervix)\n      - Position (Anteverted, Anteflexed)\n      - Supports & Blood Supply\n      - Clinical/Abnormal Positions (Retroversion, Retroflexion, Prolapse)\n    - Vagina\n      - Walls & Fornices\n      - Vasculature & Lymphatics\n  - External Genital Organs (Vulva)\n    - Mons Pubis, Labia Majora, Labia Minora\n    - Clitoris & Vestibule\n    - Greater Vestibular (Bartholin's) Glands\n  - Female Breast\n    - Structure & Mammary Glands\n    - Location & Retromammary Space\n    - Blood Supply & Lymphatic Drainage\n    - Pathology (Peau d'orange, Fixation)",
+    "glossary": [
+      {
+        "en": "Ovary",
+        "ar": "المبيض",
+        "simpleDefinition": "The primary female sex organ that produces oocytes and hormones.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "Uterine tube",
+        "ar": "قناة فالوب / قناة الرحم",
+        "simpleDefinition": "The muscular tube extending from the uterus toward the ovary, serving as the site of fertilization.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "Uterus",
+        "ar": "الرحم",
+        "simpleDefinition": "A hollow muscular organ in the female pelvis where fetal development occurs.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "vagina",
+        "ar": "المهبل",
+        "simpleDefinition": "Muscular canal from uterus to external genitalia.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "vulva",
+        "ar": "الفرج",
+        "simpleDefinition": "External female genitalia.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "Suspensory ligament of the ovary",
+        "ar": "الرباط المعلق للمبيض",
+        "simpleDefinition": "A fold of peritoneum that carries the ovarian vessels and nerves to the pelvic brim.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "Mesovarium",
+        "ar": "مساق المبيض",
+        "simpleDefinition": "The portion of the broad ligament of the uterus that suspends the ovary.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "ovarian artery",
+        "ar": "شريان المبيض",
+        "simpleDefinition": "Arterial supply originating from the abdominal aorta to the ovary.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "Infundibulum",
+        "ar": "قمع قناة الرحم",
+        "simpleDefinition": "The funnel-shaped lateral end of the uterine tube bearing fimbriae.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "Ampulla",
+        "ar": "أمبولة قناة الرحم",
+        "simpleDefinition": "The wide middle section of the uterine tube where fertilization usually takes place.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "Ectopic pregnancy",
+        "ar": "حمل خارج الرحم",
+        "simpleDefinition": "Implantation of the fertilized ovum outside the uterine cavity, commonly in the uterine tube.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "Cervix",
+        "ar": "عنق الرحم",
+        "simpleDefinition": "The lower, narrow portion of the uterus opening into the vagina.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "arbor vitae uteri",
+        "ar": "شجرة حياة الرحم",
+        "simpleDefinition": "Fold-like mucosal patterns inside the cervical canal.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "anteverted",
+        "ar": "مائل للأمام",
+        "simpleDefinition": "Tipped forward relative to the vagina.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "anteflexed",
+        "ar": "منثن للأمام",
+        "simpleDefinition": "Bent forward upon itself at the level of the internal os.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "Mackenrodt's ligament",
+        "ar": "رباط ماكنرود (الرباط الأساسي)",
+        "simpleDefinition": "Transverse cervical ligament supporting the uterus and cervix.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "uterine artery",
+        "ar": "الشريان الرحمي",
+        "simpleDefinition": "Main arterial supply to the uterus.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "ureter",
+        "ar": "الحالب",
+        "simpleDefinition": "Tube carrying urine from kidney to bladder.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "pouch of Douglas",
+        "ar": "جيب دوغلاس",
+        "simpleDefinition": "Rectouterine pouch between the uterus and rectum.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "retroversion",
+        "ar": "انحراف للخلف",
+        "simpleDefinition": "Uterus tilted backward toward the rectum.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "retroflexion",
+        "ar": "انثناء للخلف",
+        "simpleDefinition": "Uterine body bent backward relative to the cervix.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "uterine prolapse",
+        "ar": "هبوط الرحم",
+        "simpleDefinition": "Descent of the uterus down into or outside the vaginal canal.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "4 fornices",
+        "ar": "الأقبية الأربعة",
+        "simpleDefinition": "Recesses formed at the top of the vagina around the cervix.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "perineal body",
+        "ar": "الجسم العجاني",
+        "simpleDefinition": "Fibromuscular node at the center of the perineum.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "labia majora",
+        "ar": "الشفرين الكبيرين",
+        "simpleDefinition": "Outer skin folds of the external genitalia.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "labia minora",
+        "ar": "الشفرين الصغيرين",
+        "simpleDefinition": "Inner hairless skin folds flanking the vaginal vestibule.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "clitoris",
+        "ar": "البظر",
+        "simpleDefinition": "Erectile female genital organ.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "greater vestibular glands",
+        "ar": "الغدد الدهليزية الكبرى (غدد بارثولين)",
+        "simpleDefinition": "Mucus-secreting glands near the vaginal opening.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "mammary gland",
+        "ar": "غدة ثديية",
+        "simpleDefinition": "The milk-producing gland of the female breast.",
+        "confidence": "high",
+        "pages": [
+          11
+        ]
+      },
+      {
+        "en": "retromammary space",
+        "ar": "الفراغ خلف الثدي",
+        "simpleDefinition": "A loose areolar tissue plane between the breast and deep pectoral fascia allowing mobility.",
+        "confidence": "high",
+        "pages": [
+          11
+        ]
+      },
+      {
+        "en": "Peau d'orange",
+        "ar": "جلد البرتقال",
+        "simpleDefinition": "Dimpled skin appearance over the breast resembling an orange peel due to lymphatic edema and fibrous strand contraction.",
+        "confidence": "high",
+        "pages": [
+          12
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What are the dimensions and normal shape of the ovary before puberty?",
+        "back": "Almond-shaped, 3 by 2 cm, and smooth before puberty.",
+        "page": 2
+      },
+      {
+        "front": "Where does the left ovarian vein drain?",
+        "back": "Into the left renal vein.",
+        "page": 2
+      },
+      {
+        "front": "Which critical structure runs just medial to the suspensory ligament of the ovary?",
+        "back": "The ureter.",
+        "page": 2
+      },
+      {
+        "front": "What is the typical site of fertilization within the uterine tube?",
+        "back": "The ampulla.",
+        "page": 4
+      },
+      {
+        "front": "What pathological consequence results from an ectopic pregnancy in the uterine tube?",
+        "back": "Rupture of the tube and profuse, life-threatening bleeding from the uterine and ovarian arteries.",
+        "page": 4
+      },
+      {
+        "front": "What organ lies directly on the anterior (vesical) surface of the body of the uterus?",
+        "back": "The urinary bladder.",
+        "page": 5
+      },
+      {
+        "front": "What is the normal resting position of the uterus?",
+        "back": "Anteverted and anteflexed.",
+        "page": 6
+      },
+      {
+        "front": "Name the supporting ligaments of the uterus.",
+        "back": "Pubocervical, sacrocervical, and Mackenrodt's (cardinal/transverse) ligaments, alongside the pelvic and urogenital diaphragms and perineal body.",
+        "page": 6
+      },
+      {
+        "front": "Does the broad ligament provide structural support to the uterus?",
+        "back": "No, it offers no mechanical support.",
+        "page": 6
+      },
+      {
+        "front": "What is the anatomical relationship between the ureter and the uterine artery near the cervix?",
+        "back": "The ureter passes inferior to the uterine artery ('water under the bridge').",
+        "page": 7
+      },
+      {
+        "front": "What defines uterine retroversion?",
+        "back": "The fundus and body are bent backward into the rectouterine pouch (pouch of Douglas).",
+        "page": 7
+      },
+      {
+        "front": "How many fornices does the vagina possess?",
+        "back": "Four fornices (anterior, posterior, and two lateral).",
+        "page": 9
+      },
+      {
+        "front": "What structure separates the lower fourth of the posterior vaginal wall from the anal canal?",
+        "back": "The perineal body.",
+        "page": 9
+      },
+      {
+        "front": "What is the male homologue of the labia majora?",
+        "back": "The scrotum.",
+        "page": 10
+      },
+      {
+        "front": "Where do the ducts of the greater vestibular (Bartholin's) glands open?",
+        "back": "Close to the lateral sides of the vaginal orifice within the vestibule.",
+        "page": 10
+      },
+      {
+        "front": "How many lobes does the non-capsulated mammary gland contain?",
+        "back": "15-20 lobes.",
+        "page": 11
+      },
+      {
+        "front": "What anatomical layer permits the breast to move freely over underlying deep fascia?",
+        "back": "The retromammary (submammary) space.",
+        "page": 11
+      },
+      {
+        "front": "What are the three primary arterial supplies to the female breast?",
+        "back": "Internal thoracic artery, lateral thoracic artery, and thoracoacromial artery.",
+        "page": 11
+      },
+      {
+        "front": "Where does 75% of the lymph from the central and lateral parts of the breast drain?",
+        "back": "Into the anterior (pectoral) axillary lymph nodes.",
+        "page": 12
+      },
+      {
+        "front": "What causes the 'Peau d'orange' appearance in breast carcinoma?",
+        "back": "Contraction of the interlobar fibrous strands (suspensory ligaments) producing dimpling or pitting of the skin.",
+        "page": 12
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "During a pelvic surgery, a surgeon needs to ligate the ovarian vessels within the suspensory ligament of the ovary. Which nearby structure must be carefully identified and protected to avoid severe urinary tract injury?",
+        "options": [
+          "Uterine artery",
+          "Ureter",
+          "Round ligament of the uterus",
+          "Obturator nerve"
+        ],
+        "correctIndex": 1,
+        "explanation": "The ureter courses just medial to the suspensory ligament of the ovary and is at direct risk during vascular ligation.",
+        "page": 2
+      },
+      {
+        "question": "A 28-year-old patient presents with acute abdominal pain and hemodynamic instability. Diagnostic imaging reveals a tubal ectopic pregnancy. In which segment of the uterine tube does fertilization and subsequent common implantation failure usually occur?",
+        "options": [
+          "Infundibulum",
+          "Ampulla",
+          "Isthmus",
+          "Intramural part"
+        ],
+        "correctIndex": 1,
+        "explanation": "The ampulla is the widest section of the uterine tube and is the usual site of fertilization.",
+        "page": 4
+      },
+      {
+        "question": "A medical student is reviewing pelvic relations and notes the precise crossing of the uterine artery and the ureter near the lateral border of the cervix. What is their relative anatomical orientation?",
+        "options": [
+          "The ureter passes superior to the uterine artery.",
+          "The ureter passes inferior to the uterine artery.",
+          "The uterine artery passes posterior to the ureter.",
+          "They run parallel without crossing."
+        ],
+        "correctIndex": 1,
+        "explanation": "The ureter passes inferior to the uterine artery, summarized clinically as 'water under the bridge'.",
+        "page": 7
+      },
+      {
+        "question": "A 45-year-old woman is evaluated for uterine descensus (prolapse). Which of the following anatomical structures does NOT provide direct support to keep the uterus in its normal position?",
+        "options": [
+          "Mackenrodt's ligament",
+          "Pubocervical ligament",
+          "Broad ligament",
+          "Pelvic diaphragm"
+        ],
+        "correctIndex": 2,
+        "explanation": "The broad ligament provides no structural support to the uterus; support is provided by the cardinal, pubocervical, and sacrocervical ligaments alongside the pelvic and urogenital diaphragms and perineal body.",
+        "page": 6
+      },
+      {
+        "question": "A patient presents with a retroverted uterus. How is the anatomical axis of the uterus altered in this condition relative to the pelvis?",
+        "options": [
+          "The fundus and body are bent backward into the rectouterine pouch.",
+          "The body is bent forward excessively over the bladder.",
+          "The uterine body is twisted along its vertical axis.",
+          "The angle between the vagina and the cervix is obliterated completely."
+        ],
+        "correctIndex": 0,
+        "explanation": "Retroversion is characterized by the fundus and body of the uterus being bent backward into the rectouterine pouch (pouch of Douglas).",
+        "page": 7
+      },
+      {
+        "question": "While examining the female external genitalia, a resident observes the homologue to the male scrotum. Which structure matches this description?",
+        "options": [
+          "Labia minora",
+          "Labia majora",
+          "Clitoris",
+          "Vestibule"
+        ],
+        "correctIndex": 1,
+        "explanation": "The labia majora are skin and fatty folds homologous to the male scrotum.",
+        "page": 10
+      },
+      {
+        "question": "A surgeon performing a partial mastectomy notes the layer that allows the breast to move freely over the deep pectoral fascia. What is this space called?",
+        "options": [
+          "Retromammary space",
+          "Perineal pouch",
+          "Rectouterine space",
+          "Vesico-uterine space"
+        ],
+        "correctIndex": 0,
+        "explanation": "The retromammary space (or submammary space) consists of loose areolar tissue that separates the mammary gland from the deep fascia of underlying muscles, allowing free mobility.",
+        "page": 11
+      },
+      {
+        "question": "In a patient with advanced breast carcinoma, metastatic spread typically targets regional lymph nodes first. From the central and lateral parts of the mammary gland, where does 75% of the lymphatic drainage flow?",
+        "options": [
+          "Internal thoracic nodes",
+          "Anterior axillary lymph nodes",
+          "Apical group of axillary nodes",
+          "Subdiaphragmatic lymphatics"
+        ],
+        "correctIndex": 1,
+        "explanation": "75% of the lymph from the central and lateral parts of the breast drains directly into the anterior axillary (pectoral) nodes.",
+        "page": 12
+      },
+      {
+        "question": "A patient with breast cancer exhibits 'Peau d'orange' skin changes over the tumor site. What is the underlying pathophysiological mechanism for this finding?",
+        "options": [
+          "Infection of the Bartholin's glands",
+          "Contraction of interlobar fibrous strands (suspensory ligaments)",
+          "Obstruction of the lactiferous ducts by milk stasis",
+          "Direct infiltration of the retromammary space"
+        ],
+        "correctIndex": 1,
+        "explanation": "Contraction of the interlobar fibrous strands pulls on the skin, producing dimpling or pitting known as Peau d'orange.",
+        "page": 12
+      },
+      {
+        "question": "Where do the greater vestibular (Bartholin's) glands empty their mucus secretions?",
+        "options": [
+          "Directly into the uterine cavity",
+          "Into the cervical canal near the external os",
+          "Into the vaginal vestibule close to the lateral sides of the vaginal orifice",
+          "Into the superior fornix of the vagina"
+        ],
+        "correctIndex": 2,
+        "explanation": "The ducts of the greater vestibular glands open close to the lateral sides of the vaginal orifice within the vestibule.",
+        "page": 10
+      }
+    ],
+    "clinicalCase": {
+      "stem": "A 45-year-old female presents to the clinic complaining of a firm, dimpled mass in the upper outer quadrant of her left breast, accompanied by localized skin changes resembling orange peel (Peau d'orange). Diagnostic imaging and core needle biopsy confirm breast carcinoma. Pre-surgical planning requires a thorough review of the breast's anatomical borders, lymphatic pathways, and retromammary relationships.",
+      "questions": [
+        {
+          "question": "What anatomical structure is responsible for the classic Peau d'orange skin dimpling seen in this patient's presentation?",
+          "answer": "Contraction of the interlobar fibrous strands (suspensory ligaments)."
+        },
+        {
+          "question": "If the tumor invades the loose areolar tissue plane directly posterior to the mammary gland, what specific complication or clinical sign might be observed during physical examination?",
+          "answer": "Fixation of the breast to the underlying chest wall muscles and fascia due to invasion of the retromammary (submammary) space."
+        },
+        {
+          "question": "Given that the tumor is located in the lateral quadrant of the breast, which group of regional lymph nodes receives the majority (75%) of the lymphatic drainage from this region?",
+          "answer": "Anterior (pectoral) axillary lymph nodes."
+        }
+      ],
+      "pages": [
+        11,
+        12
+      ],
+      "label": "AI-generated practice case"
+    }
+  },
+  "coverage": {
+    "pages": [
+      {
+        "page": 1,
+        "status": "explained",
+        "sectionTitles": [
+          "Introduction to the Female Reproductive System and Anatomy of the Ovary"
+        ]
+      },
+      {
+        "page": 2,
+        "status": "explained",
+        "sectionTitles": [
+          "Introduction to the Female Reproductive System and Anatomy of the Ovary"
+        ]
+      },
+      {
+        "page": 3,
+        "status": "explained",
+        "sectionTitles": [
+          "Introduction to the Female Reproductive System and Anatomy of the Ovary"
+        ]
+      },
+      {
+        "page": 4,
+        "status": "explained",
+        "sectionTitles": [
+          "Anatomy of the Uterine Tube and Uterus"
+        ]
+      },
+      {
+        "page": 5,
+        "status": "explained",
+        "sectionTitles": [
+          "Anatomy of the Uterine Tube and Uterus"
+        ]
+      },
+      {
+        "page": 6,
+        "status": "explained",
+        "sectionTitles": [
+          "Uterine Cavity, Position, Supports, Blood Supply, and Lymphatic Drainage"
+        ]
+      },
+      {
+        "page": 7,
+        "status": "explained",
+        "sectionTitles": [
+          "Clinical Correlations, Abnormal Uterine Positions, and Broad Ligament Anatomy"
+        ]
+      },
+      {
+        "page": 8,
+        "status": "explained",
+        "sectionTitles": [
+          "Clinical Correlations, Abnormal Uterine Positions, and Broad Ligament Anatomy"
+        ]
+      },
+      {
+        "page": 9,
+        "status": "explained",
+        "sectionTitles": [
+          "Anatomy of the Vagina"
+        ]
+      },
+      {
+        "page": 10,
+        "status": "explained",
+        "sectionTitles": [
+          "The Female External Genitalia (Vulva)"
+        ]
+      },
+      {
+        "page": 11,
+        "status": "explained",
+        "sectionTitles": [
+          "Structure, Location, and Blood Supply of the Female Breast"
+        ]
+      },
+      {
+        "page": 12,
+        "status": "explained",
+        "sectionTitles": [
+          "Lymphatic Drainage and Clinical Correlations of the Female Breast"
+        ]
+      }
+    ],
+    "explained": 12,
+    "warned": 0,
+    "missing": 0
+  }
+}

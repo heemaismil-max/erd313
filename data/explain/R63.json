@@ -1,0 +1,1119 @@
+{
+  "schemaVersion": "1.0",
+  "lecture": {
+    "id": "R63",
+    "title": "Trophoblastic disease and abnormal uterine bleeding",
+    "subject": "Pathology",
+    "sourceFile": "12 slide images from slides/R63",
+    "sourceKind": "images",
+    "pages": 12,
+    "sha256": "7ff9bea403a6366e26c6a757dd8286ab79fee5a949e227bc21b6d87a82366e66",
+    "mode": "mastery",
+    "language": "en"
+  },
+  "generated": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "promptVersions": {
+      "explain": "explain.v2.md",
+      "synthesize": "synthesize.v1.md"
+    },
+    "finishedAt": "2026-12-27T08:34:08.161Z",
+    "requests": 4,
+    "usage": {
+      "inputTokens": 14681,
+      "outputTokens": 8828,
+      "thoughtTokens": 0
+    }
+  },
+  "sections": [
+    {
+      "title": "Introduction to Trophoblastic Diseases",
+      "pages": [
+        1
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "This lecture covers [[trophoblastic diseases]], which are pathological conditions originating from the placenta. The intended learning objectives include mentioning the types of trophoblastic diseases, describing the gross and microscopic features of [[vesicular mole]], describing the gross and microscopic features of [[choriocarcinoma]], and mentioning the causes of [[abnormal uterine bleeding]]."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD\nA[\"Tumours of placenta\"] --> B[\"Hydatidiform mole - Benign\"]\nA --> C[\"Invasive mole - Borderline\"]\nA --> D[\"Choriocarcinoma - Malignant\"]"
+        }
+      ],
+      "keyPoints": [
+        "Trophoblastic diseases include benign, borderline, and malignant categories.",
+        "Tumours of placenta comprise hydatidiform mole, invasive mole, and choriocarcinoma."
+      ],
+      "questions": [
+        {
+          "question": "What is the clinical behavior category of an invasive mole?",
+          "answer": "Borderline.",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "title": "Hydatidiform Mole (Vesicular Mole): Definition and Etiology",
+      "pages": [
+        2
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "A [[hydatidiform mole]] (also called [[vesicular mole]]) is defined as a benign tumour of [[chorionic villi]] of the placenta seen in the fifth month of pregnancy. There are three types: (1) Complete vesicular mole with a (46,XX) diploid pattern, (2) Partial vesicular mole with a (69,XXY) triploid pattern, and (3) Invasive mole which is a borderline type."
+        },
+        {
+          "type": "mechanism",
+          "markdown": "For a complete hydatidiform mole, pathogenesis involves paternal dispermy or an empty or inactivated ovum resulting in a conceptus containing only paternal chromosomes, where approximately 15% are heterozygous and 2-3% develop into [[gestational trophoblastic choriocarcinoma]] (GC). For a partial hydatidiform mole, two sperm fertilize an oocyte, resulting in a karyotype with two sets of paternal chromosomes and one set of maternal chromosomes (triploidy), where fetal tissues are present."
+        }
+      ],
+      "keyPoints": [
+        "Hydatidiform mole is a benign placental tumor occurring in the fifth month.",
+        "Complete mole has a 46,XX diploid pattern derived entirely from paternal chromosomes.",
+        "Partial mole has a 69,XXY triploid pattern with fetal tissues present."
+      ],
+      "questions": [
+        {
+          "question": "What is the chromosomal pattern of a complete vesicular mole?",
+          "answer": "46,XX diploid pattern.",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "title": "Gross Features, Microscopic Features, and Complications of Vesicular Mole",
+      "pages": [
+        3
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Grossly, the uterine cavity is filled with cystic grape-like swollen [[chorionic villi]]. The wall of the cysts is thin and translucent, and the cysts are held together by delicate fibrous strands. Microscopically, the features are: (1) [[Hydropic degeneration]] of the core of villi, (2) Scanty or absent blood vessels in the core, and (3) [[Trophoblastic proliferation]]."
+        },
+        {
+          "type": "clinical",
+          "markdown": "Complications of [[vesicular mole]] include abortion, uterine bleeding, uterine rupture, change to invasive mole in 17%, and change to choriocarcinoma in 2-3%."
+        },
+        {
+          "type": "table",
+          "markdown": "Feature | Description\n--- | ---\nGross appearance | Cystic grape-like swollen chorionic villi with thin, translucent walls\nMicroscopic core | Hydropic degeneration and scanty or absent blood vessels\nComplications | Abortion, uterine bleeding, rupture, 17% invasive mole, 2-3% choriocarcinoma"
+        }
+      ],
+      "keyPoints": [
+        "Gross examination shows grape-like cystic swollen villi.",
+        "Microscopic hallmarks include hydropic degeneration and trophoblastic proliferation.",
+        "Severe complications include potential malignant transformation to choriocarcinoma."
+      ],
+      "questions": [
+        {
+          "question": "What percentage of vesicular moles change to an invasive mole?",
+          "answer": "17%.",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "title": "Comparison Between Complete Mole and Partial Mole",
+      "pages": [
+        4
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "markdown": "Features | Complete mole | Partial mole\nKaryotype | (46,XX or 46,XY) Diploid | (69,XXY) Triploid\nFetal part | Absent | Present\nVillous edema | All villi | Some villi\nTrophoblast proliferation | Diffuse, circumferential | Focal\nAtypia | Often present | Absent\nBehavior | 2% changes to choriocarcinoma | Rare\nSerum [[HCG]] | Elevated | Less elevated\nScalloping outline | Absent | Present\nTrophoblastic inclusion | Absent | Present"
+        }
+      ],
+      "keyPoints": [
+        "Complete moles are diploid (46,XX or 46,XY) with diffuse villous edema and no fetal parts.",
+        "Partial moles are triploid (69,XXY) with focal changes and fetal parts present.",
+        "Serum HCG is significantly elevated in complete moles compared to partial moles."
+      ],
+      "questions": [
+        {
+          "question": "Is villous edema present in all or some villi in a complete mole?",
+          "answer": "All villi.",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "title": "Microscopic Features of Partial and Complete Vesicular Moles",
+      "pages": [
+        5
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "This page illustrates the microscopic findings of moles. A partial mole exhibits [[trophoblastic inclusion]]. A complete vesicular mole shows [[trophoblastic hyperplasia]] indicated by a red arrow, [[villous edema]] indicated by a blue arrow, and [[atypia of trophoblastic tissue]] indicated by a blue arrow."
+        }
+      ],
+      "keyPoints": [
+        "Partial mole microscopically features trophoblastic inclusions.",
+        "Complete vesicular mole shows trophoblastic hyperplasia, villous edema, and cellular atypia."
+      ],
+      "questions": [
+        {
+          "question": "Which arrow indicates trophoblastic hyperplasia in the complete vesicular mole image?",
+          "answer": "Red arrow.",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "title": "Invasive Mole and Chorio-carcinoma",
+      "pages": [
+        6
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "An [[invasive mole]] is considered a potentially malignant or borderline placental tumor. The [[trophoblast]]ic proliferation and villi infiltrate the muscle of the uterus ([[myometrium]]) but may or may not give distant [[metastasis]]. [[Chorio-carcinoma]] is a rare, highly malignant tumor of chorionic villi (placenta). Its predisposing causes include vesicular mole (50%), on top of abortion, may follow tubal pregnancy, or may follow full term pregnancy. Its gross features show a soft, fleshy tumor mass infiltrating the uterine wall, with the cut surface showing marked necrosis and [[haemorrhage]]."
+        },
+        {
+          "type": "mechanism",
+          "markdown": "The microscopic features of choriocarcinoma include: tumor may be diffusely infiltrative or may have cohesive sheets of malignant [[cytotrophoblast]]s rimmed with malignant sheets of [[syncytiotrophoblast]] cells; presence of marked hemorrhage and necrosis; cytologic atypia and numerous [[mitotic figures]]; and characteristically, there is an absence of [[chorionic villi]], where the presence of villi excludes choriocarcinoma."
+        }
+      ],
+      "keyPoints": [
+        "Invasive mole is a borderline tumor where villi infiltrate the uterine muscle.",
+        "Choriocarcinoma is a highly malignant tumor lacking chorionic villi.",
+        "Predisposing causes include vesicular mole (50%), abortion, tubal pregnancy, and full term pregnancy.",
+        "Gross features show soft, fleshy masses with necrosis and haemorrhage.",
+        "Microscopic features show dimorphic population of cytotrophoblasts and syncytiotrophoblasts with cytologic atypia and absent villi."
+      ],
+      "questions": [
+        {
+          "question": "What is the key microscopic feature that excludes choriocarcinoma?",
+          "answer": "The presence of chorionic villi.",
+          "page": 6
+        },
+        {
+          "question": "What is the most common predisposing cause of choriocarcinoma?",
+          "answer": "Vesicular mole (50%).",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "title": "Spread and Complications of Chorio-carcinoma",
+      "pages": [
+        7
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "[[Chorio-carcinoma]] is a highly aggressive malignancy that spreads via multiple pathways: direct spread to the myometrium and peritoneal covering; lymphatic spread to hypogastric, iliac, and para-aortic [[lymph nodes]]; and blood spread (hematogenous) to the lung, liver, brain, and vagina. Its major complications include abortion, abnormal uterine bleeding, perforation of the uterus leading to [[peritonitis]], and [[theca lutein cyst]] of the ovary due to high [[gonadotrophin hormone]] levels."
+        }
+      ],
+      "keyPoints": [
+        "Spread occurs via direct, lymphatic (hypogastric, iliac, para-aortic L.N.), and hematogenous routes (lung, liver, brain, vagina).",
+        "Complications include abortion, abnormal uterine bleeding, uterine perforation with peritonitis, and ovarian theca lutein cysts."
+      ],
+      "questions": [
+        {
+          "question": "Name the common distant organs for hematogenous spread in choriocarcinoma.",
+          "answer": "Lung, liver, brain, and vagina.",
+          "page": 7
+        },
+        {
+          "question": "What causes theca lutein cysts in choriocarcinoma complications?",
+          "answer": "High levels of gonadotrophin hormone.",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "title": "Comparison Between Trophoblastic Diseases",
+      "pages": [
+        8
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "markdown": "| Types of trophoblastic diseases | Vesicular mole | Invasive mole | Choriocarcinoma |\n|---|---|---|---|\n| Behavior of tumor | Benign | Borderline | Malignant |\n| Presence of villi | Present | Present | Absent |\n| Infiltration of uterine wall | No infiltration | Infiltrate uterine wall | Infiltrate uterine wall |\n| Distant metastasis | Absent | Present with benign behavior | Present |\n| Level of serum hCG hormone | Mild (+) | Moderate (++) | Severe (+++) |"
+        },
+        {
+          "type": "explanation",
+          "markdown": "This comparative summary outlines the clinical and pathological differences across the spectrum of gestational trophoblastic diseases. [[Vesicular mole]] is benign with present villi, no infiltration, absent metastasis, and mild [[hCG]] levels (+). [[Invasive mole]] exhibits borderline behavior, present villi, uterine wall infiltration, distant metastasis with benign behavior, and moderate hCG levels (++). [[Chorio-carcinoma]] is malignant, lacks villi entirely, infiltrates the uterine wall, metastasizes widely, and produces severe, very high serum hCG levels (+++)."
+        }
+      ],
+      "keyPoints": [
+        "Vesicular mole is benign with mild hCG and absent infiltration.",
+        "Invasive mole is borderline with moderate hCG and infiltrates the uterine wall.",
+        "Choriocarcinoma is malignant with severe hCG elevation, lacks villi, and metastasizes aggressively."
+      ],
+      "questions": [
+        {
+          "question": "Which trophoblastic disease shows moderate serum hCG levels and infiltration of the uterine wall with presence of villi?",
+          "answer": "Invasive mole.",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "title": "Uterine Bleeding and Abnormal Uterine Bleeding (AUB)",
+      "pages": [
+        9
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "[[Abnormal uterine bleeding]] ([[AUB]]) refers to bleeding that is excessive or occurs outside of normal cyclic menstruation. AUB is described by a variety of terms and may be caused by a number of genital and non-genital tract conditions, systemic disorders, and medication. The causes of abnormal uterine bleeding are grouped into two major categories: 1- Local causes, which are subdivided into A- Organic causes and B- Dysfunctional uterine bleeding; and 2- General causes, which include A- [[Hypertension]] and B- [[Hemorrhagic blood diseases]] such as [[purpura]], [[vitamins C & K deficiency]], and [[leukemia]]."
+        }
+      ],
+      "keyPoints": [
+        "AUB is excessive bleeding or bleeding outside normal cyclic menstruation.",
+        "Causes are categorized into local (organic, dysfunctional) and general (hypertension, hemorrhagic blood diseases).",
+        "Hemorrhagic blood diseases causing AUB include purpura, vitamin C & K deficiency, and leukemia."
+      ],
+      "questions": [
+        {
+          "question": "What are the two primary categories of causes for abnormal uterine bleeding?",
+          "answer": "Local causes and general causes.",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "title": "Local Causes of AUB and Dysfunctional Uterine Bleeding (DUB)",
+      "pages": [
+        10
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Local causes of AUB include organic causes such as: infections (vaginitis, cervicitis, endometritis); adenomyosis and endometriosis; benign tumors (submucous myoma and endometrial polyp); malignant tumors (cancer body [[endometrium]], cancer cervix, sarcomas of cervix and body, cancer of vagina and vulva); and pregnancy disorders (abortion, retained placenta, tubal pregnancy, and trophoblastic diseases). Alternatively, [[dysfunctional uterine bleeding]] ([[DUB]]) is irregular uterine bleeding that occurs in the absence of pathology or medical illness, and is the most common cause of abnormal uterine bleeding during a woman's reproductive years."
+        },
+        {
+          "type": "mechanism",
+          "markdown": "DUB reflects a disruption in the normal cyclic pattern of ovulatory hormonal stimulation to the [[endometrial lining]]. These disorders can be grouped into two broad categories: estrogen-related and progesterone-related bleeding. The most common is estrogen-related DUB, which refers to lack of ovulation ([[anovulation]]) with alterations in endogenous estrogen levels."
+        }
+      ],
+      "keyPoints": [
+        "Organic local causes include infections, adenomyosis, endometriosis, fibroids, polyps, malignancies, and pregnancy-related disorders.",
+        "DUB is irregular bleeding in the absence of recognizable organic pathology or medical illness.",
+        "DUB is the most common cause of AUB in reproductive years, often linked to anovulation and estrogen alterations."
+      ],
+      "questions": [
+        {
+          "question": "What is the definition of dysfunctional uterine bleeding (DUB)?",
+          "answer": "Irregular uterine bleeding that occurs in the absence of pathology or medical illness.",
+          "page": 10
+        },
+        {
+          "question": "What is the most common category of DUB?",
+          "answer": "Estrogen-related DUB, usually due to lack of ovulation (anovulation).",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "title": "Causes and Histopathology of Dysfunctional Uterine Bleeding",
+      "pages": [
+        11,
+        12
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Dysfunctional uterine bleeding ([[dysfunctional uterine bleeding]]) is divided into two primary categories based on the presence or absence of ovulation: anovulatory and ovulatory bleeding. Anovulatory bleeding is estrogen-related and includes [[endometrial hyperplasia]], [[disordered proliferative endometrium]], and [[endometrial atrophy]]. Ovulatory bleeding is progesterone-related and includes an [[inadequate luteal phase]] with decreased progesterone and a [[prolonged luteal phase]] with increased progesterone."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD\n    A[\"Causes of dysfunctional uterine bleeding\"] --> B[\"1-Anovulatory bleeding (estrogen-related)\"]\n    A --> C[\"2-Ovulatory bleeding (progesterone-related)\"]\n    B --> B1[\"a-Endometrial hyperplasia\"]\n    B --> B2[\"b-Disordered proliferative endometrium\"]\n    B --> B3[\"c-Endometrial atrophy\"]\n    C --> C1[\"a-Inadequate luteal phase (progesterone down)\"]\n    C --> C2[\"b-Prolonged luteal phase (progesterone up)\"]"
+        },
+        {
+          "type": "explanation",
+          "markdown": "The [[disordered proliferative endometrium]] presents histologically with cystic glandular dilatation and proliferation of the glands without secretory changes, reflecting prolonged estrogen stimulation without adequate progesterone opposition. [[Endometrial atrophy]] is characterized by a very thin endometrium populated by scattered, cystically dilated glands as seen on low power and high power histological examinations."
+        },
+        {
+          "type": "table",
+          "markdown": "| Category | Subtype | Hormonal Status | Histological / Clinical Feature |\n|---|---|---|---|\n| Anovulatory bleeding | Endometrial hyperplasia | Estrogen-related | Proliferative glandular crowding |\n| Anovulatory bleeding | Disordered proliferative endometrium | Estrogen-related | Cystic glandular dilatation |\n| Anovulatory bleeding | Endometrial atrophy | Estrogen-related | Thin endometrium with scattered cystic glands |\n| Ovulatory bleeding | Inadequate luteal phase | Progesterone decreased | Defective secretory phase |\n| Ovulatory bleeding | Prolonged luteal phase | Progesterone increased | Delayed shedding or prolonged secretion |"
+        },
+        {
+          "type": "extra",
+          "markdown": "Normally, the menstrual cycle transitions from an estrogen-driven proliferative phase to a progesterone-driven secretory phase. When ovulation fails to occur, persistent estrogen without progesterone leads to continuous endometrial proliferation and eventual irregular, breakthrough shedding ([[dysfunctional uterine bleeding]])."
+        },
+        {
+          "type": "explanation",
+          "markdown": "Figure analysis from page 11: The micrograph titled 'Disordered proliferative endometrium' shows endometrial stroma containing glands with varying degrees of cystic dilatation and epithelial infolding. Figure analysis from page 12: The micrograph labeled 'FIGURE 53.9 Endometrial atrophy (low power). The endometrium is thin and populated by scattered, cystically dilated glands.' shows a thin mucosal lining and large dilated glandular spaces. The adjacent panel shows 'High power of previous slide'."
+        }
+      ],
+      "keyPoints": [
+        "Dysfunctional uterine bleeding is classified into anovulatory (estrogen-related) and ovulatory (progesterone-related) causes.",
+        "Anovulatory causes include endometrial hyperplasia, disordered proliferative endometrium, and endometrial atrophy.",
+        "Ovulatory causes include inadequate luteal phase and prolonged luteal phase.",
+        "Disordered proliferative endometrium and endometrial atrophy exhibit characteristic cystic glandular dilatation on histology."
+      ],
+      "questions": [
+        {
+          "question": "What are the main subcategories of anovulatory dysfunctional uterine bleeding?",
+          "answer": "Endometrial hyperplasia, disordered proliferative endometrium, and endometrial atrophy.",
+          "page": 11
+        },
+        {
+          "question": "What hormonal abnormality characterizes an inadequate luteal phase?",
+          "answer": "Decreased progesterone levels.",
+          "page": 11
+        },
+        {
+          "question": "What are the key histological features of endometrial atrophy on low power magnification?",
+          "answer": "A thin endometrium populated by scattered, cystically dilated glands.",
+          "page": 12
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "en": "abnormal uterine bleeding",
+      "ar": "نزيف الرحم غير الطبيعي",
+      "simpleDefinition": "Bleeding from the uterus that differs in frequency, duration, or volume from normal menstruation.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "atypia of trophoblastic tissue",
+      "ar": "لاعادية نسيج الأرومة الغاذية",
+      "simpleDefinition": "Cellular atypia within trophoblastic elements.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "chorio-carcinoma",
+      "ar": "سرطان الأرومة الغاذية المشيمية",
+      "simpleDefinition": "A highly malignant placental tumor characterized by lack of villi and widespread metastasis.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "choriocarcinoma",
+      "ar": "سرطان الخلايا المشيمية",
+      "simpleDefinition": "A malignant trophoblastic tumour of the placenta.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "chorionic villi",
+      "ar": "الزغابات المشيمية",
+      "simpleDefinition": "Vascular projections from the chorion that form the fetal part of the placenta.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "cytotrophoblast",
+      "ar": "خلايا الأرومة الغاذية الخلوية",
+      "simpleDefinition": "Inner layer of mononuclear trophoblastic cells.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "disordered proliferative endometrium",
+      "ar": "بطانة الرحم التكاثرية المضطربة",
+      "simpleDefinition": "Proliferative phase endometrium showing irregular glandular dilation.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "dysfunctional uterine bleeding",
+      "ar": "نزف الرحم الوظيفي",
+      "simpleDefinition": "Irregular uterine bleeding occurring without organic pathology or systemic illness.",
+      "confidence": "high",
+      "page": 10
+    },
+    {
+      "en": "endometrial atrophy",
+      "ar": "ضمور بطانة الرحم",
+      "simpleDefinition": "A thin, inactive endometrium with scattered dilated glands.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "endometrial hyperplasia",
+      "ar": "فرط التنسج بطاني الرحم",
+      "simpleDefinition": "Overproliferation of endometrial glands relative to stroma due to excess estrogen.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "gestational trophoblastic choriocarcinoma",
+      "ar": "سرطان الأرومة الغاذية الحملي",
+      "simpleDefinition": "Malignant tumor arising from gestational trophoblastic tissue.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "HCG",
+      "ar": "موجهة الغدد التناسلية المشيمية البشرية",
+      "simpleDefinition": "Human chorionic gonadotropin hormone produced during pregnancy and elevated in molar pregnancies.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "hydatidiform mole",
+      "ar": "الشامة العدارية",
+      "simpleDefinition": "Synonym for vesicular mole, a placental abnormality.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "Hydropic degeneration",
+      "ar": "التنكس المائي",
+      "simpleDefinition": "Swelling and fluid accumulation within the core of the villi.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "inadequate luteal phase",
+      "ar": "قصور الطور الأصفر",
+      "simpleDefinition": "A luteal phase with insufficient progesterone production.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "invasive mole",
+      "ar": "الرحا الغازية",
+      "simpleDefinition": "A borderline placental tumor where trophoblastic tissue infiltrates the myometrium.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "prolonged luteal phase",
+      "ar": "طول الطور الأصفر",
+      "simpleDefinition": "A luteal phase where progesterone elevation persists abnormally.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "syncytiotrophoblast",
+      "ar": "الأرومة الغاذية المخلوطية",
+      "simpleDefinition": "Outer multinucleated layer of trophoblast cells.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "theca lutein cyst",
+      "ar": "كيس اللوتين الثيكلي",
+      "simpleDefinition": "Ovarian cyst caused by excessive gonadotropin stimulation.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "trophoblastic diseases",
+      "ar": "أمراض الأرومة الغاذية",
+      "simpleDefinition": "Diseases originating from placental trophoblast cells.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "trophoblastic hyperplasia",
+      "ar": "فرط تنسج الأرومة الغاذية",
+      "simpleDefinition": "Multiplication of trophoblast cells.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "trophoblastic inclusion",
+      "ar": "انضمام أو تضمين الأرومة الغاذية",
+      "simpleDefinition": "Inclusions of trophoblastic tissue found in partial moles.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "Trophoblastic proliferation",
+      "ar": "تكاثر الأرومة الغاذية",
+      "simpleDefinition": "Abnormal increase in trophoblast cell layers.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "vesicular mole",
+      "ar": "الشامة الحويصلية",
+      "simpleDefinition": "A benign gestational trophoblastic lesion characterized by swollen chorionic villi.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "villous edema",
+      "ar": "وذمة الزغابات",
+      "simpleDefinition": "Fluid retention inside the placental villi.",
+      "confidence": "high",
+      "page": 5
+    }
+  ],
+  "warnings": [
+    {
+      "page": 4,
+      "issue": "The karyotype column contains typographical spacing issues like '(46xxor46xy)' as written in the source slide."
+    },
+    {
+      "page": 11,
+      "issue": "The slide spells 'Chorio-carcinoma' and uses hyphenations for subheadings, reflecting the original lecture formatting."
+    },
+    {
+      "page": 12,
+      "issue": "Reference book citation lists First Aid for Basic Science Organ System 3rd ed. (2017), p711-712 without author details."
+    }
+  ],
+  "synthesis": {
+    "overview": "This lecture explores trophoblastic diseases of the placenta—including benign hydatidiform moles, borderline invasive moles, and malignant choriocarcinomas—alongside the clinical manifestations and histological causes of abnormal uterine bleeding (AUB), emphasizing dysfunctional uterine bleeding categories.",
+    "mindMap": "- Trophoblastic Diseases and Abnormal Uterine Bleeding\n  - Trophoblastic Diseases\n    - Hydatidiform Mole (Vesicular Mole)\n      - Complete Mole (46,XX, paternal, no fetal parts, high hCG)\n      - Partial Mole (69,XXY, triploid, fetal parts present, less hCG)\n    - Invasive Mole\n      - Borderline tumor, myometrial invasion, present villi\n    - Choriocarcinoma\n      - Malignant tumor, no villi, widespread hematogenous spread, necrosis and hemorrhage\n  - Abnormal Uterine Bleeding (AUB)\n    - Local Causes\n      - Organic (infections, adenomyosis, polyps, malignancies, pregnancy disorders)\n      - Dysfunctional Uterine Bleeding (DUB)\n    - General Causes\n      - Hypertension, hemorrhagic blood diseases (purpura, leukemia, vit C & K deficiency)\n  - Dysfunctional Uterine Bleeding (DUB)\n    - Anovulatory Bleeding (Estrogen-related)\n      - Endometrial hyperplasia\n      - Disordered proliferative endometrium\n      - Endometrial atrophy\n    - Ovulatory Bleeding (Progesterone-related)\n      - Inadequate luteal phase\n      - Prolonged luteal phase",
+    "glossary": [
+      {
+        "en": "abnormal uterine bleeding",
+        "ar": "نزيف الرحم غير الطبيعي",
+        "simpleDefinition": "Bleeding from the uterus that differs in frequency, duration, or volume from normal menstruation.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "atypia of trophoblastic tissue",
+        "ar": "لاعادية نسيج الأرومة الغاذية",
+        "simpleDefinition": "Cellular atypia within trophoblastic elements.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "chorio-carcinoma",
+        "ar": "سرطان الأرومة الغاذية المشيمية",
+        "simpleDefinition": "A highly malignant placental tumor characterized by lack of villi and widespread metastasis.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "choriocarcinoma",
+        "ar": "سرطان الخلايا المشيمية",
+        "simpleDefinition": "A malignant trophoblastic tumour of the placenta.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "chorionic villi",
+        "ar": "الزغابات المشيمية",
+        "simpleDefinition": "Vascular projections from the chorion that form the fetal part of the placenta.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "cytotrophoblast",
+        "ar": "خلايا الأرومة الغاذية الخلوية",
+        "simpleDefinition": "Inner layer of mononuclear trophoblastic cells.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "disordered proliferative endometrium",
+        "ar": "بطانة الرحم التكاثرية المضطربة",
+        "simpleDefinition": "Proliferative phase endometrium showing irregular glandular dilation.",
+        "confidence": "high",
+        "pages": [
+          11
+        ]
+      },
+      {
+        "en": "dysfunctional uterine bleeding",
+        "ar": "نزف الرحم الوظيفي",
+        "simpleDefinition": "Irregular uterine bleeding occurring without organic pathology or systemic illness.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "endometrial atrophy",
+        "ar": "ضمور بطانة الرحم",
+        "simpleDefinition": "A thin, inactive endometrium with scattered dilated glands.",
+        "confidence": "high",
+        "pages": [
+          11
+        ]
+      },
+      {
+        "en": "endometrial hyperplasia",
+        "ar": "فرط التنسج بطاني الرحم",
+        "simpleDefinition": "Overproliferation of endometrial glands relative to stroma due to excess estrogen.",
+        "confidence": "high",
+        "pages": [
+          11
+        ]
+      },
+      {
+        "en": "gestational trophoblastic choriocarcinoma",
+        "ar": "سرطان الأرومة الغاذية الحملي",
+        "simpleDefinition": "Malignant tumor arising from gestational trophoblastic tissue.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "HCG",
+        "ar": "موجهة الغدد التناسلية المشيمية البشرية",
+        "simpleDefinition": "Human chorionic gonadotropin hormone produced during pregnancy and elevated in molar pregnancies.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "hydatidiform mole",
+        "ar": "الشامة العدارية",
+        "simpleDefinition": "Synonym for vesicular mole, a placental abnormality.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "Hydropic degeneration",
+        "ar": "التنكس المائي",
+        "simpleDefinition": "Swelling and fluid accumulation within the core of the villi.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "inadequate luteal phase",
+        "ar": "قصور الطور الأصفر",
+        "simpleDefinition": "A luteal phase with insufficient progesterone production.",
+        "confidence": "high",
+        "pages": [
+          11
+        ]
+      },
+      {
+        "en": "invasive mole",
+        "ar": "الرحا الغازية",
+        "simpleDefinition": "A borderline placental tumor where trophoblastic tissue infiltrates the myometrium.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "prolonged luteal phase",
+        "ar": "طول الطور الأصفر",
+        "simpleDefinition": "A luteal phase where progesterone elevation persists abnormally.",
+        "confidence": "high",
+        "pages": [
+          11
+        ]
+      },
+      {
+        "en": "syncytiotrophoblast",
+        "ar": "الأرومة الغاذية المخلوطية",
+        "simpleDefinition": "Outer multinucleated layer of trophoblast cells.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "theca lutein cyst",
+        "ar": "كيس اللوتين الثيكلي",
+        "simpleDefinition": "Ovarian cyst caused by excessive gonadotropin stimulation.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "trophoblastic diseases",
+        "ar": "أمراض الأرومة الغاذية",
+        "simpleDefinition": "Diseases originating from placental trophoblast cells.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "trophoblastic hyperplasia",
+        "ar": "فرط تنسج الأرومة الغاذية",
+        "simpleDefinition": "Multiplication of trophoblast cells.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "trophoblastic inclusion",
+        "ar": "انضمام أو تضمين الأرومة الغاذية",
+        "simpleDefinition": "Inclusions of trophoblastic tissue found in partial moles.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "Trophoblastic proliferation",
+        "ar": "تكاثر الأرومة الغاذية",
+        "simpleDefinition": "Abnormal increase in trophoblast cell layers.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "vesicular mole",
+        "ar": "الشامة الحويصلية",
+        "simpleDefinition": "A benign gestational trophoblastic lesion characterized by swollen chorionic villi.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "villous edema",
+        "ar": "وذمة الزغابات",
+        "simpleDefinition": "Fluid retention inside the placental villi.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What are the three main types of trophoblastic diseases?",
+        "back": "Hydatidiform mole (benign), invasive mole (borderline), and choriocarcinoma (malignant).",
+        "page": 1
+      },
+      {
+        "front": "What is the chromosomal pattern and origin of a complete vesicular mole?",
+        "back": "46,XX diploid pattern derived entirely from paternal chromosomes.",
+        "page": 2
+      },
+      {
+        "front": "What is the chromosomal pattern of a partial vesicular mole?",
+        "back": "69,XXY triploid pattern.",
+        "page": 2
+      },
+      {
+        "front": "What are the gross features of a vesicular mole?",
+        "back": "Cystic grape-like swollen chorionic villi with thin, translucent walls held together by delicate fibrous strands.",
+        "page": 3
+      },
+      {
+        "front": "What are the microscopic hallmarks of a vesicular mole?",
+        "back": "Hydropic degeneration of the core of villi, scanty or absent blood vessels, and trophoblastic proliferation.",
+        "page": 3
+      },
+      {
+        "front": "In a complete mole, is villous edema present in all villi or some villi?",
+        "back": "All villi.",
+        "page": 4
+      },
+      {
+        "front": "How do serum hCG levels compare between complete and partial moles?",
+        "back": "Serum hCG is significantly elevated in complete moles and less elevated in partial moles.",
+        "page": 4
+      },
+      {
+        "front": "What is an invasive mole?",
+        "back": "A borderline placental tumor where trophoblastic proliferation and villi infiltrate the myometrium.",
+        "page": 6
+      },
+      {
+        "front": "What key histological feature excludes the diagnosis of choriocarcinoma?",
+        "back": "The presence of chorionic villi.",
+        "page": 6
+      },
+      {
+        "front": "What is the most common predisposing cause of choriocarcinoma?",
+        "back": "Vesicular mole (accounting for 50% of cases).",
+        "page": 6
+      },
+      {
+        "front": "What are the major routes of spread for choriocarcinoma?",
+        "back": "Direct spread, lymphatic spread (hypogastric, iliac, para-aortic nodes), and hematogenous spread.",
+        "page": 7
+      },
+      {
+        "front": "What complication causes theca lutein cysts of the ovary in choriocarcinoma?",
+        "back": "High levels of gonadotrophin hormone.",
+        "page": 7
+      },
+      {
+        "front": "What are the two major categories of causes for abnormal uterine bleeding (AUB)?",
+        "back": "Local causes and general causes.",
+        "page": 9
+      },
+      {
+        "front": "What is dysfunctional uterine bleeding (DUB)?",
+        "back": "Irregular uterine bleeding that occurs in the absence of recognizable organic pathology or medical illness.",
+        "page": 10
+      },
+      {
+        "front": "What is the most common category of DUB during a woman's reproductive years?",
+        "back": "Estrogen-related DUB, usually linked to anovulation.",
+        "page": 10
+      },
+      {
+        "front": "What are the histological features of a disordered proliferative endometrium?",
+        "back": "Cystic glandular dilatation and proliferation without secretory changes due to prolonged estrogen stimulation.",
+        "page": 11
+      },
+      {
+        "front": "What defines ovulatory DUB related to progesterone?",
+        "back": "An inadequate luteal phase (decreased progesterone) or a prolonged luteal phase (increased progesterone).",
+        "page": 11
+      },
+      {
+        "front": "What are the low-power microscopic features of endometrial atrophy?",
+        "back": "A very thin endometrium populated by scattered, cystically dilated glands.",
+        "page": 12
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "A patient presents with a gestational trophoblastic lesion. Cytogenetic analysis reveals a 69,XXY triploid pattern with fetal parts present and focal trophoblastic proliferation. Which condition is most likely present?",
+        "options": [
+          "Complete vesicular mole",
+          "Partial vesicular mole",
+          "Invasive mole",
+          "Choriocarcinoma"
+        ],
+        "correctIndex": 1,
+        "explanation": "A partial vesicular mole is characterized by a 69,XXY triploid karyotype, focal trophoblastic proliferation, and presence of fetal parts, distinguishing it from complete moles.",
+        "page": 2
+      },
+      {
+        "question": "A uterine evacuation specimen shows grape-like cystic swollen villi with hydropic degeneration and trophoblastic proliferation, but no invasion into the myometrium. Serum hCG is markedly elevated. What is the clinical behavior category of this lesion?",
+        "options": [
+          "Malignant",
+          "Borderline",
+          "Benign",
+          "Metastatic"
+        ],
+        "correctIndex": 2,
+        "explanation": "A vesicular (hydatidiform) mole is classified as a benign tumour of the chorionic villi, even though it presents with cystic swelling and trophoblastic proliferation.",
+        "page": 2
+      },
+      {
+        "question": "Which of the following microscopic findings is absolutely essential to exclude a diagnosis of choriocarcinoma?",
+        "options": [
+          "Hydropic core degeneration",
+          "Presence of chorionic villi",
+          "Syncytiotrophoblast rims",
+          "Numerous mitotic figures"
+        ],
+        "correctIndex": 1,
+        "explanation": "Choriocarcinoma characteristically lacks chorionic villi; therefore, the presence of villi completely excludes choriocarcinoma.",
+        "page": 6
+      },
+      {
+        "question": "A patient with a history of a trophoblastic tumor develops pulmonary and cerebral symptoms. Biopsy of a distant mass reveals sheets of malignant cytotrophoblasts and syncytiotrophoblasts with hemorrhage and necrosis, but no chorionic villi. How did this tumor most likely spread to the brain and lungs?",
+        "options": [
+          "Direct infiltration through the peritoneum",
+          "Lymphatic spread via para-aortic nodes",
+          "Hematogenous spread",
+          "Transtubal seeding"
+        ],
+        "correctIndex": 2,
+        "explanation": "Choriocarcinoma spreads via blood (hematogenous spread) to distant organs such as the lung, liver, brain, and vagina.",
+        "page": 7
+      },
+      {
+        "question": "A 32-year-old woman presents with irregular uterine bleeding. Evaluation reveals no organic pathology or medical illness, and she is determined to be in her reproductive years. What is the most appropriate term for her condition?",
+        "options": [
+          "Endometrial hyperplasia",
+          "Dysfunctional uterine bleeding (DUB)",
+          "Organic local AUB",
+          "Hemorrhagic blood disease"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dysfunctional uterine bleeding (DUB) is defined as irregular uterine bleeding occurring in the absence of organic pathology or medical illness.",
+        "page": 10
+      },
+      {
+        "question": "A patient with abnormal uterine bleeding is found to have anovulatory estrogen-related DUB. Histological examination of the endometrium shows proliferative glandular crowding without atypia. Which subtype does this represent?",
+        "options": [
+          "Endometrial hyperplasia",
+          "Endometrial atrophy",
+          "Inadequate luteal phase",
+          "Prolonged luteal phase"
+        ],
+        "correctIndex": 0,
+        "explanation": "Endometrial hyperplasia is an anovulatory, estrogen-related cause of DUB characterized by proliferative glandular crowding.",
+        "page": 11
+      },
+      {
+        "question": "During evaluation of a patient with abnormal uterine bleeding, histology reveals a very thin endometrium with scattered, cystically dilated glands. Which category of bleeding does this represent?",
+        "options": [
+          "Prolonged luteal phase",
+          "Endometrial atrophy",
+          "Inadequate luteal phase",
+          "Disordered proliferative endometrium"
+        ],
+        "correctIndex": 1,
+        "explanation": "Endometrial atrophy is an anovulatory condition characterized histologically by a very thin endometrium populated by scattered, cystically dilated glands.",
+        "page": 11
+      },
+      {
+        "question": "Which of the following is classified under general causes of abnormal uterine bleeding?",
+        "options": [
+          "Submucous myoma",
+          "Endometrial polyp",
+          "Hypertension",
+          "Endometritis"
+        ],
+        "correctIndex": 2,
+        "explanation": "Hypertension is listed under general causes of abnormal uterine bleeding, alongside hemorrhagic blood diseases.",
+        "page": 9
+      },
+      {
+        "question": "A patient presents with an invasive mole. What specific pathological feature differentiates an invasive mole from a vesicular mole?",
+        "options": [
+          "Presence of chorionic villi",
+          "Infiltration of the myometrium by trophoblastic proliferation and villi",
+          "Complete absence of villi",
+          "Triploid karyotype"
+        ],
+        "correctIndex": 1,
+        "explanation": "Unlike a benign vesicular mole, an invasive mole is characterized by the infiltration of the uterine muscle (myometrium) by trophoblastic proliferation and villi.",
+        "page": 6
+      },
+      {
+        "question": "What is the primary hormonal disturbance in an inadequate luteal phase causing ovulatory DUB?",
+        "options": [
+          "Excess endogenous estrogen",
+          "Decreased progesterone levels",
+          "Increased progesterone levels",
+          "Complete absence of gonadotropins"
+        ],
+        "correctIndex": 1,
+        "explanation": "An inadequate luteal phase is an ovulatory cause of DUB characterized by decreased progesterone production.",
+        "page": 11
+      }
+    ],
+    "clinicalCase": {
+      "stem": "A 28-year-old female presents to the gynecology clinic reporting vaginal bleeding in her fifth month of pregnancy, accompanied by excessive uterine enlargement. Ultrasound reveals a 'snowstorm' appearance with cystic, grape-like structures in the uterine cavity and no fetal parts. Serum hCG levels are markedly elevated. A suction curettage is performed.",
+      "questions": [
+        {
+          "question": "What is the most likely diagnosis for this patient's placental abnormality?",
+          "answer": "Complete vesicular mole (complete hydatidiform mole)."
+        },
+        {
+          "question": "What is the expected chromosomal pattern for this specific condition?",
+          "answer": "46,XX diploid pattern derived entirely from paternal chromosomes."
+        },
+        {
+          "question": "What microscopic hallmarks are expected on histological examination of the evacuated tissue?",
+          "answer": "Hydropic degeneration of the core of villi, scanty or absent blood vessels in the core, and trophoblastic proliferation."
+        }
+      ],
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "label": "AI-generated practice case"
+    }
+  },
+  "coverage": {
+    "pages": [
+      {
+        "page": 1,
+        "status": "explained",
+        "sectionTitles": [
+          "Introduction to Trophoblastic Diseases"
+        ]
+      },
+      {
+        "page": 2,
+        "status": "explained",
+        "sectionTitles": [
+          "Hydatidiform Mole (Vesicular Mole): Definition and Etiology"
+        ]
+      },
+      {
+        "page": 3,
+        "status": "explained",
+        "sectionTitles": [
+          "Gross Features, Microscopic Features, and Complications of Vesicular Mole"
+        ]
+      },
+      {
+        "page": 4,
+        "status": "explained",
+        "sectionTitles": [
+          "Comparison Between Complete Mole and Partial Mole"
+        ]
+      },
+      {
+        "page": 5,
+        "status": "explained",
+        "sectionTitles": [
+          "Microscopic Features of Partial and Complete Vesicular Moles"
+        ]
+      },
+      {
+        "page": 6,
+        "status": "explained",
+        "sectionTitles": [
+          "Invasive Mole and Chorio-carcinoma"
+        ]
+      },
+      {
+        "page": 7,
+        "status": "explained",
+        "sectionTitles": [
+          "Spread and Complications of Chorio-carcinoma"
+        ]
+      },
+      {
+        "page": 8,
+        "status": "explained",
+        "sectionTitles": [
+          "Comparison Between Trophoblastic Diseases"
+        ]
+      },
+      {
+        "page": 9,
+        "status": "explained",
+        "sectionTitles": [
+          "Uterine Bleeding and Abnormal Uterine Bleeding (AUB)"
+        ]
+      },
+      {
+        "page": 10,
+        "status": "explained",
+        "sectionTitles": [
+          "Local Causes of AUB and Dysfunctional Uterine Bleeding (DUB)"
+        ]
+      },
+      {
+        "page": 11,
+        "status": "explained",
+        "sectionTitles": [
+          "Causes and Histopathology of Dysfunctional Uterine Bleeding"
+        ]
+      },
+      {
+        "page": 12,
+        "status": "explained",
+        "sectionTitles": [
+          "Causes and Histopathology of Dysfunctional Uterine Bleeding"
+        ]
+      }
+    ],
+    "explained": 12,
+    "warned": 0,
+    "missing": 0
+  }
+}

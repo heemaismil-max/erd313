@@ -1,0 +1,832 @@
+{
+  "schemaVersion": "1.0",
+  "lecture": {
+    "id": "P69",
+    "title": "Female sex hormones",
+    "subject": "Pharmacology",
+    "sourceFile": "9 slide images from slides/P69",
+    "sourceKind": "images",
+    "pages": 9,
+    "sha256": "6ccf644ca666ccdd28fa65dfc82c40145a1773d128f9e3444d8cc681c8a6c9bf",
+    "mode": "mastery",
+    "language": "en"
+  },
+  "generated": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "promptVersions": {
+      "explain": "explain.v2.md",
+      "synthesize": "synthesize.v1.md"
+    },
+    "finishedAt": "2026-12-27T08:26:20.915Z",
+    "requests": 3,
+    "usage": {
+      "inputTokens": 9975,
+      "outputTokens": 6550,
+      "thoughtTokens": 0
+    }
+  },
+  "sections": [
+    {
+      "title": "Introduction to Sex Hormones and Natural & Synthetic Estrogens",
+      "pages": [
+        1
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Estrogens, [[androgens]], and [[progesterone]] are steroid sex hormones produced primarily by the gonads (ovaries in females, testes in males) using [[cholesterol]] as a common biochemical precursor. These hormones are essential for conception, embryonic maturation, and the development of both primary and secondary sexual characteristics during puberty."
+        },
+        {
+          "type": "explanation",
+          "markdown": "Natural estrogens include [[estradiol]] (E2), which is the most potent estrogen produced by the ovary and the principal circulating estrogen in premenopausal women. [[Estrone]] (E1) serves as both a precursor and a metabolite of estradiol with lesser potency; it is the primary circulating estrogen after [[menopause]], generated mainly from the conversion of [[dehydroepiandrosterone]] in adipose tissue. [[Estriol]] (E3) is another less potent metabolite of estradiol produced in significant amounts by the placenta during pregnancy."
+        },
+        {
+          "type": "explanation",
+          "markdown": "Synthetic estrogens include [[ethinyl estradiol]], [[mestranol]], and [[diethylstilbestrol]]. These compounds undergo less [[first-pass metabolism]] than natural estrogens, making them highly effective when administered orally at significantly lower doses."
+        }
+      ],
+      "keyPoints": [
+        "Sex hormones are synthesized from cholesterol by the gonads and are vital for reproduction and sexual maturation.",
+        "Estradiol (E2) is the most potent natural estrogen in premenopausal women.",
+        "Estrone (E1) is the primary estrogen postmenopause, formed from dehydroepiandrosterone in fat tissue.",
+        "Estriol (E3) is produced in large quantities by the placenta during pregnancy.",
+        "Synthetic estrogens like ethinyl estradiol resist first-pass metabolism, allowing effective oral dosing at lower amounts."
+      ],
+      "questions": [
+        {
+          "question": "Which natural estrogen is the most potent and serves as the principal estrogen in premenopausal women?",
+          "answer": "Estradiol (E2).",
+          "page": 1
+        },
+        {
+          "question": "Where is estrone (E1) mainly generated in postmenopausal women?",
+          "answer": "From the conversion of dehydroepiandrosterone in adipose tissue.",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "title": "Mechanism of Action and Pharmacokinetics of Estrogens",
+      "pages": [
+        2
+      ],
+      "blocks": [
+        {
+          "type": "mechanism",
+          "markdown": "In the genomic mechanism, circulating estrogens dissociate from [[Sex hormone-binding globulin (SHBG)]], cross the cell membrane, and bind to [[estrogen receptor (ER)]] isoforms (alpha and beta) located predominantly in the nucleus, where they are normally stabilized by heat shock proteins like [[Hsp90]]. Hormone binding alters receptor conformation, releases the stabilizing proteins, and causes the receptors to form homodimers or heterodimers (ERalpha-ERalpha, ERbeta-ERbeta, or ERalpha-ERbeta). These dimers bind to specific [[estrogen response elements (EREs)]] on regulatory regions of target genes to modulate transcription and subsequent protein synthesis."
+        },
+        {
+          "type": "mechanism",
+          "markdown": "Non-genomic mechanisms mediate rapid effects—such as granulosa cell calcium uptake and increased uterine blood flow—without immediate gene activation. This occurs through cell-surface estrogen receptors acting via G-protein coupled pathways to mobilize intracellular calcium, stimulate [[adenylate cyclase]] and [[cyclic adenosine monophosphate (cAMP)]] production, activate kinases, open ion channels, and trigger the [[phosphoinositol 3-kinase signaling pathway]]. Additionally, they increase endothelial formation and release of [[nitric oxide]] and [[prostacyclin]], leading to coronary artery dilation."
+        },
+        {
+          "type": "explanation",
+          "markdown": "Pharmacokinetically, natural estrogens and their derivatives are readily absorbed through the gastrointestinal tract, skin, and mucous membranes. Orally administered estradiol undergoes rapid hepatic microsomal first-pass metabolism but remains clinically effective. Alternative routes like transdermal patches, topical gels or sprays, intravaginal preparations, and injections bypass this hepatic degradation."
+        }
+      ],
+      "keyPoints": [
+        "Genomic mechanism involves nuclear estrogen receptors forming dimers and binding to EREs to regulate gene transcription.",
+        "Non-genomic mechanism involves cell-surface receptors activating second messengers, kinases, and endothelial nitric oxide release for rapid vascular effects.",
+        "Orally administered estradiol undergoes hepatic first-pass metabolism, which can be bypassed via transdermal, topical, vaginal, or injectable routes."
+      ],
+      "questions": [
+        {
+          "question": "What protein stabilizes unliganded nuclear estrogen receptors?",
+          "answer": "Heat shock proteins, predominantly Hsp90.",
+          "page": 2
+        },
+        {
+          "question": "How do non-genomic estrogen effects dilate coronary arteries?",
+          "answer": "By increasing the formation and release of nitric oxide and prostacyclin in endothelial cells.",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "title": "Pharmacokinetics (Cont.), Therapeutic Uses, and Estrogen Deficiency",
+      "pages": [
+        3,
+        4
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "In the circulation, estradiol binds strongly to [[alpha 2 globulin (SHBG)]] and with lower affinity to [[albumin]]. Synthetic estrogens like ethinyl estradiol and mestranol are fat-soluble, stored in [[adipose tissue]], slowly released, and exhibit prolonged action and higher potency compared to natural forms. Estradiol is metabolized by the liver into estrone, estriol, and hydroxylated/conjugated metabolites excreted in the bile. Conjugates may be hydrolyzed in the intestine and reabsorbed via [[enterohepatic circulation]]. Small amounts are also excreted in breast milk. In hepatic failure, impaired metabolism raises serum estrogen levels, causing feminization in males or estrogen excess signs in females."
+        },
+        {
+          "type": "clinical",
+          "markdown": "Therapeutic uses of estrogens include: 1) [[Contraception]]: Combined with [[progestins]] via oral, transdermal, or vaginal routes. 2) [[Postmenopausal hormonal therapy (HT)]]: Used at the lowest effective dose for the shortest duration to treat vasomotor symptoms ('hot flashes') and urogenital atrophy (vaginal dryness). For women with an intact uterus, a progestin must be added to prevent [[endometrial carcinoma]] caused by unopposed estrogen; women who have had a [[hysterectomy]] can use estrogen alone. 3) [[Estrogen deficiency]]: Used for primary hypogonadism in young women (ages 11-13) mimicking cyclic patterns with progestins to stimulate secondary sexual characteristics, and for replacement therapy in premature or surgical menopause."
+        },
+        {
+          "type": "clinical",
+          "markdown": "Adverse effects of estrogens include nausea, breast tenderness, increased risk of [[thromboembolic events]], [[myocardial infarction]], stroke, breast cancer, and endometrial cancer (if used without a progestin). Estrogen therapy is also a major cause of postmenopausal uterine bleeding, hyperpigmentation, fluid retention, [[hypertension]], migraine headaches, [[cholestasis]], gallbladder disease, and impaired glycemic hemostasis."
+        }
+      ],
+      "keyPoints": [
+        "Synthetic estrogens are stored in adipose tissue, providing prolonged action and higher potency.",
+        "Hepatic disease impairs estrogen metabolism, leading to elevated hormone levels and clinical signs of toxicity or feminization.",
+        "HT for menopausal symptoms requires adding a progestin in women with an intact uterus to prevent endometrial cancer.",
+        "Major adverse effects include thromboembolism, myocardial infarction, endometrial hyperplasia/cancer, and gall bladder disease."
+      ],
+      "questions": [
+        {
+          "question": "Why must a progestin always be added to estrogen therapy in postmenopausal women with an intact uterus?",
+          "answer": "To reduce the risk of endometrial carcinoma associated with unopposed estrogen.",
+          "page": 4
+        },
+        {
+          "question": "What is the primary indication for postmenopausal hormonal therapy?",
+          "answer": "Menopausal symptoms such as vasomotor instability ('hot flashes') and urogenital atrophy.",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "title": "Contraindications and Selective Estrogen-Receptor Modulators (SERMs)",
+      "pages": [
+        5
+      ],
+      "blocks": [
+        {
+          "type": "clinical",
+          "markdown": "Contraindications for estrogen therapy include estrogen-dependent neoplasms (e.g., carcinoma of the endometrium or breast), undiagnosed genital bleeding, active liver disease, history of [[thromboembolic disorder]], and heavy smoking."
+        },
+        {
+          "type": "explanation",
+          "markdown": "[[Selective estrogen-receptor modulators (SERMs)]] are compounds that display tissue-selective agonist or antagonist activities toward estrogen receptors. This category includes [[tamoxifen]] and [[raloxifene]]."
+        },
+        {
+          "type": "explanation",
+          "markdown": "Tamoxifen exhibits antiestrogenic activity in breast tissue, inhibiting human breast cancer cell proliferation and reducing tumor size. Conversely, it acts as an estrogen agonist in bones (providing an anti-resorptive effect) and endometrial cells (causing proliferation and thickening). It also decreases total cholesterol and [[LDL]], though it does not increase [[HDL]]. Clinically, tamoxifen is used for treating metastatic breast cancer (reducing recurrence by 50% and death by 27% over five years), as adjuvant therapy following mastectomy or radiation, and as prophylactic therapy in high-risk patients. Adverse effects include [[hot flashes]], nausea, increased risk of deep vein thrombosis, [[pulmonary embolism]], and menstrual irregularities."
+        }
+      ],
+      "keyPoints": [
+        "Estrogens are contraindicated in estrogen-dependent cancers, undiagnosed bleeding, liver disease, active thromboembolism, and heavy smoking.",
+        "SERMs like tamoxifen act as tissue-specific agonists or antagonists.",
+        "Tamoxifen is an antiestrogen in the breast (treating and preventing cancer) but an agonist in bone (preventing resorption) and the endometrium (causing thickening).",
+        "Adverse effects of tamoxifen include hot flashes, thromboembolic events (DVT, pulmonary embolism), and endometrial proliferation."
+      ],
+      "questions": [
+        {
+          "question": "What are the primary tissue-specific actions of tamoxifen on the breast versus the bone?",
+          "answer": "Tamoxifen acts as an antagonist in breast tissue (inhibiting cancer cell proliferation) and as an agonist in bone (providing an anti-resorptive effect).",
+          "page": 5
+        },
+        {
+          "question": "What are the key clinical uses of tamoxifen?",
+          "answer": "Treatment of metastatic breast cancer, adjuvant therapy following mastectomy or radiation, and prophylactic therapy in high-risk patients.",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "title": "Raloxifene and Clomiphene",
+      "pages": [
+        6
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "[[Raloxifene]] is a second-generation [[SERM]] (Selective Estrogen Receptor Modulator) related to [[tamoxifen]]. It acts as an estrogen agonist in bone, leading to decreased bone resorption, increased bone density, and decreased vertebral fractures. Unlike estrogen and tamoxifen, raloxifene does not stimulate the growth of the endometrium and therefore does not predispose to endometrial cancer. Additionally, raloxifene lowers serum total cholesterol and LDL. Its clinical uses include prophylactic therapy to reduce breast cancer risk in high-risk patients, and the prevention and treatment of osteoporosis in postmenopausal women (although bisphosphonates are preferred). Adverse effects include hot flashes and leg cramps, as well as an increased risk of deep vein thrombosis ([[DVT]]) and pulmonary embolism ([[PE]]). Women with a past or active history of venous thromboembolic events must not take it. Co-administration with [[cholestyramine]] reduces its absorption and they should not be taken together. Raloxifene also causes a 10% drop in prothrombin time in patients taking [[warfarin]], so prothrombin time must be monitored."
+        },
+        {
+          "type": "explanation",
+          "markdown": "[[Clomiphene]] blocks the feedback inhibitory influence of estrogens on the hypothalamus, causing a surge of gonadotropin releasing hormone ([[GnRH]]) and gonadotropins, which leads to stimulation of ovulation. It is used successfully to treat infertility associated with anovulatory cycles, but is of no value in patients with ovarian or pituitary failure. Adverse effects include headache, nausea, vasomotor flushes, visual disturbances, and ovarian enlargement. Clomiphene increases the risk of multiple births, usually twins."
+        }
+      ],
+      "keyPoints": [
+        "Raloxifene is a second-generation SERM acting as an estrogen agonist in bone and lowering cholesterol.",
+        "Raloxifene does not stimulate the endometrium, avoiding endometrial hyperplasia.",
+        "Raloxifene increases DVT and PE risk and interacts with cholestyramine and warfarin.",
+        "Clomiphene blocks hypothalamic estrogen feedback, surging gonadotropins to induce ovulation.",
+        "Clomiphene is useless in ovarian or pituitary failure and increases the risk of multiple births."
+      ],
+      "questions": [
+        {
+          "question": "Why does raloxifene not cause endometrial hyperplasia unlike tamoxifen?",
+          "answer": "Raloxifene does not act as an estrogen agonist in the endometrium; it does not stimulate endometrial growth.",
+          "page": 6
+        },
+        {
+          "question": "What is the primary mechanism of action of clomiphene?",
+          "answer": "It blocks the feedback inhibitory influence of estrogens on the hypothalamus, leading to a surge of GnRH and gonadotropins.",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "title": "Progestins: Classification and Physiology",
+      "pages": [
+        7
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "[[Progesterone]], the natural progestin, is produced in response to [[LH]] by females (secreted by the corpus luteum primarily during the second half of the menstrual cycle, and by the placenta) and by males (secreted by the testes). It is also synthesized by the adrenal cortex in both sexes. Synthetic [[progestins]] include [[medroxyprogesterone]], [[norethindrone]], [[norethynodrel]], [[norgestrel]], [[levonorgestrel]], [[norgestimate]], and [[drospirenone]]. Most synthetic progestins used in oral contraceptives (like norethindrone, norgestrel, and levonorgestrel) are derived from [[19-nortestosterone]] and possess some androgenic activity because of their structural similarity to testosterone. Medroxyprogesterone acetate is an injectable contraceptive and a common progestin component of postmenopausal hormonal therapy."
+        },
+        {
+          "type": "mechanism",
+          "markdown": "In females, progesterone promotes the development of a secretory endometrium that can accommodate implantation of a newly forming embryo. High levels of progesterone released by the corpus luteum during the luteal phase inhibit gonadotropin production and prevent further ovulation. If conception takes place, progesterone continues to be secreted, maintaining the endometrium. If conception does not occur, the corpus luteum regresses, progesterone release ceases abruptly, and the decline in progesterone stimulates menstruation."
+        }
+      ],
+      "keyPoints": [
+        "Progesterone is produced by the corpus luteum, placenta, testes, and adrenal cortex.",
+        "Synthetic progestins include medroxyprogesterone, norethindrone, levonorgestrel, and others.",
+        "19-nortestosterone derivatives possess androgenic activity due to structural similarity to testosterone.",
+        "Progesterone develops secretory endometrium and inhibits ovulation; its withdrawal causes menstruation."
+      ],
+      "questions": [
+        {
+          "question": "Where is natural progesterone primarily secreted during the second half of the menstrual cycle in females?",
+          "answer": "By the corpus luteum.",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "title": "Progestins: Mechanism, Pharmacokinetics, and Uses",
+      "pages": [
+        8
+      ],
+      "blocks": [
+        {
+          "type": "mechanism",
+          "markdown": "Progestins enter the cell and bind to progesterone receptors. The ligand-receptor complex binds to a progesterone response element ([[PRE]]) as a dimer to activate gene transcription."
+        },
+        {
+          "type": "explanation",
+          "markdown": "Micronized progesterone is rapidly absorbed orally, has a short plasma half-life, is metabolized by the liver, and its metabolites are excreted primarily in the urine. Synthetic progestins are less rapidly metabolized. Oral medroxyprogesterone acetate has a half-life of 16 to 30 hours. When injected intramuscularly or subcutaneously, its half-life reaches 40 to 50 days, providing contraception for approximately 3 months. Other progestins have half-lives of 7 to 30 hours, allowing once-daily dosing."
+        },
+        {
+          "type": "explanation",
+          "markdown": "Therapeutic uses of progestins include menopausal hormone therapy ([[HT]]) in combination with estrogens, contraception (alone or combined), control of heavy menstrual bleeding, treatment of dysmenorrhea, management of endometriosis and infertility, diagnosis of amenorrhea, and stimulation of appetite."
+        },
+        {
+          "type": "explanation",
+          "markdown": "Major adverse effects of progestins include headache, depression, weight gain, and changes in libido. Progestins derived from 19-nortestosterone (norethindrone and levonorgestrel) possess androgenic activity and can cause acne and hirsutism. Less androgenic progestins like [[drospirenone]] may be preferred in women with acne."
+        }
+      ],
+      "keyPoints": [
+        "Progestins bind intracellular receptors and interact with PRE to activate gene transcription as dimers.",
+        "Injectable medroxyprogesterone acetate lasts for approximately 3 months due to a 40-50 day half-life.",
+        "Progestins are used for contraception, hormone therapy, bleeding control, endometriosis, and appetite stimulation.",
+        "19-nortestosterone derivatives cause acne and hirsutism; drospirenone is less androgenic."
+      ],
+      "questions": [
+        {
+          "question": "What accounts for the acne and hirsutism caused by certain progestins?",
+          "answer": "Their derivation from 19-nortestosterone, giving them structural similarity to testosterone and inherent androgenic activity.",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "title": "Anti-progestins",
+      "pages": [
+        9
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "[[Mifepristone]] is a progesterone antagonist that blocks both progesterone and glucocorticoid receptors. Its therapeutic uses include: (i) termination of early pregnancy, usually combined with prostaglandins like [[misoprostol]] (a prostaglandin analogue that induces uterine contraction); (ii) treatment of excess adrenal cortical secretion and [[Cushing's syndrome]]; (iii) investigation as an oral contraceptive and emergency contraceptive agent. Major adverse effects include abdominal pain, uterine bleeding, and the possibility of incomplete termination of pregnancy. However, oral or intravaginal administration of misoprostol after a single oral dose of mifepristone effectively terminates gestation."
+        }
+      ],
+      "keyPoints": [
+        "Mifepristone is a progesterone and glucocorticoid receptor antagonist.",
+        "It is used for early pregnancy termination in combination with misoprostol.",
+        "Mifepristone is also used to treat excess adrenal cortical secretion and Cushing's syndrome.",
+        "Adverse effects include abdominal pain, uterine bleeding, and incomplete termination risk."
+      ],
+      "questions": [
+        {
+          "question": "What is the role of misoprostol when given with mifepristone?",
+          "answer": "It is a prostaglandin analogue that induces uterine contraction to effectively terminate gestation following a single oral dose of mifepristone.",
+          "page": 9
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "en": "Clomiphene",
+      "ar": "كلوميفين",
+      "simpleDefinition": "Estrogen receptor antagonist in the hypothalamus that stimulates ovulation by increasing gonadotropins.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "Estradiol",
+      "ar": "إستراديول",
+      "simpleDefinition": "The most potent natural estrogen produced by the ovaries.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Estriol",
+      "ar": "إستريول",
+      "simpleDefinition": "A weak estrogen produced in large quantities by the placenta during pregnancy.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Estrone",
+      "ar": "إسترون",
+      "simpleDefinition": "A less potent estrogen that is the primary circulating form after menopause.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Ethinyl estradiol",
+      "ar": "إيثينيل إستراديول",
+      "simpleDefinition": "A synthetic estrogen resistant to first-pass metabolism, used in oral contraceptives.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Medroxyprogesterone",
+      "ar": "ميدروكسي بروجسترون",
+      "simpleDefinition": "Synthetic progestin used in oral contraceptives, injections, and hormone therapy.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "Mifepristone",
+      "ar": "ميفبريستون",
+      "simpleDefinition": "Progesterone and glucocorticoid receptor antagonist used for medical termination of pregnancy.",
+      "confidence": "high",
+      "page": 9
+    },
+    {
+      "en": "Misoprostol",
+      "ar": "ميزوبروستول",
+      "simpleDefinition": "Prostaglandin analogue used alongside mifepristone to induce uterine contractions.",
+      "confidence": "high",
+      "page": 9
+    },
+    {
+      "en": "Progesterone",
+      "ar": "بروجسترون",
+      "simpleDefinition": "Natural female sex hormone preparing the endometrium for implantation.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "Raloxifene",
+      "ar": "رالوكسيفين",
+      "simpleDefinition": "Second-generation SERM that acts as an estrogen agonist in bone and lowers cholesterol.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "Selective estrogen-receptor modulators (SERMs)",
+      "ar": "معدلو مستقبلات الإستروجين الانتقائية",
+      "simpleDefinition": "Compounds that act as estrogen agonists in some tissues and antagonists in others.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "Sex hormone-binding globulin (SHBG)",
+      "ar": "الجوبيولين الرابط للهرمونات الجنسية",
+      "simpleDefinition": "A plasma protein that binds circulating sex hormones and transports them.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Tamoxifen",
+      "ar": "تاموكسيفين",
+      "simpleDefinition": "A SERM used in breast cancer treatment and prevention with antagonist action in the breast and agonist action in bone and uterus.",
+      "confidence": "high",
+      "page": 5
+    }
+  ],
+  "warnings": [
+    {
+      "page": 3,
+      "issue": "The text contains a typographical error ('feminiztin') which has been transcribed faithfully as found in the lecture slide."
+    },
+    {
+      "page": 5,
+      "issue": "The text features unusual hyphenation spacing in contraindications ('with—or at high risk for—carcinoma'), preserved as presented in the lecture."
+    }
+  ],
+  "synthesis": {
+    "overview": "This lecture covers the pharmacology and physiology of female sex hormones, detailing natural and synthetic estrogens and progestins, their mechanisms of action (genomic and non-genomic), pharmacokinetics, and therapeutic applications including contraception and postmenopausal hormone therapy. It also discusses selective estrogen receptor modulators (SERMs) such as tamoxifen and raloxifene, anti-progestins like mifepristone, and associated clinical indications, adverse effects, and contraindications.",
+    "mindMap": "- Female Sex Hormones\n  - Estrogens\n    - Natural Estrogens\n      - Estradiol (E2): Most potent premenopausal estrogen\n      - Estrone (E1): Primary postmenopausal estrogen\n      - Estriol (E3): Produced by placenta\n    - Synthetic Estrogens\n      - Ethinyl estradiol, mestranol, diethylstilbestrol\n      - High oral efficacy, resist first-pass metabolism\n    - Mechanism of Action\n      - Genomic: Nuclear ER isoforms, ERE binding, gene transcription\n      - Non-genomic: Cell-surface receptors, second messengers, endothelial nitric oxide release\n    - Therapeutic Uses & Adverse Effects\n      - Contraception, menopausal hormone therapy, primary hypogonadism\n      - Thromboembolism, myocardial infarction, endometrial cancer (if unopposed)\n  - Selective Estrogen-Receptor Modulators (SERMs)\n    - Tamoxifen: Antagonist in breast, agonist in bone and endometrium\n    - Raloxifene: Agonist in bone, lowers LDL, no endometrial stimulation\n    - Clomiphene: Hypothalamic estrogen antagonist, induces ovulation\n  - Progestins\n    - Natural: Progesterone (corpus luteum, placenta)\n    - Synthetic: Medroxyprogesterone, levonorgestrel, drospirenone\n    - 19-nortestosterone derivatives have androgenic activity\n    - Actions: Endometrial maturation, suppression of ovulation\n  - Anti-progestins\n    - Mifepristone: Progesterone/glucocorticoid receptor antagonist used with misoprostol for pregnancy termination",
+    "glossary": [
+      {
+        "en": "Clomiphene",
+        "ar": "كلوميفين",
+        "simpleDefinition": "Estrogen receptor antagonist in the hypothalamus that stimulates ovulation by increasing gonadotropins.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "Estradiol",
+        "ar": "إستراديول",
+        "simpleDefinition": "The most potent natural estrogen produced by the ovaries.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "Estriol",
+        "ar": "إستريول",
+        "simpleDefinition": "A weak estrogen produced in large quantities by the placenta during pregnancy.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "Estrone",
+        "ar": "إسترون",
+        "simpleDefinition": "A less potent estrogen that is the primary circulating form after menopause.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "Ethinyl estradiol",
+        "ar": "إيثينيل إستراديول",
+        "simpleDefinition": "A synthetic estrogen resistant to first-pass metabolism, used in oral contraceptives.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "Medroxyprogesterone",
+        "ar": "ميدروكسي بروجسترون",
+        "simpleDefinition": "Synthetic progestin used in oral contraceptives, injections, and hormone therapy.",
+        "confidence": "high",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      {
+        "en": "Mifepristone",
+        "ar": "ميفبريستون",
+        "simpleDefinition": "Progesterone and glucocorticoid receptor antagonist used for medical termination of pregnancy.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "Misoprostol",
+        "ar": "ميزوبروستول",
+        "simpleDefinition": "Prostaglandin analogue used alongside mifepristone to induce uterine contractions.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "Progesterone",
+        "ar": "بروجسترون",
+        "simpleDefinition": "Natural female sex hormone preparing the endometrium for implantation.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "Raloxifene",
+        "ar": "رالوكسيفين",
+        "simpleDefinition": "Second-generation SERM that acts as an estrogen agonist in bone and lowers cholesterol.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "Selective estrogen-receptor modulators (SERMs)",
+        "ar": "معدلو مستقبلات الإستروجين الانتقائية",
+        "simpleDefinition": "Compounds that act as estrogen agonists in some tissues and antagonists in others.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "Sex hormone-binding globulin (SHBG)",
+        "ar": "الجوبيولين الرابط للهرمونات الجنسية",
+        "simpleDefinition": "A plasma protein that binds circulating sex hormones and transports them.",
+        "confidence": "high",
+        "pages": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "en": "Tamoxifen",
+        "ar": "تاموكسيفين",
+        "simpleDefinition": "A SERM used in breast cancer treatment and prevention with antagonist action in the breast and agonist action in bone and uterus.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What is the biochemical precursor for all steroid sex hormones?",
+        "back": "Cholesterol.",
+        "page": 1
+      },
+      {
+        "front": "Which natural estrogen is the principal circulating form in premenopausal women?",
+        "back": "Estradiol (E2).",
+        "page": 1
+      },
+      {
+        "front": "Where is estrone (E1) primarily generated after menopause?",
+        "back": "From the conversion of dehydroepiandrosterone in adipose tissue.",
+        "page": 1
+      },
+      {
+        "front": "What protein stabilizes unliganded nuclear estrogen receptors in the cell?",
+        "back": "Heat shock proteins, predominantly Hsp90.",
+        "page": 2
+      },
+      {
+        "front": "How do non-genomic estrogen pathways mediate rapid coronary artery dilation?",
+        "back": "By increasing the endothelial formation and release of nitric oxide and prostacyclin.",
+        "page": 2
+      },
+      {
+        "front": "Why must a progestin be added to estrogen therapy in postmenopausal women with an intact uterus?",
+        "back": "To prevent endometrial carcinoma caused by unopposed estrogen.",
+        "page": 3
+      },
+      {
+        "front": "What are major absolute contraindications for estrogen therapy?",
+        "back": "Estrogen-dependent neoplasms, undiagnosed genital bleeding, active liver disease, history of thromboembolic disorder, and heavy smoking.",
+        "page": 5
+      },
+      {
+        "front": "What is the tissue-specific activity of tamoxifen in the breast versus the endometrium?",
+        "back": "It acts as an antagonist in breast tissue (inhibiting cancer cell proliferation) and as an agonist in the endometrium (causing proliferation and thickening).",
+        "page": 5
+      },
+      {
+        "front": "How does raloxifene differ from tamoxifen regarding the endometrium?",
+        "back": "Raloxifene does not stimulate the growth of the endometrium and does not cause endometrial cancer.",
+        "page": 6
+      },
+      {
+        "front": "What is the mechanism of action of clomiphene?",
+        "back": "It blocks the feedback inhibitory influence of estrogens on the hypothalamus, causing a surge of GnRH and gonadotropins.",
+        "page": 6
+      },
+      {
+        "front": "What group of synthetic progestins possesses inherent androgenic activity due to structural similarity to testosterone?",
+        "back": "19-nortestosterone derivatives (e.g., norethindrone, levonorgestrel).",
+        "page": 7
+      },
+      {
+        "front": "Why does injectable medroxyprogesterone acetate have a duration of action of approximately 3 months?",
+        "back": "Because intramuscular or subcutaneous injection yields a very long half-life of 40 to 50 days.",
+        "page": 8
+      },
+      {
+        "front": "Which progestin is less androgenic and often preferred in women prone to acne?",
+        "back": "Drospirenone.",
+        "page": 8
+      },
+      {
+        "front": "What is the pharmacological category of mifepristone?",
+        "back": "It is a progesterone and glucocorticoid receptor antagonist.",
+        "page": 9
+      },
+      {
+        "front": "What drug is combined with mifepristone to effectively terminate early pregnancy?",
+        "back": "Misoprostol (a prostaglandin analogue).",
+        "page": 9
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "A 52-year-old postmenopausal woman complains of severe vasomotor symptoms ('hot flashes') and vaginal dryness. She underwent a total hysterectomy 5 years ago for benign fibroids. Which regimen is most appropriate for postmenopausal hormone therapy in this patient?",
+        "options": [
+          "Estrogen therapy alone",
+          "Combined estrogen-progestin therapy",
+          "Progesterone alone",
+          "Clomiphene citrate"
+        ],
+        "correctIndex": 0,
+        "explanation": "Women who have had a hysterectomy do not require a progestin because they lack an endometrium, so estrogen alone can be used safely for menopausal symptoms.",
+        "page": 3
+      },
+      {
+        "question": "A 60-year-old woman is prescribed tamoxifen for adjuvant breast cancer therapy. Which of the following tissue effects is expected from tamoxifen?",
+        "options": [
+          "Antagonist effect in bone",
+          "Agonist effect in endometrial cells",
+          "Antagonist effect in the liver lowering LDL",
+          "Agonist effect in breast tissue"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tamoxifen acts as an antagonist in the breast, but as an agonist in bone (preventing resorption) and in endometrial cells (causing proliferation and thickening).",
+        "page": 5
+      },
+      {
+        "question": "A 45-year-old woman with a history of deep vein thrombosis is evaluated for the prevention of postmenopausal osteoporosis. Why is raloxifene contraindicated in this patient?",
+        "options": [
+          "It causes severe endometrial hyperplasia",
+          "It increases the risk of deep vein thrombosis and pulmonary embolism",
+          "It induces hepatic failure",
+          "It blocks hypothalamic estrogen feedback"
+        ],
+        "correctIndex": 1,
+        "explanation": "Raloxifene increases the risk of deep vein thrombosis and pulmonary embolism; women with a past or active history of venous thromboembolic events must not take it.",
+        "page": 6
+      },
+      {
+        "question": "An infertile 30-year-old woman with normal pituitary and ovarian function is diagnosed with anovulatory cycles. Which drug acts by blocking hypothalamic estrogen feedback to induce ovulation?",
+        "options": [
+          "Mifepristone",
+          "Tamoxifen",
+          "Clomiphene",
+          "Drospirenone"
+        ],
+        "correctIndex": 2,
+        "explanation": "Clomiphene blocks the feedback inhibitory influence of estrogens on the hypothalamus, causing a surge of GnRH and gonadotropins that stimulates ovulation.",
+        "page": 6
+      },
+      {
+        "question": "A 28-year-old woman using an oral contraceptive containing a 19-nortestosterone derivative develops acne and hirsutism. Which property of her progestin explains these androgenic side effects?",
+        "options": [
+          "Structural similarity to testosterone",
+          "Glucocorticoid receptor antagonism",
+          "Inhibition of adenylate cyclase",
+          "First-pass hepatic metabolism"
+        ],
+        "correctIndex": 0,
+        "explanation": "Most synthetic progestins derived from 19-nortestosterone possess some androgenic activity due to their structural similarity to testosterone.",
+        "page": 7
+      },
+      {
+        "question": "Which natural estrogen is primarily synthesized by the placenta during pregnancy and serves as a less potent metabolite of estradiol?",
+        "options": [
+          "Estradiol",
+          "Estrone",
+          "Estriol",
+          "Ethinyl estradiol"
+        ],
+        "correctIndex": 2,
+        "explanation": "Estriol (E3) is a less potent metabolite of estradiol produced in significant amounts by the placenta during pregnancy.",
+        "page": 1
+      },
+      {
+        "question": "During the genomic action of estrogen, where do the ligand-bound receptor dimers bind to directly regulate gene transcription?",
+        "options": [
+          "Estrogen response elements (EREs) on target genes",
+          "Heat shock protein 90 complexes",
+          "Progesterone response elements (PREs)",
+          "G-protein coupled cell-surface receptors"
+        ],
+        "correctIndex": 0,
+        "explanation": "In genomic signaling, estrogen receptor dimers bind to specific estrogen response elements (EREs) on regulatory regions of target genes.",
+        "page": 2
+      },
+      {
+        "question": "A patient is prescribed mifepristone for the termination of early pregnancy. What is the pharmacological action of misoprostol when added to this regimen?",
+        "options": [
+          "It acts as a selective estrogen receptor modulator",
+          "It is a prostaglandin analogue that induces uterine contractions",
+          "It blocks glucocorticoid receptors in the adrenal cortex",
+          "It inhibits hepatic first-pass metabolism"
+        ],
+        "correctIndex": 1,
+        "explanation": "Misoprostol is a prostaglandin analogue that induces uterine contractions, working synergistically with mifepristone to terminate gestation.",
+        "page": 9
+      },
+      {
+        "question": "A patient taking warfarin is prescribed raloxifene for osteoporosis prevention. What specific monitoring parameter is required due to their interaction?",
+        "options": [
+          "Serum creatinine levels",
+          "Liver function enzymes",
+          "Prothrombin time",
+          "Blood glucose levels"
+        ],
+        "correctIndex": 2,
+        "explanation": "Raloxifene causes a 10% drop in prothrombin time in patients taking warfarin, requiring prothrombin time monitoring.",
+        "page": 6
+      },
+      {
+        "question": "What is the main advantage of synthetic estrogens such as ethinyl estradiol compared to natural estrogens?",
+        "options": [
+          "They do not bind to sex hormone-binding globulin",
+          "They undergo less first-pass metabolism, allowing effective oral doses at lower amounts",
+          "They completely lack any risk of thromboembolic events",
+          "They act exclusively through non-genomic cell-surface pathways"
+        ],
+        "correctIndex": 1,
+        "explanation": "Synthetic estrogens undergo less first-pass metabolism than natural estrogens, making them highly effective when administered orally at significantly lower doses.",
+        "page": 1
+      }
+    ],
+    "clinicalCase": {
+      "stem": "A 55-year-old postmenopausal woman presents to her gynecologist complaining of moderate hot flashes, vaginal dryness, and mild sleep disturbance that have persisted for over a year. She has an intact uterus and a past medical history significant for heavy smoking and hyperlipidemia. She has no personal history of breast cancer or liver disease, but her mother had a stroke at age 70.",
+      "questions": [
+        {
+          "question": "Why must a progestin be added to her hormone replacement therapy if she is prescribed an estrogen?",
+          "answer": "A progestin must be added because she has an intact uterus; unopposed estrogen therapy significantly increases the risk of endometrial hyperplasia and endometrial carcinoma."
+        },
+        {
+          "question": "What major lifestyle factor and history elements from this patient represent contraindications or severe caution areas for estrogen therapy?",
+          "answer": "Her heavy smoking is a significant contraindication/risk factor, and her history of hyperlipidemia and family history of stroke require careful evaluation due to the increased risk of thromboembolic events and myocardial infarction associated with estrogens."
+        },
+        {
+          "question": "If she is unable to take systemic hormone therapy due to contraindications, what alternative SERM could be considered for osteoporosis prevention that also reduces breast cancer risk, and what is its major limitation?",
+          "answer": "Raloxifene can be used for osteoporosis prevention and breast cancer risk reduction; its major limitations include causing hot flashes, leg cramps, and carrying an increased risk of deep vein thrombosis and pulmonary embolism."
+        }
+      ],
+      "pages": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "label": "AI-generated practice case"
+    }
+  },
+  "coverage": {
+    "pages": [
+      {
+        "page": 1,
+        "status": "explained",
+        "sectionTitles": [
+          "Introduction to Sex Hormones and Natural & Synthetic Estrogens"
+        ]
+      },
+      {
+        "page": 2,
+        "status": "explained",
+        "sectionTitles": [
+          "Mechanism of Action and Pharmacokinetics of Estrogens"
+        ]
+      },
+      {
+        "page": 3,
+        "status": "explained",
+        "sectionTitles": [
+          "Pharmacokinetics (Cont.), Therapeutic Uses, and Estrogen Deficiency"
+        ]
+      },
+      {
+        "page": 4,
+        "status": "explained",
+        "sectionTitles": [
+          "Pharmacokinetics (Cont.), Therapeutic Uses, and Estrogen Deficiency"
+        ]
+      },
+      {
+        "page": 5,
+        "status": "explained",
+        "sectionTitles": [
+          "Contraindications and Selective Estrogen-Receptor Modulators (SERMs)"
+        ]
+      },
+      {
+        "page": 6,
+        "status": "explained",
+        "sectionTitles": [
+          "Raloxifene and Clomiphene"
+        ]
+      },
+      {
+        "page": 7,
+        "status": "explained",
+        "sectionTitles": [
+          "Progestins: Classification and Physiology"
+        ]
+      },
+      {
+        "page": 8,
+        "status": "explained",
+        "sectionTitles": [
+          "Progestins: Mechanism, Pharmacokinetics, and Uses"
+        ]
+      },
+      {
+        "page": 9,
+        "status": "explained",
+        "sectionTitles": [
+          "Anti-progestins"
+        ]
+      }
+    ],
+    "explained": 9,
+    "warned": 0,
+    "missing": 0
+  }
+}

@@ -1,0 +1,1287 @@
+{
+  "schemaVersion": "1.0",
+  "lecture": {
+    "id": "R43",
+    "title": "Anatomy of the pelvis",
+    "subject": "Anatomy",
+    "sourceFile": "12 slide images from slides/R43",
+    "sourceKind": "images",
+    "pages": 12,
+    "sha256": "71c4ea7b36c6427a2f623739d41ddd1625f5b88d3be113a1e0cba4ac430e1824",
+    "mode": "mastery",
+    "language": "en"
+  },
+  "generated": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "promptVersions": {
+      "explain": "explain.v2.md",
+      "synthesize": "synthesize.v1.md"
+    },
+    "finishedAt": "2026-12-27T08:29:39.674Z",
+    "requests": 4,
+    "usage": {
+      "inputTokens": 22356,
+      "outputTokens": 13529,
+      "thoughtTokens": 0
+    }
+  },
+  "sections": [
+    {
+      "title": "Introduction to the Bonny Pelvis and Pelvic Cavities",
+      "pages": [
+        1
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The [[bonny pelvis]] forms a ring that protects the pelvic contents and articulates with the femurs (femora). It is formed by the two [[innominate]] or (hip) bones, the [[sacrum]], and the [[coccyx]]. The [[hip bone]] is formed of: 1. the [[ilium]], 2. the [[ischium]], 3. the [[pubic bone]]. All three bones are fused at puberty and contribute to the formation of the [[acetabulum]]. The [[sacrum]] consists of the fused five sacral vertebrae and contains foramina for the passage of the sacral spinal nerves. The sacrum is shorter, wider, and flatter in the female than in the male. The [[coccyx]] consists of 3-5 fused vertebrae. It has the shape of inverted triangle. The superior surface articulates with the sacrum. It has 2 horns ([[cornua]]) projecting upwards and articulate with similar [[cornua]] of the sacrum."
+        },
+        {
+          "type": "explanation",
+          "markdown": "The pelvis is divided into: 1. the greater (false) pelvis which lies above the [[pelvic brim]]. 2. the lesser (true) pelvis which lies between the [[pelvic inlet]] and [[pelvic outlet]]. The [[pelvic brim]] ([[pelvic inlet]]) is formed by the [[sacral promontory]] (anterior and upper margin of the first sacral vertebra) behind, the [[iliopectineal lines]] (lines that run downward and forward around the inner surface of the ileum) laterally, and the [[symphysis pubis]] (joint between the bodies of the pubic bones) anteriorly."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD\n    A[Bonny Pelvis] --> B[Two Innominate Hip Bones]\n    A --> C[Sacrum]\n    A --> D[Coccyx]\n    B --> E[Ilium]\n    B --> F[Ischium]\n    B --> G[Pubic Bone]"
+        }
+      ],
+      "keyPoints": [
+        "The bonny pelvis protects pelvic contents and articulates with the femurs.",
+        "The hip bone consists of the ilium, ischium, and pubic bone, fusing at puberty to form the acetabulum.",
+        "The sacrum is shorter, wider, and flatter in females.",
+        "The pelvis is divided into a greater (false) pelvis above the pelvic brim and a lesser (true) pelvis between inlet and outlet.",
+        "The pelvic brim is formed by the sacral promontory, iliopectineal lines, and symphysis pubis."
+      ],
+      "questions": [
+        {
+          "question": "What bones form the hip bone, and when do they fuse?",
+          "answer": "The hip bone is formed by the ilium, ischium, and pubic bone, which are fused at puberty.",
+          "page": 1
+        },
+        {
+          "question": "What structures form the boundaries of the pelvic brim?",
+          "answer": "The sacral promontory behind, the iliopectineal lines laterally, and the symphysis pubis anteriorly.",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "title": "Pelvic Outlet, Cavity, Orientation, Joints, and Sex Differences",
+      "pages": [
+        2
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The [[pelvic outlet]] is formed by the [[symphysis pubis]] anteriorly, the [[ischial tuberosities]] laterally, the [[sacrotuberous ligaments]] laterally, and the [[coccyx]] posteriorly. The [[pelvic cavity]] is a short, curved canal, with a shallow anterior wall and a much deeper posterior wall, lying between the inlet and the outlet. [[Pelvic orientation]]: with the individual standing in the anatomic position, the front of the symphysis pubis and the anterior superior iliac spines lie in the same vertical plane. This means that the pelvic surface of the [[symphysis pubis]] faces upward and backward and the anterior surface of the [[sacrum]] is directed forward and downward."
+        },
+        {
+          "type": "explanation",
+          "markdown": "Joints of the pelvis include: [[symphysis pubis]] (a secondary cartilaginous joint, usually immobile) and [[sacroiliac joints]] (synovial joints which allow only minimal movement and transmit the weight of the upper body to the hip bones)."
+        },
+        {
+          "type": "table",
+          "markdown": "| Feature | Male | Female |\n| --- | --- | --- |\n| Acetabulum | Large | Small |\n| Build | Robust | Thin |\n| Inferior pelvic aperture | Relatively small | Relatively large |\n| Obturator foramen | Round | Oval |\n| Pubic arch | Narrow | Wide |\n| Superior pelvic aperture | Heart-shaped | Oval or rounded |"
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD\n    subgraph Joints of the Pelvis\n        A[Symphysis Pubis: Secondary Cartilaginous Joint]\n        B[Sacroiliac Joints: Synovial Joints]\n    end"
+        }
+      ],
+      "keyPoints": [
+        "The pelvic outlet is bounded by the symphysis pubis, ischial tuberosities, sacrotuberous ligaments, and coccyx.",
+        "The pelvic cavity is a short, curved canal between the inlet and outlet.",
+        "In the anatomical position, the pubic symphysis faces upward and backward, and the sacrum faces forward and downward.",
+        "Pelvic joints include the symphysis pubis (secondary cartilaginous) and sacroiliac joints (synovial).",
+        "Male pelves have a robust build, large acetabulum, heart-shaped superior pelvic aperture, and narrow pubic arch compared to females."
+      ],
+      "questions": [
+        {
+          "question": "What type of joint is the symphysis pubis?",
+          "answer": "A secondary cartilaginous joint that is usually immobile.",
+          "page": 2
+        },
+        {
+          "question": "How does the superior pelvic aperture differ between males and females?",
+          "answer": "It is heart-shaped in males and oval or rounded in females.",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "title": "Morphological Types of the Bonny Pelvis",
+      "pages": [
+        3
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The bonny pelvis is classified into 4 general morphological types: 1. The [[gynecoid]] type: the typical female pelvis. 2. The [[android]] type: the male or funnel-shaped pelvis with a contracted outlet. 3. The [[anthropoid]] type: long, narrow, and oval shaped. 4. The [[platypelloid]] type: a wide pelvis flattened at the brim, with the promontory of the sacrum pushed forward."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD\n    A[Bonny Pelvis Classification] --> B[Gynecoid Type: Typical Female]\n    A --> C[Android Type: Male / Funnel-shaped]\n    A --> D[Anthropoid Type: Long, Narrow, Oval]\n    A --> E[Platypelloid Type: Wide, Flattened at Brim]"
+        }
+      ],
+      "keyPoints": [
+        "The gynecoid pelvis is the typical female type.",
+        "The android pelvis resembles a male pelvis and features a contracted outlet.",
+        "The anthropoid pelvis is characterized by a long, narrow, and oval shape.",
+        "The platypelloid pelvis is wide and flattened at the brim."
+      ],
+      "questions": [
+        {
+          "question": "What are the four morphological types of the bonny pelvis?",
+          "answer": "Gynecoid, android, anthropoid, and platypelloid.",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "title": "Osteology of the Hip Bone: Lateral Surface",
+      "pages": [
+        4
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Figure 2 illustrates the lateral surface of the hip bone (os coxae). The three parts of the hip bone are marked as: A - Area of the ilium (gluteal surface), B - Area of the acetabulum (17), C - Area of the obturator foramen (18). Numbered labels are: 1- iliac crest, 2- anterior superior spine, 3- anterior inferior spine, 4- iliopectineal eminence, 5- pubic tubercle, 6- symphyseal surface, 7- inferior ramus of the pubis, 8- ischial tuberosity, 9- lesser sciatic notch, 10- spine of ischium, 11- greater sciatic notch, 12- posterior inferior spine, 13- posterior superior spine, 14- posterior gluteal line, 15- middle gluteal line, 16- inferior gluteal line, 17- acetabulum, 18- obturator foramen, 19- obturator groove. Directional arrows indicate Proximal (Prox.), Distal (Dist.), Dorsal (D), and Ventral (V)."
+        }
+      ],
+      "keyPoints": [
+        "The hip bone lateral surface displays the ilium area (gluteal surface), acetabulum, and obturator foramen.",
+        "Gluteal lines (posterior, middle, and inferior) mark muscle attachments on the ilium.",
+        "Key anatomical landmarks include the iliac crest, anterior and posterior superior/inferior spines, and ischial tuberosity."
+      ],
+      "questions": [
+        {
+          "question": "What structures mark the gluteal surface of the ilium on the lateral view?",
+          "answer": "Posterior gluteal line, middle gluteal line, and inferior gluteal line.",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "title": "Osteology of the Hip Bone: Internal (Medial) Surface",
+      "pages": [
+        5
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Figure 3 illustrates the internal (medial) surface of the hip bone (os coxae). Numbered labels are: 1- anterior superior spine, 2- iliac crest, 3- iliac tuberosity, 4- auricular surface, 5- arcuate line (brim of the pelvis), 6- greater sciatic notch, 7- spine of ischium, 8- lesser sciatic notch, 9- tuberosity of ischium, 10- inferior ramus of the pubis, 11- obturator foramen, 12- obturator groove, 13- symphyseal surface, 14- pubic tubercle, 15- iliopubic (iliopectineal) eminence, 16- anterior inferior iliac spine, 17- iliac fossa. Directional indicators show Proximal (Prox.), Distal (Dist.), Ventral (V), and Dorsal (D)."
+        }
+      ],
+      "keyPoints": [
+        "The medial surface of the hip bone features the iliac fossa and auricular surface for articulation with the sacrum.",
+        "The arcuate line forms part of the brim of the pelvis.",
+        "Other key features include the iliac tuberosity, obturator foramen, and symphyseal surface."
+      ],
+      "questions": [
+        {
+          "question": "What structure on the medial surface of the hip bone contributes to the brim of the pelvis?",
+          "answer": "The arcuate line.",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "title": "Osteology of the Bony Pelvis, Sacrum, and Coccyx",
+      "pages": [
+        6
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "This section covers the anatomical features of the [[bonny pelvis]], [[sacrum]], and [[coccyx]]. The superior view of the pelvis illustrates the [[sacro-iliac joint]], margin of [[ala]], [[promontory]], [[pubic tubercle]], [[pubic symphysis]], [[pubic crest]], [[pecten pubis]], [[arcuate line]], and the combined [[linea terminalis]]. The lateral view details the [[pelvic inlet]], [[pelvic outlet]], [[diagonal conjugate]], and the [[axis of pelvis]]. Panel A displays lumbar vertebrae ([[LV]]), the [[promontory]], [[ala]], [[anterior sacral foramina]], and the [[coccyx]] showing its [[cornua]] and [[transverse process]]. Panel B shows the posterior view of the [[sacrum]] including the [[sacral canal]], [[superior articular process]], [[posterior sacral foramina]], [[sacral hiatus]], and [[sacral cornua]]. Panel C shows a lateral view indicating the [[promontory]], [[ala]], [[superior articular process]], and [[articular facet for hip bone]]."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD;\n    A[Bony Pelvis] --> B[Pelvic Inlet]\n    A --> C[Pelvic Outlet]\n    A --> D[Linea Terminalis]\n    D --> E[Arcuate Line]\n    D --> F[Pecten Pubis]\n    D --> G[Pubic Crest]\n    D --> H[Promontory]"
+        }
+      ],
+      "keyPoints": [
+        "Identification of pelvic inlet, pelvic outlet, and linea terminalis.",
+        "Anatomical features of the sacrum including anterior and posterior foramina, sacral canal, and hiatus.",
+        "Structure of the coccyx and its cornua."
+      ],
+      "questions": [
+        {
+          "question": "What structures form the linea terminalis?",
+          "answer": "The arcuate line, pecten pubis, and pubic crest, along with the sacral promontory.",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "title": "The Pelvic Floor and Levator Ani Muscle",
+      "pages": [
+        7
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The [[pelvic floor]] (or [[pelvic diaphragm]]) forms a muscular shelf around the terminal part of the rectum, prostate, and urethra in the male, and the vagina and urethra in the female. It supports the pelvic organs; damage results in [[prolapse]] of pelvic contents and incontinence. It is formed by the [[levator ani]] and [[coccygeus muscles]]. The [[levator ani muscle]] is differentiated into three parts: [[iliococcygeus]], [[pubococcygeus]], and [[puborectalis]]. It has a linear origin from the back of the body of the [[pubis]], a [[tendinous arch]] formed by a thickening of the fascia covering the [[obturator internus]], and the [[spine of the ischium]]. Its innervation comes from the ventral ramus of [[S4]] (supplying the pelvic surface) and the inferior rectal branch of the [[pudendal nerve]] (supplying the perineal surface). The [[coccyxus m.]] originates from the ischial spine and pelvic surface of the [[sacrospinous ligament]], inserts into the lateral margins of the coccyx and sacrum, and is innervated by ventral rami of [[S3]] and [[S4]]."
+        },
+        {
+          "type": "clinical",
+          "markdown": "Weakness or tearing of the [[pelvic floor]] during childbirth or due to chronic increased intra-abdominal pressure can lead to pelvic organ [[prolapse]] and urinary or fecal incontinence."
+        }
+      ],
+      "keyPoints": [
+        "Pelvic floor supports pelvic viscera and prevents prolapse.",
+        "Levator ani consists of iliococcygeus, pubococcygeus, and puborectalis.",
+        "Innervation is via S4 and pudendal nerve branches."
+      ],
+      "questions": [
+        {
+          "question": "What are the three components of the levator ani muscle?",
+          "answer": "Iliococcygeus, pubococcygeus, and puborectalis.",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "title": "Pelvic Fascia and Pelvic Nerves",
+      "pages": [
+        8
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The [[pelvic fascia]] is a connective tissue layer differentiated into [[parietal fascia]] (located between the [[peritoneum]] and the muscles of the pelvic walls and floor) and [[visceral fascia]] (located between the [[peritoneum]] and the viscera, forming important ligaments that help stabilize pelvic organs). The [[Pelvic Nerves]] comprise: 1. The [[sacral plexus]], 2. The [[coccygeal plexus]], 3. The [[superior hypogastric plexus]], 4. Right and left [[inferior hypogastric plexuses]], and 5. Pelvic parts of the [[sympathetic trunks]]."
+        }
+      ],
+      "keyPoints": [
+        "Pelvic fascia is divided into parietal and visceral layers.",
+        "Major neural structures include the sacral and coccygeal plexuses, superior and inferior hypogastric plexuses, and sympathetic trunks."
+      ],
+      "questions": [
+        {
+          "question": "What is the difference between parietal and visceral pelvic fascia?",
+          "answer": "Parietal fascia lies between the peritoneum and the pelvic walls/floor muscles, whereas visceral fascia lies between the peritoneum and viscera, forming stabilizing ligaments.",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "title": "The Sacral Plexus and Its Branches",
+      "pages": [
+        9
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The [[sacral plexus]] lies on the posterior pelvic wall in front of the [[piriformis muscle]]. It is formed from the [[lumbosacral trunk]] and the anterior rami of the first, second, third, and fourth sacral nerves. Its branches are divided into two main groups. First, branches to the lower limb that leave the pelvis through the greater [[sciatic foramen]]: [[sciatic nerve]] (L4-S3, the largest nerve in the body), [[superior gluteal nerve]] (supplying gluteus medius, minimus, and tensor fasciae latae), [[inferior gluteal nerve]] (supplying gluteus maximus), [[nerve to the quadratus femoris muscle]] (also supplying inferior gemellus), [[nerve to the obturator internus muscle]] (also supplying superior gemellus), and [[posterior cutaneous nerve of the thigh]]. Second, branches to pelvic muscles, pelvic viscera, and perineum: [[pudendal nerve]] (S2-S4, leaves via greater sciatic foramen and enters perineum via lesser sciatic foramen), [[nerve to the piriformis muscle]], [[pelvic splanchnic nerves]] (parasympathetic, arising from S2-S4), and [[perforating cutaneous nerve]]."
+        },
+        {
+          "type": "clinical",
+          "markdown": "Injury to the [[sciatic nerve]] or [[pudendal nerve]] can lead to severe motor and sensory deficits in the lower limb or perineum, respectively, affecting gait, continence, and sexual function."
+        }
+      ],
+      "keyPoints": [
+        "Sacral plexus is formed by the lumbosacral trunk and anterior rami of S1-S4.",
+        "Sciatic nerve is the largest branch, exiting via the greater sciatic foramen.",
+        "Pelvic splanchnic nerves provide parasympathetic innervation to the pelvic viscera."
+      ],
+      "questions": [
+        {
+          "question": "Which nerve roots form the pudendal nerve?",
+          "answer": "S2, S3, and S4.",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "title": "The Pelvic Vasculature",
+      "pages": [
+        10
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "The [[arterial blood vessels]] of the pelvis include: 1. [[Internal iliac a.]] (a branch of common iliac a.), 2. [[Median sacral a.]] (a branch of abdominal aorta), 3. [[Ovarian a.]] (in female, a branch of abdominal aorta), and 4. [[Superior rectal a.]] (continuation of inferior mesenteric a.). The [[internal iliac a.]] divides into anterior and posterior divisions, giving off [[visceral]] and [[parietal]] branches. The posterior division gives rise to [[iliolumbar artery]], [[lateral sacral artery]], and [[superior gluteal artery]]. The anterior division gives rise to [[umbilical artery]] (yielding the artery to vas deferens in males and superior vesical artery), [[obturator artery]], [[inferior vesical artery]], [[middle rectal artery]], [[internal pudendal artery]], [[inferior gluteal artery]], [[uterine artery]] (in females), and [[vaginal artery]] (in females)."
+        }
+      ],
+      "keyPoints": [
+        "Internal iliac artery is the primary blood supply to the pelvis, dividing into anterior and posterior divisions.",
+        "Visceral and parietal branches supply pelvic organs, muscles, and the perineum."
+      ],
+      "questions": [
+        {
+          "question": "What are the main branches of the posterior division of the internal iliac artery?",
+          "answer": "Iliolumbar artery, lateral sacral artery, and superior gluteal artery.",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "title": "Pelvic Veins and Figure 9",
+      "pages": [
+        11
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Page 11 displays Figure 9 illustrating the right [[internal iliac artery]] and its branches, followed by the description of the pelvic veins. The [[internal iliac vein]]s join the common iliac vein. The [[iliolumbar vein]]s usually drain directly into the common iliac vein. The [[median sacral vein]] (or middle sacral veins) accompanies the corresponding artery and terminates by joining either the left common iliac vein or the junction of the two common iliac veins. Finally, the [[ovarian vein]]s show asymmetry: the left ovarian vein joins the left [[renal vein]], whereas the right ovarian vein drains directly into the inferior vena cava."
+        },
+        {
+          "type": "diagram",
+          "markdown": "graph TD;\n    A[Aorta] --> B[Common Iliac a.]\n    B --> C[Internal Iliac a.]\n    B --> D[External Iliac a.]\n    C --> E[Posterior Division of Internal Iliac a.]\n    C --> F[Anterior Division of Internal Iliac a.]\n    E --> G[Iliolumbar a.]\n    E --> H[Lateral Sacral a.]\n    E --> I[Superior Gluteal a.]\n    F --> J[a. obturator a.]\n    F --> K[b. umbilical a.]\n    F --> L[c. superior vesical branches: may have a. to ductus deferens or uterine a.]\n    F --> M[d. inferior vesical aa. (vaginal in female)]\n    F --> N[e. middle rectal a.]\n    F --> O[f. medial umbilical ligament]\n    F --> P[g. internal pudendal a.]\n    F --> Q[h. inferior rectal a.]\n    F --> R[i. inferior gluteal a.]\n    C --> S[Lumbosacral Trunk]"
+        }
+      ],
+      "keyPoints": [
+        "Pelvic veins generally follow their corresponding arteries.",
+        "Internal iliac veins join the common iliac vein.",
+        "Iliolumbar veins usually drain into the common iliac vein.",
+        "Median sacral vein accompanies the corresponding artery and joins the left common iliac vein or the junction of the two common iliac veins.",
+        "Left ovarian vein joins the left renal vein, while the right ovarian vein joins the inferior vena cava."
+      ],
+      "questions": [
+        {
+          "question": "Where does the left ovarian vein drain?",
+          "answer": "The left ovarian vein joins the left renal vein.",
+          "page": 11
+        },
+        {
+          "question": "Where do the iliolumbar veins usually drain?",
+          "answer": "They usually drain into the common iliac vein.",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "title": "Pelvic Lymphatic Drainage and References",
+      "pages": [
+        12
+      ],
+      "blocks": [
+        {
+          "type": "explanation",
+          "markdown": "Page 12 outlines the lymphatic drainage of the pelvic structures, which primarily empty into internal iliac lymph nodes and external iliac lymph nodes. It also lists academic references including Lippincott Illustrated Reviews, Oxford, and Kaplan Medical USMLE Step 1 Lecture Notes."
+        }
+      ],
+      "keyPoints": [
+        "Pelvic structures drain into internal iliac lymph nodes and external iliac lymph nodes.",
+        "References include Lippincott Illustrated Reviews, Oxford, and Kaplan Medical."
+      ],
+      "questions": [
+        {
+          "question": "Into which lymph nodes do pelvic structures primarily drain?",
+          "answer": "Internal iliac lymph nodes and external iliac lymph nodes.",
+          "page": 12
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "en": "acetabulum",
+      "ar": "الحُق",
+      "simpleDefinition": "The cup-shaped socket on the hip bone that articulates with the head of the femur.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "android",
+      "ar": "ذكوري الشكل",
+      "simpleDefinition": "The male-type pelvis.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "anthropoid",
+      "ar": "شبيه الإنسان",
+      "simpleDefinition": "A long, narrow, oval-shaped pelvis.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "bonny pelvis",
+      "ar": "الحوض العظمي",
+      "simpleDefinition": "The bony ring formed by the hip bones, sacrum, and coccyx.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "coccyx",
+      "ar": "العصعص",
+      "simpleDefinition": "The small tailbone at the base of the vertebral column.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "cornua",
+      "ar": "قرون",
+      "simpleDefinition": "Horn-like projections of the sacrum and coccyx.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "external iliac lymph nodes",
+      "ar": "عقد لمفية حرقفية ظاهرة",
+      "simpleDefinition": "Lymph nodes receiving drainage primarily from the anterior abdominal wall and lower limbs/pelvis.",
+      "confidence": "high",
+      "page": 12
+    },
+    {
+      "en": "gynecoid",
+      "ar": "نسائي الشكل",
+      "simpleDefinition": "The typical female pelvic shape.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "hip bone",
+      "ar": "عظم الحرقفة / عظم الورك",
+      "simpleDefinition": "Bone formed by the fusion of ilium, ischium, and pubis.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "iliolumbar vein",
+      "ar": "وريد حرقفي قطني",
+      "simpleDefinition": "A vein draining the iliac fossa and lumbar region into the common iliac vein.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "iliopectineal lines",
+      "ar": "الخطوط الحرقفية العانية",
+      "simpleDefinition": "Lines running downward and forward around the inner surface of the ileum.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "ilium",
+      "ar": "الحرقفة",
+      "simpleDefinition": "The large upper part of the hip bone.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "innominate",
+      "ar": "العظم غير المسمى",
+      "simpleDefinition": "The hip bone.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "internal iliac a.",
+      "ar": "الشريان الحرقفي الداخلي",
+      "simpleDefinition": "Main artery supplying the pelvis.",
+      "confidence": "high",
+      "page": 10
+    },
+    {
+      "en": "internal iliac lymph nodes",
+      "ar": "عقد لمفية حرقفية باطنة",
+      "simpleDefinition": "Lymph nodes receiving drainage from pelvic organs and deep perineum.",
+      "confidence": "high",
+      "page": 12
+    },
+    {
+      "en": "internal iliac vein",
+      "ar": "وريد حرجفي باطن",
+      "simpleDefinition": "A large vein draining the pelvic viscera and walls, joining the common iliac vein.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "ischial tuberosities",
+      "ar": "الحدبة الإسكية",
+      "simpleDefinition": "The bony prominences we sit on.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "ischium",
+      "ar": "الإسك",
+      "simpleDefinition": "The lower and back part of the hip bone.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "levator ani",
+      "ar": "العضلة الرافعة للشرج",
+      "simpleDefinition": "Main muscle forming the pelvic floor.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "median sacral vein",
+      "ar": "وريد عجزي متوسط",
+      "simpleDefinition": "A vein accompanying the median sacral artery that drains into the left common iliac vein or venous confluence.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "ovarian vein",
+      "ar": "وريد مبيضين",
+      "simpleDefinition": "The venous drainage of the ovary with asymmetrical termination on the left and right sides.",
+      "confidence": "high",
+      "page": 11
+    },
+    {
+      "en": "pelvic brim",
+      "ar": "حافة الحوض",
+      "simpleDefinition": "The edge dividing the greater and lesser pelvis.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "pelvic cavity",
+      "ar": "تجويف الحوض",
+      "simpleDefinition": "The space enclosed by the pelvic bones between inlet and outlet.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "pelvic floor",
+      "ar": "قاع الحوض",
+      "simpleDefinition": "Muscular layer supporting pelvic organs.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "pelvic inlet",
+      "ar": "مدخل الحوض",
+      "simpleDefinition": "The upper opening of the lesser pelvis.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "pelvic outlet",
+      "ar": "مخرج الحوض",
+      "simpleDefinition": "The lower opening of the lesser pelvis.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "platypelloid",
+      "ar": "مسطح الشكل",
+      "simpleDefinition": "A wide pelvis flattened at the brim.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "pubic bone",
+      "ar": "عظم العانة",
+      "simpleDefinition": "The ventral and anterior part of the hip bone.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "sacral plexus",
+      "ar": "الضفيرة العجزية",
+      "simpleDefinition": "Nerve network supplying the lower limb and pelvis.",
+      "confidence": "high",
+      "page": 9
+    },
+    {
+      "en": "sacral promontory",
+      "ar": "طابق العجز / الطنف العجزي",
+      "simpleDefinition": "The anterior projecting border of the first sacral vertebra.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "sacroiliac joints",
+      "ar": "المفصل العجزي الحرقفي",
+      "simpleDefinition": "Synovial joints linking the sacrum and the hip bone.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "sacrotuberous ligaments",
+      "ar": "الرباط العجزي الحدبي",
+      "simpleDefinition": "Ligaments connecting the sacrum and coccyx to the ischial tuberosity.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "sacrum",
+      "ar": "العجز",
+      "simpleDefinition": "The triangular bone formed by fused vertebrae at the base of the spine.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "symphysis pubis",
+      "ar": "الارتفاق العاني",
+      "simpleDefinition": "The cartilaginous joint connecting the pubic bones anteriorly.",
+      "confidence": "high",
+      "page": 1
+    }
+  ],
+  "warnings": [
+    {
+      "page": 10,
+      "issue": "Typo in lecture slide title: 'Internal ilic a.' instead of 'Internal iliac a.'."
+    }
+  ],
+  "synthesis": {
+    "overview": "This lecture covers the comprehensive anatomy of the bonny pelvis and pelvic cavity, detailing its osteology (hip bones, sacrum, and coccyx), joints, sexual dimorphism, and morphological variations (gynecoid, android, anthropoid, and platypelloid). It also examines the muscular pelvic floor (levator ani and coccygeus), pelvic fascia, neural pathways including the sacral and hypogastric plexuses, and the extensive pelvic vasculature and lymphatic drainage.",
+    "mindMap": "- Bonny Pelvis\n  - Hip Bones\n    - Ilium\n    - Ischium\n    - Pubic bone\n    - Acetabulum\n  - Sacrum\n  - Coccyx\n  - Cavities\n    - Greater (false) pelvis\n    - Lesser (true) pelvis\n  - Pelvic Morphological Types\n    - Gynecoid\n    - Android\n    - Anthropoid\n    - Platypelloid\n- Pelvic Soft Tissues\n  - Pelvic Floor\n    - Levator ani\n    - Coccygeus\n  - Pelvic Fascia\n    - Parietal\n    - Visceral\n  - Pelvic Nerves\n    - Sacral plexus\n    - Coccygeal plexus\n    - Hypogastric plexuses\n- Pelvic Vasculature and Lymphatics\n  - Arteries\n    - Internal iliac artery (Anterior and posterior divisions)\n    - Median sacral, ovarian, superior rectal\n  - Veins\n    - Internal iliac veins, iliolumbar, median sacral, asymmetrical ovarian veins\n  - Lymphatics\n    - Internal and external iliac lymph nodes",
+    "glossary": [
+      {
+        "en": "acetabulum",
+        "ar": "الحُق",
+        "simpleDefinition": "The cup-shaped socket on the hip bone that articulates with the head of the femur.",
+        "confidence": "high",
+        "pages": [
+          1,
+          4
+        ]
+      },
+      {
+        "en": "android",
+        "ar": "ذكوري الشكل",
+        "simpleDefinition": "The male-type pelvis.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "anthropoid",
+        "ar": "شبيه الإنسان",
+        "simpleDefinition": "A long, narrow, oval-shaped pelvis.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "bonny pelvis",
+        "ar": "الحوض العظمي",
+        "simpleDefinition": "The bony ring formed by the hip bones, sacrum, and coccyx.",
+        "confidence": "high",
+        "pages": [
+          1,
+          6
+        ]
+      },
+      {
+        "en": "coccyx",
+        "ar": "العصعص",
+        "simpleDefinition": "The small tailbone at the base of the vertebral column.",
+        "confidence": "high",
+        "pages": [
+          1,
+          6
+        ]
+      },
+      {
+        "en": "cornua",
+        "ar": "قرون",
+        "simpleDefinition": "Horn-like projections of the sacrum and coccyx.",
+        "confidence": "high",
+        "pages": [
+          1,
+          6
+        ]
+      },
+      {
+        "en": "external iliac lymph nodes",
+        "ar": "عقد لمفية حرقفية ظاهرة",
+        "simpleDefinition": "Lymph nodes receiving drainage primarily from the anterior abdominal wall and lower limbs/pelvis.",
+        "confidence": "high",
+        "pages": [
+          12
+        ]
+      },
+      {
+        "en": "gynecoid",
+        "ar": "نسائي الشكل",
+        "simpleDefinition": "The typical female pelvic shape.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "hip bone",
+        "ar": "عظم الحرقفة / عظم الورك",
+        "simpleDefinition": "Bone formed by the fusion of ilium, ischium, and pubis.",
+        "confidence": "high",
+        "pages": [
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "en": "iliolumbar vein",
+        "ar": "وريد حرقفي قطني",
+        "simpleDefinition": "A vein draining the iliac fossa and lumbar region into the common iliac vein.",
+        "confidence": "high",
+        "pages": [
+          11
+        ]
+      },
+      {
+        "en": "iliopectineal lines",
+        "ar": "الخطوط الحرقفية العانية",
+        "simpleDefinition": "Lines running downward and forward around the inner surface of the ileum.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "ilium",
+        "ar": "الحرقفة",
+        "simpleDefinition": "The large upper part of the hip bone.",
+        "confidence": "high",
+        "pages": [
+          1,
+          4
+        ]
+      },
+      {
+        "en": "innominate",
+        "ar": "العظم غير المسمى",
+        "simpleDefinition": "The hip bone.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "internal iliac a.",
+        "ar": "الشريان الحرقفي الداخلي",
+        "simpleDefinition": "Main artery supplying the pelvis.",
+        "confidence": "high",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      {
+        "en": "internal iliac lymph nodes",
+        "ar": "عقد لمفية حرقفية باطنة",
+        "simpleDefinition": "Lymph nodes receiving drainage from pelvic organs and deep perineum.",
+        "confidence": "high",
+        "pages": [
+          12
+        ]
+      },
+      {
+        "en": "internal iliac vein",
+        "ar": "وريد حرجفي باطن",
+        "simpleDefinition": "A large vein draining the pelvic viscera and walls, joining the common iliac vein.",
+        "confidence": "high",
+        "pages": [
+          11
+        ]
+      },
+      {
+        "en": "ischial tuberosities",
+        "ar": "الحدبة الإسكية",
+        "simpleDefinition": "The bony prominences we sit on.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "ischium",
+        "ar": "الإسك",
+        "simpleDefinition": "The lower and back part of the hip bone.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "levator ani",
+        "ar": "العضلة الرافعة للشرج",
+        "simpleDefinition": "Main muscle forming the pelvic floor.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "median sacral vein",
+        "ar": "وريد عجزي متوسط",
+        "simpleDefinition": "A vein accompanying the median sacral artery that drains into the left common iliac vein or venous confluence.",
+        "confidence": "high",
+        "pages": [
+          11
+        ]
+      },
+      {
+        "en": "ovarian vein",
+        "ar": "وريد مبيضين",
+        "simpleDefinition": "The venous drainage of the ovary with asymmetrical termination on the left and right sides.",
+        "confidence": "high",
+        "pages": [
+          11
+        ]
+      },
+      {
+        "en": "pelvic brim",
+        "ar": "حافة الحوض",
+        "simpleDefinition": "The edge dividing the greater and lesser pelvis.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "pelvic cavity",
+        "ar": "تجويف الحوض",
+        "simpleDefinition": "The space enclosed by the pelvic bones between inlet and outlet.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "pelvic floor",
+        "ar": "قاع الحوض",
+        "simpleDefinition": "Muscular layer supporting pelvic organs.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "pelvic inlet",
+        "ar": "مدخل الحوض",
+        "simpleDefinition": "The upper opening of the lesser pelvis.",
+        "confidence": "high",
+        "pages": [
+          1,
+          6
+        ]
+      },
+      {
+        "en": "pelvic outlet",
+        "ar": "مخرج الحوض",
+        "simpleDefinition": "The lower opening of the lesser pelvis.",
+        "confidence": "high",
+        "pages": [
+          2,
+          6
+        ]
+      },
+      {
+        "en": "platypelloid",
+        "ar": "مسطح الشكل",
+        "simpleDefinition": "A wide pelvis flattened at the brim.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "pubic bone",
+        "ar": "عظم العانة",
+        "simpleDefinition": "The ventral and anterior part of the hip bone.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "sacral plexus",
+        "ar": "الضفيرة العجزية",
+        "simpleDefinition": "Nerve network supplying the lower limb and pelvis.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "sacral promontory",
+        "ar": "طابق العجز / الطنف العجزي",
+        "simpleDefinition": "The anterior projecting border of the first sacral vertebra.",
+        "confidence": "high",
+        "pages": [
+          1,
+          6
+        ]
+      },
+      {
+        "en": "sacroiliac joints",
+        "ar": "المفصل العجزي الحرقفي",
+        "simpleDefinition": "Synovial joints linking the sacrum and the hip bone.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "sacrotuberous ligaments",
+        "ar": "الرباط العجزي الحدبي",
+        "simpleDefinition": "Ligaments connecting the sacrum and coccyx to the ischial tuberosity.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "sacrum",
+        "ar": "العجز",
+        "simpleDefinition": "The triangular bone formed by fused vertebrae at the base of the spine.",
+        "confidence": "high",
+        "pages": [
+          1,
+          6
+        ]
+      },
+      {
+        "en": "symphysis pubis",
+        "ar": "الارتفاق العاني",
+        "simpleDefinition": "The cartilaginous joint connecting the pubic bones anteriorly.",
+        "confidence": "high",
+        "pages": [
+          1,
+          2,
+          6
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What three bones fuse at puberty to form the hip bone?",
+        "back": "Ilium, ischium, and pubic bone.",
+        "page": 1
+      },
+      {
+        "front": "What structures form the boundary of the pelvic brim?",
+        "back": "Sacral promontory behind, iliopectineal lines laterally, and symphysis pubis anteriorly.",
+        "page": 1
+      },
+      {
+        "front": "What type of joint is the symphysis pubis?",
+        "back": "Secondary cartilaginous joint.",
+        "page": 2
+      },
+      {
+        "front": "What type of joint is the sacroiliac joint?",
+        "back": "Synovial joint.",
+        "page": 2
+      },
+      {
+        "front": "Which morphological pelvis type is described as the typical female pelvis?",
+        "back": "Gynecoid type.",
+        "page": 3
+      },
+      {
+        "front": "Which pelvic morphological type features a funnel shape with a contracted outlet, resembling a male pelvis?",
+        "back": "Android type.",
+        "page": 3
+      },
+      {
+        "front": "What are the three parts of the levator ani muscle?",
+        "back": "Iliococcygeus, pubococcygeus, and puborectalis.",
+        "page": 7
+      },
+      {
+        "front": "What nerve roots innervate the pelvic surface of the levator ani muscle?",
+        "back": "Ventral ramus of S4.",
+        "page": 7
+      },
+      {
+        "front": "Where does the parietal pelvic fascia lie?",
+        "back": "Between the peritoneum and the muscles of the pelvic walls and floor.",
+        "page": 8
+      },
+      {
+        "front": "What muscle forms the posterior pelvic wall directly in front of which the sacral plexus lies?",
+        "back": "Piriformis muscle.",
+        "page": 9
+      },
+      {
+        "front": "What is the largest nerve in the body arising from the sacral plexus?",
+        "back": "Sciatic nerve (L4-S3).",
+        "page": 9
+      },
+      {
+        "front": "From which nerve roots do the pelvic splanchnic nerves arise?",
+        "back": "S2-S4.",
+        "page": 9
+      },
+      {
+        "front": "What are the three main branches arising from the posterior division of the internal iliac artery?",
+        "back": "Iliolumbar artery, lateral sacral artery, and superior gluteal artery.",
+        "page": 10
+      },
+      {
+        "front": "Where does the left ovarian vein terminate?",
+        "back": "Left renal vein.",
+        "page": 11
+      },
+      {
+        "front": "Where does the right ovarian vein drain directly?",
+        "back": "Inferior vena cava.",
+        "page": 11
+      },
+      {
+        "front": "Into which lymph nodes do pelvic structures primarily drain?",
+        "back": "Internal iliac lymph nodes and external iliac lymph nodes.",
+        "page": 12
+      },
+      {
+        "front": "What morphological pelvic type is wide and flattened at the brim with a forward-pushed sacral promontory?",
+        "back": "Platypelloid type.",
+        "page": 3
+      },
+      {
+        "front": "What shape is the superior pelvic aperture in a male pelvis?",
+        "back": "Heart-shaped.",
+        "page": 2
+      },
+      {
+        "front": "What shape is the superior pelvic aperture in a female pelvis?",
+        "back": "Oval or rounded.",
+        "page": 2
+      },
+      {
+        "front": "Which bone consists of 3-5 fused vertebrae and has an inverted triangle shape with cornua?",
+        "back": "Coccyx.",
+        "page": 1
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "A patient presents with weakness in hip extension and impaired gluteus maximus function following a deep pelvic injury. Which branch of the internal iliac artery or sacral plexus is most directly associated with supplying the gluteus maximus?",
+        "options": [
+          "Superior gluteal nerve",
+          "Inferior gluteal nerve",
+          "Obturator nerve",
+          "Pudendal nerve"
+        ],
+        "correctIndex": 1,
+        "explanation": "The inferior gluteal nerve supplies the gluteus maximus muscle, whereas the superior gluteal nerve supplies the gluteus medius, minimus, and tensor fasciae latae.",
+        "page": 9
+      },
+      {
+        "question": "During anatomical positioning of the pelvis, what is the orientation of the pelvic surface of the symphysis pubis and the anterior surface of the sacrum?",
+        "options": [
+          "Symphysis pubis faces downward and forward; sacrum faces upward and backward",
+          "Symphysis pubis faces upward and backward; sacrum faces forward and downward",
+          "Both face directly anteriorly in the same coronal plane",
+          "Both face directly inferiorly"
+        ],
+        "correctIndex": 1,
+        "explanation": "In the anatomical position, the pubic symphysis faces upward and backward, and the anterior surface of the sacrum is directed forward and downward.",
+        "page": 2
+      },
+      {
+        "question": "Which of the following describes the anatomical characteristics of the anthropoid pelvic type?",
+        "options": [
+          "Wide pelvis flattened at the brim",
+          "Male or funnel-shaped pelvis with a contracted outlet",
+          "Long, narrow, and oval-shaped pelvis",
+          "Typical rounded female pelvis with wide transverse diameter"
+        ],
+        "correctIndex": 2,
+        "explanation": "The anthropoid pelvis is characterized by being long, narrow, and oval shaped.",
+        "page": 3
+      },
+      {
+        "question": "A medical student is tracking venous drainage during a pelvic dissection. Unlike the right ovarian vein, which drains straight into the inferior vena cava, where does the left ovarian vein drain?",
+        "options": [
+          "Left common iliac vein",
+          "Left internal iliac vein",
+          "Left renal vein",
+          "Inferior mesenteric vein"
+        ],
+        "correctIndex": 2,
+        "explanation": "The left ovarian vein joins the left renal vein due to asymmetry, whereas the right ovarian vein drains directly into the inferior vena cava.",
+        "page": 11
+      },
+      {
+        "question": "Which muscle forms part of the pelvic floor (pelvic diaphragm) and has three subdivisions: iliococcygeus, pubococcygeus, and puborectalis?",
+        "options": [
+          "Obturator internus",
+          "Piriformis",
+          "Levator ani",
+          "Coccygeus"
+        ],
+        "correctIndex": 2,
+        "explanation": "The levator ani muscle is subdivided into the iliococcygeus, pubococcygeus, and puborectalis.",
+        "page": 7
+      },
+      {
+        "question": "A patient has an occlusion in the posterior division of the internal iliac artery. Which of the following sets of arteries would be directly affected?",
+        "options": [
+          "Umbilical, obturator, and uterine arteries",
+          "Iliolumbar, lateral sacral, and superior gluteal arteries",
+          "Inferior vesical, middle rectal, and internal pudendal arteries",
+          "Median sacral and superior rectal arteries"
+        ],
+        "correctIndex": 1,
+        "explanation": "The posterior division of the internal iliac artery gives rise to the iliolumbar artery, lateral sacral artery, and superior gluteal artery.",
+        "page": 10
+      },
+      {
+        "question": "What is the structural classification and mobility status of the symphysis pubis joint?",
+        "options": [
+          "Primary cartilaginous joint, freely movable",
+          "Secondary cartilaginous joint, usually immobile",
+          "Synovial plane joint, slightly movable",
+          "Fibrous syndesmosis, completely rigid"
+        ],
+        "correctIndex": 1,
+        "explanation": "The symphysis pubis is a secondary cartilaginous joint that is usually immobile.",
+        "page": 2
+      },
+      {
+        "question": "Which nerve provides parasympathetic innervation to the pelvic viscera and arises from sacral spinal nerve roots S2 to S4?",
+        "options": [
+          "Pudendal nerve",
+          "Pelvic splanchnic nerves",
+          "Superior gluteal nerve",
+          "Obturator nerve"
+        ],
+        "correctIndex": 1,
+        "explanation": "The pelvic splanchnic nerves are parasympathetic nerves arising from S2-S4.",
+        "page": 9
+      },
+      {
+        "question": "Lymphatic drainage from deep pelvic structures primarily empties into which of the following lymph node groups?",
+        "options": [
+          "Superficial inguinal and popliteal lymph nodes",
+          "Aortic and cisterna chyli only",
+          "Internal iliac and external iliac lymph nodes",
+          "Celiac and superior mesenteric lymph nodes"
+        ],
+        "correctIndex": 2,
+        "explanation": "Pelvic structures primarily drain into the internal iliac lymph nodes and external iliac lymph nodes.",
+        "page": 12
+      },
+      {
+        "question": "A clinical presentation of pelvic organ prolapse and urinary incontinence is most directly caused by weakness or tearing of which anatomical structure?",
+        "options": [
+          "Sacroiliac joint capsules",
+          "Pelvic floor (pelvic diaphragm)",
+          "Obturator membrane",
+          "Arcuate line of the ileum"
+        ],
+        "correctIndex": 1,
+        "explanation": "The pelvic floor supports pelvic organs, and damage or weakness leads to prolapse of pelvic contents and incontinence.",
+        "page": 7
+      }
+    ],
+    "clinicalCase": {
+      "stem": "A 34-year-old multiparous woman presents to the urogynecology clinic complaining of a dragging sensation in her pelvis and mild stress urinary incontinence following a difficult vaginal delivery. Physical examination reveals descent of the anterior vaginal wall and weakness of the muscular shelf supporting her pelvic viscera.",
+      "questions": [
+        {
+          "question": "What primary anatomical muscular structure forming the pelvic floor is most likely damaged or weakened in this patient?",
+          "answer": "The levator ani muscle (specifically components such as the pubococcygeus and iliococcygeus)."
+        },
+        {
+          "question": "What are the three specific subdivisions that make up this muscle?",
+          "answer": "Iliococcygeus, pubococcygeus, and puborectalis."
+        },
+        {
+          "question": "Into which primary group of lymph nodes do structures of the pelvic cavity typically drain?",
+          "answer": "Internal iliac lymph nodes and external iliac lymph nodes."
+        }
+      ],
+      "pages": [
+        7,
+        12
+      ],
+      "label": "AI-generated practice case"
+    }
+  },
+  "coverage": {
+    "pages": [
+      {
+        "page": 1,
+        "status": "explained",
+        "sectionTitles": [
+          "Introduction to the Bonny Pelvis and Pelvic Cavities"
+        ]
+      },
+      {
+        "page": 2,
+        "status": "explained",
+        "sectionTitles": [
+          "Pelvic Outlet, Cavity, Orientation, Joints, and Sex Differences"
+        ]
+      },
+      {
+        "page": 3,
+        "status": "explained",
+        "sectionTitles": [
+          "Morphological Types of the Bonny Pelvis"
+        ]
+      },
+      {
+        "page": 4,
+        "status": "explained",
+        "sectionTitles": [
+          "Osteology of the Hip Bone: Lateral Surface"
+        ]
+      },
+      {
+        "page": 5,
+        "status": "explained",
+        "sectionTitles": [
+          "Osteology of the Hip Bone: Internal (Medial) Surface"
+        ]
+      },
+      {
+        "page": 6,
+        "status": "explained",
+        "sectionTitles": [
+          "Osteology of the Bony Pelvis, Sacrum, and Coccyx"
+        ]
+      },
+      {
+        "page": 7,
+        "status": "explained",
+        "sectionTitles": [
+          "The Pelvic Floor and Levator Ani Muscle"
+        ]
+      },
+      {
+        "page": 8,
+        "status": "explained",
+        "sectionTitles": [
+          "Pelvic Fascia and Pelvic Nerves"
+        ]
+      },
+      {
+        "page": 9,
+        "status": "explained",
+        "sectionTitles": [
+          "The Sacral Plexus and Its Branches"
+        ]
+      },
+      {
+        "page": 10,
+        "status": "explained",
+        "sectionTitles": [
+          "The Pelvic Vasculature"
+        ]
+      },
+      {
+        "page": 11,
+        "status": "explained",
+        "sectionTitles": [
+          "Pelvic Veins and Figure 9"
+        ]
+      },
+      {
+        "page": 12,
+        "status": "explained",
+        "sectionTitles": [
+          "Pelvic Lymphatic Drainage and References"
+        ]
+      }
+    ],
+    "explained": 12,
+    "warned": 0,
+    "missing": 0
+  }
+}
