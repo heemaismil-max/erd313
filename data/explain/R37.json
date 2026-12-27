@@ -62,9 +62,9 @@
         }
       ],
       "audio": {
-        "file": "R37-s01.m4a",
-        "durationSeconds": 20.1,
-        "bytes": 84736
+        "file": "R37-s01.mp3",
+        "durationSeconds": 21.9,
+        "bytes": 88077
       }
     },
     {
@@ -122,9 +122,9 @@
         }
       ],
       "audio": {
-        "file": "R37-s02.m4a",
-        "durationSeconds": 49.3,
-        "bytes": 207220
+        "file": "R37-s02.mp3",
+        "durationSeconds": 51.8,
+        "bytes": 207693
       }
     },
     {
@@ -171,9 +171,9 @@
         }
       ],
       "audio": {
-        "file": "R37-s03.m4a",
-        "durationSeconds": 31.1,
-        "bytes": 131123
+        "file": "R37-s03.mp3",
+        "durationSeconds": 30.9,
+        "bytes": 124077
       }
     },
     {
@@ -221,9 +221,9 @@
         }
       ],
       "audio": {
-        "file": "R37-s04.m4a",
-        "durationSeconds": 37.1,
-        "bytes": 156103
+        "file": "R37-s04.mp3",
+        "durationSeconds": 36.6,
+        "bytes": 146829
       }
     },
     {
@@ -271,9 +271,9 @@
         }
       ],
       "audio": {
-        "file": "R37-s05.m4a",
-        "durationSeconds": 39.3,
-        "bytes": 164360
+        "file": "R37-s05.mp3",
+        "durationSeconds": 41.8,
+        "bytes": 167661
       }
     },
     {
@@ -359,9 +359,9 @@
         }
       ],
       "audio": {
-        "file": "R37-s06.m4a",
-        "durationSeconds": 84.2,
-        "bytes": 352643
+        "file": "R37-s06.mp3",
+        "durationSeconds": 86.7,
+        "bytes": 347277
       }
     },
     {
@@ -426,9 +426,9 @@
         }
       ],
       "audio": {
-        "file": "R37-s07.m4a",
-        "durationSeconds": 68.5,
-        "bytes": 286867
+        "file": "R37-s07.mp3",
+        "durationSeconds": 66.3,
+        "bytes": 265677
       }
     },
     {
@@ -476,9 +476,9 @@
         }
       ],
       "audio": {
-        "file": "R37-s08.m4a",
-        "durationSeconds": 55.1,
-        "bytes": 229886
+        "file": "R37-s08.mp3",
+        "durationSeconds": 55.9,
+        "bytes": 224109
       }
     },
     {
@@ -543,9 +543,9 @@
         }
       ],
       "audio": {
-        "file": "R37-s09.m4a",
-        "durationSeconds": 62.6,
-        "bytes": 262034
+        "file": "R37-s09.mp3",
+        "durationSeconds": 65.9,
+        "bytes": 264045
       }
     },
     {
@@ -619,9 +619,9 @@
         }
       ],
       "audio": {
-        "file": "R37-s10.m4a",
-        "durationSeconds": 72.6,
-        "bytes": 303672
+        "file": "R37-s10.mp3",
+        "durationSeconds": 87.0,
+        "bytes": 348237
       }
     },
     {
@@ -740,9 +740,9 @@
         }
       ],
       "audio": {
-        "file": "R37-s11.m4a",
-        "durationSeconds": 113.9,
-        "bytes": 476736
+        "file": "R37-s11.mp3",
+        "durationSeconds": 116.1,
+        "bytes": 464877
       }
     },
     {
@@ -870,99 +870,12 @@
           "answer": "Peau d'orange, meaning orange peel in French.",
           "page": 12
         }
-      ]
-    },
-    {
-      "title": "Lymphatic Drainage and Clinical Correlation of the Breast",
-      "pages": [
-        12
       ],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "Let us talk about the lymphatic drainage of the breast. The central and lateral parts of the gland drain seventy five percent of the lymph into the anterior pectoral axillary lymph nodes [العقد الليمفاوية الإبطية].",
-          "page": 12
-        },
-        {
-          "speaker": "student",
-          "text": "Seventy five percent goes to the axilla? Where does the rest go?",
-          "page": 12
-        },
-        {
-          "speaker": "teacher",
-          "text": "The upper part drains into the apical group of the axillary lymph nodes. The medial part drains into the internal thoracic or parasternal nodes [العقد المجاورة لعظم القص] on both sides.",
-          "page": 12
-        },
-        {
-          "speaker": "student",
-          "text": "Does anything drain into the abdomen?",
-          "page": 12
-        },
-        {
-          "speaker": "teacher",
-          "text": "Yes, the inferio-medial part anastomoses with the subdiaphragmatic abdominal lymphatics. Some lymphatics from the medial part also anastomose with lymphatics of the opposite breast.",
-          "page": 12
-        },
-        {
-          "speaker": "student",
-          "text": "What happens clinically when breast cancer blocks these drainage pathways?",
-          "page": 12
-        },
-        {
-          "speaker": "teacher",
-          "text": "The interlobar fibrous strands may be contracted in cases of breast carcinoma. This leads to pitting of the overlying skin, which we call Peau d'orange, meaning orange peel in French.",
-          "page": 12
-        },
-        {
-          "speaker": "student",
-          "text": "Does it cause the breast to stick to the chest wall too?",
-          "page": 12
-        },
-        {
-          "speaker": "teacher",
-          "text": "Exactly. In some cases of breast carcinoma, invasion of the retromammary or submammary space causes fixation of the breast into the underlying tissue.",
-          "page": 12
-        },
-        {
-          "speaker": "student",
-          "text": "How do these lymphatic pathways look on the diagrams at the bottom?",
-          "page": 12
-        },
-        {
-          "speaker": "teacher",
-          "text": "On figure eight, looking at the anterior view, we see the central axillary nodes and the lateral axillary nodes receiving flow from the breast tissue. Notice the parasternal nodes near the sternum and the lymphatics draining to the opposite side.",
-          "page": 12
-        },
-        {
-          "speaker": "student",
-          "text": "And figure nine shows the sagittal section, right?",
-          "page": 12
-        },
-        {
-          "speaker": "teacher",
-          "text": "Yes, figure nine shows the sagittal section where the retromammary space [الفراغ خلف الثدي] lies right behind the mammary gland and in front of the deep pectoral fascia, separating the breast from the chest wall muscles.",
-          "page": 12
-        }
-      ],
-      "keyPoints": [
-        "Seventy five percent of breast lymph drains to anterior pectoral axillary nodes.",
-        "Upper part drains to apical axillary nodes and medial part to internal thoracic nodes.",
-        "Inferio-medial part connects with subdiaphragmatic lymphatics and contralateral breast.",
-        "Fibrous strand contraction in breast cancer creates Peau d'orange skin pitting.",
-        "Retromammary space invasion causes breast fixation to underlying structures."
-      ],
-      "questions": [
-        {
-          "question": "Where does the majority of lymphatic drainage from the breast go?",
-          "answer": "To the anterior pectoral axillary lymph nodes, accounting for seventy five percent.",
-          "page": 12
-        },
-        {
-          "question": "What causes Peau d'orange in breast carcinoma?",
-          "answer": "Contraction of interlobar fibrous strands leading to pitting of the overlying skin.",
-          "page": 12
-        }
-      ]
+      "audio": {
+        "file": "R37-s12.mp3",
+        "durationSeconds": 137.7,
+        "bytes": 551469
+      }
     }
   ],
   "terms": [
