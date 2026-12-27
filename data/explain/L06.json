@@ -1,0 +1,1567 @@
+{
+  "schemaVersion": "2.0",
+  "lecture": {
+    "id": "L06",
+    "title": "Posterior pituitary",
+    "subject": "Physiology",
+    "sourceFile": "6 slide images from slides/L06",
+    "sourceKind": "images",
+    "pages": 6,
+    "sha256": "8ec61dfd2eaacf9f525584c2dae94f4daf0cb8631adf5f140e2cfd6a4312f5f7",
+    "mode": "mastery",
+    "format": "dialogue",
+    "language": "en"
+  },
+  "generated": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "promptVersions": {
+      "explain": "explain.v13.md",
+      "synthesize": "synthesize.v1.md"
+    },
+    "finishedAt": "2026-12-27T18:58:56.180Z",
+    "requests": 4,
+    "usage": {
+      "inputTokens": 13965,
+      "outputTokens": 12199,
+      "thoughtTokens": 0
+    }
+  },
+  "sections": [
+    {
+      "title": "Posterior Pituitary Hormones and ADH Physiology",
+      "pages": [
+        1,
+        2
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Let us start the posterior pituitary lecture by listing the two main hormones released here, which are antidiuretic hormone [الهرمون المضاد لإدرار البول] or vasopressin, and oxytocin.",
+          "page": 1
+        },
+        {
+          "speaker": "student",
+          "text": "Are those hormones actually made inside the posterior pituitary itself?",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "text": "No, they are only released there. ADH is produced in the cell bodies of the supraoptic nuclei [النواة فوق البصرية], while oxytocin is formed in the paraventricular nuclei in the hypothalamus.",
+          "page": 1
+        },
+        {
+          "speaker": "student",
+          "text": "Got it. So what does ADH do once it is released?",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "text": "At normal physiological concentrations, ADH causes facultative water reabsorption, which decreases water excretion and produces very concentrated urine.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "How does it manage to reabsorb all that water in the kidney?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "It binds to V2 receptors in the late distal tubules and collecting tubules, activating adenylate cyclase to form cAMP, which opens water channels called aquaporins.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "Does it only affect water, or other solutes too?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "It also increases urea reabsorption in the medullary collecting tubules. At high concentrations, it binds V1 receptors on vascular smooth muscle to cause vasoconstriction and raise blood pressure.",
+          "page": 2
+        }
+      ],
+      "keyPoints": [
+        "Two posterior pituitary hormones: ADH and oxytocin",
+        "ADH synthesized in supraoptic nuclei, oxytocin in paraventricular nuclei",
+        "ADH acts on V2 receptors via cAMP and aquaporins to reabsorb water",
+        "High concentrations of ADH cause vasoconstriction via V1 receptors"
+      ],
+      "questions": [
+        {
+          "question": "Where are ADH and oxytocin synthesized?",
+          "answer": "ADH in supraoptic nuclei and oxytocin in paraventricular nuclei of the hypothalamus.",
+          "page": 1
+        },
+        {
+          "question": "Which renal receptors mediate the water reabsorbing effect of ADH?",
+          "answer": "V2 receptors.",
+          "page": 2
+        }
+      ],
+      "audio": {
+        "file": "L06-s01.mp3",
+        "durationSeconds": 88.7,
+        "bytes": 355341
+      }
+    },
+    {
+      "title": "Control of ADH Release and Pathophysiology",
+      "pages": [
+        3,
+        4
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "The main stimulus for ADH release is plasma osmolarity [الاسموزية البلازمية]. Dehydration causes cellular shrinkage in hypothalamic osmoreceptors, which triggers ADH release.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "What happens if blood volume drops instead of osmolarity changing?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "Decreased blood volume reduces firing rates of low-pressure atrial receptors and high-pressure receptors, which removes inhibition on the hypothalamus and causes ADH release.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "And what happens if a patient does not have enough ADH at all?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "They develop diabetes insipidus, which can be neurogenic due to low ADH release, or nephrogenic due to renal insensitivity to ADH.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "What are the classic signs of diabetes insipidus?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "Patients present with polyuria, excreting up to fifteen liters of colorless urine daily, along with intense polydipsia, skin dryness, and dehydration.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "Is the opposite condition possible, like too much ADH?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, hypersecretion leads to the syndrome of inappropriate ADH secretion, or SIADH, often caused by brain tumors or lung malignancies.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "What are the clinical findings in SIADH?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "Excess ADH causes water retention, expanded ECF volume [حجم السائل خارج الخلايا], and dilutional hyponatremia because sodium is lost in urine.",
+          "page": 4
+        }
+      ],
+      "keyPoints": [
+        "ADH release controlled by plasma osmolarity and ECF volume",
+        "Diabetes insipidus classified into neurogenic and nephrogenic forms",
+        "SIADH causes water intoxication, small concentrated urine, and hyponatremia"
+      ],
+      "questions": [
+        {
+          "question": "What is the difference between neurogenic and nephrogenic diabetes insipidus?",
+          "answer": "Neurogenic is caused by decreased ADH release, while nephrogenic is caused by renal insensitivity to ADH.",
+          "page": 3
+        },
+        {
+          "question": "Why does hyponatremia occur in SIADH?",
+          "answer": "Due to dilution of sodium in the expanded ECF volume and renal sodium loss.",
+          "page": 4
+        }
+      ],
+      "audio": {
+        "file": "L06-s02.mp3",
+        "durationSeconds": 84.4,
+        "bytes": 338061
+      }
+    },
+    {
+      "title": "Control of ADH Secretion Diagram",
+      "pages": [
+        4
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Looking at the diagram on this slide, let us walk through the feedback loops. At the top left, dehydration [الجفاف] increases blood osmotic concentration.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "And that triggers the osmoreceptors in the hypothalamus, right?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "Exactly. Those osmoreceptors [مستقبلات الاسموزية] stimulate neurosecretory cells to make ADH, which is then released from the posterior pituitary into the blood.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "Where does the released hormone go next in the diagram?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "It travels to the kidney to reduce urine volume through water retention, which creates a negative feedback loop to lower osmolarity back down.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "And on the right side, it shows blood volume and pressure changes doing the same thing.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "Spot on. Low blood volume also stimulates ADH release, leading to vasoconstriction and higher blood pressure, completing the second negative feedback loop.",
+          "page": 4
+        }
+      ],
+      "keyPoints": [
+        "Osmotic concentration changes stimulate hypothalamic osmoreceptors",
+        "Decreased blood volume and pressure stimulate independent pathways for ADH release",
+        "Water retention and vasoconstriction act via negative feedback to restore homeostasis"
+      ],
+      "questions": [
+        {
+          "question": "What are the dual stimuli leading to ADH release shown in the diagram?",
+          "answer": "Increased blood osmotic concentration and lowered blood volume and pressure.",
+          "page": 4
+        }
+      ],
+      "audio": {
+        "file": "L06-s03.mp3",
+        "durationSeconds": 54.6,
+        "bytes": 219021
+      }
+    },
+    {
+      "title": "Oxytocin Hormone and Control of Release",
+      "pages": [
+        5
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Now let us move to oxytocin, a neuropeptide synthesized by the paraventricular nuclei of the hypothalamus and released from the posterior pituitary.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "text": "What does oxytocin do on the pregnant uterus?",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "It produces rhythmic contractions of the myometrium [عضلات الرحم] to help expel the baby during labor and promotes uterine involution afterward.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "text": "Does it have any function outside of labor?",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "In the non-pregnant uterus, it aids sperm transport during coitus. In the breast, it causes myoepithelial cell contraction for milk ejection during lactation.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "text": "What about in males?",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "De masshab! ده مش في المحاضرة، بس... oxytocin levels peak during ejaculation to help contract smooth muscle in the vas deferens.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "text": "How is the release of oxytocin controlled?",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "It is controlled by unconditioned reflexes, where labor begins when the fetal head dilates the uterine cervix, sending nervous signals to release oxytocin.",
+          "page": 5
+        }
+      ],
+      "keyPoints": [
+        "Oxytocin synthesized in paraventricular nuclei",
+        "Functions include pregnant uterine contractions, milk ejection, and sperm transport",
+        "Controlled by unconditioned reflexes such as cervical dilation during labor"
+      ],
+      "questions": [
+        {
+          "question": "What is the primary stimulus for oxytocin release during childbirth?",
+          "answer": "Dilatation of the uterine cervix by the head of the fetus.",
+          "page": 5
+        },
+        {
+          "question": "How does oxytocin assist in lactation?",
+          "answer": "By causing contraction of the myoepithelial cells lining the mammary alveoli and ducts.",
+          "page": 5
+        }
+      ],
+      "audio": {
+        "file": "L06-s04.mp3",
+        "durationSeconds": 57.6,
+        "bytes": 230733
+      }
+    },
+    {
+      "title": "Neuroendocrine Reflex and Conditioned Reflexes",
+      "pages": [
+        6
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Let us move to another example of a neuroendocrine reflex [منعكس عصبي صمراوي], which is the suckling reflex. Stimulation of tactile receptors in the areola around the nipples of the lactating breast starts the pathway.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "Does this happen only during actual feeding, or can it be triggered by other things too?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Breastfeeding initiates sensory impulses that travel to the spinal cord and then to the oxytocin-producing neurons in the hypothalamus. This leads to the release of oxytocin that produces milk ejection through a positive feedback loop.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "And what about conditioned reflexes? How do they fit into milk ejection?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Conditioned reflexes are acquired reflexes that develop by learning and training, and they need an intact cerebral cortex [قشرة المخ]. Because of this, milk ejection in lactating women may occur simply in response to the sight or sound of a baby.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "So the cerebral cortex overrides the spinal pathway when the mother hears her baby crying?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Exactly, the higher centers send signals down to the hypothalamus based on past experience and sensory cues, triggering oxytocin release before suckling even starts.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "That makes total sense. So both physical touch and learned cues end up hitting the exact same oxytocin neurons.",
+          "page": 6
+        }
+      ],
+      "keyPoints": [
+        "Suckling stimulates tactile receptors in the areola of the lactating breast.",
+        "Sensory impulses travel through the spinal cord to the hypothalamus to release oxytocin.",
+        "Conditioned reflexes require an intact cerebral cortex and can trigger milk ejection from the sight or sound of a baby."
+      ],
+      "questions": [
+        {
+          "question": "What neural structure is required for conditioned reflexes like milk ejection in response to a baby's cry?",
+          "answer": "An intact cerebral cortex.",
+          "page": 6
+        },
+        {
+          "question": "What is the initial physiological trigger for the suckling reflex?",
+          "answer": "Stimulation of tactile receptors in the areola around the nipples of the lactating breast.",
+          "page": 6
+        }
+      ],
+      "audio": {
+        "file": "L06-s05.mp3",
+        "durationSeconds": 69.9,
+        "bytes": 280173
+      }
+    }
+  ],
+  "terms": [
+    {
+      "en": "cerebral cortex",
+      "ar": "قشرة المخ",
+      "simpleDefinition": "The outer layer of the brain responsible for higher functions like learning and conditioned reflexes.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "ECF volume",
+      "ar": "حجم السائل خارج الخلايا",
+      "simpleDefinition": "The amount of fluid outside of cells in the body.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "myometrium",
+      "ar": "عضلات الرحم",
+      "simpleDefinition": "The muscular tissue of the uterus.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "neuroendocrine reflex",
+      "ar": "منعكس عصبي صمراوي",
+      "simpleDefinition": "A reflex where a neural stimulus causes a hormone release from an endocrine gland.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "supraoptic nuclei",
+      "ar": "النواة فوق البصرية",
+      "simpleDefinition": "Hypothalamic cell group that produces ADH.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "antidiuretic hormone",
+      "ar": "الهرمون المضاد لإدرار البول",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "vasopressin",
+      "ar": "فازوبريسين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "oxytocin",
+      "ar": "أوكسيتوسين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "paraventricular nuclei",
+      "ar": "النواة مجاورة البطين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hypothalamus",
+      "ar": "تحت المهاد",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "facultative water reabsorption",
+      "ar": "امتصاص الماء الاختياري",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "V2 receptors",
+      "ar": "مستقبلات في-2",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "late distal tubules",
+      "ar": "الأنابيب الملتقوية البعيدة المتأخرة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "collecting tubules",
+      "ar": "الأنابيب الجامعة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "adenylate cyclase",
+      "ar": "أديناجيل سيكلاز",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "cAMP",
+      "ar": "حلقي أدينوسين أحادي الفوسفات",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "aquaporins",
+      "ar": "قنوات الماء",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "urea reabsorption",
+      "ar": "امتصاص اليوريا",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "medullary collecting tubules",
+      "ar": "الأنابيب الجامعة النخاعية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "V1 receptors",
+      "ar": "مستقبلات في-1",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "vascular smooth muscle",
+      "ar": "العضلات الملساء الوعائية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "vasoconstriction",
+      "ar": "تضيق الأوعية الدموية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "blood pressure",
+      "ar": "ضغط الدم",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "plasma osmolarity",
+      "ar": "الاسموزية البلازمية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "dehydration",
+      "ar": "الجفاف",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "osmoreceptors",
+      "ar": "مستقبلات الاسموزية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "blood volume",
+      "ar": "حجم الدم",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "atrial receptors",
+      "ar": "المستقبلات الأذينية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "diabetes insipidus",
+      "ar": "السكري الكاذب",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "neurogenic",
+      "ar": "منشأ عصبي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "nephrogenic",
+      "ar": "منشأ كلوي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "polyuria",
+      "ar": "بوال",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "polydipsia",
+      "ar": "عطش شديد",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hypersecretion",
+      "ar": "فرط الإفراز",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "SIADH",
+      "ar": "متلازمة الإفراز الغير مناسب للهرمون المضاد لإدرار البول",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "brain tumors",
+      "ar": "أورام المخ",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "lung malignancies",
+      "ar": "أورام الرئة الخبيثة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "water retention",
+      "ar": "احتباس الماء",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "dilutional hyponatremia",
+      "ar": "نقص صوديوم الدم التخفيفي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "neuropeptide",
+      "ar": "ببتيد عصبي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "uterine involution",
+      "ar": "عودة الرحم لحجمه الطبيعي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "coitus",
+      "ar": "الجماع",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "myoepithelial cells",
+      "ar": "خلايا عضلية ظرفية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "milk ejection",
+      "ar": "قذف الحليب",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "lactation",
+      "ar": "الرضاعة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "ejaculation",
+      "ar": "القذف",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "vas deferens",
+      "ar": "الأسهر",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "uterine cervix",
+      "ar": "عنق الرحم",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "suckling reflex",
+      "ar": "منعكس الرضاعة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "tactile receptors",
+      "ar": "مستقبلات اللمس",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "areola",
+      "ar": "هالة الثدي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "spinal cord",
+      "ar": "الحبل الشوكي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "positive feedback loop",
+      "ar": "حلقة التلقيم الراجع الإيجابي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "conditioned reflexes",
+      "ar": "منعكسات مشروطة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    }
+  ],
+  "warnings": [],
+  "synthesis": {
+    "overview": "This lecture covers the physiological synthesis, release, and control mechanisms of posterior pituitary hormones—antidiuretic hormone (ADH) and oxytocin—along with their associated clinical pathophysiology including diabetes insipidus, SIADH, and neuroendocrine/conditioned reflex pathways.",
+    "mindMap": "- Posterior Pituitary Hormones\n  - Antidiuretic Hormone (ADH / Vasopressin)\n    - Synthesis: Supraoptic nuclei in hypothalamus\n    - Receptors & Mechanisms\n      - V2 receptors: late distal and collecting tubules, cAMP, aquaporins, water reabsorption\n      - Medullary collecting tubules: urea reabsorption\n      - V1 receptors: vascular smooth muscle, high concentrations cause vasoconstriction and raise blood pressure\n    - Control of Release\n      - Plasma osmolarity: dehydration causes hypothalamic osmoreceptor firing\n      - Blood volume/pressure: low volume decreases atrial/high-pressure receptor firing\n    - Pathophysiology\n      - Diabetes insipidus: neurogenic (low ADH) vs nephrogenic (renal insensitivity), features include polyuria and polydipsia\n      - SIADH: hypersecretion from brain tumors or lung malignancies, water retention, ECF expansion, dilutional hyponatremia\n  - Oxytocin\n    - Synthesis: Paraventricular nuclei in hypothalamus\n    - Functions\n      - Pregnant uterus: myometrial contractions during labor and uterine involution\n      - Non-pregnant uterus: sperm transport during coitus\n      - Breasts: myoepithelial contraction for milk ejection\n      - Males: peak during ejaculation, vas deferens smooth muscle\n    - Control and Reflexes\n      - Unconditioned reflex: cervical dilation by fetal head\n      - Suckling reflex: tactile areolar receptors, spinal cord, hypothalamic release, positive feedback\n      - Conditioned reflex: requires intact cerebral cortex, triggered by sight or sound of baby",
+    "glossary": [
+      {
+        "en": "cerebral cortex",
+        "ar": "قشرة المخ",
+        "simpleDefinition": "The outer layer of the brain responsible for higher functions like learning and conditioned reflexes.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "ECF volume",
+        "ar": "حجم السائل خارج الخلايا",
+        "simpleDefinition": "The amount of fluid outside of cells in the body.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "myometrium",
+        "ar": "عضلات الرحم",
+        "simpleDefinition": "The muscular tissue of the uterus.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "neuroendocrine reflex",
+        "ar": "منعكس عصبي صمراوي",
+        "simpleDefinition": "A reflex where a neural stimulus causes a hormone release from an endocrine gland.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "supraoptic nuclei",
+        "ar": "النواة فوق البصرية",
+        "simpleDefinition": "Hypothalamic cell group that produces ADH.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "antidiuretic hormone",
+        "ar": "الهرمون المضاد لإدرار البول",
+        "simpleDefinition": "Hormone that promotes water reabsorption in the kidneys.",
+        "confidence": "high",
+        "pages": [
+          1,
+          2
+        ]
+      },
+      {
+        "en": "vasopressin",
+        "ar": "فازوبريسين",
+        "simpleDefinition": "Alternative name for ADH highlighting its blood pressure-raising effects.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "oxytocin",
+        "ar": "أوكسيتوسين",
+        "simpleDefinition": "Posterior pituitary hormone involved in uterine contractions and milk ejection.",
+        "confidence": "high",
+        "pages": [
+          1,
+          5
+        ]
+      },
+      {
+        "en": "paraventricular nuclei",
+        "ar": "النواة مجاورة البطين",
+        "simpleDefinition": "Hypothalamic cell group that produces oxytocin.",
+        "confidence": "high",
+        "pages": [
+          1,
+          5
+        ]
+      },
+      {
+        "en": "hypothalamus",
+        "ar": "تحت المهاد",
+        "simpleDefinition": "Brain region controlling hormone synthesis for the posterior pituitary.",
+        "confidence": "high",
+        "pages": [
+          1,
+          3
+        ]
+      },
+      {
+        "en": "facultative water reabsorption",
+        "ar": "امتصاص الماء الاختياري",
+        "simpleDefinition": "Variable water reabsorption regulated by ADH.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "V2 receptors",
+        "ar": "مستقبلات في-2",
+        "simpleDefinition": "Renal tubular receptors mediating water reabsorption via cAMP.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "late distal tubules",
+        "ar": "الأنابيب الملتقوية البعيدة المتأخرة",
+        "simpleDefinition": "Site in the nephron where ADH acts.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "collecting tubules",
+        "ar": "الأنابيب الجامعة",
+        "simpleDefinition": "Renal structures responding to ADH for water conservation.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "adenylate cyclase",
+        "ar": "أديناجيل سيكلاز",
+        "simpleDefinition": "Enzyme activated by V2 receptor binding to generate cAMP.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "cAMP",
+        "ar": "حلقي أدينوسين أحادي الفوسفات",
+        "simpleDefinition": "Second messenger mediating aquaporin activation.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "aquaporins",
+        "ar": "قنوات الماء",
+        "simpleDefinition": "Water channels opened by ADH action.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "urea reabsorption",
+        "ar": "امتصاص اليوريا",
+        "simpleDefinition": "Process enhanced by ADH in medullary collecting tubules.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "medullary collecting tubules",
+        "ar": "الأنابيب الجامعة النخاعية",
+        "simpleDefinition": "Collecting tubules located in the renal medulla.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "V1 receptors",
+        "ar": "مستقبلات في-1",
+        "simpleDefinition": "Vascular smooth muscle receptors mediating vasoconstriction at high ADH levels.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "vascular smooth muscle",
+        "ar": "العضلات الملساء الوعائية",
+        "simpleDefinition": "Smooth muscle tissue found in blood vessel walls.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "vasoconstriction",
+        "ar": "تضيق الأوعية الدموية",
+        "simpleDefinition": "Narrowing of blood vessels leading to increased blood pressure.",
+        "confidence": "high",
+        "pages": [
+          2,
+          4
+        ]
+      },
+      {
+        "en": "blood pressure",
+        "ar": "ضغط الدم",
+        "simpleDefinition": "Force exerted by circulating blood on vessel walls.",
+        "confidence": "high",
+        "pages": [
+          2,
+          4
+        ]
+      },
+      {
+        "en": "plasma osmolarity",
+        "ar": "الاسموزية البلازمية",
+        "simpleDefinition": "Concentration of solutes in blood plasma.",
+        "confidence": "high",
+        "pages": [
+          2,
+          4
+        ]
+      },
+      {
+        "en": "dehydration",
+        "ar": "الجفاف",
+        "simpleDefinition": "Condition of excessive water loss from the body.",
+        "confidence": "high",
+        "pages": [
+          2,
+          4
+        ]
+      },
+      {
+        "en": "osmoreceptors",
+        "ar": "مستقبلات الاسموزية",
+        "simpleDefinition": "Hypothalamic receptors sensing changes in blood osmotic concentration.",
+        "confidence": "high",
+        "pages": [
+          2,
+          4
+        ]
+      },
+      {
+        "en": "blood volume",
+        "ar": "حجم الدم",
+        "simpleDefinition": "Total amount of blood circulating within the vascular system.",
+        "confidence": "high",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "en": "atrial receptors",
+        "ar": "المستقبلات الأذينية",
+        "simpleDefinition": "Low-pressure receptors in the heart chambers sensing blood volume.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "diabetes insipidus",
+        "ar": "السكري الكاذب",
+        "simpleDefinition": "Condition characterized by excessive dilute urine and thirst due to ADH deficiency or resistance.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "neurogenic",
+        "ar": "منشأ عصبي",
+        "simpleDefinition": "Caused by a defect in nerve or central hormone release.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "nephrogenic",
+        "ar": "منشأ كلوي",
+        "simpleDefinition": "Caused by renal tissue unresponsiveness to a hormone.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "polyuria",
+        "ar": "بوال",
+        "simpleDefinition": "Production of abnormally large volumes of dilute urine.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "polydipsia",
+        "ar": "عطش شديد",
+        "simpleDefinition": "Abnormally great thirst.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "hypersecretion",
+        "ar": "فرط الإفراز",
+        "simpleDefinition": "Excessive production and release of a hormone.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "SIADH",
+        "ar": "متلازمة الإفراز الغير مناسب للهرمون المضاد لإدرار البول",
+        "simpleDefinition": "Syndrome caused by excess ADH leading to water retention and dilutional hyponatremia.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "brain tumors",
+        "ar": "أورام المخ",
+        "simpleDefinition": "Neoplasms within the brain that can trigger SIADH.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "lung malignancies",
+        "ar": "أورام الرئة الخبيثة",
+        "simpleDefinition": "Cancerous lung conditions associated with ectopic hormone production or SIADH.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "water retention",
+        "ar": "احتباس الماء",
+        "simpleDefinition": "Abnormal accumulation of water in the body.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "dilutional hyponatremia",
+        "ar": "نقص صوديوم الدم التخفيفي",
+        "simpleDefinition": "Low blood sodium caused by excess water dilution and renal sodium loss.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "neuropeptide",
+        "ar": "ببتيد عصبي",
+        "simpleDefinition": "Peptide used by neurons to communicate or act as a hormone.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "uterine involution",
+        "ar": "عودة الرحم لحجمه الطبيعي",
+        "simpleDefinition": "The return of the uterus to its non-pregnant size and state after birth.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "coitus",
+        "ar": "الجماع",
+        "simpleDefinition": "Sexual intercourse.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "myoepithelial cells",
+        "ar": "خلايا عضلية ظرفية",
+        "simpleDefinition": "Contractile epithelial cells surrounding mammary alveoli and ducts.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "milk ejection",
+        "ar": "قذف الحليب",
+        "simpleDefinition": "The expulsion of milk from the mammary alveoli during lactation.",
+        "confidence": "high",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "en": "lactation",
+        "ar": "الرضاعة",
+        "simpleDefinition": "The secretion of milk by the mammary glands.",
+        "confidence": "high",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "en": "ejaculation",
+        "ar": "القذف",
+        "simpleDefinition": "Discharge of semen from the male reproductive tract.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "vas deferens",
+        "ar": "الأسهر",
+        "simpleDefinition": "Tube that carries sperm from the epididymis.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "uterine cervix",
+        "ar": "عنق الرحم",
+        "simpleDefinition": "Lower cylindrical portion of the uterus.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "suckling reflex",
+        "ar": "منعكس الرضاعة",
+        "simpleDefinition": "Neuroendocrine reflex initiating milk ejection upon nipple stimulation.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "tactile receptors",
+        "ar": "مستقبلات اللمس",
+        "simpleDefinition": "Sensory receptors responding to touch.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "areola",
+        "ar": "هالة الثدي",
+        "simpleDefinition": "Colored circular area surrounding the nipple.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "spinal cord",
+        "ar": "الحبل الشوكي",
+        "simpleDefinition": "Major neural pathway connecting peripheral sensors to the brain.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "positive feedback loop",
+        "ar": "حلقة التلقيم الراجع الإيجابي",
+        "simpleDefinition": "Control loop that amplifies the initiating response.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "conditioned reflexes",
+        "ar": "منعكسات مشروطة",
+        "simpleDefinition": "Learned reflexes requiring the cerebral cortex.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "Where are ADH and oxytocin synthesized in the brain?",
+        "back": "ADH is synthesized in the supraoptic nuclei, and oxytocin is synthesized in the paraventricular nuclei of the hypothalamus.",
+        "page": 1
+      },
+      {
+        "front": "Which renal receptors bind ADH to mediate water reabsorption?",
+        "back": "V2 receptors located in the late distal tubules and collecting tubules.",
+        "page": 2
+      },
+      {
+        "front": "What intracellular second messenger system does the V2 receptor activate?",
+        "back": "Adenylate cyclase, which forms cAMP to open aquaporin water channels.",
+        "page": 2
+      },
+      {
+        "front": "What is the effect of high concentrations of ADH on blood vessels?",
+        "back": "It binds V1 receptors on vascular smooth muscle to cause vasoconstriction and raise blood pressure.",
+        "page": 2
+      },
+      {
+        "front": "What is the primary physiological stimulus for ADH release regarding body fluids?",
+        "back": "Increased plasma osmolarity leading to cellular shrinkage of hypothalamic osmoreceptors.",
+        "page": 2
+      },
+      {
+        "front": "How do changes in blood volume affect ADH release?",
+        "back": "Decreased blood volume reduces firing rates of atrial and high-pressure receptors, removing hypothalamic inhibition and triggering ADH release.",
+        "page": 3
+      },
+      {
+        "front": "What are the two major forms of diabetes insipidus?",
+        "back": "Neurogenic (due to low ADH release) and nephrogenic (due to renal insensitivity to ADH).",
+        "page": 3
+      },
+      {
+        "front": "What are the classic clinical presentations of diabetes insipidus?",
+        "back": "Polyuria (up to 15 liters of colorless urine daily), intense polydipsia, skin dryness, and dehydration.",
+        "page": 3
+      },
+      {
+        "front": "What is SIADH and what are two common causes?",
+        "back": "Syndrome of inappropriate ADH secretion; commonly caused by brain tumors or lung malignancies.",
+        "page": 4
+      },
+      {
+        "front": "Why does hyponatremia occur in SIADH?",
+        "back": "Due to dilution of sodium within an expanded ECF volume and concurrent renal sodium loss.",
+        "page": 4
+      },
+      {
+        "front": "What are the main functions of oxytocin on the pregnant uterus?",
+        "back": "Produces rhythmic contractions of the myometrium during labor and promotes uterine involution afterward.",
+        "page": 5
+      },
+      {
+        "front": "How does oxytocin assist in lactation within the breast?",
+        "back": "It causes contraction of myoepithelial cells lining the mammary alveoli and ducts to eject milk.",
+        "page": 5
+      },
+      {
+        "front": "What is the unconditioned reflex stimulus that triggers oxytocin release during childbirth?",
+        "back": "Dilatation of the uterine cervix by the head of the fetus.",
+        "page": 5
+      },
+      {
+        "front": "What initiates the suckling reflex pathway?",
+        "back": "Stimulation of tactile receptors in the areola around the nipples of the lactating breast.",
+        "page": 6
+      },
+      {
+        "front": "What neural structure is required for conditioned reflexes like milk ejection in response to a baby's cry?",
+        "back": "An intact cerebral cortex.",
+        "page": 6
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "A researcher is studying the molecular mechanisms of antidiuretic hormone in isolated nephron segments. Which specific signaling cascade is directly activated upon ADH binding to its primary renal tubular receptor?",
+        "options": [
+          "V1 receptor activation leading to phospholipase C and calcium release",
+          "V2 receptor activation stimulating adenylate cyclase to produce cAMP",
+          "V2 receptor activation inhibiting cyclic GMP synthesis",
+          "V1 receptor activation opening voltage-gated potassium channels"
+        ],
+        "correctIndex": 1,
+        "explanation": "ADH binds to V2 receptors in the late distal and collecting tubules, activating adenylate cyclase to form cAMP, which subsequently opens aquaporin water channels.",
+        "page": 2
+      },
+      {
+        "question": "A patient presents with severe polyuria and intense polydipsia following a traumatic head injury. Laboratory tests reveal normal plasma osmolarity regulation failure due to an isolated deficiency of hormone synthesis in the supraoptic nuclei. What is the most precise classification of this disorder?",
+        "options": [
+          "Nephrogenic diabetes insipidus",
+          "Syndrome of inappropriate ADH secretion (SIADH)",
+          "Neurogenic diabetes insipidus",
+          "Primary polydipsia with medullary wash-out"
+        ],
+        "correctIndex": 2,
+        "explanation": "Deficient ADH release stemming from hypothalamic pathology (supraoptic nuclei) is classified as neurogenic diabetes insipidus.",
+        "page": 3
+      },
+      {
+        "question": "During a severe hemorrhage, blood volume drops markedly. Which immediate neural feedback mechanism contributes to maintaining arterial pressure through the posterior pituitary?",
+        "options": [
+          "Increased firing of low-pressure atrial receptors that stimulate direct hypothalamic oxytocin secretion",
+          "Decreased firing of atrial and high-pressure receptors that removes hypothalamic inhibition, leading to ADH release and vasoconstriction",
+          "Activation of renal baroreceptors that directly secrete aldosterone into the systemic circulation",
+          "Enhanced parasympathetic output to suppress aquaporin insertion"
+        ],
+        "correctIndex": 1,
+        "explanation": "Decreased blood volume reduces firing rates of low-pressure atrial and high-pressure receptors, which removes inhibition on the hypothalamus, causing ADH release and subsequent V1-mediated vasoconstriction.",
+        "page": 3
+      },
+      {
+        "question": "A patient with an inoperable lung malignancy develops lethargy and confusion. Laboratory results show profound hyponatremia, expanded ECF volume, and small volumes of highly concentrated urine. Which underlying pathophysiological state explains these findings?",
+        "options": [
+          "Neurogenic diabetes insipidus due to posterior pituitary destruction",
+          "SIADH caused by ectopic hypersecretion of ADH leading to water retention and dilutional hyponatremia",
+          "Nephrogenic diabetes insipidus with salt-wasting nephropathy",
+          "Osmoreceptor insensitivity resulting in primary dehydration"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lung malignancies can cause SIADH, characterized by hypersecretion of ADH, water retention, expanded ECF volume, and dilutional hyponatremia with concentrated urine.",
+        "page": 4
+      },
+      {
+        "question": "During the second stage of labor, rhythmic myometrial contractions become increasingly vigorous. What initiates the neuroendocrine reflex responsible for the surge in oxytocin release at this stage?",
+        "options": [
+          "Tactile stimulation of the areola by the neonate",
+          "Dilatation of the uterine cervix by the head of the fetus",
+          "Increased osmolarity sensed by hypothalamic osmoreceptors",
+          "Cerebral cortex processing of maternal auditory cues"
+        ],
+        "correctIndex": 1,
+        "explanation": "Labor begins when the fetal head dilates the uterine cervix, sending unconditioned reflex nervous signals that trigger oxytocin release.",
+        "page": 5
+      },
+      {
+        "question": "A nursing mother experiences milk ejection simply upon hearing her baby cry in the next room. Which anatomical structure and physiological reflex type govern this response?",
+        "options": [
+          "Spinal cord reflex arc operating independently of higher centers",
+          "An intact cerebral cortex mediating a conditioned reflex that overrides lower pathways",
+          "Atrial baroreceptor reflex loop acting on paraventricular nuclei",
+          "Unconditioned cervical dilation reflex"
+        ],
+        "correctIndex": 1,
+        "explanation": "Conditioned reflexes develop through learning and training and require an intact cerebral cortex, allowing sensory cues like a baby's cry to trigger milk ejection.",
+        "page": 6
+      },
+      {
+        "question": "In the medullary collecting tubules, ADH exerts a dual renal action at normal physiological concentrations. Besides water reabsorption, what specific solute transport is enhanced?",
+        "options": [
+          "Sodium reabsorption",
+          "Potassium secretion",
+          "Urea reabsorption",
+          "Hydrogen ion excretion"
+        ],
+        "correctIndex": 2,
+        "explanation": "At normal physiological concentrations, ADH causes facultative water reabsorption and also increases urea reabsorption in the medullary collecting tubules.",
+        "page": 2
+      },
+      {
+        "question": "A pharmacologist is evaluating a synthetic analogue designed to bind vascular smooth muscle receptors at high doses. Which receptor subtype and resultant systemic effect should be anticipated?",
+        "options": [
+          "V1 receptors causing vasoconstriction",
+          "V2 receptors causing vasodilation",
+          "Oxytocin receptors causing myometrial relaxation",
+          "Atrial receptors causing natriuresis"
+        ],
+        "correctIndex": 0,
+        "explanation": "At high concentrations, ADH binds V1 receptors on vascular smooth muscle to cause vasoconstriction and raise blood pressure.",
+        "page": 2
+      },
+      {
+        "question": "During the suckling reflex, sensory impulses travel from tactile areolar receptors through which intermediate neural relay before reaching the hypothalamus?",
+        "options": [
+          "The cerebral cortex sensory strip exclusively",
+          "The spinal cord",
+          "The vagus nerve directly to the medulla",
+          "The sympathetic trunk ganglia"
+        ],
+        "correctIndex": 1,
+        "explanation": "Breastfeeding initiates sensory impulses that travel to the spinal cord and then to the oxytocin-producing neurons in the hypothalamus.",
+        "page": 6
+      },
+      {
+        "question": "Which specific hypothalamic nuclei are responsible for producing antidiuretic hormone versus oxytocin, respectively?",
+        "options": [
+          "Paraventricular nuclei for ADH; supraoptic nuclei for oxytocin",
+          "Supraoptic nuclei for ADH; paraventricular nuclei for oxytocin",
+          "Supraoptic nuclei for both hormones",
+          "Paraventricular nuclei for both hormones"
+        ],
+        "correctIndex": 1,
+        "explanation": "ADH is produced in the cell bodies of the supraoptic nuclei, while oxytocin is formed in the paraventricular nuclei in the hypothalamus.",
+        "page": 1
+      }
+    ],
+    "clinicalCase": {
+      "stem": "A 32-year-old postpartum woman is brought to the endocrine clinic by her husband. Three days after delivering her first child, she notes she can trigger milk flow merely by hearing her infant start to cry from another room. She also reports that during labor, strong rhythmic uterine contractions successfully delivered the baby and facilitated subsequent uterine involution. Baseline laboratory investigations and electrolyte panels are within normal limits.",
+      "questions": [
+        {
+          "question": "What specific hypothalamic nucleus synthesized the hormone responsible for her uterine contractions and milk ejection, and where was it released into the bloodstream?",
+          "answer": "Oxytocin is synthesized in the paraventricular nuclei of the hypothalamus and released from the posterior pituitary gland."
+        },
+        {
+          "question": "What neural structure and reflex type enabled her to experience milk ejection in response to hearing her baby cry rather than through direct physical suckling?",
+          "answer": "An intact cerebral cortex enabling a conditioned reflex (an acquired reflex developed through learning/training)."
+        },
+        {
+          "question": "During the active phase of her labor, what initial unconditioned reflex stimulus triggered the reflex release of this hormone?",
+          "answer": "Dilatation of the uterine cervix by the head of the fetus."
+        }
+      ],
+      "pages": [
+        1,
+        5,
+        6
+      ],
+      "label": "AI-generated practice case"
+    }
+  },
+  "coverage": {
+    "pages": [
+      {
+        "page": 1,
+        "status": "explained",
+        "sectionTitles": [
+          "Posterior Pituitary Hormones and ADH Physiology"
+        ]
+      },
+      {
+        "page": 2,
+        "status": "explained",
+        "sectionTitles": [
+          "Posterior Pituitary Hormones and ADH Physiology"
+        ]
+      },
+      {
+        "page": 3,
+        "status": "explained",
+        "sectionTitles": [
+          "Control of ADH Release and Pathophysiology"
+        ]
+      },
+      {
+        "page": 4,
+        "status": "explained",
+        "sectionTitles": [
+          "Control of ADH Release and Pathophysiology",
+          "Control of ADH Secretion Diagram"
+        ]
+      },
+      {
+        "page": 5,
+        "status": "explained",
+        "sectionTitles": [
+          "Oxytocin Hormone and Control of Release"
+        ]
+      },
+      {
+        "page": 6,
+        "status": "explained",
+        "sectionTitles": [
+          "Neuroendocrine Reflex and Conditioned Reflexes"
+        ]
+      }
+    ],
+    "explained": 6,
+    "warned": 0,
+    "missing": 0,
+    "clampedPages": 0,
+    "figureCheck": {
+      "checked": 0,
+      "missingLabels": []
+    },
+    "arabicGloss": {
+      "turns": 44,
+      "glossedTurns": 10,
+      "inBand": true
+    }
+  }
+}
