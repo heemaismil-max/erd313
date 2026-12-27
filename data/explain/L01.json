@@ -1,0 +1,771 @@
+{
+  "schemaVersion": "2.0",
+  "lecture": {
+    "id": "L01",
+    "title": "The endocrine glands: an overview",
+    "subject": "Anatomy",
+    "sourceFile": "5 slide images from slides/L01",
+    "sourceKind": "images",
+    "pages": 5,
+    "sha256": "f7c7ee7b778badc6076a884af922504084640ef5e02dbfa071ae98ceab70ea69",
+    "mode": "mastery",
+    "format": "dialogue",
+    "language": "en"
+  },
+  "generated": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "promptVersions": {
+      "explain": "explain.v13.md",
+      "synthesize": "synthesize.v1.md"
+    },
+    "finishedAt": "2026-12-27T10:43:33.440Z",
+    "requests": 3,
+    "usage": {
+      "inputTokens": 13252,
+      "outputTokens": 7040,
+      "thoughtTokens": 0
+    }
+  },
+  "sections": [
+    {
+      "title": "Anatomy of the Endocrine Glands: Overview and Classification",
+      "pages": [
+        1
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Let us start with the endocrine system. We have primary endocrine glands that are ductless glands producing hormones directly into the bloodstream [مجرى الدم], like the pituitary, thyroid, parathyroid, and suprarenal glands.",
+          "page": 1
+        },
+        {
+          "speaker": "student",
+          "text": "Wait, are mixed glands different from primary ones?",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, mixed glands have other functions too. They include the pancreas, testes, and ovaries.",
+          "page": 1
+        },
+        {
+          "speaker": "student",
+          "text": "And what about the other hormone-producing tissues listed at the bottom?",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "text": "We have organs like the hypothalamus controlling the pituitary, pineal gland secreting melatonin, thymus producing thymosin, placenta during pregnancy, and organs like stomach, small intestine, large intestine, kidneys, liver, heart, adipose tissue, and uterus producing various peptides and prostaglandins.",
+          "page": 1
+        }
+      ],
+      "keyPoints": [
+        "Primary endocrine glands are ductless and release hormones directly into the bloodstream.",
+        "Mixed glands serve both endocrine and other functions.",
+        "Numerous other tissues produce specific hormones or peptides."
+      ],
+      "questions": [
+        {
+          "question": "What is the key feature of primary endocrine glands?",
+          "answer": "They are ductless glands that produce hormones directly into the bloodstream.",
+          "page": 1
+        }
+      ],
+      "audio": {
+        "file": "L01-s01.mp3",
+        "durationSeconds": 57.6,
+        "bytes": 230925
+      }
+    },
+    {
+      "title": "Anatomy of the Endocrine Glands and Overview of the Endocrine System",
+      "pages": [
+        1
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Let us start with the first slide, which outlines the objectives and the main classification of the endocrine system [جهاز الغدد الصماء].",
+          "page": 1
+        },
+        {
+          "speaker": "student",
+          "text": "Are we supposed to memorize all these mixed glands and hormone-producing tissues right away?",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, you need to know that primary endocrine glands are ductless and release hormones straight into the bloodstream. These include the pituitary, thyroid, parathyroid, and suprarenal glands.",
+          "page": 1
+        },
+        {
+          "speaker": "student",
+          "text": "What about the mixed glands like the pancreas and ovaries?",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "text": "Mixed glands have both endocrine and exocrine functions. Then you have other tissues like the hypothalamus, pineal gland, thymus, placenta, and gastrointestinal tract that also produce specific hormones.",
+          "page": 1
+        }
+      ],
+      "keyPoints": [
+        "Primary endocrine glands are ductless and secrete directly into the bloodstream.",
+        "Mixed glands include the pancreas, testes, and ovaries.",
+        "Various other tissues like the hypothalamus, placenta, and GI tract produce distinct hormones."
+      ],
+      "questions": [
+        {
+          "question": "What is the defining characteristic of primary endocrine glands?",
+          "answer": "They are ductless glands that produce hormones directly into the bloodstream.",
+          "page": 1
+        }
+      ],
+      "audio": {
+        "file": "L01-s02.mp3",
+        "durationSeconds": 49.3,
+        "bytes": 197613
+      }
+    },
+    {
+      "title": "Anatomy of the Pituitary Gland: Overview, Subdivisions, and Relations",
+      "pages": [
+        2
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Now let us move to the anatomy of the pituitary gland [الغدة النخامية]. It is called the master endocrine gland because it controls other glands, and it sits inside the sella turcica of the sphenoid bone.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "How is it divided anatomically?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "It has an anterior lobe, also called the adenohypophysis, which includes the pars distalis, pars intermedia, and pars tuberalis. Then it has a posterior lobe, the neurohypophysis, which includes the pars nervosa and infundibular stalk.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "Can we walk through the figure on this slide to see these parts?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "On figure one, look at the anterior pituitary where the pars distalis forms the large lower bulb, the pars intermedia sits right behind it, and the pars tuberalis wraps up along the stalk. Behind that, the pars nervosa forms the main posterior lobe.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "Got it, so pars distalis is the big front bulb and pars nervosa is the back lobe.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "Exactly. Finally, looking at its relations, it has the tuberculum sellae and sphenoid sinus anteriorly, the diaphragma sellae and optic chiasma superiorly, sella turcica and sphenoid sinus inferiorly, dorsum sellae, basilar artery, and pons posteriorly, and the cavernous sinus laterally.",
+          "page": 2
+        }
+      ],
+      "keyPoints": [
+        "The pituitary gland is divided into the anterior lobe and posterior lobe.",
+        "It is located in the sella turcica of the sphenoid bone.",
+        "It has important anatomical relations including the optic chiasma superiorly and cavernous sinus laterally."
+      ],
+      "questions": [
+        {
+          "question": "What structure lies superior to the pituitary gland?",
+          "answer": "Diaphragma sellae and optic chiasma.",
+          "page": 2
+        }
+      ],
+      "audio": {
+        "file": "L01-s03.mp3",
+        "durationSeconds": 94.1,
+        "bytes": 376653
+      }
+    },
+    {
+      "title": "Pituitary Clinical Notes, Blood Supply, and Dual Control Mechanisms",
+      "pages": [
+        3
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Let us check the relations figure at the top of slide three, and also note a typo: the label says sphenoidal paranasal sinus, which is just the sphenoid sinus. The cavernous sinus sits laterally with cranial nerves and the internal carotid artery.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "What happens clinically if something grows there?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "Pituitary adenomas can exert upward pressure on the optic chiasma, compressing crossing nasal fibers and causing bitemporal hemianopia [عمى شقّي صدغي], which means loss of lateral peripheral vision.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "How does the blood supply reach it?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "It receives arterial supply from the superior and inferior hypophyseal arteries, which are branches of the internal carotid artery, and venous drainage goes to the cavernous sinuses.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "And how does the hypothalamus control it?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "It uses a dual control mechanism. The vascular route uses the hypophysial portal system where superior hypophyseal arteries form a primary plexus, releasing hypothalamic hormones down portal veins to a secondary plexus in the anterior pituitary.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "What about the nervous route?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "The nervous route uses direct neural projection, where magnocellular neurons in the supraoptic and paraventricular nuclei synthesize oxytocin and ADH, transporting them down axons to terminate in the posterior pituitary.",
+          "page": 3
+        }
+      ],
+      "keyPoints": [
+        "Pituitary adenomas can compress the optic chiasma, leading to bitemporal hemianopia.",
+        "Arterial blood comes from superior and inferior hypophyseal arteries branching from the internal carotid.",
+        "Control happens via a vascular portal system for the anterior lobe and direct neural projection for the posterior lobe."
+      ],
+      "questions": [
+        {
+          "question": "What visual defect is caused by compression of the optic chiasma by a pituitary tumor?",
+          "answer": "Bitemporal hemianopia.",
+          "page": 3
+        }
+      ],
+      "audio": {
+        "file": "L01-s04.mp3",
+        "durationSeconds": 90.9,
+        "bytes": 364077
+      }
+    },
+    {
+      "title": "Pituitary Clinical Notes, Blood Supply, and Dual Control Mechanisms",
+      "pages": [
+        3
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Labels: Trochlear nerve [IV], Internal carotid artery, Oculomotor nerve [III], Pituitary gland [الغدة النخامية], Diaphragma sellae, Abducent nerve [VI], Dura mater, Spheoidal [sphenoidal] sinus, Cavernous [venous] sinus, Ophthalmic division of trigeminal nerve [V1], Maxillary division of trigeminal nerve [V2].",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "Looking at this figure, how do pituitary adenomas cause visual loss?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "Tumors exert upward pressure on the optic chiasma, compressing the crossing nasal fibers of the retina. This results in bitemporal hemianopia [عمى شقّي صدغي], which is the loss of lateral peripheral vision.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "How is the pituitary supplied with blood?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "Arterial supply comes from the superior and inferior hypophyseal arteries, which are branches of the internal carotid artery. Venous drainage goes through hypophyseal veins into the cavernous sinuses.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "And how does the hypothalamus control the pituitary?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "It uses two routes. The vascular route uses the hypophysial portal system to control the anterior pituitary, while the nervous route uses direct neural projection through the hypothalamohypophyseal tract to the posterior pituitary.",
+          "page": 3
+        }
+      ],
+      "keyPoints": [
+        "Pituitary adenomas can compress the optic chiasma and cause bitemporal hemianopia.",
+        "Arterial supply is via superior and inferior hypophyseal arteries from the internal carotid artery.",
+        "Dual control involves a vascular portal system for the anterior lobe and direct neural tracts for the posterior lobe."
+      ],
+      "questions": [
+        {
+          "question": "What visual defect is caused by a pituitary tumor pressing on the optic chiasma?",
+          "answer": "Bitemporal hemianopia, representing the loss of lateral peripheral vision.",
+          "page": 3
+        }
+      ],
+      "audio": {
+        "file": "L01-s05.mp3",
+        "durationSeconds": 84.3,
+        "bytes": 337677
+      }
+    },
+    {
+      "title": "Development of the Pituitary Gland",
+      "pages": [
+        4
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Turning to development on slide four, the pituitary gland [الغدة النخامية] is ectodermal in origin and comes from two distinct sources. The adenohypophysis forms from Rathke's pouch, an upward growth from the roof of the mouth, while the neurohypophysis forms from the infundibulum, a downward growth from the diencephalon.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "How do these two parts come together?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "They grow toward each other and become apposed, and Rathke's pouch loses its connection with the oral cavity to form the hypophyseal vesicle. Cellular growth then leaves a residual cleft separating the pars distalis from the pars intermedia.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "Let me trace figure three to see how the portal system fits with this development.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "Look at the top of figure three where hypothalamic nuclei send axons to the primary capillary plexus in the median eminence. Portal veins then carry those neuroendocrine factors down to the secondary capillary plexus inside the anterior pituitary.",
+          "page": 4
+        }
+      ],
+      "keyPoints": [
+        "Adenohypophysis develops from Rathke's pouch from the oral cavity.",
+        "Neurohypophysis develops from the infundibulum from the diencephalon.",
+        "Rathke's pouch loses its oral connection and forms a vesicle with a residual cleft."
+      ],
+      "questions": [
+        {
+          "question": "What embryonic structure gives rise to the anterior lobe of the pituitary gland?",
+          "answer": "Rathke's pouch.",
+          "page": 4
+        }
+      ],
+      "audio": {
+        "file": "L01-s06.mp3",
+        "durationSeconds": 71.3,
+        "bytes": 285549
+      }
+    },
+    {
+      "title": "Congenital Anomalies of the Pituitary Gland and References",
+      "pages": [
+        5
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "On slide five, we look at congenital anomalies. Complete absence of the pituitary gland [الغدة النخامية] is incompatible with life and leads to mal-developed adrenals, thyroid, and gonads, while specific cell loss can cause hereditary growth hormone deficiency resulting in dwarfism.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "text": "Are there other anomalies mentioned?",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, pharyngeal pituitary occurs due to failure of Rathke's pouch to separate from the roof of the mouth, and craniopharyngioma arises from embryonic remnants of Rathke's pouch in the basisphenoid.",
+          "page": 5
+        }
+      ],
+      "keyPoints": [
+        "Congenital absence of the pituitary gland is incompatible with life.",
+        "Pharyngeal pituitary is caused by incomplete separation of Rathke's pouch from the mouth roof.",
+        "Craniopharyngiomas develop from embryonic remnants of Rathke's pouch."
+      ],
+      "questions": [
+        {
+          "question": "What tumor develops from embryonic remnants of Rathke's pouch?",
+          "answer": "Craniopharyngioma.",
+          "page": 5
+        }
+      ],
+      "audio": {
+        "file": "L01-s07.mp3",
+        "durationSeconds": 40.8,
+        "bytes": 163533
+      }
+    }
+  ],
+  "terms": [
+    {
+      "en": "bitemporal hemianopia",
+      "ar": "عمى شقّي صدغي",
+      "simpleDefinition": "Loss of the outer halves of the field of vision in both eyes",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "bloodstream",
+      "ar": "مجرى الدم",
+      "simpleDefinition": "The network of blood vessels circulating blood through the body",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "endocrine system",
+      "ar": "جهاز الغدد الصماء",
+      "simpleDefinition": "The system of glands that produce hormones directly into the blood.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "pituitary gland",
+      "ar": "الغدة النخامية",
+      "simpleDefinition": "The master endocrine gland located at the base of the brain",
+      "confidence": "high",
+      "page": 2
+    }
+  ],
+  "warnings": [
+    {
+      "page": 3,
+      "issue": "The diagram label says sphenoidal (paranasal) sinus, which contains a slight redundancy."
+    },
+    {
+      "page": 3,
+      "issue": "The sphenoidal sinus label is slightly misspelled as spheoidal on the diagram."
+    }
+  ],
+  "synthesis": {
+    "overview": "This lecture provides a comprehensive overview of the endocrine system, detailing the classification of endocrine glands into primary ductless glands, mixed glands, and other hormone-producing tissues. It focuses heavily on the pituitary gland, covering its anatomy, subdivisions (adenohypophysis and neurohypophysis), spatial relations, arterial blood supply from internal carotid branches, and dual hypothalamic control mechanisms (vascular portal system and direct neural projection). Finally, the lecture discusses pituitary embryological development from Rathke's pouch and the infundibulum, clinical consequences such as bitemporal hemianopia from optic chiasma compression, and congenital anomalies including craniopharyngioma.",
+    "mindMap": "- Endocrine System\n  - Primary Endocrine Glands\n    - Pituitary gland\n    - Thyroid gland\n    - Parathyroid glands\n    - Suprarenal glands\n  - Mixed Glands\n    - Pancreas\n    - Testes\n    - Ovaries\n  - Other Hormone-Producing Tissues\n    - Hypothalamus, pineal gland, thymus, placenta\n    - GI tract, kidneys, liver, heart, adipose tissue, uterus\n  - Pituitary Gland Anatomy\n    - Location: Sella turcica of sphenoid bone\n    - Anterior Lobe (Adenohypophysis)\n      - Pars distalis\n      - Pars intermedia\n      - Pars tuberalis\n    - Posterior Lobe (Neurohypophysis)\n      - Pars nervosa\n      - Infundibular stalk\n  - Pituitary Relations\n    - Anterior: Tuberculum sellae and sphenoid sinus\n    - Superior: Diaphragma sellae and optic chiasma\n    - Inferior: Sella turcica and sphenoid sinus\n    - Posterior: Dorsum sellae, basilar artery, and pons\n    - Lateral: Cavernous sinus\n  - Blood Supply & Control\n    - Arterial supply: Superior and inferior hypophyseal arteries\n    - Venous drainage: Cavernous sinuses\n    - Anterior control: Hypophysial portal system\n    - Posterior control: Direct neural projection\n  - Embryology & Anomalies\n    - Adenohypophysis: Rathke's pouch\n    - Neurohypophysis: Infundibulum\n    - Anomalies: Complete absence, pharyngeal pituitary, craniopharyngioma",
+    "glossary": [
+      {
+        "en": "bitemporal hemianopia",
+        "ar": "عمى شقّي صدغي",
+        "simpleDefinition": "Loss of the outer halves of the field of vision in both eyes",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "bloodstream",
+        "ar": "مجرى الدم",
+        "simpleDefinition": "The network of blood vessels circulating blood through the body",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "endocrine system",
+        "ar": "جهاز الغدد الصماء",
+        "simpleDefinition": "The system of glands that produce hormones directly into the blood.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "pituitary gland",
+        "ar": "الغدة النخامية",
+        "simpleDefinition": "The master endocrine gland located at the base of the brain",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What is the defining characteristic of primary endocrine glands?",
+        "back": "They are ductless glands that produce hormones directly into the bloodstream.",
+        "page": 1
+      },
+      {
+        "front": "What are examples of mixed glands in the endocrine system?",
+        "back": "Pancreas, testes, and ovaries.",
+        "page": 1
+      },
+      {
+        "front": "Where does the pituitary gland sit anatomically?",
+        "back": "Inside the sella turcica of the sphenoid bone.",
+        "page": 2
+      },
+      {
+        "front": "What parts make up the anterior lobe of the pituitary gland (adenohypophysis)?",
+        "back": "Pars distalis, pars intermedia, and pars tuberalis.",
+        "page": 2
+      },
+      {
+        "front": "What parts make up the posterior lobe of the pituitary gland (neurohypophysis)?",
+        "back": "Pars nervosa and infundibular stalk.",
+        "page": 2
+      },
+      {
+        "front": "What structure lies superior to the pituitary gland?",
+        "back": "Diaphragma sellae and optic chiasma.",
+        "page": 2
+      },
+      {
+        "front": "What structures lie lateral to the pituitary gland?",
+        "back": "Cavernous sinus with its cranial nerves and internal carotid artery.",
+        "page": 3
+      },
+      {
+        "front": "What visual defect is caused by a pituitary tumor compressing the optic chiasma?",
+        "back": "Bitemporal hemianopia (loss of lateral peripheral vision).",
+        "page": 3
+      },
+      {
+        "front": "Which arteries provide arterial blood supply to the pituitary gland?",
+        "back": "Superior and inferior hypophyseal arteries (branches of the internal carotid artery).",
+        "page": 3
+      },
+      {
+        "front": "How does the hypothalamus control the anterior pituitary gland?",
+        "back": "Via a vascular route using the hypophysial portal system.",
+        "page": 3
+      },
+      {
+        "front": "How does the hypothalamus control the posterior pituitary gland?",
+        "back": "Via direct neural projection (hypothalamohypophyseal tract).",
+        "page": 3
+      },
+      {
+        "front": "What embryonic structure gives rise to the adenohypophysis?",
+        "back": "Rathke's pouch (an upward growth from the roof of the mouth).",
+        "page": 4
+      },
+      {
+        "front": "What embryonic structure gives rise to the neurohypophysis?",
+        "back": "The infundibulum (a downward growth from the diencephalon).",
+        "page": 4
+      },
+      {
+        "front": "What is the clinical consequence of complete absence of the pituitary gland?",
+        "back": "It is incompatible with life and leads to mal-developed adrenals, thyroid, and gonads.",
+        "page": 5
+      },
+      {
+        "front": "What tumor develops from embryonic remnants of Rathke's pouch?",
+        "back": "Craniopharyngioma.",
+        "page": 5
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "A patient presents with bitemporal hemianopia. Which adjacent structure is most likely being compressed by a pituitary mass?",
+        "options": [
+          "Optic chiasma",
+          "Basilar artery",
+          "Pons",
+          "Sphenoid sinus"
+        ],
+        "correctIndex": 0,
+        "explanation": "Compression of the crossing nasal fibers of the optic chiasma by upward expansion of a pituitary adenoma results in bitemporal hemianopia.",
+        "page": 3
+      },
+      {
+        "question": "Which of the following glands is classified strictly as a mixed gland having both endocrine and other functions?",
+        "options": [
+          "Thyroid gland",
+          "Pancreas",
+          "Pituitary gland",
+          "Suprarenal gland"
+        ],
+        "correctIndex": 1,
+        "explanation": "The pancreas, testes, and ovaries are mixed glands with both endocrine and other physiological functions, whereas thyroid, pituitary, and suprarenal are primary endocrine glands.",
+        "page": 1
+      },
+      {
+        "question": "The superior and inferior hypophyseal arteries, which supply the pituitary gland, are direct branches of which vessel?",
+        "options": [
+          "Basilar artery",
+          "Internal carotid artery",
+          "Middle cerebral artery",
+          "Ophthalmic artery"
+        ],
+        "correctIndex": 1,
+        "explanation": "The superior and inferior hypophyseal arteries originate directly from the internal carotid artery.",
+        "page": 3
+      },
+      {
+        "question": "What is the embryonic origin of the neurohypophysis?",
+        "options": [
+          "Rathke's pouch",
+          "Roof of the oral cavity",
+          "Infundibulum from the diencephalon",
+          "Basisphenoid mesenchyme"
+        ],
+        "correctIndex": 2,
+        "explanation": "The neurohypophysis forms from the infundibulum, which is a downward growth from the diencephalon, whereas the adenohypophysis derives from Rathke's pouch.",
+        "page": 4
+      },
+      {
+        "question": "Which specific mechanism does the hypothalamus use to regulate hormone release from the anterior pituitary?",
+        "options": [
+          "Hypophysial portal system",
+          "Direct axonal transport through magnocellular neurons",
+          "Direct diffusion via the cerebrospinal fluid",
+          "Sympathetic nerve trunk stimulation"
+        ],
+        "correctIndex": 0,
+        "explanation": "The vascular route using the hypophysial portal system controls the anterior pituitary, while direct neural projection handles the posterior lobe.",
+        "page": 3
+      },
+      {
+        "question": "Which anatomical structure forms the immediate lateral relation to the pituitary gland?",
+        "options": [
+          "Optic chiasma",
+          "Cavernous sinus",
+          "Dorsum sellae",
+          "Tuberculum sellae"
+        ],
+        "correctIndex": 1,
+        "explanation": "The cavernous sinus sits laterally to the pituitary gland, containing critical cranial nerves and the internal carotid artery.",
+        "page": 2
+      },
+      {
+        "question": "A congenital anomaly where Rathke's pouch fails to properly separate from the roof of the oral cavity results in which condition?",
+        "options": [
+          "Craniopharyngioma",
+          "Pharyngeal pituitary",
+          "Hereditary dwarfism",
+          "Complete pituitary agenesis"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pharyngeal pituitary occurs specifically due to the failure of Rathke's pouch to separate from the roof of the mouth.",
+        "page": 5
+      },
+      {
+        "question": "Which of the following components forms part of the adenohypophysis?",
+        "options": [
+          "Pars nervosa",
+          "Infundibular stalk",
+          "Pars distalis",
+          "Supraoptic nucleus"
+        ],
+        "correctIndex": 2,
+        "explanation": "The adenohypophysis includes the pars distalis, pars intermedia, and pars tuberalis. Pars nervosa and the infundibular stalk belong to the neurohypophysis.",
+        "page": 2
+      },
+      {
+        "question": "What is the direct consequence of complete absence of the pituitary gland during development?",
+        "options": [
+          "Isolated growth hormone deficiency",
+          "Incompatible with life with mal-developed adrenals, thyroid, and gonads",
+          "Pharyngeal displacement of endocrine tissue",
+          "Bitemporal hemianopia"
+        ],
+        "correctIndex": 1,
+        "explanation": "Complete absence of the pituitary gland is incompatible with life and results in poorly developed target endocrine organs like the adrenals, thyroid, and gonads.",
+        "page": 5
+      },
+      {
+        "question": "Venous drainage from the pituitary gland primarily empties into which structure?",
+        "options": [
+          "Internal jugular vein",
+          "Superior sagittal sinus",
+          "Cavernous sinuses",
+          "Basilar artery"
+        ],
+        "correctIndex": 2,
+        "explanation": "Venous drainage from the hypophysis goes directly into the cavernous sinuses.",
+        "page": 3
+      }
+    ],
+    "clinicalCase": {
+      "stem": "A 45-year-old patient presents to the clinic complaining of a gradual, progressive loss of lateral peripheral vision in both eyes over the past several months. Neurological examination and an MRI of the brain reveal a slow-growing pituitary adenoma situated within the sella turcica, exerting mass effect.",
+      "questions": [
+        {
+          "question": "What specific visual field defect is this patient experiencing due to the tumor's location?",
+          "answer": "Bitemporal hemianopia, caused by upward pressure compressing the crossing nasal fibers of the optic chiasma."
+        },
+        {
+          "question": "Through which vascular channels does arterial blood supply reach this tumor and the surrounding gland?",
+          "answer": "Superior and inferior hypophyseal arteries, which are branches of the internal carotid artery."
+        },
+        {
+          "question": "Name the venous structures located immediately lateral to the pituitary gland that receive its venous drainage.",
+          "answer": "The cavernous sinuses."
+        }
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "label": "AI-generated practice case"
+    }
+  },
+  "coverage": {
+    "pages": [
+      {
+        "page": 1,
+        "status": "explained",
+        "sectionTitles": [
+          "Anatomy of the Endocrine Glands: Overview and Classification",
+          "Anatomy of the Endocrine Glands and Overview of the Endocrine System"
+        ]
+      },
+      {
+        "page": 2,
+        "status": "explained",
+        "sectionTitles": [
+          "Anatomy of the Pituitary Gland: Overview, Subdivisions, and Relations"
+        ]
+      },
+      {
+        "page": 3,
+        "status": "explained",
+        "sectionTitles": [
+          "Pituitary Clinical Notes, Blood Supply, and Dual Control Mechanisms",
+          "Pituitary Clinical Notes, Blood Supply, and Dual Control Mechanisms"
+        ]
+      },
+      {
+        "page": 4,
+        "status": "explained",
+        "sectionTitles": [
+          "Development of the Pituitary Gland"
+        ]
+      },
+      {
+        "page": 5,
+        "status": "explained",
+        "sectionTitles": [
+          "Congenital Anomalies of the Pituitary Gland and References"
+        ]
+      }
+    ],
+    "explained": 5,
+    "warned": 0,
+    "missing": 0,
+    "clampedPages": 0,
+    "figureCheck": {
+      "checked": 2,
+      "missingLabels": [
+        1
+      ]
+    },
+    "arabicGloss": {
+      "turns": 41,
+      "glossedTurns": 8,
+      "inBand": true
+    }
+  }
+}
