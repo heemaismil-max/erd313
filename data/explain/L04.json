@@ -1,0 +1,1464 @@
+{
+  "schemaVersion": "2.0",
+  "lecture": {
+    "id": "L04",
+    "title": "Introduction to the endocrine system",
+    "subject": "Physiology",
+    "sourceFile": "9 slide images from slides/L04",
+    "sourceKind": "images",
+    "pages": 9,
+    "sha256": "d499ab93776059f924620632c8a0e89d22629b57f551662c8b3e886d2b1e6598",
+    "mode": "mastery",
+    "format": "dialogue",
+    "language": "en"
+  },
+  "generated": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "promptVersions": {
+      "explain": "explain.v13.md",
+      "synthesize": "synthesize.v1.md"
+    },
+    "finishedAt": "2026-12-27T10:44:18.289Z",
+    "requests": 5,
+    "usage": {
+      "inputTokens": 19144,
+      "outputTokens": 10740,
+      "thoughtTokens": 0
+    }
+  },
+  "sections": [
+    {
+      "title": "Introduction and Definitions of the Endocrine System",
+      "pages": [
+        1
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Let us start with the introduction to the endocrine system [الجهاز الصمراوي]. Endocrinology is the study of the homeostatic functions of substances called hormones, which are released from endocrine glands distributed throughout the body.",
+          "page": 1
+        },
+        {
+          "speaker": "student",
+          "text": "Is an endocrine gland just any group of cells that makes a hormone?",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "text": "Exactly right. An endocrine gland is a group of cells that secrete a hormone. Hormones are chemical products transported by blood to target organs to regulate their activity through a receptor, and they are normally present in very low concentrations.",
+          "page": 1
+        }
+      ],
+      "keyPoints": [
+        "Endocrinology studies homeostatic functions of hormones.",
+        "Endocrine glands are groups of cells secreting hormones.",
+        "Hormones travel via blood to target organs at low concentrations."
+      ],
+      "questions": [
+        {
+          "question": "What is an endocrine gland?",
+          "answer": "A group of cells that secrete a hormone.",
+          "page": 1
+        }
+      ],
+      "audio": {
+        "file": "L04-s01.mp3",
+        "durationSeconds": 33.7,
+        "bytes": 135405
+      }
+    },
+    {
+      "title": "Comparison Between Endocrine and Exocrine Glands",
+      "pages": [
+        2
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Now let us compare endocrine and exocrine glands. Endocrine glands are ductless glands that secrete their products directly into the blood, while exocrine glands secrete into ducts that lead to the target tissue, like enzymes into ducts.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "What about the pancreas? Is it both?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, the pancreas is a mixed gland [غدة مختلطة] composed of two types of tissues, serving both endocrine and exocrine functions.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "How do their speeds of action compare?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "Endocrine action is generally slower but longer lasting, whereas exocrine action is usually faster with short-term effects. The table shows endocrine glands use hormones for distant targets under feedback control, while exocrine glands use enzymes, sweat, saliva, or mucus for localized targets.",
+          "page": 2
+        }
+      ],
+      "keyPoints": [
+        "Endocrine glands are ductless and secrete into the bloodstream.",
+        "Exocrine glands use ducts to secrete substances like enzymes onto surfaces.",
+        "Pancreas is a mixed gland containing both tissue types."
+      ],
+      "questions": [
+        {
+          "question": "What is the primary difference in secretion between endocrine and exocrine glands?",
+          "answer": "Endocrine glands secrete directly into the bloodstream without ducts, whereas exocrine glands secrete into ducts.",
+          "page": 2
+        }
+      ],
+      "audio": {
+        "file": "L04-s02.mp3",
+        "durationSeconds": 49.5,
+        "bytes": 198573
+      }
+    },
+    {
+      "title": "Major Endocrine Glands in the Body",
+      "pages": [
+        3
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Slide three lists the main endocrine glands and their key hormones. The anterior pituitary produces growth hormone, prolactin, thyroid stimulating hormone, adrenocorticotropin, and gonadotropic hormones like luteinizing hormone and follicle stimulating hormone [الهرمون المنبه للجريب].",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "Does the posterior pituitary [الغدة النخامية الخلفية] make hormones too, or just store them?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "Good catch, it stores antidiuretic hormone and oxytocin hormone, which are actually synthesized in the hypothalamus. Then the thyroid gland produces thyroxine, triiodothyronine, and calcitonin.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "What about the parathyroid and pancreas?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "The parathyroid gland produces parathormone, and the islets of Langerhans in the pancreas produce insulin and glucagon. The adrenal cortex makes aldosterone and cortisol, while the adrenal medulla secretes adrenaline and noradrenaline.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "And the gonads?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "The ovary produces estrogen and progesterone, and the testis produces testosterone.",
+          "page": 3
+        }
+      ],
+      "keyPoints": [
+        "Anterior pituitary secretes tropic and growth hormones.",
+        "Posterior pituitary stores ADH and oxytocin.",
+        "Thyroid, parathyroid, pancreas, adrenals, and gonads each secrete specific regulatory hormones."
+      ],
+      "questions": [
+        {
+          "question": "What hormones does the posterior pituitary store?",
+          "answer": "Antidiuretic hormone and oxytocin.",
+          "page": 3
+        }
+      ],
+      "audio": {
+        "file": "L04-s03.mp3",
+        "durationSeconds": 65.3,
+        "bytes": 261741
+      }
+    },
+    {
+      "title": "Other Sites of Hormone Production and Activation",
+      "pages": [
+        4
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "On slide four, look at the figure. Starting from the top, we see the pituitary gland in the head, which controls multiple downstream targets. Moving down to the neck, we find the thyroid gland, which regulates metabolism, and right behind it sit the parathyroid glands [الغدد الجار درقية].",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "So the thyroid is anterior and the parathyroid is posterior?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "Spot on. Lower down in the chest area, we see the adrenal glands sitting above the kidneys, and the pancreatic islets [الجزر البنكرياسية] lying horizontally in the abdomen. Near the lower torso, we see the ovaries in females and testes in males.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "Are there other places that make hormones besides these classic glands?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, other sites include the hypothalamus releasing releasing and inhibitory hormones, the heart atria secreting atrial natriuretic peptide, and kidneys releasing erythropoietin. Also, the stomach produces gastrin, and adipose tissue releases leptin.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "Does the body have temporary endocrine organs too?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "The placenta acts as a transitory organ with major endocrine functions. Furthermore, enzymes can modify inactive precursors into active hormones, such as generating angiotensin II or activating vitamin D in the liver and kidneys.",
+          "page": 4
+        }
+      ],
+      "keyPoints": [
+        "Figure shows anatomical locations of pituitary, thyroid, parathyroid, adrenals, pancreas, and gonads.",
+        "Non-glandular sites like heart, kidneys, stomach, adipose tissue, and placenta produce hormones.",
+        "Intracellular enzymes activate precursor molecules like angiotensin II and vitamin D."
+      ],
+      "questions": [
+        {
+          "question": "What hormone is secreted by adipose tissue?",
+          "answer": "Leptin.",
+          "page": 4
+        }
+      ],
+      "audio": {
+        "file": "L04-s04.mp3",
+        "durationSeconds": 75.6,
+        "bytes": 302733
+      }
+    },
+    {
+      "title": "Physiologic Roles and Chemical Classification of Hormones",
+      "pages": [
+        5
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Slide five details the role of hormones in control systems, working alongside the nervous system. Their physiologic roles include regulation of cellular proliferation and growth, reproductive processes, metabolism, internal environment maintenance, energy production, and resistance to stress.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "text": "How are hormones classified based on structure?",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "The great majority are peptide hormones [هرمونات ببتيدية], ranging from small peptides with only three amino acids to large proteins. They are synthesized and packed into secretory vesicles until needed for release into the interstitial fluid.",
+          "page": 5
+        }
+      ],
+      "keyPoints": [
+        "Hormones regulate growth, reproduction, metabolism, and stress resistance.",
+        "Most hormones are peptide hormones or proteins.",
+        "Peptide hormones are stored in vesicles until secreted."
+      ],
+      "questions": [
+        {
+          "question": "What is the chemical nature of the majority of hormones?",
+          "answer": "Peptides or proteins.",
+          "page": 5
+        }
+      ],
+      "audio": {
+        "file": "L04-s05.mp3",
+        "durationSeconds": 42.8,
+        "bytes": 171789
+      }
+    },
+    {
+      "title": "Chemical Classification and Delivery Mechanisms of Hormones",
+      "pages": [
+        6
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Let us start with steroid hormones on slide six. They are synthesized from cholesterol and are usually not stored, coming mainly from the adrenal cortex, testes, and ovaries.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "Wait, why are steroid hormones not stored like peptide hormones [هرمونات ببتيدية]?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Because they are lipid-soluble, meaning they diffuse right through cell membranes as soon as they are made. Next, we have amine hormones, which are derived from the amino acid tyrosine and include thyroid hormones and catecholamines like epinephrine and norepinephrine.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "Is the adrenal medulla the only place that makes catecholamines?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "They are produced by the adrenal medulla, yes, and they act fast during stress responses. Now let us look at the delivery of secretions, starting with endocrine signaling where hormones enter the blood to reach distant target cells.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "And how is paracrine signaling different from that?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "In paracrine signaling, the hormone diffuses through interstitial fluid [السائل الخلالي] without needing the bloodstream, affecting nearby cells of a different type.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "Give me a quick example of that local effect.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Somatostatin from delta cells in the pancreas inhibits neighboring alpha cells to decrease glucagon secretion.",
+          "page": 6
+        }
+      ],
+      "keyPoints": [
+        "Steroid hormones derive from cholesterol and are not stored.",
+        "Amine hormones come from tyrosine and include thyroid hormones and catecholamines.",
+        "Endocrine signaling uses the bloodstream while paracrine uses interstitial fluid.",
+        "Pancreatic somatostatin acting on alpha cells is a classic paracrine example."
+      ],
+      "questions": [
+        {
+          "question": "Where are steroid hormones synthesized and are they stored?",
+          "answer": "They are synthesized from cholesterol mainly in the adrenal cortex, testes, and ovaries, and they are usually not stored.",
+          "page": 6
+        },
+        {
+          "question": "What is the key difference between endocrine and paracrine delivery?",
+          "answer": "Endocrine hormones travel through the bloodstream to distant cells, whereas paracrine hormones diffuse through interstitial fluid to affect local neighboring cells.",
+          "page": 6
+        }
+      ],
+      "audio": {
+        "file": "L04-s06.mp3",
+        "durationSeconds": 79.2,
+        "bytes": 317133
+      }
+    },
+    {
+      "title": "Signaling Types, Receptor Locations, and Stimulation Modes",
+      "pages": [
+        7
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Moving to slide seven, let us cover the remaining signaling types. Autocrine means the hormone acts on the same cell that released it, while neurocrine involves a chemical messenger released from a neuron at a synaptic junction to act locally as a neurotransmitter [ناقل عصبي].",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "text": "How does neuroendocrine differ from neurocrine then?",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "text": "Neuroendocrine occurs when a neuron releases its messenger directly into the circulation, like hypothalamic releasing hormones entering the portal capillary system.",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "text": "What about the modes of stimulation for these hormonal secretions?",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "text": "They are stimulated by humoral, neural, and hormonal mechanisms. Once a hormone reaches its destination, it binds to hormone receptors on target cells.",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "text": "Where do these receptors sit inside or on the cell?",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "text": "Protein hormones use membrane receptors on the cell surface. Steroid hormones have their primary receptors inside the cell cytoplasm [السيتوبلازم], and thyroid hormone receptors are found in the nucleus directly associated with chromosomes.",
+          "page": 7
+        }
+      ],
+      "keyPoints": [
+        "Autocrine acts on the releasing cell itself.",
+        "Neuroendocrine releases neural messengers into the bloodstream.",
+        "Stimulation modes are humoral, neural, and hormonal.",
+        "Receptor locations vary: cell membrane for proteins, cytoplasm for steroids, and nucleus for thyroid hormones."
+      ],
+      "questions": [
+        {
+          "question": "Where are the primary receptors for steroid hormones located?",
+          "answer": "They are located mainly in the cell cytoplasm.",
+          "page": 7
+        },
+        {
+          "question": "What distinguishes neuroendocrine signaling from neurocrine signaling?",
+          "answer": "Neuroendocrine releases the chemical messenger into the circulation to reach distant cells, whereas neurocrine acts locally at a synaptic junction like a neurotransmitter.",
+          "page": 7
+        }
+      ],
+      "audio": {
+        "file": "L04-s07.mp3",
+        "durationSeconds": 61.6,
+        "bytes": 246957
+      }
+    },
+    {
+      "title": "Feedback Control Mechanisms: Negative Feedback",
+      "pages": [
+        8
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Slide eight introduces feedback control, where negative feedback is the most common mechanism. It means that when hormone levels get too high, further secretion is inhibited.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "Can we trace this negative feedback using the diagram on the slide?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "Let us walk through the figure from top to bottom. At the top, neural inputs stimulate the hypothalamus [تحت المهاد] to secrete TRH into the hypophysio-portal vessels.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "And what does plasma TRH do next in the anterior pituitary?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "Plasma TRH stimulates the anterior pituitary [الغدة النخامية الأمامية] to secrete TSH into the plasma, which then travels to stimulate the thyroid gland to release T3 and T4.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "Where does the negative feedback loop kick in here?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "Look at the dashed negative signs on the left side of the diagram, showing that T3 and T4 inhibit the anterior pituitary and hypothalamus to complete the negative feedback loop.",
+          "page": 8
+        }
+      ],
+      "keyPoints": [
+        "Negative feedback inhibits further hormone secretion when levels are high.",
+        "The hypothalamic-pituitary-thyroid axis illustrates this clearly.",
+        "T3 and T4 inhibit both the anterior pituitary and the hypothalamus via negative feedback.",
+        "Portal vessels transport releasing hormones efficiently."
+      ],
+      "questions": [
+        {
+          "question": "What is the primary role of negative feedback in endocrine systems?",
+          "answer": "It inhibits further secretion of a hormone when its levels become high.",
+          "page": 8
+        },
+        {
+          "question": "Which hormones provide negative feedback in the TSH production pathway?",
+          "answer": "T3 and T4 provide negative feedback action on the anterior pituitary and the hypothalamus.",
+          "page": 8
+        }
+      ],
+      "audio": {
+        "file": "L04-s08.mp3",
+        "durationSeconds": 64.5,
+        "bytes": 258285
+      }
+    },
+    {
+      "title": "Positive Feedback Control",
+      "pages": [
+        9
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Slide nine covers positive feedback control, which is a less common mechanism of regulation. A great physiological example is lactation, where baby suckling leads to increased oxytocin [أوكسيتوسين] secretion and more milk ejection.",
+          "page": 9
+        },
+        {
+          "speaker": "student",
+          "text": "Let us trace the figure for positive feedback step by step.",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "text": "On the left side of the diagram, the baby's suckling at the nipple sends neural impulses to the hypothalamus.",
+          "page": 9
+        },
+        {
+          "speaker": "student",
+          "text": "And the hypothalamus then signals the posterior pituitary [الغدة النخامية الخلفية] to release oxytocin?",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "text": "Exactly. Oxytocin is released into the bloodstream, travels to the mammary gland to stimulate milk ejection, and that milk release encourages the baby to continue feeding in a positive feedback loop.",
+          "page": 9
+        },
+        {
+          "speaker": "student",
+          "text": "So positive feedback amplifies the original stimulus instead of dampening it.",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "text": "Spot on. The response pushes the process forward until the physiological event finishes.",
+          "page": 9
+        }
+      ],
+      "keyPoints": [
+        "Positive feedback amplifies the original stimulus.",
+        "Lactation serves as the primary textbook example of positive feedback.",
+        "Baby suckling triggers neural impulses to the hypothalamus.",
+        "Oxytocin release leads to milk ejection, which encourages continued suckling."
+      ],
+      "questions": [
+        {
+          "question": "What classic physiological process demonstrates positive feedback?",
+          "answer": "Lactation or breastfeeding, where suckling increases oxytocin and milk ejection.",
+          "page": 9
+        },
+        {
+          "question": "Which gland releases oxytocin in response to suckling impulses?",
+          "answer": "The posterior pituitary gland.",
+          "page": 9
+        }
+      ],
+      "audio": {
+        "file": "L04-s09.mp3",
+        "durationSeconds": 57.5,
+        "bytes": 230541
+      }
+    }
+  ],
+  "terms": [
+    {
+      "en": "cytoplasm",
+      "ar": "السيتوبلازم",
+      "simpleDefinition": "The gel-like fluid inside the cell where steroid hormone receptors reside.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "interstitial fluid",
+      "ar": "السائل الخلالي",
+      "simpleDefinition": "The fluid surrounding tissue cells through which paracrine signals diffuse.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "mixed gland",
+      "ar": "غدة مختلطة",
+      "simpleDefinition": "A gland with both endocrine and exocrine functions.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "peptide hormones",
+      "ar": "هرمونات ببتيدية",
+      "simpleDefinition": "Hormones made of amino acid chains or proteins.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "posterior pituitary",
+      "ar": "الغدة النخامية الخلفية",
+      "simpleDefinition": "The back part of the pituitary gland that stores and releases oxytocin.",
+      "confidence": "high",
+      "page": 9
+    },
+    {
+      "en": "endocrine system",
+      "ar": "الجهاز الصمراوي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "endocrinology",
+      "ar": "علم الغدد الصم",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hormones",
+      "ar": "هرمونات",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "endocrine glands",
+      "ar": "الغدد الصماء",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "target organs",
+      "ar": "الأعضاء المستهدفة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "receptor",
+      "ar": "مستقبل",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "exocrine glands",
+      "ar": "الغدد القنوية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "pancreas",
+      "ar": "البنكرياس",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "anterior pituitary",
+      "ar": "الغدة النخامية الأمامية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "growth hormone",
+      "ar": "هرمون النمو",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "prolactin",
+      "ar": "برولاكتين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "thyroid stimulating hormone",
+      "ar": "الهرمون المنبه للدرقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "adrenocorticotropin",
+      "ar": "الهرمون الموجه لقشرة الكظر",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "luteinizing hormone",
+      "ar": "الهرمون الملوتن",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "follicle stimulating hormone",
+      "ar": "الهرمون المنبه للجريب",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "antidiuretic hormone",
+      "ar": "الهرمون المانع لإدرار البول",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "oxytocin",
+      "ar": "أوكسيتوسين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hypothalamus",
+      "ar": "تحت المهاد",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "thyroid gland",
+      "ar": "الغدة الدرقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "thyroxine",
+      "ar": "ثيروكسين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "triiodothyronine",
+      "ar": "ثلاثي يودوثيرونين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "calcitonin",
+      "ar": "كالسيتونين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "parathyroid gland",
+      "ar": "الغدة جار درقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "parathormone",
+      "ar": "باراثورمون",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "islets of Langerhans",
+      "ar": "جزر لانغرهانس",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "insulin",
+      "ar": "إنسولين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "glucagon",
+      "ar": "غلوكاجون",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "adrenal cortex",
+      "ar": "قشرة الكظر",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "aldosterone",
+      "ar": "ألدوستيرون",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "cortisol",
+      "ar": "كورتيزول",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "adrenal medulla",
+      "ar": "لب الكظر",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "adrenaline",
+      "ar": "أدرينالين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "noradrenaline",
+      "ar": "نورأدرينالين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "ovary",
+      "ar": "المبيض",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "estrogen",
+      "ar": "إستروجين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "progesterone",
+      "ar": "بروجستيرون",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "testis",
+      "ar": "الخصية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "testosterone",
+      "ar": "تستوستيرون",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "pituitary gland",
+      "ar": "الغدة النخامية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "parathyroid glands",
+      "ar": "الغدد الجار درقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "adrenal glands",
+      "ar": "الغدتان الكظريتان",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "kidneys",
+      "ar": "الكليتان",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "pancreatic islets",
+      "ar": "الجزر البنكرياسية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "heart atria",
+      "ar": "أذينان القلب",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "atrial natriuretic peptide",
+      "ar": "الببتيد الأذيني الصدراوي",
+      "simpleDefinition": "",
+      "confidence": "low",
+      "page": 1
+    },
+    {
+      "en": "erythropoietin",
+      "ar": "إريثروبويتين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "stomach",
+      "ar": "المعدة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "gastrin",
+      "ar": "غاسترين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "adipose tissue",
+      "ar": "النسيج الدهني",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "leptin",
+      "ar": "لبتين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "placenta",
+      "ar": "المشيمة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "angiotensin II",
+      "ar": "أنغيوتنسين 2",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "vitamin D",
+      "ar": "فيتامين د",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "liver",
+      "ar": "الكبد",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "steroid hormones",
+      "ar": "هرمونات ستيرويدية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "cholesterol",
+      "ar": "كوليسترول",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "amine hormones",
+      "ar": "هرمونات أمينية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "tyrosine",
+      "ar": "تيروزين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "catecholamines",
+      "ar": "كاتيكولامينات",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "epinephrine",
+      "ar": "إبينفرين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "norepinephrine",
+      "ar": "نورإبينفرين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "somatostatin",
+      "ar": "سوماتوستاتين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "neurotransmitter",
+      "ar": "ناقل عصبي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hormone receptors",
+      "ar": "مستقبلات الهرمونات",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "membrane receptors",
+      "ar": "مستقبلات غشائية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "nucleus",
+      "ar": "النواة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "chromosomes",
+      "ar": "صبغيات",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "mammary gland",
+      "ar": "الغدة الثديية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    }
+  ],
+  "warnings": [],
+  "synthesis": {
+    "overview": "This lecture introduces the endocrine system and the study of endocrinology, detailing the differences between endocrine and exocrine glands, major endocrine glands and their respective hormones, and non-glandular sites of hormone synthesis. It explores the chemical classifications of hormones including peptide, steroid, and amine structures, delivery mechanisms such as endocrine, paracrine, autocrine, neurocrine, and neuroendocrine signaling, and receptor localizations. Finally, it outlines the regulatory feedback loops, distinguishing between the prevalent negative feedback control mechanism and positive feedback mechanisms like lactation.",
+    "mindMap": "- Introduction to Endocrine System\n  - Definition and role of hormones\n  - Endocrine glands vs Exocrine glands\n    - Endocrine: ductless, direct into blood, slower and longer lasting\n    - Exocrine: uses ducts, localized targets, faster action\n    - Mixed glands: Pancreas\n- Major Endocrine Glands and Hormones\n  - Anterior Pituitary\n  - Posterior Pituitary\n  - Thyroid and Parathyroid\n  - Pancreas Islets\n  - Adrenal Cortex and Medulla\n  - Gonads (Ovary and Testis)\n- Other Hormone Sources and Activation\n  - Non-glandular sites (Hypothalamus, Heart, Kidneys, Stomach, Adipose tissue, Placenta)\n  - Precursor activation (Angiotensin II, Vitamin D)\n- Chemical Classification of Hormones\n  - Peptide hormones (stored in vesicles)\n  - Steroid hormones (derived from cholesterol, lipid soluble, not stored)\n  - Amine hormones (derived from tyrosine: thyroid hormones, catecholamines)\n- Signaling Types and Delivery\n  - Endocrine, Paracrine, Autocrine, Neurocrine, Neuroendocrine\n- Receptors and Stimulation Modes\n  - Membrane receptors (proteins), cytoplasm (steroids), nucleus (thyroid)\n  - Humoral, neural, hormonal stimulation\n- Feedback Control Mechanisms\n  - Negative feedback (inhibits secretion when levels are high)\n  - Positive feedback (amplifies stimulus, e.g., lactation)",
+    "glossary": [
+      {
+        "en": "cytoplasm",
+        "ar": "السيتوبلازم",
+        "simpleDefinition": "The gel-like fluid inside the cell where steroid hormone receptors reside.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "interstitial fluid",
+        "ar": "السائل الخلالي",
+        "simpleDefinition": "The fluid surrounding tissue cells through which paracrine signals diffuse.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "mixed gland",
+        "ar": "غدة مختلطة",
+        "simpleDefinition": "A gland with both endocrine and exocrine functions.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "peptide hormones",
+        "ar": "هرمونات ببتيدية",
+        "simpleDefinition": "Hormones made of amino acid chains or proteins.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "posterior pituitary",
+        "ar": "الغدة النخامية الخلفية",
+        "simpleDefinition": "The back part of the pituitary gland that stores and releases oxytocin.",
+        "confidence": "high",
+        "pages": [
+          3,
+          9
+        ]
+      },
+      {
+        "en": "steroid hormones",
+        "ar": "هرمونات ستيرويدية",
+        "simpleDefinition": "Hormones synthesized from cholesterol that diffuse directly through membranes.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "amine hormones",
+        "ar": "هرمونات أمينية",
+        "simpleDefinition": "Hormones derived from tyrosine including thyroid hormones and catecholamines.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "somatostatin",
+        "ar": "سوماتوستاتين",
+        "simpleDefinition": "A paracrine hormone secreted by delta cells that inhibits neighboring alpha cells.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "neurotransmitter",
+        "ar": "ناقل عصبي",
+        "simpleDefinition": "A chemical messenger released at a synaptic junction to act locally.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "membrane receptors",
+        "ar": "مستقبلات غشائية",
+        "simpleDefinition": "Cell surface receptors used by protein hormones.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What defines an endocrine gland?",
+        "back": "A group of cells that secrete a hormone directly into the bloodstream.",
+        "page": 1
+      },
+      {
+        "front": "How do endocrine and exocrine actions compare in speed?",
+        "back": "Endocrine action is slower but longer-lasting, whereas exocrine action is usually faster with short-term effects.",
+        "page": 2
+      },
+      {
+        "front": "Which organ acts as a mixed gland with both endocrine and exocrine tissues?",
+        "back": "The pancreas.",
+        "page": 2
+      },
+      {
+        "front": "Where are antidiuretic hormone and oxytocin synthesized?",
+        "back": "In the hypothalamus (and then stored in the posterior pituitary).",
+        "page": 3
+      },
+      {
+        "front": "What hormones are produced by the islets of Langerhans in the pancreas?",
+        "back": "Insulin and glucagon.",
+        "page": 3
+      },
+      {
+        "front": "Which hormone is secreted by adipose tissue?",
+        "back": "Leptin.",
+        "page": 4
+      },
+      {
+        "front": "What transitory organ has major endocrine functions during pregnancy?",
+        "back": "The placenta.",
+        "page": 4
+      },
+      {
+        "front": "What is the primary chemical nature of the majority of hormones?",
+        "back": "Peptides or proteins.",
+        "page": 5
+      },
+      {
+        "front": "Why are steroid hormones not stored in secretory vesicles?",
+        "back": "Because they are lipid-soluble and diffuse right through cell membranes as soon as they are made.",
+        "page": 6
+      },
+      {
+        "front": "What amino acid are amine hormones derived from?",
+        "back": "Tyrosine.",
+        "page": 6
+      },
+      {
+        "front": "Give a classic example of paracrine signaling in the pancreas.",
+        "back": "Somatostatin from delta cells inhibiting neighboring alpha cells to decrease glucagon secretion.",
+        "page": 6
+      },
+      {
+        "front": "Where are the primary receptors for steroid hormones located?",
+        "back": "Inside the cell cytoplasm.",
+        "page": 7
+      },
+      {
+        "front": "Where are thyroid hormone receptors found?",
+        "back": "In the nucleus directly associated with chromosomes.",
+        "page": 7
+      },
+      {
+        "front": "What is the most common feedback control mechanism in endocrine systems?",
+        "back": "Negative feedback.",
+        "page": 8
+      },
+      {
+        "front": "What physiological process serves as a classic textbook example of positive feedback?",
+        "back": "Lactation (breastfeeding).",
+        "page": 9
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "An investigator studies a new chemical messenger that diffuses through interstitial fluid to target a neighboring cell of a different type without entering the bloodstream. What type of signaling is this?",
+        "options": [
+          "Endocrine signaling",
+          "Paracrine signaling",
+          "Autocrine signaling",
+          "Neuroendocrine signaling"
+        ],
+        "correctIndex": 1,
+        "explanation": "Paracrine signaling involves hormones diffusing through interstitial fluid to affect nearby cells of a different type without using the bloodstream.",
+        "page": 6
+      },
+      {
+        "question": "A patient has a tumor affecting the cells responsible for storing antidiuretic hormone (ADH) and oxytocin. Where are these hormones normally stored before release?",
+        "options": [
+          "Anterior pituitary",
+          "Posterior pituitary",
+          "Hypothalamus",
+          "Adrenal medulla"
+        ],
+        "correctIndex": 1,
+        "explanation": "The posterior pituitary stores antidiuretic hormone and oxytocin, which are synthesized in the hypothalamus.",
+        "page": 3
+      },
+      {
+        "question": "Which of the following cellular components houses the primary receptors for thyroid hormones?",
+        "options": [
+          "Cell membrane",
+          "Cytoplasm",
+          "Nucleus",
+          "Secretory vesicles"
+        ],
+        "correctIndex": 2,
+        "explanation": "Thyroid hormone receptors are found in the nucleus directly associated with chromosomes.",
+        "page": 7
+      },
+      {
+        "question": "Why can steroid hormones not be packaged and stored in secretory vesicles like peptide hormones?",
+        "options": [
+          "They are water-insoluble and inactive until cleaved by enzymes.",
+          "They are lipid-soluble and diffuse right through cell membranes immediately upon synthesis.",
+          "They are rapidly degraded by intracellular proteases.",
+          "They require carrier proteins inside the vesicles which are absent."
+        ],
+        "correctIndex": 1,
+        "explanation": "Steroid hormones are lipid-soluble, meaning they diffuse directly through cell membranes as soon as they are made and cannot be stored.",
+        "page": 6
+      },
+      {
+        "question": "During a physiological response, high levels of T3 and T4 inhibit the release of TSH and TRH. What regulatory mechanism does this represent?",
+        "options": [
+          "Positive feedback control",
+          "Feedforward control",
+          "Negative feedback control",
+          "Autocrine stimulation"
+        ],
+        "correctIndex": 2,
+        "explanation": "Negative feedback means that when hormone levels get too high, further secretion is inhibited, as seen with T3 and T4 inhibiting the anterior pituitary and hypothalamus.",
+        "page": 8
+      },
+      {
+        "question": "Which of the following represents a classic example of positive feedback control in the human body?",
+        "options": [
+          "Insulin release lowering blood glucose",
+          "Suckling leading to oxytocin release and milk ejection",
+          "Cortisol suppressing ACTH secretion",
+          "Somatostatin inhibiting glucagon"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lactation is the primary physiological example of positive feedback, where baby suckling increases oxytocin and milk ejection to push the process forward.",
+        "page": 9
+      },
+      {
+        "question": "A researcher is analyzing the origin of various amine hormones. Which amino acid serves as the precursor for catecholamines and thyroid hormones?",
+        "options": [
+          "Tryptophan",
+          "Tyrosine",
+          "Phenylalanine",
+          "Glycine"
+        ],
+        "correctIndex": 1,
+        "explanation": "Amine hormones are derived from the amino acid tyrosine and include thyroid hormones and catecholamines.",
+        "page": 6
+      },
+      {
+        "question": "Which gland or tissue is correctly matched with its primary hormonal product from the lecture notes?",
+        "options": [
+          "Adrenal cortex - Adrenaline",
+          "Ovary - Progesterone",
+          "Parathyroid gland - Insulin",
+          "Posterior pituitary - Thyroxine"
+        ],
+        "correctIndex": 1,
+        "explanation": "The ovary produces estrogen and progesterone. Adrenal cortex makes aldosterone and cortisol (adrenal medulla makes adrenaline), parathyroid makes parathormone, and thyroid makes thyroxine.",
+        "page": 3
+      },
+      {
+        "question": "Which non-glandular site produces erythropoietin according to the lecture?",
+        "options": [
+          "Heart atria",
+          "Stomach",
+          "Kidneys",
+          "Adipose tissue"
+        ],
+        "correctIndex": 2,
+        "explanation": "The kidneys release erythropoietin, while heart atria release atrial natriuretic peptide and stomach produces gastrin.",
+        "page": 4
+      },
+      {
+        "question": "A chemical messenger is released from a neuron directly into the circulation to reach a distant target cell. What specific signaling type is this?",
+        "options": [
+          "Neurotransmitter signaling",
+          "Neurocrine signaling",
+          "Neuroendocrine signaling",
+          "Paracrine signaling"
+        ],
+        "correctIndex": 2,
+        "explanation": "Neuroendocrine occurs when a neuron releases its messenger directly into the circulation, unlike neurocrine which acts locally at a synaptic junction.",
+        "page": 7
+      }
+    ],
+    "clinicalCase": {
+      "stem": "A 32-year-old postpartum woman visits the endocrine clinic complaining of difficulty with breastfeeding. She notes that despite frequent attempts by her infant to feed, milk ejection is severely impaired. Further investigation reveals a deficit involving the posterior pituitary axis.",
+      "questions": [
+        {
+          "question": "What hormone is primarily responsible for milk ejection during breastfeeding, and where is it released from?",
+          "answer": "Oxytocin, released from the posterior pituitary gland."
+        },
+        {
+          "question": "What type of feedback loop does milk ejection represent, and how does it function?",
+          "answer": "It represents positive feedback control, where baby suckling sends neural impulses to the hypothalamus, triggering oxytocin release, which stimulates milk ejection and encourages continued feeding until the process finishes."
+        }
+      ],
+      "pages": [
+        3,
+        9
+      ],
+      "label": "AI-generated practice case"
+    }
+  },
+  "coverage": {
+    "pages": [
+      {
+        "page": 1,
+        "status": "explained",
+        "sectionTitles": [
+          "Introduction and Definitions of the Endocrine System"
+        ]
+      },
+      {
+        "page": 2,
+        "status": "explained",
+        "sectionTitles": [
+          "Comparison Between Endocrine and Exocrine Glands"
+        ]
+      },
+      {
+        "page": 3,
+        "status": "explained",
+        "sectionTitles": [
+          "Major Endocrine Glands in the Body"
+        ]
+      },
+      {
+        "page": 4,
+        "status": "explained",
+        "sectionTitles": [
+          "Other Sites of Hormone Production and Activation"
+        ]
+      },
+      {
+        "page": 5,
+        "status": "explained",
+        "sectionTitles": [
+          "Physiologic Roles and Chemical Classification of Hormones"
+        ]
+      },
+      {
+        "page": 6,
+        "status": "explained",
+        "sectionTitles": [
+          "Chemical Classification and Delivery Mechanisms of Hormones"
+        ]
+      },
+      {
+        "page": 7,
+        "status": "explained",
+        "sectionTitles": [
+          "Signaling Types, Receptor Locations, and Stimulation Modes"
+        ]
+      },
+      {
+        "page": 8,
+        "status": "explained",
+        "sectionTitles": [
+          "Feedback Control Mechanisms: Negative Feedback"
+        ]
+      },
+      {
+        "page": 9,
+        "status": "explained",
+        "sectionTitles": [
+          "Positive Feedback Control"
+        ]
+      }
+    ],
+    "explained": 9,
+    "warned": 0,
+    "missing": 0,
+    "clampedPages": 0,
+    "figureCheck": {
+      "checked": 0,
+      "missingLabels": []
+    },
+    "arabicGloss": {
+      "turns": 55,
+      "glossedTurns": 15,
+      "inBand": false
+    }
+  }
+}

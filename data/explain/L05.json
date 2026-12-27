@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0",
+  "schemaVersion": "2.0",
   "lecture": {
     "id": "L05",
     "title": "Pituitary gland and growth hormone",
@@ -9,20 +9,21 @@
     "pages": 14,
     "sha256": "5f406df1331f404f27f62c49b587efd65fb3afbfbd382bcabd031cfc0de30475",
     "mode": "mastery",
+    "format": "dialogue",
     "language": "en"
   },
   "generated": {
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
     "promptVersions": {
-      "explain": "explain.v6.md",
+      "explain": "explain.v13.md",
       "synthesize": "synthesize.v1.md"
     },
-    "finishedAt": "2026-12-27T08:43:29.910Z",
-    "requests": 4,
+    "finishedAt": "2026-12-27T15:33:19.415Z",
+    "requests": 9,
     "usage": {
-      "inputTokens": 6439,
-      "outputTokens": 5937,
+      "inputTokens": 39052,
+      "outputTokens": 17591,
       "thoughtTokens": 0
     }
   },
@@ -33,114 +34,443 @@
         1,
         2
       ],
-      "blocks": [
+      "turns": [
         {
-          "type": "explanation",
-          "markdown": "The [[pituitary gland]] (hypophysis) and the hypothalamus act as a functional unit regulating most other endocrine glands. It consists of a neural or posterior lobe ([[neurohypophysis]]), a larger anterior lobe ([[anterior pituitary]] or adenohypophysis), and a rudimentary intermediate lobe located at the junction between them. The anterior pituitary is highly vascularized and secretes six important peptide hormones that play major roles in metabolic control and regulation of other glands."
-        },
-        {
-          "type": "explanation",
-          "markdown": "The six specific peptide hormones secreted by the anterior pituitary are: \n1. [[Growth hormone]] (GH): promotes growth of the entire body by affecting protein formation, cell multiplication, and cell differentiation.\n2. [[Adrenocorticotrophic hormone]] ([[ACTH]], adrenocorticotropin, corticotropin): controls secretion of adrenocortical hormones, affecting glucose, protein, and fat metabolism.\n3. [[Thyroid-stimulating hormone]] (thyrotropin): controls the rate of secretion of thyroxine and triiodothyronine by the thyroid gland, which in turn control intracellular chemical reactions.\n4. [[Prolactin]]: promotes mammary gland development and milk production.\n5 & 6. Two separate [[gonadotropic hormones]], [[follicle-stimulating hormone]] (FSH) and [[luteinizing hormone]] (LH), which control the growth, hormonal, and reproductive activities of the ovaries and testes."
-        }
-      ],
-      "keyPoints": [
-        "The pituitary gland and hypothalamus function as a single unit.",
-        "The anterior pituitary (adenohypophysis) secretes six key peptide hormones.",
-        "Growth hormone regulates body growth and metabolism.",
-        "ACTH, TSH, Prolactin, FSH, and LH control specific target peripheral endocrine glands and tissues."
-      ],
-      "questions": [
-        {
-          "question": "What are the primary anatomical components of the pituitary gland?",
-          "answer": "The posterior lobe (neurohypophysis), the anterior lobe (adenohypophysis), and a rudimentary intermediate lobe.",
+          "speaker": "teacher",
+          "text": "Let us start with the master gland of the endocrine system, the pituitary gland, which is also known as the hypophysis [الغدة النخامية].",
           "page": 1
         },
         {
-          "question": "How many peptide hormones does the anterior pituitary secrete, and what are their broad categories?",
-          "answer": "It secretes six peptide hormones that control metabolic functions and regulate other endocrine glands.",
+          "speaker": "student",
+          "text": "Is it just one single structure, or does it have parts?",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "text": "It acts as a unit with the hypothalamus, and it has two main lobes, the neural posterior lobe called the neurohypophysis [النخامية العصبية], and the larger anterior lobe called the adenohypophysis.",
+          "page": 1
+        },
+        {
+          "speaker": "student",
+          "text": "What about the anterior lobe specifically, what does it do?",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "text": "The anterior lobe is highly vascularized and secretes six important peptide hormones that control most of the other endocrine glands in the body.",
+          "page": 1
+        },
+        {
+          "speaker": "student",
+          "text": "Can we list those six hormones from the second slide?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "First is growth hormone [هرمون النمو], which promotes body growth by protein formation and cell multiplication.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "And the second one?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "Adrenocorticotropic hormone, or ACTH, which controls adrenocortical hormones affecting glucose, protein, and fat metabolism.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "What about the third and fourth?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "Thyroid-stimulating hormone controls thyroxine and triiodothyronine from the thyroid gland, and prolactin promotes mammary gland development and milk production.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "That leaves five and six, right?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, numbers five and six are two separate gonadotropic hormones, follicle-stimulating hormone and luteinizing hormone, which control the ovaries and testes.",
           "page": 2
         }
-      ]
+      ],
+      "keyPoints": [
+        "Pituitary gland works with the hypothalamus as a unit.",
+        "Composed of neurohypophysis and adenohypophysis.",
+        "Anterior pituitary secretes six vital peptide hormones controlling other glands."
+      ],
+      "questions": [
+        {
+          "question": "What are the two major lobes of the pituitary gland?",
+          "answer": "The posterior lobe (neurohypophysis) and the anterior lobe (adenohypophysis).",
+          "page": 1
+        },
+        {
+          "question": "Name the six hormones secreted by the anterior pituitary.",
+          "answer": "Growth hormone, ACTH, thyroid-stimulating hormone, prolactin, follicle-stimulating hormone, and luteinizing hormone.",
+          "page": 2
+        }
+      ],
+      "audio": {
+        "file": "L05-s01.mp3",
+        "durationSeconds": 90.1,
+        "bytes": 360717
+      }
     },
     {
       "title": "Hypothalamic-Hypophyseal Axis and Portal Circulation",
       "pages": [
         3,
-        4,
-        5
+        4
       ],
-      "blocks": [
+      "turns": [
         {
-          "type": "diagram",
-          "markdown": "graph TD;\n    A[Hypothalamus] -->|Hypothalamo-hypophysial portal vessels| B[Anterior Pituitary];\n    C[Hypothalamus] -->|Hypothalamo-hypophysial tract| D[Posterior Pituitary];"
+          "speaker": "teacher",
+          "text": "Now let us look at Figure 1 on slide three, which maps out the anterior pituitary hormones and their targets.",
+          "page": 3
         },
         {
-          "type": "table",
-          "markdown": "| Connection Type | Pathway Name | Anatomical Connection |\n| --- | --- | --- |\n| Vascular | [[Hypothalamic-hypophysial portal circulation]] | Hypothalamus to Anterior Pituitary |\n| Nervous | [[Hypothalamo-hypophysial tract]] | Hypothalamus to Posterior Pituitary |"
+          "speaker": "student",
+          "text": "On this slide, the arrow from thyrotropin points up to the thyroid gland, correct?",
+          "page": 3
         },
         {
-          "type": "explanation",
-          "markdown": "The hypothalamus communicates with the pituitary via two pathways. The vascular connection uses primary capillaries at the base of the hypothalamus (the [[median eminence]]) which recombine to form [[hypothalamo-pituitary portal vessels]]. These pass down the stalk to a second capillary bed in the [[anterior pituitary]]. This portal system ensures that [[releasing hormones]] and [[inhibitory hormones]] reach target cells in high concentrations without being diluted or degraded in the general systemic circulation."
+          "speaker": "teacher",
+          "text": "That is correct, and below it, growth hormone targets the body and increases blood glucose levels while promoting insulin secretion.",
+          "page": 3
         },
         {
-          "type": "explanation",
-          "markdown": "Hypothalamic control over anterior pituitary hormones relies on specific releasing and inhibitory factors:\n- Releasing hormones: [[Growth hormone-releasing hormone]] (GHRH) stimulates GH; [[Thyroid-stimulating hormone releasing hormone]] (TRH) stimulates TSH; [[Corticotropin-releasing hormone]] (CRH) stimulates ACTH; [[Gonadotropin-releasing hormone]] (GnRH) stimulates FSH and LH; elevated TRH also stimulates prolactin secretion.\n- Inhibitory hormones: [[Growth hormone inhibitory hormone]] (GHIH or [[somatostatin]]) inhibits GH; [[Prolactin inhibitory hormone]] (PIF or [[dopamine]]) provides chronic inhibition of prolactin secretion."
+          "speaker": "student",
+          "text": "And what about corticotropin and the gonadotropins?",
+          "page": 3
         },
         {
-          "type": "extra",
-          "markdown": "Portal systems are unique vascular arrangements involving two capillary beds in series. This anatomical feature is crucial in endocrinology because hypothalamic releasing factors are produced in minute quantities and would be destroyed or ineffective if distributed across the entire cardiac output before reaching the pituitary."
-        }
-      ],
-      "keyPoints": [
-        "Two main connections link the hypothalamus and pituitary: the portal circulation (to the anterior lobe) and the nerve tract (to the posterior lobe).",
-        "Portal circulation prevents dilution and enzymatic degradation of hypothalamic hormones.",
-        "Hypothalamic releasing hormones include GHRH, TRH, CRH, and GnRH.",
-        "Hypothalamic inhibitory hormones include somatostatin (GHIH) and dopamine (PIF)."
-      ],
-      "questions": [
+          "speaker": "teacher",
+          "text": "Corticotropin targets the adrenal cortex, while follicle-stimulating and luteinizing hormones target the ovary, and prolactin targets the mammary gland.",
+          "page": 3
+        },
         {
-          "question": "What is the physiological advantage of the hypothalamo-hypophysial portal circulation?",
-          "answer": "It delivers hypothalamic releasing and inhibitory hormones directly to the anterior pituitary in high concentrations without dilution or enzymatic degradation in systemic circulation.",
+          "speaker": "student",
+          "text": "How does the hypothalamus connect to the pituitary gland?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "There are two connections, vascular connections via portal vessels to the anterior pituitary, and nervous connections via the hypothalamo-hypophyseal tract to the posterior pituitary.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "Why do we need a portal circulation [الدورة الدموية البوابية] instead of normal blood flow?",
           "page": 4
         },
         {
-          "question": "What hypothalamic hormone acts as the chronic inhibitory source for prolactin secretion?",
-          "answer": "Prolactin inhibitory hormone (PIF), which is dopamine.",
-          "page": 5
+          "speaker": "teacher",
+          "text": "The portal system lets hypothalamic releasing and inhibitory hormones reach the anterior pituitary in high concentrations without being diluted or degraded in the general circulation.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "What are the primary capillaries called?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "They are located at the base of the hypothalamus in the median eminence [البارزة المتوسطة], and they recombine to form the portal vessels.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "And what is the first releasing hormone listed under hypothalamic control?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "Growth hormone releasing hormone [هرمون إطلاق هرمون النمو], or GHRH, which causes the release of growth hormone as the main controlling factor.",
+          "page": 4
         }
-      ]
+      ],
+      "keyPoints": [
+        "Two connections exist: portal vessels to anterior pituitary and nerve tract to posterior pituitary.",
+        "Portal system prevents dilution and enzymatic degradation of hypothalamic hormones.",
+        "Primary capillaries form at the median eminence."
+      ],
+      "questions": [
+        {
+          "question": "What is the clinical advantage of the hypothalamic-hypophyseal portal circulation?",
+          "answer": "It delivers hypothalamic hormones directly to the anterior pituitary in high concentrations without dilution or enzyme degradation.",
+          "page": 4
+        },
+        {
+          "question": "What is the primary releasing hormone for growth hormone?",
+          "answer": "Growth hormone releasing hormone (GHRH).",
+          "page": 4
+        }
+      ],
+      "audio": {
+        "file": "L05-s02.mp3",
+        "durationSeconds": 92.7,
+        "bytes": 371085
+      }
+    },
+    {
+      "title": "Hypothalamic-Hypophyseal Portal Circulation and Control of Anterior Pituitary Hormones",
+      "pages": [
+        4
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Let us look at the hypothalamic-hypophysial portal circulation [الدورة الدموية البوابية] on this slide.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "Why do we need a portal system here instead of regular systemic blood flow?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "The portal circulation [الدورة الدموية البوابية] is a vascular arrangement where blood moves from one capillary bed to another without passing through the systemic circulation first.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "Where do the primary capillaries start?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "They start at the base of the hypothalamus, in an area called the median eminence, and then they recombine to form the hypophysis portal vessels.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "And where do those vessels go next?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "They pass down the stalk connecting the hypothalamus and pituitary, and then they enter the anterior pituitary to drain into a second capillary bed.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "What is the exact purpose of this specialized route?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "It enables hypothalamic releasing and inhibitory hormones, synthesized in hypothalamic neurosecretory cell bodies [أجسام الخلايا العصبية المفرزة], to reach their target cells in high concentration.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "Does that mean it protects the hormones from being destroyed?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "Exactly, it ensures these hormones are not diluted and not degraded by enzymes in the general circulation.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "How does the anterior pituitary respond to this hypothalamic control?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "Its secretion is controlled completely by those hypothalamic hormones traveling through the portal vessels.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "What is the very first releasing hormone listed on the slide?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "It is growth hormone releasing hormone, known as GHRH, which causes the release of growth hormone as the main controlling factor.",
+          "page": 4
+        }
+      ],
+      "keyPoints": [
+        "Portal circulation moves blood from one capillary bed to another without the systemic circulation.",
+        "Primary capillaries at the median eminence form vessels passing down the stalk to the anterior pituitary.",
+        "This local route delivers hypothalamic hormones in high concentrations without dilution or enzymatic degradation.",
+        "GHRH is the main controlling factor causing the release of growth hormone."
+      ],
+      "questions": [
+        {
+          "question": "What defines a portal circulation system?",
+          "answer": "Blood moves from one capillary bed to another without passing through the systemic circulation first.",
+          "page": 4
+        },
+        {
+          "question": "What is the clinical significance of the hypophyseal portal vessels?",
+          "answer": "They deliver hypothalamic hormones directly to the anterior pituitary in high concentrations, protecting them from dilution and enzymatic degradation.",
+          "page": 4
+        }
+      ],
+      "audio": {
+        "file": "L05-s03.mp3",
+        "durationSeconds": 93.0,
+        "bytes": 372429
+      }
     },
     {
       "title": "Feedback Control and Growth Hormone Overview",
       "pages": [
+        5,
         6
       ],
-      "blocks": [
+      "blocks": [],
+      "turns": [
         {
-          "type": "explanation",
-          "markdown": "Feedback control contributes to the regulation of anterior [[pituitary]] hormones and their target glands. The [[hypothalamus]] secretes [[releasing hormones]] such as [[TRH]], [[CRH]], and [[GnRH]] which act upon the [[anterior pituitary]] to release [[tropic hormones]] including [[TSH]], [[ACTH]], [[FSH]], and [[LH]]. These tropic hormones then stimulate target glands like the [[thyroid]], [[adrenal cortex]], and [[gonads]] to release peripheral hormones, which exert negative feedback back onto the anterior pituitary and hypothalamus."
+          "speaker": "teacher",
+          "text": "Continuing with hypothalamic control on slide five, we have thyroid-stimulating hormone [الهرمون المنبه للدرقية] releasing hormone, corticotropin-releasing hormone, and gonadotropin-releasing hormone.",
+          "page": 5
         },
         {
-          "type": "diagram",
-          "markdown": "graph TD;\nHypothalamus -->|Releasing hormones (TRH, CRH, GnRH)| Anterior_pituitary;\nAnterior_pituitary -->|Tropic hormones (TSH, ACTH, FSH, LH)| Target_glands;\nTarget_glands -->|Hormones| Target_effect;\nTarget_glands -.->|Inhibition| Anterior_pituitary;\nAnterior_pituitary -.->|Inhibition| Hypothalamus;"
+          "speaker": "student",
+          "text": "Are there any other releasing factors mentioned?",
+          "page": 5
         },
         {
-          "type": "explanation",
-          "markdown": "[[Growth Hormone]] ([[GH]]) is a polypeptide hormone synthesized and stored in [[somatotrophs cell]]s of the [[anterior pituitary]]. It shares structural similarity with [[prolactin]] and [[chorionic somatomammotropin]], a placental-derived hormone. Its primary function is to enhance the growth of all body tissues by increasing cell size and cell number through enhanced [[protein synthesis]] and [[cell division]]."
+          "speaker": "teacher",
+          "text": "Yes, elevated TRH also stimulates prolactin [هرمون الحليب] secretion.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "text": "What about inhibitory hormones?",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "We have growth hormone [هرمون النمو] inhibitory hormone, also known as somatostatin, and prolactin inhibitory hormone, which is dopamine providing a chronic source of inhibition.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "text": "And Figure 2 at the bottom summarizes all of this?",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "Exactly, Figure 2 shows the hypothalamus releasing GnRH, GHRH, SS, TRH, DA, and CRH with their stimulatory or inhibitory effects on the respective anterior pituitary hormones.",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "Let us look at negative feedback control in the endocrine system on slide one.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "How does the hypothalamus know when to stop releasing hormones?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "على السلايد ده، السهم اللي فوق خالص بيمثل الـ hypothalamus اللي بيطلع releasing hormones زي الـ TRH والـ CRH.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "So those releasing hormones go down to the anterior pituitary.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Exactly, and then the anterior pituitary releases tropic hormones like TSH and ACTH to stimulate target glands.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "And the target glands secrete final hormones that feed back to inhibit the system.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Right, the dashed inhibition lines show how high hormone levels shut down both the anterior pituitary and the hypothalamus.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "What about Growth Hormone itself, where is it made?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "It is a polypeptide hormone synthesized and stored in somatotrophs cells of the anterior pituitary.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "Does it look like any other hormones?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, it has structural similarity to prolactin and chorionic somatomammotropin, which is a placental-derived hormone.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "What is its main job in the body?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "It enhances growth of all tissues by increasing cell size and cell division through protein synthesis.",
+          "page": 6
         }
       ],
       "keyPoints": [
-        "Negative feedback loops link peripheral target gland hormones back to the anterior pituitary and hypothalamus.",
+        "TRH stimulates both TSH and prolactin secretion.",
+        "Somatostatin inhibits growth hormone release.",
+        "Dopamine acts as the prolactin inhibitory hormone.",
+        "Negative feedback loops involve hypothalamus, anterior pituitary, and target glands.",
         "Growth hormone is a polypeptide produced by somatotrophs in the anterior pituitary.",
-        "GH increases both cell size and cell number across all body tissues."
+        "GH shares structural similarity with prolactin and placental chorionic somatomammotropin.",
+        "GH enhances growth of all tissues by promoting protein synthesis and cell division."
       ],
       "questions": [
         {
+          "question": "What is the alternative name for growth hormone inhibitory hormone?",
+          "answer": "Somatostatin (GHIH).",
+          "page": 5
+        },
+        {
+          "question": "Which hypothalamic hormone acts as the chronic inhibitor for prolactin?",
+          "answer": "Dopamine (Prolactin inhibitory hormone or PIF).",
+          "page": 5
+        },
+        {
           "question": "Which cells in the anterior pituitary synthesize growth hormone?",
-          "answer": "Somatotrophs cells.",
+          "answer": "Somatotrophs.",
+          "page": 6
+        },
+        {
+          "question": "What hormones show structural similarity to GH?",
+          "answer": "Prolactin and chorionic somatomammotropin.",
           "page": 6
         }
-      ]
+      ],
+      "audio": {
+        "file": "L05-s04.mp3",
+        "durationSeconds": 124.2,
+        "bytes": 497421
+      }
     },
     {
       "title": "Physiological Effects and Metabolic Actions of Growth Hormone",
@@ -148,37 +478,300 @@
         7,
         8
       ],
-      "blocks": [
+      "turns": [
         {
-          "type": "explanation",
-          "markdown": "Growth hormone stimulates bone growth differently depending on whether the epiphysis is fused. Before closure of the [[epiphysis]] in young individuals, GH enhances the deposition of new cartilage at the ends of long bones, activates [[osteoblasts]] to convert this cartilage into bone, and elongates the bone shaft, increasing linear stature. After closure of the epiphysis, linear growth stops, but [[osteoblasts]] are stimulated in [[membranous bone]], leading to increased thickness in flat bones such as the skull and jaw. Furthermore, [[GH]] stimulates the growth of visceral soft tissues including the kidney, gastrointestinal tract, heart, liver, spleen, and skeletal muscles."
+          "speaker": "teacher",
+          "text": "Moving to slide two, let us discuss how GH stimulates bone growth before the epiphysis [الحدبة العظمية] closes.",
+          "page": 7
         },
         {
-          "type": "explanation",
-          "markdown": "[[GH]] exerts profound metabolic effects across different substrates. In [[protein metabolism]], it promotes an [[anabolic effect]] by increasing protein synthesis and decreasing protein catabolism. In [[carbohydrate metabolism]], it increases glucose output by the liver, stimulates [[gluconeogenesis]], diminishes glucose uptake by peripheral cells, increases insulin secretion secondary to elevated blood glucose, and decreases glucose use for energy, earning it the label of a [[diabetogenic hormone]]. In [[fat metabolism]], it promotes the utilization of fat for energy, mobilizes free fatty acids from adipose tissue, and increases blood ketone bodies, causing a [[ketogenic effect]]. In [[electrolyte metabolism]], it increases calcium absorption from the gastrointestinal tract and decreases sodium and potassium excretion to divert them to growing tissues. Finally, it possesses a [[lactogenic effect]] due to its structural similarity to [[prolactin]]."
+          "speaker": "student",
+          "text": "What happens at the epiphyseal plate in young people?",
+          "page": 7
         },
         {
-          "type": "mechanism",
-          "markdown": "The mechanism of growth hormone action involves both direct and indirect pathways. The [[direct effect]] occurs when [[GH]] binds directly to [[GH receptor]]s on target tissues like adipose tissue. The [[indirect effect]] is mediated through the liver and other tissues producing small growth-promoting proteins called [[somatomedins]], most importantly [[somatomedin C]] or [[insulin-like growth factor I]] ([[IGF-I]]), which stimulates all aspects of growth such as in cartilage and bone. Children with IGF-1 deficiency fail to grow normally despite normal or elevated GH, as seen in [[Laron syndrome]], which features very small stature caused by a [[GH receptor]] mutation."
+          "speaker": "teacher",
+          "text": "GH enhances new cartilage deposition at the epiphysis, then osteoblasts [خلايا بانية للعظم] convert that cartilage into bone, which elongates the shaft.",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "text": "What happens after the epiphyses fuse?",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "text": "There is no more linear growth, but osteoblasts are still stimulated to increase the thickness of membranous bones [العظام الغشائية] like the skull and jaw.",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "text": "Does it affect soft tissues too?",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, GH stimulates the growth of the kidney, gastrointestinal tract, heart, liver, spleen, and skeletal muscles.",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "text": "What are its metabolic effects on protein?",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "text": "It has a protein anabolic effect, meaning it increases protein synthesis and decreases protein catabolism.",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "text": "How does it handle carbohydrates?",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "text": "GH increases glucose output by the liver, stimulates gluconeogenesis [استحداث السكر], and diminishes glucose uptake by cells.",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "text": "Let us check slide three for more metabolic actions.",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "On slide three, we see that high blood glucose increases insulin secretion, and because GH decreases cellular glucose use, it acts as a diabetogenic hormone.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "What does it do to fat and electrolytes?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "Fat is used for energy instead of carbs, mobilizing free fatty acids and increasing ketone bodies, while electrolyte metabolism shows increased calcium absorption and conserved sodium and potassium.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "Is there a lactogenic effect as well?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, due to its structural similarity with prolactin.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "How does GH achieve all these effects in the body?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "Its action is divided into direct effects by binding receptors on target tissues like adipose tissue, and indirect effects through somatomedins.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "What is the most important somatomedin?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "It is somatomedin C, also known as insulin-like growth factor one [عامل النمو الشبيه بالأنسولين], which is synthesized mainly in the liver.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "What happens if a child has a defect in this system?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "Children with IGF deficiency fail to grow normally even with normal GH, and Laron syndrome is a classic example caused by GH receptor mutation.",
+          "page": 8
         }
       ],
       "keyPoints": [
-        "GH increases linear bone growth before epiphyseal closure and thickness in membranous bones after closure.",
-        "GH is a diabetogenic, protein-anabolic, and ketogenic hormone.",
-        "Most growth-promoting actions of GH are mediated indirectly via hepatic IGF-I."
+        "GH causes linear bone growth before epiphyseal closure and thickening of membranous bone after closure.",
+        "GH stimulates soft tissue growth and exerts protein anabolic effects.",
+        "GH acts as a diabetogenic hormone by increasing hepatic glucose output and decreasing cellular uptake.",
+        "GH mobilizes fats for energy, increasing fatty acids and ketone bodies.",
+        "GH works directly on target tissues and indirectly via hepatic IGF-1 (somatomedin C)."
       ],
       "questions": [
         {
-          "question": "What is the primary circulating somatomedin responsible for mediating GH action on cartilage and bone?",
-          "answer": "Somatomedin C, also known as insulin-like growth factor I (IGF-I).",
+          "question": "What is the primary organ responsible for synthesizing somatomedins?",
+          "answer": "Liver.",
           "page": 8
         },
         {
-          "question": "Why do patients with Laron syndrome fail to grow despite normal or high GH levels?",
-          "answer": "They have a mutation in the GH receptor which prevents the formation of IGF-1.",
+          "question": "What syndrome causes very small stature due to a GH receptor mutation?",
+          "answer": "Laron syndrome.",
           "page": 8
         }
-      ]
+      ],
+      "audio": {
+        "file": "L05-s05.mp3",
+        "durationSeconds": 141.8,
+        "bytes": 567693
+      }
+    },
+    {
+      "title": "Growth Hormone Metabolic Actions and Mechanism of Action",
+      "pages": [
+        8
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Let us move to slide eight and continue with the carbohydrate and fat metabolism effects of growth hormone [هرمون النمو].",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "Why does it increase insulin secretion here if it is a diabetogenic hormone?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "It increases insulin secretion because blood glucose levels go up, but it decreases the actual use of glucose for energy [استخدام الجلوكوز للطاقة], making it a diabetogenic hormone.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "What happens then during fat metabolism?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "Fat is used for energy instead of carbs and proteins, meaning growth hormone mobilizes free fatty acids [أحماض دهنية حرة] from adipose tissues and raises ketone bodies in the blood, creating a ketogenic effect.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "Does it also affect electrolytes?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, it increases calcium absorption from the gastrointestinal tract and decreases sodium and potassium excretion, diverting them to the growing tissue.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "Is that why it also has a lactogenic effect?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "Not quite, the lactogenic effect happens because growth hormone [هرمون النمو] shares structural similarity with prolactin.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "How does the mechanism of action work overall?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "The action of growth hormone is divided into two categories, direct and indirect.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "What does the direct effect do by itself?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "The direct effect works by binding directly to the growth hormone receptor at target tissues, such as the adipose tissue.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "And how does the indirect effect work instead?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "The indirect effect happens when growth hormone stimulates the liver and other tissues to produce small proteins called somatomedins that stimulate growth.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "Which somatomedin is the most important one?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "The most important one is somatomedin C, also known as insulin-like growth factor one [عامل النمو الشبيه بالأنسولين], or IGF-I, which stimulates all aspects of growth like on cartilage and bone.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "Where are these somatomedins made mostly?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "The liver is the main site of synthesis for somatomedins.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "What happens if a child has a deficiency of IGF?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "Children with a deficiency of IGF fail to grow normally even though they may have normal or elevated secretion of growth hormone.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "Can you give an example of that disease?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "Laron syndrome is a great clinical example, where a patient has a very small stature caused by a mutation of the growth hormone receptor and therefore a failure of growth hormone to stimulate the formation of IGF-I.",
+          "page": 8
+        }
+      ],
+      "keyPoints": [
+        "Growth hormone increases insulin secretion, decreases glucose utilization, and acts as a diabetogenic hormone.",
+        "Fat metabolism involves utilizing fat for energy, mobilizing free fatty acids, and increasing ketone bodies.",
+        "Electrolyte metabolism shows increased calcium absorption and decreased sodium and potassium excretion.",
+        "Growth hormone has a lactogenic effect due to structural similarity with prolactin.",
+        "Mechanism of action is direct via target tissue receptors and indirect via hepatic somatomedins or IGF-I.",
+        "Laron syndrome results from GH receptor mutation, causing IGF-I deficiency despite normal or high GH."
+      ],
+      "questions": [
+        {
+          "question": "Why is growth hormone considered a diabetogenic hormone?",
+          "answer": "Because it decreases the use of glucose for energy and increases blood glucose levels while raising insulin secretion.",
+          "page": 8
+        },
+        {
+          "question": "What is the main site of synthesis for somatomedins?",
+          "answer": "The liver.",
+          "page": 8
+        },
+        {
+          "question": "What causes Laron syndrome?",
+          "answer": "A mutation of the growth hormone receptor that prevents growth hormone from stimulating the formation of IGF-I.",
+          "page": 8
+        }
+      ],
+      "audio": {
+        "file": "L05-s06.mp3",
+        "durationSeconds": 145.1,
+        "bytes": 580941
+      }
     },
     {
       "title": "Regulation of GH Secretion and Pathophysiology",
@@ -186,796 +779,936 @@
         9,
         10
       ],
-      "blocks": [
+      "turns": [
         {
-          "type": "diagram",
-          "markdown": "graph TD;\nGH -->|Direct Effect| Fat;\nGH -->|Stimulates| Liver;\nLiver -->|Produces| IGF1;\nIGF1 -->|Indirect Effect| Bone;"
+          "speaker": "teacher",
+          "text": "Let us examine the mechanism of action diagram on slide four.",
+          "page": 9
         },
         {
-          "type": "explanation",
-          "markdown": "Growth hormone secretion is controlled by the hypothalamus and feedback mechanisms. The [[hypothalamus]] releases [[growth hormone releasing hormone]] ([[GHRH]]) which stimulates GH synthesis and secretion, and [[growth hormone inhibitory hormone]] ([[GHIH]] or [[somatostatin]]) which inhibits GH secretion. Secretion is also governed by [[negative feedback control]], where high plasma [[GH]] inhibits further GHRH release and exogenous GH administration suppresses endogenous secretion. Furthermore, [[somatomedins]] negatively inhibit GH secretion."
+          "speaker": "student",
+          "text": "Walk me through what the diagram shows.",
+          "page": 9
         },
         {
-          "type": "table",
-          "markdown": "| Stimuli Decreasing GH Secretion | Stimuli Increasing GH Secretion |\n|---|---|\n| Hyperglycemia | Hypoglycemia, fasting |\n| Increase in blood fatty acids | Decrease in blood fatty acids |\n| Hormones e.g. cortisol | Exercise, emotions, trauma |\n| | Increase in plasma amino acids e.g. arginine |\n| | Decrease in protein nutrition |\n| | Deep sleep |\n| | Hormones e.g. estrogens and androgens |\n| | Ghrelin (from stomach) |"
+          "speaker": "teacher",
+          "text": "على السلايد ده، السهم اللي على الشمال بيوضح تأثير النمو المباشر على الدهون، بينما السهم اللي على اليمين بيمثل تأثير غير مباشر عن طريق الكبد وإفراز الـ IGF-1.",
+          "page": 9
         },
         {
-          "type": "explanation",
-          "markdown": "The pathophysiology of the anterior pituitary involves [[hyposecretion]] disorders such as [[Pituitary Dwarfism]], [[Pituitary Infantilism]], [[Panhypopituitarism]], and [[Frohlich's syndrome]], alongside [[hypersecretion]] disorders like [[Gigantism]] and [[Acromegaly]]. [[Pituitary Dwarfism]] results from GH deficiency before puberty and manifests as retarded growth."
+          "speaker": "student",
+          "text": "So growth hormone acts directly on fat and indirectly through the liver on bones.",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "text": "Spot on. Now let us look at how GH secretion is regulated by the hypothalamus [تحت المهاد].",
+          "page": 9
+        },
+        {
+          "speaker": "student",
+          "text": "What hypothalamic factors control it?",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "text": "We have growth hormone releasing hormone [هرمون إطلاق هرمون النمو] which stimulates GH synthesis, and growth hormone inhibitory hormone or somatostatin which inhibits it.",
+          "page": 9
+        },
+        {
+          "speaker": "student",
+          "text": "Does negative feedback apply here too?",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, high plasma GH inhibits further release by suppressing GHRH and enhancing somatostatin release from the hypothalamus [تحت المهاد].",
+          "page": 9
+        },
+        {
+          "speaker": "student",
+          "text": "Let us check slide five for stimuli affecting secretion.",
+          "page": 10
+        },
+        {
+          "speaker": "teacher",
+          "text": "Slide five lists what decreases and increases GH secretion.",
+          "page": 10
+        },
+        {
+          "speaker": "student",
+          "text": "What decreases it?",
+          "page": 10
+        },
+        {
+          "speaker": "teacher",
+          "text": "Hyperglycemia, increased fatty acids in blood, and hormones like cortisol decrease GH secretion.",
+          "page": 10
+        },
+        {
+          "speaker": "student",
+          "text": "And what increases it?",
+          "page": 10
+        },
+        {
+          "speaker": "teacher",
+          "text": "Hypoglycemia, fasting, exercise, emotions, trauma, amino acids like arginine, and ghrelin from the stomach all increase GH release.",
+          "page": 10
+        },
+        {
+          "speaker": "student",
+          "text": "What happens if there is hyposecretion of the anterior pituitary?",
+          "page": 10
+        },
+        {
+          "speaker": "teacher",
+          "text": "It can lead to pituitary dwarfism, pituitary infantilism, panhypopituitarism, and Frohlich's syndrome.",
+          "page": 10
+        },
+        {
+          "speaker": "student",
+          "text": "What is the main manifestation of pituitary dwarfism?",
+          "page": 10
+        },
+        {
+          "speaker": "teacher",
+          "text": "It results from GH deficiency before puberty, leading directly to retarded growth.",
+          "page": 10
         }
       ],
       "keyPoints": [
-        "GHRH stimulates GH release, while somatostatin (GHIH) inhibits it.",
-        "Hypoglycemia, exercise, deep sleep, and ghrelin increase GH secretion, whereas hyperglycemia and elevated free fatty acids decrease it.",
-        "GH hyposecretion before puberty results in pituitary dwarfism."
+        "GH secretion is controlled by hypothalamic GHRH and somatostatin.",
+        "Negative feedback is mediated by high plasma GH and somatomedins inhibiting GHRH and stimulating somatostatin.",
+        "Hypoglycemia, exercise, fasting, and ghrelin stimulate GH secretion, while hyperglycemia inhibits it.",
+        "Hyposecretion of GH before puberty causes pituitary dwarfism."
       ],
       "questions": [
         {
-          "question": "What is the effect of hyperglycemia on growth hormone secretion?",
-          "answer": "It decreases GH secretion.",
-          "page": 10
+          "question": "What is another name for growth hormone inhibitory hormone?",
+          "answer": "Somatostatin.",
+          "page": 9
         },
         {
-          "question": "What are the clinical manifestations of growth hormone deficiency before puberty?",
-          "answer": "Pituitary dwarfism characterized by retarded growth.",
+          "question": "What gastric hormone stimulates growth hormone secretion?",
+          "answer": "Ghrelin.",
           "page": 10
         }
-      ]
+      ],
+      "audio": {
+        "file": "L05-s07.mp3",
+        "durationSeconds": 107.4,
+        "bytes": 429933
+      }
     },
     {
       "title": "Pituitary Infantilism, Panhypopituitarism, and Frohlich's Syndrome",
       "pages": [
-        11
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "This section covers hypopituitary clinical syndromes involving multiple anterior pituitary hormones. In some states, patients maintain normal mental development and are sexually mature and fertile. However, [[Pituitary Infantilism]] features dwarfism combined with hypogonadism resulting from a deficiency of [[GH]] and pituitary [[gonadotropic hormones]]. [[Panhypopituitarism]], also known as [[Simmond's disease]], is characterized by decreased secretion of all anterior pituitary hormones caused by a pituitary tumor destroying the gland or thrombosis of the pituitary blood vessels. Manifestations include [[hypoglycemia]] and premature senility from the lack of [[growth hormone]]; cold dry skin, cold intolerance, and bradycardia from [[hypothyroidism]]; and inability to resist stress and infection from the hyposecretion of [[glucocorticoids]]. Manifestations of [[hypogonadism]] include amenorrhea, atrophy of the breast, inhibition of milk secretion in lactating women, and impotence in men. [[Sheehan's syndrome]] is a specific type of [[panhypopituitarism]] occurring in women following maternal hemorrhage during or after birth. Finally, [[Frohlich's syndrome]], or [[Adiposogenital syndrome]], is caused by tumours of the hypothalamo-pituitary region."
-        },
-        {
-          "type": "clinical",
-          "markdown": "Panhypopituitarism affects multiple target glands simultaneously. The absence of thyroid-stimulating hormone leads to secondary hypothyroidism, the absence of adrenocorticotropic hormone leads to secondary adrenal insufficiency, and the absence of gonadotropins leads to hypogonadism. Sheehan's syndrome is a critical clinical emergency in postpartum women where the enlarged pituitary gland undergoes ischemic necrosis due to severe blood loss."
-        }
-      ],
-      "keyPoints": [
-        "Pituitary Infantilism is dwarfism with hypogonadism due to GH and gonadotropin deficiency.",
-        "Panhypopituitarism (Simmond's disease) involves a total lack of anterior pituitary hormones due to tumors or vascular thrombosis.",
-        "Sheehan's syndrome follows postpartum hemorrhage.",
-        "Frohlich's syndrome is caused by hypothalamo-pituitary tumors."
-      ],
-      "questions": [
-        {
-          "question": "What are the core hormone deficiencies in pituitary infantilism?",
-          "answer": "Growth hormone (GH) and pituitary gonadotropic hormones.",
-          "page": 11
-        },
-        {
-          "question": "What is the primary cause of Sheehan's syndrome?",
-          "answer": "Maternal hemorrhage during or after birth leading to pituitary ischemia and panhypopituitarism.",
-          "page": 11
-        }
-      ]
-    },
-    {
-      "title": "Frohlich's Syndrome Manifestations and Hypersecretion Overview",
-      "pages": [
+        11,
         12
       ],
-      "blocks": [
+      "blocks": [],
+      "turns": [
         {
-          "type": "explanation",
-          "markdown": "Continuing from [[Frohlich's syndrome]] ([[Adiposogenital syndrome]]), manifestations include [[obesity]], [[hypogonadism]], and [[growth retardation]]. Patients also experience [[hypothalamic disturbances]] such as [[hypothermia]] and increased appetite ([[polyphagia]]) due to abnormal excitation of the feeding center in the hypothalamus. Following these hyposecretion states, the lecture transitions to [[hypersecretion]] syndromes of the anterior pituitary, beginning with [[Gigantism]]."
+          "speaker": "teacher",
+          "text": "Let us look at Pituitary Infantilism [طفلية نخامية], which is a condition of dwarfism combined with hypogonadism resulting from a deficiency of growth hormone and pituitary gonadotropic hormones.",
+          "page": 11
         },
         {
-          "type": "mechanism",
-          "markdown": "The hyperphagia and obesity seen in Frohlich's syndrome stem from physical or functional disruption of the ventromedial hypothalamic nuclei, which serve as the satiety center, leaving the feeding center uninhibited."
+          "speaker": "student",
+          "text": "Wait, do these patients have normal mental development or does the hormone lack affect the brain too?",
+          "page": 11
+        },
+        {
+          "speaker": "teacher",
+          "text": "They have normal mental development, and they are sexually mature and fertile. Next, we have panhypopituitarism, also known as Simmond's disease [مرض سيموند], where there is decreased secretion of all anterior pituitary hormones due to a tumor destroying the gland or thrombosis of the pituitary blood vessels.",
+          "page": 11
+        },
+        {
+          "speaker": "student",
+          "text": "What happens to the body when all those hormones drop at once?",
+          "page": 11
+        },
+        {
+          "speaker": "teacher",
+          "text": "You get multiple manifestations, including hypoglycemia and premature senility from the absence of growth hormone, cold dry skin, cold intolerance, and bradycardia from hypothyroidism, and an inability to resist stress and infection from hyposecretion of glucocorticoids.",
+          "page": 11
+        },
+        {
+          "speaker": "student",
+          "text": "Is hypogonadism part of it too?",
+          "page": 11
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, it causes amenorrhea, atrophy of the breast, and inhibition of milk secretion in lactating women, and impotence in men. As a clinical note, Sheehan's syndrome is a type of panhypopituitarism that occurs in women following maternal hemorrhage during or after birth.",
+          "page": 11
+        },
+        {
+          "speaker": "student",
+          "text": "How does Frohlich's syndrome fit into this classification?",
+          "page": 11
+        },
+        {
+          "speaker": "teacher",
+          "text": "Frohlich's syndrome, or adiposogenital syndrome, is caused by tumors of the hypothalamo-pituitary region.",
+          "page": 11
+        },
+        {
+          "speaker": "teacher",
+          "text": "Continuing with Frohlich's syndrome, the manifestations include obesity, hypogonadism, and growth retardation.",
+          "page": 12
+        },
+        {
+          "speaker": "student",
+          "text": "Why do these patients get so obese?",
+          "page": 12
+        },
+        {
+          "speaker": "teacher",
+          "text": "They suffer from hypothalamic disturbances such as hypothermia and increased appetite, which is polyphagia [شره طعام], due to abnormal excitation of the feeding center in the hypothalamus. Now we move on to hypersecretion disorders, starting with gigantism [العملاق].",
+          "page": 12
         }
       ],
       "keyPoints": [
-        "Frohlich's syndrome manifests with obesity, hypogonadism, and growth retardation.",
-        "Hypothalamic disturbances include hypothermia and polyphagia due to feeding center excitation.",
-        "Hypersecretion conditions begin with gigantism."
+        "Pituitary infantilism combines dwarfism and hypogonadism from growth hormone and gonadotropin deficiency.",
+        "Panhypopituitarism involves deficiency of all anterior pituitary hormones due to tumors or thrombosis.",
+        "Sheehan's syndrome follows postpartum hemorrhage.",
+        "Frohlich's syndrome stems from hypothalamo-pituitary tumors.",
+        "Frohlich's syndrome manifests as obesity, hypogonadism, and growth retardation.",
+        "Polyphagia results from abnormal excitation of the hypothalamic feeding center.",
+        "Hypersecretion disorders begin with gigantism."
       ],
       "questions": [
         {
-          "question": "Why does polyphagia occur in Frohlich's syndrome?",
-          "answer": "Due to abnormal excitation of the feeding center in the hypothalamus.",
+          "question": "What are the hormone deficiencies in pituitary infantilism?",
+          "answer": "Growth hormone and pituitary gonadotropic hormones.",
+          "page": 11
+        },
+        {
+          "question": "What is another name for panhypopituitarism?",
+          "answer": "Simmond's disease.",
+          "page": 11
+        },
+        {
+          "question": "What causes polyphagia in Frohlich's syndrome?",
+          "answer": "Abnormal excitation of the feeding center in the hypothalamus.",
           "page": 12
         }
-      ]
+      ],
+      "audio": {
+        "file": "L05-s08.mp3",
+        "durationSeconds": 109.1,
+        "bytes": 436749
+      }
     },
     {
       "title": "Gigantism and Acromegaly",
       "pages": [
         13
       ],
-      "blocks": [
+      "turns": [
         {
-          "type": "explanation",
-          "markdown": "Hypersecretion of [[growth hormone]] leads to distinct clinical pictures depending on the age of onset relative to puberty. [[Gigantism]] results from increased secretion of growth hormone most commonly due to a tumor before puberty. Manifestations include rapid growth of all body tissues, including bones. Because it occurs before the [[epiphyses]] of the long bones fuse with the shafts, heights of up to [[2.4 m]] may be reached, accompanied by overgrowth of soft tissues and viscera such as the liver, spleen, heart, and kidney, along with [[hyperglycemia]] ([[diabetes mellitus]]). Conversely, [[Acromegaly]] is produced by increased secretion of growth hormone due to a tumor [[after puberty]]. The person cannot grow taller because the epiphyses are fused, but bones become thicker and soft tissues continue to grow. Characteristic features include enlargement of the hands, feet, and membranous bones including the nose, forehead, supraorbital ridges, lower jaw bone, and vertebrae. The lower jaw and forehead protrude forward, the nose increases in size, fingers thicken, and vertebrae show [[kyphosis]]. Internal soft tissue organs like the tongue and liver enlarge, [[hyperglycemia]] ([[diabetes mellitus]]) develops, and [[gynecomastia]] and [[galactorrhea]] occur due to the lactogenic effect of [[GH]]. In advanced cases, sexual functions may be depressed due to pressure atrophy of the gonadotropic cells."
+          "speaker": "teacher",
+          "text": "Gigantism is caused by increased secretion of growth hormone, most commonly due to a tumor before puberty, so all body tissues grow rapidly, including bones.",
+          "page": 13
         },
         {
-          "type": "table",
-          "markdown": "| Feature | Gigantism | Acromegaly |\n| --- | --- | --- |\n| Age of Onset | Before puberty | After puberty |\n| Epiphyseal Plates | Open / unfused | Closed / fused |\n| Height | Greatly increased (up to 2.4 m) | Normal height |\n| Bone Changes | Generalized linear growth | Thickening and enlargement of membranous bones |\n| Facial Features | Proportional enlargement | Prominent jaw, protruding forehead, enlarged nose |"
+          "speaker": "student",
+          "text": "How tall can a person with gigantism get?",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "text": "Because it occurs before the epiphyses of the long bones fuse with the shafts, heights of up to 2.4 meters may be reached, along with overgrowth of soft tissues and viscera like the liver, spleen, heart, and kidney.",
+          "page": 13
+        },
+        {
+          "speaker": "student",
+          "text": "What about acromegaly? Is that also from excess growth hormone?",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, but acromegaly [ضخامة النهايات] is produced by increased growth hormone secretion commonly due to a tumor after puberty. The person cannot grow taller, but the bones become thicker and soft tissues continue to grow.",
+          "page": 13
+        },
+        {
+          "speaker": "student",
+          "text": "What facial changes should I look for in acromegaly?",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "text": "You see enlargement in the hands, feet, and membranous bones, including the nose, forehead, supraorbital ridges, and the lower jaw, which protrudes forward.",
+          "page": 13
+        },
+        {
+          "speaker": "student",
+          "text": "Does it affect the spine or internal organs too?",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "text": "The vertebrae can develop kyphosis, soft tissue organs like the tongue and liver enlarge, and patients often have hyperglycemia, or diabetes mellitus [مرض السكري].",
+          "page": 13
         }
       ],
       "keyPoints": [
-        "Gigantism occurs before puberty, causing excessive linear growth up to 2.4 meters.",
-        "Acromegaly occurs after puberty, causing thickening of bones and soft tissue enlargement without height increase.",
-        "Both conditions feature hyperglycemia or diabetes mellitus.",
-        "Acromegaly can present with kyphosis, macroglossia, gynecomastia, and galactorrhea."
+        "Gigantism results from pre-pubertal GH hypersecretion, allowing long bone elongation up to 2.4 meters.",
+        "Acromegaly occurs post-puberty, causing bone thickening and soft tissue enlargement without height increase.",
+        "Both conditions feature hyperglycemia, while acromegaly includes prognathism, kyphosis, and organomegaly."
       ],
       "questions": [
         {
-          "question": "What limits linear growth in acromegaly?",
-          "answer": "Fusion of the epiphyses of the long bones with the shafts after puberty.",
+          "question": "What is the key difference in timing between gigantism and acromegaly?",
+          "answer": "Gigantism occurs before puberty while epiphyses are open, whereas acromegaly occurs after puberty.",
           "page": 13
         },
         {
-          "question": "Why do patients with acromegaly develop gynecomastia and galactorrhea?",
-          "answer": "Due to the intrinsic lactogenic effect of excess growth hormone.",
+          "question": "Why do acromegaly patients not grow taller?",
+          "answer": "Because their epiphyses have already fused with the shafts.",
           "page": 13
         }
-      ]
+      ],
+      "audio": {
+        "file": "L05-s09.mp3",
+        "durationSeconds": 80.6,
+        "bytes": 322893
+      }
     },
     {
       "title": "Clinical Photographs of Pituitary Disorders",
       "pages": [
+        13,
         14
       ],
-      "blocks": [
+      "blocks": [],
+      "turns": [
         {
-          "type": "explanation",
-          "markdown": "Page 17 provides visual documentation of the disorders discussed. The figure displays three comparative panels labeled [[Pituitary dwarfism]], [[Pituitary Gigantism]], and [[Acromegaly]]. Pituitary dwarfism shows a significantly shorter individual alongside a normal clinician. Pituitary gigantism shows an extremely tall individual towering over other people next to a car. Acromegaly shows close-up photographs of a patient's coarse facial features and broadened, thickened fingers."
+          "speaker": "teacher",
+          "text": "Let us look at gigantism on this slide, which happens when there is an increase in growth hormone secretion before puberty, usually caused by a tumor.",
+          "page": 13
         },
         {
-          "type": "diagram",
-          "markdown": "graph TD;\n    A[Pituitary Disorders] --> B[Pituitary dwarfism];\n    A --> C[Pituitary Gigantism];\n    A --> D[Acromegaly];"
+          "speaker": "student",
+          "text": "Why does it matter that the tumor happens before puberty?",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "text": "It matters because the epiphyses of the long bones have not fused yet, so all body tissues grow rapidly and heights up to two point four meters may be reached.",
+          "page": 13
+        },
+        {
+          "speaker": "student",
+          "text": "What happens to the internal organs in gigantism?",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "text": "You get overgrowth of soft tissues and viscera [الأحشاء الداخلية] such as the liver, spleen, heart, and kidney, along with hyperglycemia or diabetes mellitus.",
+          "page": 13
+        },
+        {
+          "speaker": "student",
+          "text": "Is acromegaly caused by the same thing?",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, but acromegaly [ضخامة النهايات] is produced by increased growth hormone secretion after puberty, commonly due to a tumor after puberty.",
+          "page": 13
+        },
+        {
+          "speaker": "student",
+          "text": "If the bones have fused, how do the manifestations change?",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "text": "The person cannot grow taller anymore, but the bones become thicker and the soft tissues continue to grow.",
+          "page": 13
+        },
+        {
+          "speaker": "student",
+          "text": "How does the face change in acromegaly [ضخامة النهايات] patients?",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "text": "You see characteristic facial and hand features with normal height, marked enlargement in the bones of the hands, feet, and membranous bones [العظام الغشائية] including the nose, forehead, supraorbital ridges, and lower jaw.",
+          "page": 13
+        },
+        {
+          "speaker": "student",
+          "text": "Does the spine get affected too?",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, the lower jaw and forehead protrude forward, the nose increases in size, the fingers become thickened, and the vertebra is hunched back, which is called kyphosis.",
+          "page": 13
+        },
+        {
+          "speaker": "student",
+          "text": "Are there any other systemic effects in acromegaly?",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "text": "Many soft tissue organs such as the tongue and liver enlarge, the patient has hyperglycemia, and you can see gynecomastia and galactorrhea due to the lactogenic effect of growth hormone.",
+          "page": 13
+        },
+        {
+          "speaker": "student",
+          "text": "What happens in advanced cases of acromegaly?",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "text": "In advanced cases, sexual functions may be depressed due to pressure atrophy of the gonadotropic cells.",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "text": "On this slide, we have clinical photographs comparing these pituitary disorders. Looking at the first panel on the left, we see a patient with pituitary dwarfism standing next to a physician.",
+          "page": 14
+        },
+        {
+          "speaker": "student",
+          "text": "And the middle photo shows someone who is extremely tall, so that must be pituitary gigantism.",
+          "page": 14
+        },
+        {
+          "speaker": "teacher",
+          "text": "Exactly, that is pituitary gigantism next to average-sized individuals for scale. Finally, the panels on the right show acromegaly, with the top photograph displaying characteristic coarse facial features and the bottom photograph showing thickened hands.",
+          "page": 14
         }
       ],
       "keyPoints": [
-        "Visual confirmation of disproportionate or proportionate stature extremes.",
-        "Illustrates physical hallmarks including extreme height, extreme shortness, coarse facial features, and spade-like hands."
+        "Gigantism results from excess growth hormone before puberty, leading to extreme height and visceral overgrowth.",
+        "Acromegaly results from excess growth hormone after puberty, causing bone thickening, coarse facial features, and soft tissue enlargement.",
+        "Both conditions can feature hyperglycemia, while acromegaly specifically shows kyphosis, gynecomastia, galactorrhea, and possible sexual dysfunction in advanced stages.",
+        "Photographs illustrate the visual phenotypic differences between pituitary dwarfism, gigantism, and acromegaly.",
+        "Facial coarsening and hand thickening are hallmark visual signs of acromegaly."
       ],
       "questions": [
         {
-          "question": "What visual features are highlighted in the acromegaly panel on page 14?",
-          "answer": "Enlarged facial features and thickened, broad fingers.",
+          "question": "What is the main difference in skeletal effects between gigantism and acromegaly?",
+          "answer": "Gigantism occurs before puberty while epiphyseal plates are open, causing dramatic increases in height. Acromegaly occurs after puberty when plates are fused, causing bone thickening rather than elongation.",
+          "page": 13
+        },
+        {
+          "question": "Why might an acromegaly patient develop gynecomastia?",
+          "answer": "Due to the lactogenic effect of excess growth hormone.",
+          "page": 13
+        },
+        {
+          "question": "What clinical features are highlighted in the acromegaly photographs?",
+          "answer": "Coarse facial features and enlarged, thickened hands.",
           "page": 14
         }
-      ]
+      ],
+      "audio": {
+        "file": "L05-s10.mp3",
+        "durationSeconds": 156.5,
+        "bytes": 626541
+      }
     }
   ],
   "terms": [
     {
-      "en": "Acromegaly",
+      "en": "acromegaly",
       "ar": "ضخامة النهايات",
-      "simpleDefinition": "Thickening of bones and soft tissues caused by GH hypersecretion after puberty.",
+      "simpleDefinition": "Disorder caused by growth hormone hypersecretion after puberty.",
       "confidence": "high",
       "page": 13
     },
     {
-      "en": "Adiposogenital syndrome",
-      "ar": "متلازمة الشحم التناسلي",
-      "simpleDefinition": "Synonym for Frohlich's syndrome.",
+      "en": "diabetes mellitus",
+      "ar": "مرض السكري",
+      "simpleDefinition": "Condition characterized by high blood glucose levels.",
       "confidence": "high",
-      "page": 11
+      "page": 13
     },
     {
-      "en": "Adrenocorticotrophic hormone",
-      "ar": "الهرمون الموجه قشر الكظر",
-      "simpleDefinition": "Hormone controlling the adrenal cortex secretion.",
+      "en": "growth hormone releasing hormone",
+      "ar": "هرمون إطلاق هرمون النمو",
+      "simpleDefinition": "A hypothalamic hormone that stimulates the synthesis and secretion of growth hormone.",
       "confidence": "high",
-      "page": 2
+      "page": 9
     },
     {
-      "en": "anterior pituitary",
-      "ar": "الفص الأمامي للنخامية",
-      "simpleDefinition": "The glandular anterior lobe of the pituitary gland (adenohypophysis).",
+      "en": "hypophysis",
+      "ar": "الغدة النخامية",
+      "simpleDefinition": "Another name for the pituitary gland.",
       "confidence": "high",
       "page": 1
     },
     {
-      "en": "Corticotropin-releasing hormone",
-      "ar": "الهرمون المطلق لقشر الكظر",
-      "simpleDefinition": "Hypothalamic peptide stimulating ACTH secretion.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "Diabetogenic hormone",
-      "ar": "هرمون مسبب للسكري",
-      "simpleDefinition": "A hormone that raises blood glucose levels and opposes the action of insulin.",
+      "en": "insulin-like growth factor one",
+      "ar": "عامل النمو الشبيه بالأنسولين",
+      "simpleDefinition": "A small protein produced by the liver in response to GH that stimulates growth.",
       "confidence": "high",
       "page": 8
-    },
-    {
-      "en": "dopamine",
-      "ar": "دوبامين",
-      "simpleDefinition": "Neurotransmitter acting as prolactin inhibitory hormone.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "Epiphysis",
-      "ar": "المشاش",
-      "simpleDefinition": "The rounded end of a long bone, site of linear bone growth during development.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "follicle-stimulating hormone",
-      "ar": "الهرمون المنبه للجريب",
-      "simpleDefinition": "Gonadotropin regulating gamete production.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "Frohlich's syndrome",
-      "ar": "متلازمة فروليش",
-      "simpleDefinition": "Adiposogenital syndrome caused by hypothalamo-pituitary region tumors.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "Ghrelin",
-      "ar": "جريلين",
-      "simpleDefinition": "A peptide hormone secreted by the stomach that stimulates growth hormone secretion.",
-      "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "Gigantism",
-      "ar": "العملقة",
-      "simpleDefinition": "Excessive linear growth caused by GH hypersecretion before puberty.",
-      "confidence": "high",
-      "page": 13
-    },
-    {
-      "en": "gonadotropic hormones",
-      "ar": "الهرمونات المنشطة للغدد التناسلية",
-      "simpleDefinition": "Hormones (FSH and LH) controlling gonadal function.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "Gonadotropin-releasing hormone",
-      "ar": "الهرمون المطلق لموجهة الغدد التناسلية",
-      "simpleDefinition": "Hypothalamic peptide stimulating FSH and LH secretion.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "Growth hormone",
-      "ar": "هرمون النمو",
-      "simpleDefinition": "A peptide hormone promoting body growth and metabolic functions.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "Growth hormone inhibitory hormone",
-      "ar": "هرمون إبطاء هرمون النمو (سوماتوستاتين)",
-      "simpleDefinition": "Somatostatin, which inhibits GH release.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "Growth hormone-releasing hormone",
-      "ar": "هرمون إطلاق هرمون النمو",
-      "simpleDefinition": "Hypothalamic peptide stimulating GH secretion.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "Hypothalamic-hypophysial portal circulation",
-      "ar": "الدورة البوابية تحت المهادية النخامية",
-      "simpleDefinition": "Vascular link carrying releasing factors from hypothalamus to anterior pituitary.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "Hypothalamo-hypophysial tract",
-      "ar": "المسلك تحت المهادي النخامي",
-      "simpleDefinition": "Neural pathway from hypothalamus to posterior pituitary.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "inhibitory hormones",
-      "ar": "الهرمونات المثبطة",
-      "simpleDefinition": "Hypothalamic factors suppressing anterior pituitary hormone release.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "Kyphosis",
-      "ar": "الحداب",
-      "simpleDefinition": "Backward hunched curvature of the spine.",
-      "confidence": "high",
-      "page": 13
-    },
-    {
-      "en": "Laron syndrome",
-      "ar": "متلازمة لارون",
-      "simpleDefinition": "A genetic condition caused by GH receptor mutations leading to dwarfism despite normal or high GH.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "luteinizing hormone",
-      "ar": "الهرمون الملوتن",
-      "simpleDefinition": "Gonadotropin triggering ovulation and sex steroid production.",
-      "confidence": "high",
-      "page": 2
     },
     {
       "en": "median eminence",
       "ar": "البارزة المتوسطة",
-      "simpleDefinition": "The area at the base of the hypothalamus containing primary capillary beds.",
+      "simpleDefinition": "The part of the hypothalamus where primary portal capillaries form.",
       "confidence": "high",
       "page": 4
     },
     {
-      "en": "neurohypophysis",
-      "ar": "الفص العكسي النخامي / الفص الخلفي",
-      "simpleDefinition": "The neural posterior lobe of the pituitary gland.",
+      "en": "membranous bones",
+      "ar": "العظام الغشائية",
+      "simpleDefinition": "Bones that form by intramembranous ossification, such as facial and skull bones.",
       "confidence": "high",
-      "page": 1
+      "page": 13
     },
     {
-      "en": "Panhypopituitarism",
-      "ar": "قصور النخامية الشامل",
-      "simpleDefinition": "Decreased secretion of all anterior pituitary hormones.",
+      "en": "neurosecretory cell bodies",
+      "ar": "أجسام الخلايا العصبية المفرزة",
+      "simpleDefinition": "Specialized nerve cells that synthesize and secrete hormones.",
       "confidence": "high",
-      "page": 11
+      "page": 4
     },
     {
-      "en": "pituitary gland",
-      "ar": "الغدة النخامية",
-      "simpleDefinition": "The master endocrine gland located at the base of the brain.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Pituitary Infantilism",
-      "ar": "الطفولية النخامية",
-      "simpleDefinition": "A condition of dwarfism combined with hypogonadism due to deficiency of GH and gonadotropic hormones.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "Polyphagia",
-      "ar": "الشره المَرَضي",
-      "simpleDefinition": "Excessive hunger and increased appetite.",
+      "en": "polyphagia",
+      "ar": "شره طعام",
+      "simpleDefinition": "Excessive hunger and abnormally increased appetite.",
       "confidence": "high",
       "page": 12
     },
     {
-      "en": "Prolactin",
-      "ar": "هرمون الحليب (برولاكتين)",
-      "simpleDefinition": "Hormone stimulating milk production and mammary gland development.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "Prolactin inhibitory hormone",
-      "ar": "هرمون تثبيط البرولاكتين",
-      "simpleDefinition": "Dopamine acting to suppress prolactin release.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "releasing hormones",
-      "ar": "الهرمونات المطلقة",
-      "simpleDefinition": "Hypothalamic peptides stimulating anterior pituitary hormone release.",
+      "en": "portal circulation",
+      "ar": "الدورة الدموية البوابية",
+      "simpleDefinition": "A vascular arrangement where blood flows directly from one capillary bed to another.",
       "confidence": "high",
       "page": 4
     },
     {
-      "en": "Sheehan's syndrome",
-      "ar": "متلازمة شيهان",
-      "simpleDefinition": "Panhypopituitarism occurring after postpartum hemorrhage.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
       "en": "Simmond's disease",
-      "ar": "مرض سيموندز",
-      "simpleDefinition": "Synonym for panhypopituitarism caused by glandular destruction.",
+      "ar": "مرض سيموند",
+      "simpleDefinition": "Panhypopituitarism involving deficiency of all anterior pituitary hormones.",
       "confidence": "high",
       "page": 11
     },
     {
-      "en": "Somatomedin C",
-      "ar": "سوماتروبين C أو عامل النمو المشابه للإنسولين 1",
-      "simpleDefinition": "A hepatic protein (IGF-I) stimulated by GH that mediates peripheral tissue growth.",
+      "en": "use of glucose for energy",
+      "ar": "استخدام الجلوكوز للطاقة",
+      "simpleDefinition": "burning glucose to create cellular fuel",
       "confidence": "high",
       "page": 8
     },
     {
+      "en": "viscera",
+      "ar": "الأحشاء الداخلية",
+      "simpleDefinition": "The internal organs in the main cavities of the body.",
+      "confidence": "high",
+      "page": 13
+    },
+    {
+      "en": "pituitary gland",
+      "ar": "الغدة النخامية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hypothalamus",
+      "ar": "تحت المهاد",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "neurohypophysis",
+      "ar": "النخامية العصبية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "adenohypophysis",
+      "ar": "النخامية الغدية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "growth hormone",
+      "ar": "هرمون النمو",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "adrenocorticotropic hormone",
+      "ar": "الهرمون الموجه قشر الكظر",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "thyroid-stimulating hormone",
+      "ar": "الهرمون المنبه للدرقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "prolactin",
+      "ar": "هرمون الحليب",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "follicle-stimulating hormone",
+      "ar": "الهرمون المنبه للحوصلة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "luteinizing hormone",
+      "ar": "الهرمون الملوتن",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "adrenal cortex",
+      "ar": "قشرة الكظر",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "ovary",
+      "ar": "المبيض",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "mammary gland",
+      "ar": "الغدة الثديية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
       "en": "somatostatin",
       "ar": "سوماتوستاتين",
-      "simpleDefinition": "Inhibitory peptide reducing GH release.",
+      "simpleDefinition": "",
       "confidence": "high",
-      "page": 5
+      "page": 1
     },
     {
-      "en": "Somatotrophs cell",
-      "ar": "خلايا مولدة للجسم",
-      "simpleDefinition": "Cells in the anterior pituitary gland that synthesize and secrete growth hormone.",
+      "en": "dopamine",
+      "ar": "دوبامين",
+      "simpleDefinition": "",
       "confidence": "high",
-      "page": 6
+      "page": 1
     },
     {
-      "en": "Thyroid-stimulating hormone",
-      "ar": "الهرمون المنبه للدرقية",
-      "simpleDefinition": "Hormone controlling thyroid hormone synthesis and release.",
-      "confidence": "high",
-      "page": 2
+      "en": "somatotrophs",
+      "ar": "خلايا مولدة للجسد",
+      "simpleDefinition": "",
+      "confidence": "low",
+      "page": 1
     },
     {
-      "en": "Thyroid-stimulating hormone releasing hormone",
-      "ar": "الهرمون المطلق للهرمون المنبه للدرقية",
-      "simpleDefinition": "Hypothalamic peptide stimulating TSH secretion.",
+      "en": "chorionic somatomammotropin",
+      "ar": "سوماتوماموتروبين المشيمي",
+      "simpleDefinition": "",
       "confidence": "high",
-      "page": 5
+      "page": 1
+    },
+    {
+      "en": "epiphysis",
+      "ar": "الحدبة العظمية",
+      "simpleDefinition": "",
+      "confidence": "low",
+      "page": 1
+    },
+    {
+      "en": "epiphyseal plate",
+      "ar": "الصفيحة المشاشية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "osteoblasts",
+      "ar": "خلايا بانية للعظم",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "gluconeogenesis",
+      "ar": "استحداث السكر",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "diabetogenic hormone",
+      "ar": "هرمون مسبب للسكري",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "free fatty acids",
+      "ar": "أحماض دهنية حرة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "ketone bodies",
+      "ar": "أجسام كيتونية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "adipose tissue",
+      "ar": "نسيج دهني",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "somatomedins",
+      "ar": "سوماتوميدينات",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Laron syndrome",
+      "ar": "متلازمة لارون",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "ketogenic effect",
+      "ar": "تأثير كيتوني",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "pituitary dwarfism",
+      "ar": "قزامة نخامية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "pituitary infantilism",
+      "ar": "طفلية نخامية",
+      "simpleDefinition": "",
+      "confidence": "low",
+      "page": 1
+    },
+    {
+      "en": "panhypopituitarism",
+      "ar": "قصور نخامي شامل",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Frohlich's syndrome",
+      "ar": "متلازمة فروليك",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "bradycardia",
+      "ar": "بطء القلب",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "amenorrhea",
+      "ar": "انقطاع الطمث",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "impotence",
+      "ar": "عجز جنسي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Sheehan's syndrome",
+      "ar": "متلازمة شيهان",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "adiposogenital syndrome",
+      "ar": "متلازمة شحمية تناسلية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "gigantism",
+      "ar": "العملاق",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "kyphosis",
+      "ar": "حداب",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "gynecomastia",
+      "ar": "تضدي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "galactorrhea",
+      "ar": "ثتور اللبن",
+      "simpleDefinition": "",
+      "confidence": "low",
+      "page": 1
     }
   ],
   "warnings": [
     {
-      "page": 6,
-      "issue": "The term 'somatotrophs cell' contains a grammatical inconsistency in the lecture text."
-    },
-    {
-      "page": 8,
-      "issue": "The lecture notation uses '1GF-I' instead of 'IGF-I' in some instances."
-    },
-    {
-      "page": 14,
-      "issue": "The slide page number printed on the image is 17, while the PDF document page sequence places it at page 4 of the extracted set (corresponding to page 14 of the original lecture numbering)."
+      "page": 4,
+      "issue": "Figure 2 is referenced on the slide text, but the image itself is missing from the page layout."
     }
   ],
   "synthesis": {
-    "overview": "This lecture provides a comprehensive review of the pituitary gland and its functional relationship with the hypothalamus. It covers the anatomical divisions of the pituitary, focusing on the anterior pituitary and its secretion of six major peptide hormones. Special emphasis is placed on the hypothalamo-hypophysial portal circulation, hypothalamic regulatory factors, and the feedback loops governing hormone release. Growth hormone (GH) is explored in detail regarding its direct and indirect mechanisms of action via hepatic IGF-I, metabolic properties as a diabetogenic and anabolic agent, and regulation. Finally, the lecture discusses clinical pathophysiology, distinguishing between hyposecretion states such as pituitary dwarfism, panhypopituitarism, Sheehan's syndrome, and Frohlich's syndrome, and hypersecretion states including gigantism and acromegaly.",
-    "mindMap": "- Pituitary Gland and Growth Hormone\n  - Anatomy and Connections\n    - Anterior Pituitary (Adenohypophysis)\n    - Posterior Pituitary (Neurohypophysis)\n    - Intermediate Lobe\n    - Hypothalamic Connections\n      - Hypothalamic-hypophysial portal circulation\n      - Hypothalamo-hypophysial tract\n  - Anterior Pituitary Hormones\n    - Growth hormone (GH)\n    - Adrenocorticotrophic hormone (ACTH)\n    - Thyroid-stimulating hormone (TSH)\n    - Prolactin\n    - Follicle-stimulating hormone (FSH)\n    - Luteinizing hormone (LH)\n  - Hypothalamic Control Factors\n    - Releasing Hormones (GHRH, TRH, CRH, GnRH)\n    - Inhibitory Hormones (Somatostatin/GHIH, Dopamine/PIF)\n  - Growth Hormone Physiology\n    - Skeletal Effects (Epiphyseal plates vs. membranous bone)\n    - Metabolic Effects (Anabolic, diabetogenic, ketogenic, lactogenic)\n    - Mechanisms (Direct vs. Indirect via IGF-I/Somatomedin C)\n  - Regulation of GH Secretion\n    - Stimulatory factors (Hypoglycemia, exercise, deep sleep, ghrelin, amino acids)\n    - Inhibitory factors (Hyperglycemia, free fatty acids, cortisol)\n  - Pathophysiology\n    - Hyposecretion Disorders\n      - Pituitary Dwarfism\n      - Pituitary Infantilism\n      - Panhypopituitarism (Simmond's disease, Sheehan's syndrome)\n      - Frohlich's syndrome (Adiposogenital syndrome)\n    - Hypersecretion Disorders\n      - Gigantism (Pre-pubertal tumor)\n      - Acromegaly (Post-pubertal tumor)",
+    "overview": "This lecture covers the anatomy and functional relationships of the pituitary gland and hypothalamus, focusing heavily on growth hormone (GH). It details the vascular hypothalamic-hypophyseal portal system, negative feedback mechanisms, GH's metabolic and growth-promoting actions, and various hypo- and hypersecretion disorders such as dwarfism, panhypopituitarism, gigantism, and acromegaly.",
+    "mindMap": "- Pituitary Gland and Growth Hormone\n  - Anatomy & Connections\n    - Hypothalamus and Pituitary Unit\n    - Neurohypophysis (posterior lobe)\n    - Adenohypophysis (anterior lobe)\n    - Vascular Portal System\n      - Median eminence capillaries\n      - High local hormone concentration without degradation\n  - Anterior Pituitary Hormones\n    - Growth Hormone (GH)\n    - ACTH\n    - Thyroid-Stimulating Hormone (TSH)\n    - Prolactin\n    - FSH & LH\n  - Growth Hormone Physiology\n    - Synthesis by somatotrophs\n    - Direct actions (adipose tissue, anti-insulin/diabetogenic effects)\n    - Indirect actions (somatomedin C / IGF-I via liver)\n    - Regulation\n      - GHRH (stimulatory)\n      - Somatostatin / GHIH (inhibitory)\n      - Stimuli: hypoglycemia, exercise, fasting, ghrelin\n      - Inhibitors: hyperglycemia, high fatty acids, cortisol\n  - Pathophysiology\n    - Hyposecretion Disorders\n      - Pituitary dwarfism\n      - Pituitary infantilism\n      - Panhypopituitarism (Simmond's disease, Sheehan's syndrome)\n      - Frohlich's syndrome (adiposogenital syndrome)\n    - Hypersecretion Disorders\n      - Gigantism (pre-pubertal excess, long bone overgrowth)\n      - Acromegaly (post-pubertal excess, bone thickening and soft tissue enlargement)",
     "glossary": [
       {
-        "en": "pituitary gland",
+        "en": "acromegaly",
+        "ar": "ضخامة النهايات",
+        "simpleDefinition": "Disorder caused by growth hormone hypersecretion after puberty.",
+        "confidence": "high",
+        "pages": [
+          13
+        ]
+      },
+      {
+        "en": "diabetes mellitus",
+        "ar": "مرض السكري",
+        "simpleDefinition": "Condition characterized by high blood glucose levels.",
+        "confidence": "high",
+        "pages": [
+          13
+        ]
+      },
+      {
+        "en": "growth hormone releasing hormone",
+        "ar": "هرمون إطلاق هرمون النمو",
+        "simpleDefinition": "A hypothalamic hormone that stimulates the synthesis and secretion of growth hormone.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "hypophysis",
         "ar": "الغدة النخامية",
-        "simpleDefinition": "The master endocrine gland located at the base of the brain.",
+        "simpleDefinition": "Another name for the pituitary gland.",
         "confidence": "high",
         "pages": [
           1
         ]
       },
       {
-        "en": "neurohypophysis",
-        "ar": "الفص الخلفي النخامي",
-        "simpleDefinition": "The neural posterior lobe of the pituitary gland.",
+        "en": "insulin-like growth factor one",
+        "ar": "عامل النمو الشبيه بالأنسولين",
+        "simpleDefinition": "A small protein produced by the liver in response to GH that stimulates growth.",
         "confidence": "high",
         "pages": [
-          1
-        ]
-      },
-      {
-        "en": "anterior pituitary",
-        "ar": "الفص الأمامي للنخامية",
-        "simpleDefinition": "The glandular anterior lobe of the pituitary gland (adenohypophysis).",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "Growth hormone",
-        "ar": "هرمون النمو",
-        "simpleDefinition": "A peptide hormone promoting body growth and metabolic functions.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "Adrenocorticotrophic hormone",
-        "ar": "الهرمون الموجه قشر الكظر",
-        "simpleDefinition": "Hormone controlling the adrenal cortex secretion.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "Thyroid-stimulating hormone",
-        "ar": "الهرمون المنبه للدرقية",
-        "simpleDefinition": "Hormone controlling thyroid hormone synthesis and release.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "Prolactin",
-        "ar": "هرمون الحليب (برولاكتين)",
-        "simpleDefinition": "Hormone stimulating milk production and mammary gland development.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "gonadotropic hormones",
-        "ar": "الهرمونات المنشطة للغدد التناسلية",
-        "simpleDefinition": "Hormones (FSH and LH) controlling gonadal function.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "follicle-stimulating hormone",
-        "ar": "الهرمون المنبه للجريب",
-        "simpleDefinition": "Gonadotropin regulating gamete production.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "luteinizing hormone",
-        "ar": "الهرمون الملوتن",
-        "simpleDefinition": "Gonadotropin triggering ovulation and sex steroid production.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "Hypothalamic-hypophysial portal circulation",
-        "ar": "الدورة البوابية تحت المهادية النخامية",
-        "simpleDefinition": "Vascular link carrying releasing factors from hypothalamus to anterior pituitary.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "Hypothalamo-hypophysial tract",
-        "ar": "المسلك تحت المهادي النخامي",
-        "simpleDefinition": "Neural pathway from hypothalamus to posterior pituitary.",
-        "confidence": "high",
-        "pages": [
-          3
+          8
         ]
       },
       {
         "en": "median eminence",
         "ar": "البارزة المتوسطة",
-        "simpleDefinition": "The area at the base of the hypothalamus containing primary capillary beds.",
+        "simpleDefinition": "The part of the hypothalamus where primary portal capillaries form.",
         "confidence": "high",
         "pages": [
           4
         ]
       },
       {
-        "en": "releasing hormones",
-        "ar": "الهرمونات المطلقة",
-        "simpleDefinition": "Hypothalamic peptides stimulating anterior pituitary hormone release.",
+        "en": "membranous bones",
+        "ar": "العظام الغشائية",
+        "simpleDefinition": "Bones that form by intramembranous ossification, such as facial and skull bones.",
+        "confidence": "high",
+        "pages": [
+          13
+        ]
+      },
+      {
+        "en": "neurosecretory cell bodies",
+        "ar": "أجسام الخلايا العصبية المفرزة",
+        "simpleDefinition": "Specialized nerve cells that synthesize and secrete hormones.",
         "confidence": "high",
         "pages": [
           4
         ]
       },
       {
-        "en": "inhibitory hormones",
-        "ar": "الهرمونات المثبطة",
-        "simpleDefinition": "Hypothalamic factors suppressing anterior pituitary hormone release.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "Growth hormone-releasing hormone",
-        "ar": "هرمون إطلاق هرمون النمو",
-        "simpleDefinition": "Hypothalamic peptide stimulating GH secretion.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "Thyroid-stimulating hormone releasing hormone",
-        "ar": "الهرمون المطلق للهرمون المنبه للدرقية",
-        "simpleDefinition": "Hypothalamic peptide stimulating TSH secretion.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "Corticotropin-releasing hormone",
-        "ar": "الهرمون المطلق لقشر الكظر",
-        "simpleDefinition": "Hypothalamic peptide stimulating ACTH secretion.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "Gonadotropin-releasing hormone",
-        "ar": "الهرمون المطلق لموجهة الغدد التناسلية",
-        "simpleDefinition": "Hypothalamic peptide stimulating FSH and LH secretion.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "Growth hormone inhibitory hormone",
-        "ar": "هرمون إبطاء هرمون النمو",
-        "simpleDefinition": "Somatostatin, which inhibits GH release.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "somatostatin",
-        "ar": "سوماتوستاتين",
-        "simpleDefinition": "Inhibitory peptide reducing GH release.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "Prolactin inhibitory hormone",
-        "ar": "هرمون تثبيط البرولاكتين",
-        "simpleDefinition": "Dopamine acting to suppress prolactin release.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "dopamine",
-        "ar": "دوبامين",
-        "simpleDefinition": "Neurotransmitter acting as prolactin inhibitory hormone.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "Somatotrophs cell",
-        "ar": "خلايا مولدة للجسم",
-        "simpleDefinition": "Cells in the anterior pituitary gland that synthesize and secrete growth hormone.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "Epiphysis",
-        "ar": "المشاش",
-        "simpleDefinition": "The rounded end of a long bone, site of linear bone growth during development.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "Diabetogenic hormone",
-        "ar": "هرمون مسبب للسكري",
-        "simpleDefinition": "A hormone that raises blood glucose levels and opposes the action of insulin.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "Somatomedin C",
-        "ar": "سوماتروبين C",
-        "simpleDefinition": "A hepatic protein (IGF-I) stimulated by GH that mediates peripheral tissue growth.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "Laron syndrome",
-        "ar": "متلازمة لارون",
-        "simpleDefinition": "A genetic condition caused by GH receptor mutations leading to dwarfism despite normal or high GH.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "Ghrelin",
-        "ar": "جريلين",
-        "simpleDefinition": "A peptide hormone secreted by the stomach that stimulates growth hormone secretion.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "Pituitary Infantilism",
-        "ar": "الطفولية النخامية",
-        "simpleDefinition": "A condition of dwarfism combined with hypogonadism due to deficiency of GH and gonadotropic hormones.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "Panhypopituitarism",
-        "ar": "قصور النخامية الشامل",
-        "simpleDefinition": "Decreased secretion of all anterior pituitary hormones.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "Simmond's disease",
-        "ar": "مرض سيموندز",
-        "simpleDefinition": "Synonym for panhypopituitarism caused by glandular destruction.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "Sheehan's syndrome",
-        "ar": "متلازمة شيهان",
-        "simpleDefinition": "Panhypopituitarism occurring after postpartum hemorrhage.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "Frohlich's syndrome",
-        "ar": "متلازمة فروليش",
-        "simpleDefinition": "Adiposogenital syndrome caused by hypothalamo-pituitary region tumors.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "Polyphagia",
-        "ar": "الشره المَرَضي",
-        "simpleDefinition": "Excessive hunger and increased appetite.",
+        "en": "polyphagia",
+        "ar": "شره طعام",
+        "simpleDefinition": "Excessive hunger and abnormally increased appetite.",
         "confidence": "high",
         "pages": [
           12
         ]
       },
       {
-        "en": "Gigantism",
-        "ar": "العملقة",
-        "simpleDefinition": "Excessive linear growth caused by GH hypersecretion before puberty.",
+        "en": "portal circulation",
+        "ar": "الدورة الدموية البوابية",
+        "simpleDefinition": "A vascular arrangement where blood flows directly from one capillary bed to another.",
         "confidence": "high",
         "pages": [
-          13
+          4
         ]
       },
       {
-        "en": "Acromegaly",
-        "ar": "ضخامة النهايات",
-        "simpleDefinition": "Thickening of bones and soft tissues caused by GH hypersecretion after puberty.",
+        "en": "Simmond's disease",
+        "ar": "مرض سيموند",
+        "simpleDefinition": "Panhypopituitarism involving deficiency of all anterior pituitary hormones.",
         "confidence": "high",
         "pages": [
-          13
+          11
         ]
       },
       {
-        "en": "Kyphosis",
-        "ar": "الحداب",
-        "simpleDefinition": "Backward hunched curvature of the spine.",
+        "en": "viscera",
+        "ar": "الأحشاء الداخلية",
+        "simpleDefinition": "The internal organs in the main cavities of the body.",
         "confidence": "high",
         "pages": [
           13
@@ -984,237 +1717,222 @@
     ],
     "flashcards": [
       {
-        "front": "What are the primary anatomical parts of the pituitary gland?",
-        "back": "The posterior lobe (neurohypophysis), the anterior lobe (adenohypophysis), and a rudimentary intermediate lobe.",
+        "front": "What are the two major divisions of the pituitary gland?",
+        "back": "The anterior lobe (adenohypophysis) and the posterior lobe (neurohypophysis).",
         "page": 1
       },
       {
-        "front": "How many peptide hormones are secreted by the anterior pituitary, and what is one example?",
-        "back": "Six peptide hormones; examples include Growth hormone, ACTH, TSH, Prolactin, FSH, or LH.",
-        "page": 2
-      },
-      {
-        "front": "What type of connection links the hypothalamus to the anterior pituitary?",
-        "back": "Vascular connection via the hypothalamo-hypophysial portal circulation.",
+        "front": "How do hypothalamic releasing hormones reach the anterior pituitary?",
+        "back": "Via the hypophyseal portal system vessels running down the pituitary stalk from the median eminence.",
         "page": 4
       },
       {
-        "front": "What is the primary physiological benefit of the portal circulation between the hypothalamus and pituitary?",
-        "back": "It delivers hypothalamic hormones in high concentrations directly to the anterior pituitary without systemic dilution or enzymatic degradation.",
+        "front": "What is the clinical advantage of the portal circulation?",
+        "back": "It delivers hypothalamic hormones in high concentrations without dilution or enzymatic degradation in systemic circulation.",
         "page": 4
       },
       {
-        "front": "Which hypothalamic factor acts as the chronic inhibitor for prolactin secretion?",
-        "back": "Prolactin inhibitory hormone (PIF), which is dopamine.",
-        "page": 5
-      },
-      {
-        "front": "Which cells in the anterior pituitary synthesize and store growth hormone?",
-        "back": "Somatotrophs cells.",
+        "front": "Which anterior pituitary cells synthesize growth hormone?",
+        "back": "Somatotrophs.",
         "page": 6
       },
       {
-        "front": "How does growth hormone affect long bone growth before epiphyseal closure?",
-        "back": "It enhances cartilage deposition at bone ends and activates osteoblasts to convert cartilage into bone, elongating the bone shaft.",
-        "page": 7
+        "front": "What are the two main hypothalamic factors controlling growth hormone?",
+        "back": "Growth hormone releasing hormone (GHRH) stimulates it, and somatostatin (GHIH) inhibits it.",
+        "page": 9
       },
       {
-        "front": "Why is growth hormone referred to as a diabetogenic hormone?",
-        "back": "Because it increases hepatic glucose output, stimulates gluconeogenesis, and diminishes peripheral glucose uptake.",
+        "front": "What is the primary site of synthesis for somatomedin C (IGF-I)?",
+        "back": "The liver.",
         "page": 8
       },
       {
-        "front": "What primary circulating factor mediates the growth-promoting indirect actions of growth hormone?",
-        "back": "Somatomedin C, also known as insulin-like growth factor I (IGF-I).",
+        "front": "What causes Laron syndrome?",
+        "back": "A mutation of the growth hormone receptor, leading to IGF-I deficiency despite normal or elevated GH.",
         "page": 8
       },
       {
-        "front": "What is the underlying defect in Laron syndrome?",
-        "back": "A growth hormone receptor mutation that prevents normal IGF-1 formation despite normal or high GH levels.",
+        "front": "Why is growth hormone considered a diabetogenic hormone?",
+        "back": "Because it decreases cellular glucose utilization and increases blood glucose levels while raising insulin secretion.",
         "page": 8
       },
       {
-        "front": "What is the effect of hyperglycemia on growth hormone secretion?",
-        "back": "It decreases growth hormone secretion.",
+        "front": "What effect does growth hormone have on fat metabolism?",
+        "back": "It mobilizes free fatty acids from adipose tissue, promotes fat usage for energy, and increases blood ketone bodies.",
+        "page": 8
+      },
+      {
+        "front": "What physiological changes stimulate growth hormone secretion?",
+        "back": "Hypoglycemia, fasting, exercise, stress/emotions, amino acids like arginine, and ghrelin.",
         "page": 10
       },
       {
-        "front": "What defines Pituitary Infantilism?",
-        "back": "Dwarfism combined with hypogonadism due to a deficiency of growth hormone and pituitary gonadotropic hormones.",
+        "front": "What is pituitary infantilism?",
+        "back": "A condition combining dwarfism and hypogonadism due to a deficiency of growth hormone and gonadotropic hormones.",
         "page": 11
       },
       {
-        "front": "What is Simmond's disease?",
-        "back": "Another name for panhypopituitarism, caused by glandular destruction from tumors or vascular thrombosis.",
+        "front": "What is another name for panhypopituitarism?",
+        "back": "Simmond's disease.",
         "page": 11
       },
       {
-        "front": "What is the specific cause of Sheehan's syndrome?",
-        "back": "Ischemic necrosis of an enlarged pituitary gland following maternal hemorrhage during or after childbirth.",
+        "front": "What characterizes Sheehan's syndrome?",
+        "back": "Panhypopituitarism resulting from severe postpartum maternal hemorrhage.",
         "page": 11
       },
       {
-        "front": "What triad of clinical features characterizes Frohlich's syndrome (Adiposogenital syndrome)?",
-        "back": "Obesity, hypogonadism, and growth retardation.",
+        "front": "What causes Frohlich's syndrome (adiposogenital syndrome)?",
+        "back": "Tumors of the hypothalamo-pituitary region leading to obesity, hypogonadism, and growth retardation.",
         "page": 12
       },
       {
-        "front": "What causes polyphagia and obesity in Frohlich's syndrome?",
-        "back": "Abnormal excitation of the feeding center due to disruption of the ventromedial hypothalamic satiety nuclei.",
-        "page": 12
-      },
-      {
-        "front": "What is the primary difference in onset between gigantism and acromegaly?",
-        "back": "Gigantism occurs due to GH hypersecretion before puberty (epiphyses open), whereas acromegaly occurs after puberty (epiphyses closed).",
-        "page": 13
-      },
-      {
-        "front": "Why do patients with acromegaly develop gynecomastia and galactorrhea?",
-        "back": "Because of the intrinsic lactogenic effect of excess growth hormone.",
+        "front": "What is the key pathophysiological difference between gigantism and acromegaly?",
+        "back": "Gigantism occurs before puberty when long bone epiphyses are open, whereas acromegaly occurs after puberty when they are fused.",
         "page": 13
       }
     ],
     "mcqs": [
       {
-        "question": "A researcher is studying the vascular supply of the endocrine brain. Which anatomical feature prevents hypothalamic releasing factors from undergoing massive dilution and enzymatic destruction in the general systemic circulation before reaching the anterior pituitary?",
+        "question": "A patient presents with extreme linear growth, reaching a height of 2.3 meters, and visceral overgrowth. The underlying pathology began years prior to puberty. Which hormone and mechanism best account for this condition?",
         "options": [
-          "The hypothalamo-hypophysial tract",
-          "The median eminence primary capillary bed and portal vessels",
-          "The circle of Willis",
-          "The dural venous sinuses"
-        ],
-        "correctIndex": 1,
-        "explanation": "The hypothalamo-hypophysial portal circulation utilizes primary capillaries at the median eminence that recombine into portal vessels, delivering high concentrations of hormones directly to the second capillary bed in the anterior pituitary.",
-        "page": 4
-      },
-      {
-        "question": "A patient presents with short stature, normal or elevated growth hormone levels, but profoundly low levels of insulin-like growth factor I (IGF-I). Genetic testing is likely to reveal a defect in which of the following?",
-        "options": [
-          "Growth hormone-releasing hormone (GHRH)",
-          "Somatostatin receptors",
-          "Growth hormone receptors",
-          "Dopamine synthesis pathways"
-        ],
-        "correctIndex": 2,
-        "explanation": "Laron syndrome is characterized by a mutation in the growth hormone receptor, preventing target tissues (such as the liver) from responding to GH and producing IGF-I.",
-        "page": 8
-      },
-      {
-        "question": "During an evaluation of metabolic parameters, a medical student notes that growth hormone acts as a 'diabetogenic hormone'. Which metabolic adjustment aligns with this description?",
-        "options": [
-          "Enhanced cellular glucose uptake and increased glycogen storage",
-          "Decreased hepatic glucose output and suppression of gluconeogenesis",
-          "Increased blood glucose output by the liver and diminished peripheral glucose uptake",
-          "Direct stimulation of beta-cell insulin suppression"
-        ],
-        "correctIndex": 2,
-        "explanation": "GH increases hepatic glucose output, stimulates gluconeogenesis, and reduces peripheral glucose uptake, thus elevating blood glucose levels in opposition to insulin.",
-        "page": 8
-      },
-      {
-        "question": "An adult female who suffered severe postpartum hemorrhage experiences sudden panhypopituitarism. Which pathological process most likely explains her clinical presentation?",
-        "options": [
-          "An adenohypophysial prolactinoma causing stalk compression",
-          "Ischemic necrosis of the enlarged pituitary gland due to acute blood loss",
-          "Autoimmune destruction of the posterior neurohypophysis",
-          "Direct metastatic tumor invasion of the hypothalamus"
-        ],
-        "correctIndex": 1,
-        "explanation": "Sheehan's syndrome is panhypopituitarism resulting from ischemic necrosis of the anterior pituitary secondary to severe postpartum hemorrhage.",
-        "page": 11
-      },
-      {
-        "question": "A patient with a pituitary tumor exhibits hyperphagia, hypothermia, obesity, and hypogonadism. Which hypothalamic nuclei or region is most likely disrupted to produce the hyperphagia?",
-        "options": [
-          "Ventromedial hypothalamic nuclei serving as the satiety center",
-          "Suprachiasmatic nucleus controlling circadian rhythms",
-          "Paraventricular nucleus producing oxytocin",
-          "Mammillary bodies mediating memory"
+          "Excess growth hormone acting before epiphyseal fusion",
+          "Excess insulin-like growth factor one acting after epiphyseal closure",
+          "Deficiency of somatostatin occurring in adulthood",
+          "Growth hormone receptor mutation preventing IGF-I synthesis"
         ],
         "correctIndex": 0,
-        "explanation": "Frohlich's syndrome involves disturbances such as polyphagia and obesity due to disruption of the ventromedial hypothalamic nuclei, which normally act as the satiety center.",
-        "page": 12
-      },
-      {
-        "question": "Which of the following physiological stimuli would be expected to suppress or decrease growth hormone secretion?",
-        "options": [
-          "Hypoglycemia and physical exercise",
-          "Hyperglycemia and elevated blood fatty acids",
-          "Deep sleep and emotional stress",
-          "Increased plasma levels of amino acids such as arginine"
-        ],
-        "correctIndex": 1,
-        "explanation": "Hyperglycemia and increased blood fatty acids decrease GH secretion, whereas hypoglycemia, exercise, deep sleep, and amino acids stimulate it.",
-        "page": 10
-      },
-      {
-        "question": "A 22-year-old male presents with coarse facial features, a protruding lower jaw, enlarged hands and feet, and kyphosis, but no increase in linear height. What is the physiological reason for his normal height?",
-        "options": [
-          "Lack of somatomedin C production by the liver",
-          "Fusion of the epiphyseal plates of long bones prior to the onset of GH hypersecretion",
-          "Downregulation of growth hormone receptors in membranous bones",
-          "Excessive concomitant release of somatostatin"
-        ],
-        "correctIndex": 1,
-        "explanation": "Acromegaly occurs after puberty when the epiphyseal plates of long bones have already fused, meaning bones can only thicken rather than lengthen.",
+        "explanation": "Gigantism is caused by growth hormone hypersecretion prior to puberty while the epiphyseal plates of long bones are still open, allowing dramatic linear growth.",
         "page": 13
       },
       {
-        "question": "Which hormone acts as the primary chronic inhibitory factor regulating prolactin secretion from the anterior pituitary?",
+        "question": "A researcher is studying the hypophyseal portal vessels. What is the primary physiological purpose of this vascular arrangement?",
         "options": [
-          "Somatostatin",
-          "Dopamine",
-          "Corticotropin-releasing hormone",
-          "Growth hormone-releasing hormone"
+          "To allow systemic arterial blood to oxygenate the posterior pituitary",
+          "To deliver high concentrations of hypothalamic releasing hormones directly to the anterior pituitary without systemic dilution or degradation",
+          "To transport metabolic waste products away from the adenohypophysis to the liver",
+          "To allow direct neural transmission from the hypothalamus to the target endocrine glands"
         ],
         "correctIndex": 1,
-        "explanation": "Prolactin inhibitory hormone (PIF) is dopamine, which provides chronic inhibitory control over prolactin secretion.",
-        "page": 5
+        "explanation": "The portal system bypasses the general circulation, ensuring that hypothalamic factors reach the anterior pituitary in high concentrations without enzymatic destruction or dilution.",
+        "page": 4
       },
       {
-        "question": "A patient with panhypopituitarism (Simmond's disease) displays cold, dry skin, cold intolerance, and bradycardia. The absence of which specific anterior pituitary hormone and target axis is directly responsible for these symptoms?",
+        "question": "An adult patient exhibits prominent facial features, a protruding lower jaw, enlarged hands and feet, and kyphosis, but no increase in height. What is the diagnosis and primary reason for the lack of height increase?",
         "options": [
-          "Adrenocorticotropic hormone and adrenal cortex failure",
-          "Thyroid-stimulating hormone and secondary hypothyroidism",
-          "Gonadotropic hormones and primary gonadal failure",
-          "Growth hormone and lack of metabolic stimulation"
+          "Gigantism; because growth hormone levels fluctuate too rapidly",
+          "Pituitary dwarfism; because growth hormone is absent",
+          "Acromegaly; because the epiphyseal plates of long bones have already fused",
+          "Laron syndrome; because target tissues cannot bind growth hormone"
+        ],
+        "correctIndex": 2,
+        "explanation": "Acromegaly occurs post-puberty after epiphyseal fusion, meaning bones can thicken and soft tissues grow, but long bones can no longer lengthen.",
+        "page": 13
+      },
+      {
+        "question": "Why does growth hormone function as a diabetogenic hormone?",
+        "options": [
+          "It suppresses pancreatic insulin production entirely",
+          "It increases cellular glucose uptake and forces glycogen storage",
+          "It decreases cellular glucose utilization for energy and increases blood glucose output by the liver",
+          "It destroys insulin receptors on skeletal muscle"
+        ],
+        "correctIndex": 2,
+        "explanation": "GH raises blood glucose and insulin secretion while diminishing actual cellular glucose uptake, acting in a diabetogenic manner.",
+        "page": 8
+      },
+      {
+        "question": "A child presents with severe short stature despite having normal or elevated plasma levels of growth hormone. Genetic testing reveals a mutation. Which protein or receptor is most likely defective?",
+        "options": [
+          "Growth hormone receptor (Laron syndrome)",
+          "Dopamine receptor type 2",
+          "Somatostatin receptor",
+          "Thyroid-stimulating hormone receptor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Laron syndrome is caused by a GH receptor mutation, preventing GH from stimulating the hepatic formation of IGF-I, leading to dwarfism despite high GH levels.",
+        "page": 8
+      },
+      {
+        "question": "Which of the following stimuli would lead to an acute increase in growth hormone secretion?",
+        "options": [
+          "Hyperglycemia",
+          "High blood fatty acid levels",
+          "Administration of cortisol",
+          "Hypoglycemia and physical exercise"
+        ],
+        "correctIndex": 3,
+        "explanation": "Hypoglycemia, fasting, exercise, stress, and ghrelin stimulate GH secretion, whereas hyperglycemia and high fatty acids decrease it.",
+        "page": 10
+      },
+      {
+        "question": "A female patient develops amenorrhea, cold intolerance, bradycardia, hypotension, and an inability to handle stress following a severe postpartum hemorrhage. What is the most accurate classification of her condition?",
+        "options": [
+          "Frohlich's syndrome",
+          "Sheehan's syndrome (a form of panhypopituitarism)",
+          "Pituitary infantilism",
+          "Isolated growth hormone deficiency"
         ],
         "correctIndex": 1,
-        "explanation": "Secondary hypothyroidism resulting from a lack of thyroid-stimulating hormone causes cold intolerance, dry skin, and bradycardia.",
+        "explanation": "Sheehan's syndrome is panhypopituitarism caused by postpartum hemorrhage and pituitary infarction, resulting in multi-hormone deficiencies.",
         "page": 11
       },
       {
-        "question": "What primary mechanism allows growth hormone to exert an anabolic effect on protein metabolism?",
+        "question": "What is the primary cellular source of somatomedin C (IGF-I) in response to growth hormone stimulation?",
         "options": [
-          "Increasing protein catabolism and amino acid oxidation",
-          "Decreasing amino acid uptake across cell membranes",
-          "Increasing protein synthesis while decreasing protein catabolism",
-          "Inactivating hepatic somatomedin production"
+          "Adipose tissue",
+          "The liver",
+          "Anterior pituitary somatotrophs",
+          "Hypothalamic neurosecretory cells"
         ],
-        "correctIndex": 2,
-        "explanation": "GH promotes protein anabolism by increasing protein synthesis and decreasing protein catabolism across body tissues.",
+        "correctIndex": 1,
+        "explanation": "Somatomedins, particularly somatomedin C (IGF-I), are synthesized predominantly in the liver.",
         "page": 8
+      },
+      {
+        "question": "A young patient with a hypothalamo-pituitary tumor presents with extreme obesity, polyphagia, hypogonadism, and growth retardation. Which syndrome matches this clinical picture?",
+        "options": [
+          "Simmond's disease",
+          "Frohlich's syndrome",
+          "Laron syndrome",
+          "Gigantism"
+        ],
+        "correctIndex": 1,
+        "explanation": "Frohlich's syndrome (adiposogenital syndrome) is caused by hypothalamic-pituitary tumors, leading to hypothalamic disturbances, polyphagia, obesity, hypogonadism, and growth failure.",
+        "page": 12
+      },
+      {
+        "question": "How does negative feedback regulation affect the hypothalamic-pituitary axis when plasma growth hormone levels are high?",
+        "options": [
+          "High GH stimulates GHRH release and suppresses somatostatin",
+          "High GH suppresses GHRH and enhances somatostatin release from the hypothalamus",
+          "High GH directly stimulates anterior pituitary somatotroph proliferation",
+          "High GH blocks liver synthesis of IGF-I without altering hypothalamic tone"
+        ],
+        "correctIndex": 1,
+        "explanation": "High plasma GH and somatomedins exert negative feedback by suppressing GHRH release and stimulating somatostatin release.",
+        "page": 9
       }
     ],
     "clinicalCase": {
-      "stem": "A 35-year-old woman is evaluated in the endocrine clinic for coarsening of her facial features, widening of her fingers, and a protruding lower jaw that she noticed over the past several years. She also reports increasing shoe and ring sizes. She mentions occasional galactorrhea. Laboratory evaluations reveal an elevated baseline growth hormone level that fails to suppress following an oral glucose tolerance test, alongside elevated serum IGF-I.",
+      "stem": "A 35-year-old male presents to the endocrine clinic complaining that his wedding ring no longer fits, his shoe size has increased by two sizes over the last three years, and his lower jaw has visibly protruded. He also reports deepening of his voice and occasional headaches. His height has remained unchanged since his early twenties. Laboratory tests show elevated fasting blood glucose.",
       "questions": [
         {
-          "question": "What is the most likely diagnosis for this patient?",
-          "answer": "Acromegaly."
+          "question": "What is the most likely clinical diagnosis for this patient?",
+          "answer": "Acromegaly ( ضخامة النهايات )."
         },
         {
-          "question": "Why did this patient experience thickening of her membranous bones and soft tissues rather than an increase in linear height?",
-          "answer": "Because the hypersecretion of growth hormone occurred after puberty, when the epiphyseal plates of the long bones had already fused."
+          "question": "Why has this patient's height remained unchanged despite the excess hormone secretion?",
+          "answer": "Because the condition developed after puberty when the epiphyseal plates of the long bones had already fused with the shafts, preventing further linear elongation."
         },
         {
-          "question": "What mechanism accounts for the patient's galactorrhea?",
-          "answer": "The intrinsic lactogenic effect of excess growth hormone."
+          "question": "What accounts for the patient's elevated fasting blood glucose level?",
+          "answer": "Growth hormone acts as a diabetogenic hormone by increasing hepatic glucose output, stimulating gluconeogenesis, and diminishing cellular glucose uptake."
         }
       ],
       "pages": [
-        13,
-        14
+        8,
+        13
       ],
       "label": "AI-generated practice case"
     }
@@ -1246,14 +1964,15 @@
         "page": 4,
         "status": "explained",
         "sectionTitles": [
-          "Hypothalamic-Hypophyseal Axis and Portal Circulation"
+          "Hypothalamic-Hypophyseal Axis and Portal Circulation",
+          "Hypothalamic-Hypophyseal Portal Circulation and Control of Anterior Pituitary Hormones"
         ]
       },
       {
         "page": 5,
         "status": "explained",
         "sectionTitles": [
-          "Hypothalamic-Hypophyseal Axis and Portal Circulation"
+          "Feedback Control and Growth Hormone Overview"
         ]
       },
       {
@@ -1274,7 +1993,8 @@
         "page": 8,
         "status": "explained",
         "sectionTitles": [
-          "Physiological Effects and Metabolic Actions of Growth Hormone"
+          "Physiological Effects and Metabolic Actions of Growth Hormone",
+          "Growth Hormone Metabolic Actions and Mechanism of Action"
         ]
       },
       {
@@ -1309,6 +2029,7 @@
         "page": 13,
         "status": "explained",
         "sectionTitles": [
+          "Gigantism and Acromegaly",
           "Gigantism and Acromegaly"
         ]
       },
@@ -1325,13 +2046,17 @@
     "missing": 0,
     "clampedPages": 0,
     "figureCheck": {
-      "checked": 4,
+      "checked": 3,
       "missingLabels": [
-        1,
         4,
         8,
         13
       ]
+    },
+    "arabicGloss": {
+      "turns": 167,
+      "glossedTurns": 36,
+      "inBand": true
     }
   }
 }
