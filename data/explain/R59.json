@@ -15,14 +15,14 @@
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
     "promptVersions": {
-      "explain": "explain.v2.md",
+      "explain": "explain.v6.md",
       "synthesize": "synthesize.v1.md"
     },
-    "finishedAt": "2026-12-27T08:33:00.308Z",
+    "finishedAt": "2026-12-27T08:46:43.591Z",
     "requests": 4,
     "usage": {
-      "inputTokens": 29767,
-      "outputTokens": 21428,
+      "inputTokens": 10801,
+      "outputTokens": 7554,
       "thoughtTokens": 0
     }
   },
@@ -1000,8 +1000,8 @@
     }
   ],
   "synthesis": {
-    "overview": "This lecture covers inflammatory conditions and tumors affecting the female genital tract, specifically focusing on the vulva, vagina, and cervix. It details infectious and non-infectious inflammatory disorders like vulvo-vaginitis, cervicitis, endometritis, and salpingitis, including their pathological features and complications such as puerperal sepsis and pelvic inflammatory disease. Furthermore, it comprehensively classifies benign and malignant tumors of these regions, highlighting key entities such as condyloma acuminatum, sarcoma botryoides, vaginal adenosis linked to DES exposure, and cervical intraepithelial neoplasia (CIN) leading to squamous cell carcinoma and adenocarcinoma.",
-    "mindMap": "- Diseases of the female genital tract: inflammation and tumours\n  - Inflammatory Lesions\n    - Vulvo-vaginitis\n      - Non-STD: Candida albicas, Atrophic vaginitis\n      - STD: Gonorrhea, Syphilis, Trichomonas vaginitis, Herpes simplex, HPV\n    - Cervicitis\n      - Acute: Gonorrhea, Trichomonal, E. coli, Staph., Strept.\n      - Chronic: Non-specific, Specific (T.B., Bilharzial, Syphilis)\n      - Pathological features: Leucorrhea, cervical polyp, Nabothian cyst, cervical erosion\n    - Endometritis\n      - Acute suppurative: Gonorrhea, Puerperal sepsis\n      - Chronic: Non-specific (I.U.D.), Specific (T.B., Bilharzial)\n    - Salpingitis\n      - Acute: Gonorrheal salpingitis, Puerperal sepsis\n      - Chronic: Non-specific, Specific (T.B., Bilharziasis)\n  - Tumours of Vulva, Vagina, and Cervix\n    - Vulvar Tumours\n      - Benign: Squamous cell papilloma, Sweat gland adenoma, Lipoma, Haemangioma, Fibroma, Condyloma acuminatum\n      - Malignant: Squamous cell carcinoma, Basal cell carcinoma, Extramammary Paget disease, Sarcoma botryoides\n    - Vaginal Tumours\n      - Benign: Vaginal adenosis, Squamous cell papilloma, Lipoma, Fibroma, Leiomyoma, Haemangioma\n      - Malignant: Squamous cell carcinoma, Clear cell carcinoma, Sarcoma botryoides\n    - Cervical Tumours\n      - Benign: Squamous cell papilloma, Leiomyoma\n      - Malignant: Squamous cell carcinoma (ectocervix), Adenocarcinoma (endocervix), Leiomyosarcoma, Sarcoma botryoides\n      - Preinvasive: Cervical Intraepithelial Neoplasia (CIN I-III)",
+    "overview": "This lecture covers inflammatory conditions and neoplasms affecting the female genital tract, specifically the vulva, vagina, and cervix. It details vulvo-vaginitis, cervicitis, endometritis, and salpingitis, alongside their microbial causes and clinical complications. Furthermore, it classifies benign and malignant tumors in these regions, emphasizing pathological features, HPV associations, cervical intraepithelial neoplasia (CIN) grading, and key historical exposures like Diethylstilbestrol (DES).",
+    "mindMap": "- Diseases of the female genital tract\n  - Inflammatory Lesions\n    - Vulvo-vaginitis\n      - Non-STD (Candida albicans, Atrophic vaginitis)\n      - STD (Gonorrhea, Syphilis, Trichomonas, Herpes simplex, HPV)\n    - Cervicitis\n      - Acute and chronic (non-specific and specific like TB, Bilharzial, Syphilis)\n      - Pathological features (Leucorrhea, Polyps, Nabothian cyst, Erosion/Ectropion)\n    - Endometritis\n      - Acute suppurative and Puerperal Sepsis\n      - Chronic (plasma cells in stroma, non-specific via IUD, specific)\n    - Salpingitis\n      - Acute and chronic\n      - Complications (Plical adhesions, Pyosalpinx, Hydrosalpinx, Ectopic pregnancy, Infertility)\n  - Tumours\n    - Vulva\n      - Benign (Epithelial, Mesenchymal, Condyloma acuminatum)\n      - Malignant (Squamous cell carcinoma, Basal cell carcinoma, Paget disease, Sarcoma botryoides)\n    - Vagina\n      - Benign (Vaginal adenosis, Epithelial and Mesenchymal)\n      - Malignant (Squamous cell carcinoma, Clear cell carcinoma via DES, Sarcoma botryoides)\n    - Cervix\n      - Benign (Squamous cell papilloma, Leiomyoma)\n      - Malignant (Squamous cell carcinoma in ectocervix, Adenocarcinoma in endocervix)\n      - Cervical Intraepithelial Neoplasia (CIN I-III)\n      - Complications (Uraemia, Pyometra, Fistulae, Haemorrhage, Cachexia)",
     "glossary": [
       {
         "en": "adenocarcinoma",
@@ -1555,38 +1555,38 @@
     ],
     "flashcards": [
       {
-        "front": "What demographic groups experience a high incidence of vulvo-vaginitis due to reduced estrogen secretion?",
-        "back": "Young girls and postmenopausal women.",
+        "front": "Why is vulvo-vaginitis incidence high in young girls and postmenopausal women?",
+        "back": "Because both demographic groups experience reduced estrogen secretion.",
         "page": 1
       },
       {
-        "front": "What happens to vaginal flora and pH in atrophic vaginitis?",
-        "back": "Normal protective lactobacilli are reduced, glycogen is lost, pH increases, and altered flora (streptococci, staphylococci, E. coli) proliferates.",
+        "front": "What pathological changes characterize atrophic vaginitis?",
+        "back": "Estrogen deprivation leads to vaginal squamous epithelium atrophy, loss of glycogen, increased pH, and reduced lactobacilli flora.",
         "page": 1
       },
       {
-        "front": "What is the key microscopic feature required to diagnose chronic endometritis?",
+        "front": "What is the key microscopic diagnostic feature of chronic endometritis?",
         "back": "The presence of plasma cells within the endometrial stroma.",
         "page": 4
       },
       {
-        "front": "What are the predisposing factors for puerperal sepsis?",
-        "back": "Raw surfaces, blood clots, and retained dead placental tissues in a subinvoluted uterus.",
+        "front": "What defines puerperal sepsis?",
+        "back": "A severe form of acute suppurative endometritis occurring in a subinvoluted uterus within 42 days postpartum after labor or abortion.",
         "page": 4
       },
       {
-        "front": "What is the causative agent of gonorrhea?",
+        "front": "What organism causes gonorrhea?",
         "back": "Neisseria gonorrhoea.",
         "page": 6
       },
       {
-        "front": "What term describes gonorrheal conjunctivitis transmitted from an infected mother to a newborn?",
-        "back": "Ophthalmia neonatorum.",
+        "front": "What is ophthalmia neonatorum?",
+        "back": "Gonorrheal conjunctivitis transmitted from an infected mother to a newborn infant during delivery.",
         "page": 6
       },
       {
-        "front": "What complications can result from complete plical obstruction in chronic salpingitis?",
-        "back": "Infertility.",
+        "front": "What are the outcomes of plical adhesions caused by chronic salpingitis?",
+        "back": "Partial obstruction can lead to ectopic pregnancy, while complete obstruction leads to infertility.",
         "page": 7
       },
       {
@@ -1595,202 +1595,202 @@
         "page": 8
       },
       {
-        "front": "What histological appearance defines koilocytosis in condyloma acuminatum?",
-        "back": "Raisinoid cells within a clear halo located in the outer third of the covering epithelium.",
+        "front": "What is koilocytosis?",
+        "back": "Raisinoid cells within a clear halo occurring in the outer third of the covering epithelium.",
         "page": 8
       },
       {
-        "front": "What is sarcoma botryoides also known as, and what age group does it mostly affect?",
-        "back": "Embryonal rhabdomyosarcoma; infants and children younger than 5 years old.",
+        "front": "What is sarcoma botryoides?",
+        "back": "An embryonal rhabdomyosarcoma presenting as soft polypoid grape-like masses, mostly in infants and children under 5.",
         "page": 9
       },
       {
-        "front": "What distinctive cellular layer is found underneath the surface and around blood vessels in sarcoma botryoides?",
-        "back": "Cambium layer.",
-        "page": 10
-      },
-      {
-        "front": "What synthetic estrogen exposure is classically linked to vaginal adenosis and clear cell carcinoma?",
-        "back": "Diethylstilbestrol (DES) exposure in utero during the first 8 weeks of gestation.",
+        "front": "What is vaginal adenosis?",
+        "back": "The presence of benign glands within the vaginal mucosa or submucosa.",
         "page": 11
       },
       {
-        "front": "What are the typical histological features of clear cell carcinoma of the vagina?",
-        "back": "Clear cytoplasm, hobnail pattern, moderate-to-severe nuclear pleomorphism, and tubular/cystic morphology.",
+        "front": "What prenatal medication exposure is classically linked to clear cell carcinoma of the vagina?",
+        "back": "Diethylstilbestrol (DES) exposure during the first 8 weeks of gestation.",
         "page": 11
       },
       {
-        "front": "Where do squamous cell carcinoma and adenocarcinoma typically arise within the cervix?",
-        "back": "Squamous cell carcinoma arises in the ectocervix, while adenocarcinoma arises in the endocervix.",
+        "front": "Where does squamous cell carcinoma of the cervix typically arise?",
+        "back": "In the ectocervix.",
         "page": 12
       },
       {
-        "front": "What key feature distinguishes Cervical Intraepithelial Neoplasia (CIN) from invasive squamous cell carcinoma?",
+        "front": "What percentage of epithelial thickness is involved in CIN III?",
+        "back": "Full thickness involvement.",
+        "page": 13
+      },
+      {
+        "front": "What distinguishes CIN from invasive squamous cell carcinoma histopathologically?",
         "back": "The basement membrane remains intact in CIN, whereas it is breached in invasive carcinoma.",
         "page": 13
       },
       {
-        "front": "How is Cervical Intraepithelial Neoplasia graded based on epithelial thickness involvement?",
-        "back": "CIN I involves less than 1/3, CIN II involves 1/3 to 2/3, and CIN III involves the full thickness of the epithelium.",
-        "page": 13
-      },
-      {
-        "front": "What host tissue response is typically seen in the stroma surrounding invasive squamous cell carcinoma of the cervix?",
-        "back": "Desmoplastic response.",
+        "front": "What host connective tissue reaction is seen around invading squamous cell carcinoma of the cervix?",
+        "back": "A desmoplastic response.",
         "page": 14
       },
       {
-        "front": "What renal complications lead to uraemia in advanced cervical carcinoma?",
+        "front": "What causes pyometra in advanced cervical carcinoma?",
+        "back": "Endocervical obstruction trapping purulent exudate within the uterine cavity.",
+        "page": 15
+      },
+      {
+        "front": "What sequence of events leads to uraemia in cervical carcinoma complications?",
         "back": "Ureteric obstruction leading to hydroureter, hydronephrosis, and pyonephrosis.",
         "page": 15
       },
       {
-        "front": "What causes pyometra in the setting of advanced cervical carcinoma?",
-        "back": "Endocervical obstruction that traps purulent exudate within the uterine cavity.",
-        "page": 15
+        "front": "What is cervical erosion (ectropion)?",
+        "back": "Columnar epithelial cells lining the endocervix migrate and sit on the desquamated ectocervix, making underlying blood vessels more apparent.",
+        "page": 2
       },
       {
-        "front": "What is the underlying cause of a vesico-cervical fistula in advanced cervical cancer?",
-        "back": "Direct tumor invasion into the urinary bladder.",
-        "page": 15
+        "front": "What are Nabothian cysts?",
+        "back": "Multiple small cystic swellings formed by the blockage of cervical gland openings leading to secretion retention.",
+        "page": 2
       }
     ],
     "mcqs": [
       {
-        "question": "A 65-year-old postmenopausal woman presents with vaginal soreness, altered pH, and a thin epithelium susceptible to minor trauma, with a loss of normal lactobacilli flora. Which condition best fits her presentation?",
+        "question": "A postmenopausal patient presents with vaginal soreness, altered flora lacking lactobacilli, and an increased local pH. Which underlying pathogenic mechanism initiated this condition?",
         "options": [
-          "Atrophic vaginitis",
-          "Trichomonas vaginitis",
-          "Candida albicans infection",
-          "Cervical ectropion"
+          "Hyperestrogenism driving squamous hyperplasia",
+          "Estrogen deprivation causing squamous epithelium atrophy and glycogen loss",
+          "Direct viral transformation of the basal layer by high-risk HPV",
+          "Prolonged exposure to synthetic nonsteroidal estrogens"
         ],
-        "correctIndex": 0,
-        "explanation": "Atrophic vaginitis occurs in postmenopausal women due to estrogen deprivation, leading to squamous epithelium atrophy, glycogen loss, high pH, and reduced lactobacilli.",
+        "correctIndex": 1,
+        "explanation": "Atrophic vaginitis is triggered by postmenopausal estrogen deprivation, which causes atrophy of the vaginal squamous epithelium, loss of glycogen, an increased pH, and a reduction in protective lactobacilli.",
         "page": 1
       },
       {
-        "question": "During a routine speculum examination, a clinician observes a red area on the ectocervix where columnar epithelial cells have migrated onto the surface, making underlying blood vessels more visible. What is this finding called?",
+        "question": "During a routine pelvic examination, a clinician observes a red, velvety area around the external cervical os where columnar epithelium has replaced the normal squamous lining. What explains the red color?",
         "options": [
-          "Cervical polyp",
-          "Cervical erosion (ectropion)",
-          "Nabothian cyst",
-          "Condyloma acuminatum"
+          "Extensive subepithelial hemorrhage from vascular erosion",
+          "A dense desmoplastic inflammatory host response",
+          "Columnar epithelium is thinner than squamous epithelium, making underlying blood vessels more apparent",
+          "Accumulation of mucopurulent discharge from Nabothian gland rupture"
         ],
-        "correctIndex": 1,
-        "explanation": "Cervical erosion or ectropion occurs when columnar epithelial cells from the endocervix migrate onto the desquamated ectocervix, appearing red because the columnar epithelium is thinner.",
+        "correctIndex": 2,
+        "explanation": "Cervical erosion (ectropion) appears red because the migrating columnar epithelial cells are thinner than the original squamous cells, allowing the underlying blood vessels to show through clearly.",
         "page": 2
       },
       {
-        "question": "A histological biopsy of the endometrium from a patient with a long-standing intrauterine device (I.U.D.) shows prominent plasma cells within the endometrial stroma. What is the diagnosis?",
+        "question": "A biopsy of the endometrium from a patient with a long-standing intrauterine device (IUD) shows chronic non-specific inflammation. Which histological finding is the diagnostic hallmark for chronic endometritis?",
         "options": [
-          "Acute suppurative endometritis",
-          "Puerperal sepsis",
-          "Chronic endometritis",
-          "Pyometra"
-        ],
-        "correctIndex": 2,
-        "explanation": "The key diagnostic histological feature of chronic endometritis is the presence of plasma cells within the endometrial stroma.",
-        "page": 4
-      },
-      {
-        "question": "A 24-year-old postpartum patient develops a bulky uterus with a congested, necrotic endometrium and septic thrombophlebitis of the myometrial veins 10 days after delivery. Which organism is a typical causative agent of this condition?",
-        "options": [
-          "Candida albicans",
-          "Group B streptococci",
-          "Human papillomavirus type 16",
-          "Neisseria gonorrhoea"
+          "Polymorphonuclear neutrophils within the glandular lumen",
+          "Plasma cells within the endometrial stroma",
+          "Koilocytes with raisinoid nuclei and a clear halo",
+          "A peripheral cambium layer beneath the surface epithelium"
         ],
         "correctIndex": 1,
-        "explanation": "Puerperal sepsis is a severe form of acute suppurative endometritis caused by aerobic and anaerobic bacteria such as Group B streptococci, staphylococci, and anaerobic clostridium.",
+        "explanation": "The key diagnostic feature for chronic endometritis is the presence of plasma cells within the endometrial stroma.",
         "page": 4
       },
       {
-        "question": "A 26-year-old female presents with bilateral fallopian tube inflammation and subsequent scarring that places her at high risk for both infertility and ectopic pregnancy due to partial plical adhesions. Which infection is classically associated with this pathophysiology?",
-        "options": [
-          "Gonorrhea",
-          "Atrophic vaginitis",
-          "Extramammary Paget disease",
-          "Vaginal adenosis"
-        ],
-        "correctIndex": 0,
-        "explanation": "Gonorrhea can cause acute suppurative inflammation and subsequent chronic salpingitis with tubal scarring, plical adhesions, infertility, and ectopic pregnancy.",
-        "page": 6
-      },
-      {
-        "question": "A 4-year-old child presents with soft, grape-like polypoid masses protruding from the vagina. Microscopy reveals small round cells with a dense cambium layer beneath the surface epithelium and a myxoid stroma. What is the diagnosis?",
+        "question": "A 3-year-old child presents with a soft, polypoid, grape-like mass protruding from the vagina. Biopsy reveals small round and tennis racket-shaped cells with a cambium layer beneath the epithelium. What is the diagnosis?",
         "options": [
           "Squamous cell papilloma",
-          "Sarcoma botryoides",
           "Clear cell carcinoma",
-          "Condyloma acuminatum"
+          "Sarcoma botryoides",
+          "Vaginal adenosis"
         ],
-        "correctIndex": 1,
-        "explanation": "Sarcoma botryoides (embryonal rhabdomyosarcoma) occurs in infants and children under 5, presenting as grape-like masses with small round/tennis-racket cells, a cambium layer, and fibromyxomatous stroma.",
-        "page": 10
+        "correctIndex": 2,
+        "explanation": "Sarcoma botryoides (embryonal rhabdomyosarcoma) typically presents in infants and children under 5 as grape-like polypoid masses with a distinct cambium layer and myxoid stroma.",
+        "page": 9
       },
       {
-        "question": "A 22-year-old woman whose mother took a synthetic nonsteroidal estrogen during the first 8 weeks of pregnancy is found to have benign glands within her vaginal mucosa and submucosa. What is this condition?",
+        "question": "A young female whose mother took a synthetic nonsteroidal estrogen during early pregnancy presents with benign glands in the vaginal mucosa and submucosa, and is at risk for clear cell carcinoma. What was the medication?",
         "options": [
-          "Vaginal adenosis",
-          "Condyloma acuminatum",
-          "Cervical ectropion",
-          "Nabothian cyst"
+          "Human Papilloma Virus Vaccine",
+          "Diethylstilbestrol (DES)",
+          "Progesterone antagonist",
+          "Broad-spectrum antibiotic"
         ],
-        "correctIndex": 0,
-        "explanation": "Vaginal adenosis is defined as the presence of benign glands within the vaginal mucosa or submucosa, classically resulting from in utero Diethylstilbestrol (DES) exposure.",
+        "correctIndex": 1,
+        "explanation": "Diethylstilbestrol (DES) was prescribed to prevent miscarriages and caused vaginal adenosis and clear cell carcinoma in female offspring exposed in utero.",
         "page": 11
       },
       {
-        "question": "A cervical biopsy shows focal thickening and induration where the epithelium exhibits hyperchromasia, loss of polarity, and nuclear atypia involving the lower two-thirds of the epithelial thickness, while the basement membrane remains completely intact. How should this lesion be graded?",
+        "question": "A 52-year-old multiparous woman is diagnosed with an exophytic polypoid mass on the ectocervix. Histological examination reveals malignant squamous cells infiltrating the stroma accompanied by a pronounced desmoplastic response. What percentage of ectocervical malignancies does this represent?",
+        "options": [
+          "5%",
+          "50%",
+          "75%",
+          "95%"
+        ],
+        "correctIndex": 3,
+        "explanation": "Squamous cell carcinoma accounts for 95% of ectocervical cases, whereas adenocarcinoma makes up 5% of endocervical cases.",
+        "page": 13
+      },
+      {
+        "question": "A cervical biopsy shows atypical epithelial cells displaying hyperchromasia, loss of polarity, and increased mitotic figures spanning the lower two-thirds of the epithelial thickness, with the basement membrane remaining completely intact. How is this graded?",
         "options": [
           "CIN I",
           "CIN II",
           "CIN III",
-          "Invasive squamous cell carcinoma"
+          "Micro-invasive squamous cell carcinoma"
         ],
         "correctIndex": 1,
-        "explanation": "CIN II (moderate dysplasia) involves 1/3 to 2/3 of the epithelial thickness with intact basement membrane and typical dysplastic features.",
+        "explanation": "CIN II (moderate dysplasia) involves between 1/3 and 2/3 of the epithelial thickness while the basement membrane remains intact.",
         "page": 13
       },
       {
-        "question": "Histopathological examination of an advanced cervical tumor shows atypical squamous cell nests breaching the basement membrane and invading deeply into the exocervical stroma, surrounded by a prominent fibrous host tissue reaction. What term describes this fibrous host reaction?",
+        "question": "A patient with advanced cervical carcinoma develops bilateral hydroureter, hydronephrosis, and subsequently uraemia. What is the primary cause of this renal complication?",
         "options": [
-          "Cambium layer",
-          "Desmoplastic response",
-          "Koilocytosis",
-          "Parakeratosis"
+          "Direct invasion of the renal cortex by metastatic emboli",
+          "Ureteric obstruction caused by tumor expansion",
+          "Endocervical obstruction trapping purulent exudate",
+          "Vesico-cervical fistula formation"
         ],
         "correctIndex": 1,
-        "explanation": "Invasive squamous cell carcinoma is accompanied by a desmoplastic response from the host connective tissue surrounding invading tumor cords.",
-        "page": 14
+        "explanation": "Uraemia in cervical carcinoma results from ureteric obstruction leading to hydroureter, hydronephrosis, and pyonephrosis.",
+        "page": 15
       },
       {
-        "question": "A patient with advanced cervical carcinoma develops progressive bilateral ureteral obstruction resulting in hydroureter, hydronephrosis, and eventually renal failure with a buildup of nitrogenous waste products. What is this terminal renal complication called?",
+        "question": "A patient presents with bilateral gonorrheal salpingitis progressing to chronic inflammation. Complete obstruction from plical adhesions develops within the fallopian tubes. What is the direct long-term reproductive consequence?",
         "options": [
-          "Pyometra",
-          "Uraemia",
-          "Vesico-cervical fistula",
-          "Cachexia"
+          "Ectopic pregnancy",
+          "Infertility",
+          "Pyosalpinx",
+          "Hydrosalpinx"
         ],
         "correctIndex": 1,
-        "explanation": "Uraemia is caused by ureteric obstruction leading to hydroureter, hydronephrosis, and pyonephrosis in advanced cervical cancer.",
-        "page": 15
+        "explanation": "Complete obstruction from plical adhesions leads to infertility, whereas partial obstruction can lead to an ectopic pregnancy.",
+        "page": 7
+      },
+      {
+        "question": "A vulvar lesion is biopsied and demonstrates numerous papillary fronds with parakeratosis and koilocytosis (raisinoid cells within a clear halo). Which HPV strains are most typically associated with this presentation if it lacks dysplasia?",
+        "options": [
+          "Strains 16 and 18",
+          "Strains 31 and 33",
+          "Strains 6 and 11",
+          "Strains 45 and 52"
+        ],
+        "correctIndex": 2,
+        "explanation": "HPV strains 6 and 11 are common in typical condyloma acuminatum without dysplasia, while strains 16 and 18 are linked to dysplastic forms.",
+        "page": 8
       }
     ],
     "clinicalCase": {
-      "stem": "A 45-year-old multiparous woman presents with abnormal vaginal bleeding, a foul-smelling purulent discharge, and a hard, exophytic, polypoid fungating mass on her ectocervix. She reports early onset of sexual activity and multiple children. Biopsies of the mass reveal atypical squamous cell nests with hyperchromasia and mitotic figures breaking through the basement membrane into the underlying stroma, accompanied by a prominent desmoplastic response. Imaging studies demonstrate that the tumor has caused bilateral ureteral obstruction with marked dilation of the ureters and renal pelves.",
+      "stem": "A 38-year-old multiparous woman presents with persistent lower abdominal pain, abnormal vaginal discharge (leucorrhea), and post-coital spotting. A speculum examination reveals an exophytic polypoid fungating mass on the ectocervix, along with a firm, indurated cervical base. A biopsy is performed, showing malignant squamous cell nests breaching the basement membrane and invading the underlying stroma with a prominent desmoplastic host response. Further imaging studies reveal bilateral ureteric dilation with fluid accumulation in the renal pelvis.",
       "questions": [
         {
-          "question": "What is the primary histopathological diagnosis for the cervical mass?",
-          "answer": "Invasive squamous cell carcinoma of the cervix."
+          "question": "What is the primary histological and anatomical diagnosis for the cervical mass?",
+          "answer": "Invasive squamous cell carcinoma of the ectocervix."
         },
         {
-          "question": "What etiological and demographic factors mentioned in the case history strongly correlate with this condition?",
-          "answer": "Multiparity, early marriage/pregnancy, and age between 40 and 60 years."
+          "question": "What specific preinvasive lesion typically precedes this invasive carcinoma, and what feature distinguishes it from invasive cancer?",
+          "answer": "Cervical intraepithelial neoplasia (CIN); it is distinguished by an intact basement membrane where atypical epithelial changes are confined without stromal invasion."
         },
         {
-          "question": "What specific renal and systemic complications are occurring due to the ureteral obstruction and advancing tumor?",
-          "answer": "Ureteric obstruction leads to hydroureter, hydronephrosis, pyonephrosis, and ultimately uraemia, along with risks of haemorrhage and cachexia."
+          "question": "Explain the imaging findings of bilateral ureteric dilation and state the severe systemic renal complication they can cause if left untreated.",
+          "answer": "The dilation represents hydroureter and hydronephrosis caused by ureteric obstruction from the advancing tumor, which can ultimately lead to uraemia."
         }
       ],
       "pages": [
@@ -1912,6 +1912,18 @@
     ],
     "explained": 15,
     "warned": 0,
-    "missing": 0
+    "missing": 0,
+    "clampedPages": 0,
+    "figureCheck": {
+      "checked": 6,
+      "missingLabels": [
+        1,
+        2,
+        4,
+        8,
+        11,
+        13
+      ]
+    }
   }
 }

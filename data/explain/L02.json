@@ -15,14 +15,14 @@
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
     "promptVersions": {
-      "explain": "explain.v2.md",
+      "explain": "explain.v6.md",
       "synthesize": "synthesize.v1.md"
     },
-    "finishedAt": "2026-12-27T08:23:20.825Z",
+    "finishedAt": "2026-12-27T08:43:14.617Z",
     "requests": 4,
     "usage": {
-      "inputTokens": 21711,
-      "outputTokens": 14816,
+      "inputTokens": 7280,
+      "outputTokens": 8236,
       "thoughtTokens": 0
     }
   },
@@ -839,8 +839,8 @@
   ],
   "warnings": [],
   "synthesis": {
-    "overview": "This lecture details the histology and microanatomy of endocrine glands, with an in-depth focus on the pituitary gland (adenohypophysis and neurohypophysis), the hypothalamic-hypophyseal tract and portal system, the pineal gland, and the diffuse neuroendocrine system (DNES).",
-    "mindMap": "- Endocrine Glands and Pituitary\n  - General Principles\n    - Hormones and communication: endocrine, paracrine, autocrine\n    - Histology: ductless, fenestrated capillaries, reticular stroma\n    - Classification: peptides/glycopeptides, amines, steroids\n  - Pituitary Gland (Hypophysis)\n    - Adenohypophysis\n      - Pars distalis: chromophils (acidophils, basophils), chromophobes\n      - Pars tuberalis\n      - Pars intermedia\n    - Neurohypophysis\n      - Pars nervosa: unmyelinated axons, Herring bodies, pituicytes\n      - Infundibulum\n  - Hypothalamic Systems\n    - Hypothalamic-hypophyseal tract\n    - Hypothalamic-hypophyseal portal system\n  - Pineal Gland (Epiphysis Cerebri)\n    - Pinealocytes and melatonin\n    - Interstitial glial cells\n    - Brain sand (corpora arenacea)\n  - Diffuse Neuroendocrine System (DNES)\n    - Enteroendocrine/argentaffin cells (G, S, I cells)\n    - Respiratory, cardiac, and renal neuroendocrine components",
+    "overview": "This lecture covers the histology of endocrine glands and provides an in-depth exploration of the pituitary gland, pineal gland, and diffuse neuroendocrine system (DNES). It details cell types within the adenohypophysis and neurohypophysis, the hypothalamic-hypophyseal portal and tract systems, and the functional characteristics of hormones and their regulatory mechanisms.",
+    "mindMap": "- Endocrine Glands and Pituitary\n  - General Principles\n    - Hormones and Control Systems (Endocrine, Paracrine, Autocrine)\n    - Glandular Structure (Ductless, Fenestrated capillaries, Reticular stroma)\n    - Hormone Types (Peptides, Amines, Steroids)\n    - System Components (Ductless glands, Isolated cells, DNES-C)\n  - Pituitary Gland (Hypophysis)\n    - Adenohypophysis\n      - Pars Distalis\n        - Chromophils (Acidophils: Somatotrophs, Lactotrophs; Basophils: Gonadotrophs, Thyrotrophs, Corticotrophs)\n        - Chromophobes\n      - Pars Tuberalis\n      - Pars Intermedia\n    - Neurohypophysis\n      - Pars Nervosa (Pituicytes, Unmyelinated axons, Herring bodies)\n      - Infundibulum\n    - Vascular & Neural Pathways\n      - Hypothalamic-Hypophyseal Tract\n      - Hypothalamic-Hypophyseal Portal System (Primary plexus, Portal veins, Secondary plexus)\n  - Pineal Gland (Epiphysis Cerebri)\n    - Pinealocytes (Melatonin production via circadian rhythm)\n    - Interstitial Glial Cells\n    - Corpora Arenacea (Brain Sand)\n  - Diffuse Neuroendocrine System (DNES)\n    - Enteroendocrine Cells (G cells, S cells, I cells)\n    - Pulmonary Neuroendocrine Cells\n    - Atrial Cardiac Muscle Cells (ANP)\n    - Juxtaglomerular Granular Cells (Renin)",
     "glossary": [
       {
         "en": "acidophil cells",
@@ -852,12 +852,39 @@
         ]
       },
       {
+        "en": "acidophilic granules",
+        "ar": "حبيبات حامضية",
+        "simpleDefinition": "Secretory granules binding acidic stains.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "acidophils",
+        "ar": "الخلايا المحبة للأحماض",
+        "simpleDefinition": "Chromophils that affinity for acidic dyes.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
         "en": "adenohypophysis",
         "ar": "الغدة النخامية الأمامية",
         "simpleDefinition": "The anterior glandular lobe of the pituitary gland.",
         "confidence": "high",
         "pages": [
           4
+        ]
+      },
+      {
+        "en": "adrenocorticotropic hormone",
+        "ar": "هرمون القشرة الكظرية",
+        "simpleDefinition": "Hormone stimulating the adrenal cortex.",
+        "confidence": "high",
+        "pages": [
+          6
         ]
       },
       {
@@ -879,6 +906,24 @@
         ]
       },
       {
+        "en": "atrial cardiac muscle cells",
+        "ar": "خلايا عضلية قلبية أذينية",
+        "simpleDefinition": "Muscle cells in heart atria that secrete ANP.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "atrial natriuretic peptide",
+        "ar": "الببتيد الأذيني مدر للناتريوم",
+        "simpleDefinition": "Heart hormone promoting sodium excretion.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
         "en": "autocrine control",
         "ar": "تحكم ذاتي",
         "simpleDefinition": "Hormonal action where a cell regulates its own activity.",
@@ -888,9 +933,27 @@
         ]
       },
       {
+        "en": "basal secretory granules",
+        "ar": "حبيبات إفرازية قاعدية",
+        "simpleDefinition": "Vesicles positioned at the base of the cell.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
         "en": "basophil cells",
         "ar": "الخلايا الأساسية",
         "simpleDefinition": "Anterior pituitary cells that stain with basic dyes.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "basophils",
+        "ar": "الخلايا الأساسية",
+        "simpleDefinition": "Anterior pituitary cells whose granules bind basic dyes, comprising gonadotrophs, thyrotrophs, and corticotrophs.",
         "confidence": "high",
         "pages": [
           6
@@ -942,6 +1005,24 @@
         ]
       },
       {
+        "en": "corticotrophs",
+        "ar": "خلايا القشرانيات",
+        "simpleDefinition": "Cells that secrete adrenocorticotropic hormone.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "degranulated chromophils",
+        "ar": "خلايا محببة منزوعة الحبيبات",
+        "simpleDefinition": "Cells that have released their stored secretory granules.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
         "en": "diffuse neuroendocrine system",
         "ar": "الجهاز العصبي الصنوبري المنتشر",
         "simpleDefinition": "Scattered endocrine and paracrine cells.",
@@ -951,9 +1032,36 @@
         ]
       },
       {
+        "en": "DNES",
+        "ar": "DNES",
+        "simpleDefinition": "Acronym for diffuse neuroendocrine system.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "DNES-C",
+        "ar": "خلايا الجهاز العصبي الصماوي المنتشر",
+        "simpleDefinition": "Diffuse neuro-endocrine system cells scattered in various organs.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
         "en": "endocrine glands",
         "ar": "غدد صماء",
         "simpleDefinition": "Ductless glands that secrete hormones directly into the bloodstream.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "endocrine system",
+        "ar": "الجهاز الصماوي",
+        "simpleDefinition": "The network of glands that produce and release hormones to regulate body functions.",
         "confidence": "high",
         "pages": [
           2
@@ -969,9 +1077,36 @@
         ]
       },
       {
+        "en": "epiphysis cerebri",
+        "ar": "الغدة الصنوبرية",
+        "simpleDefinition": "Alternative anatomical term for the pineal gland.",
+        "confidence": "high",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "en": "epithelium",
+        "ar": "ظهارة",
+        "simpleDefinition": "Cellular layer lining internal and external surfaces.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
         "en": "fenestrated capillaries",
         "ar": "شعيرات دموية مثقبة",
         "simpleDefinition": "Capillaries with pores permitting rapid molecular exchange.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "follicle-stimulating hormone",
+        "ar": "الهرمون المنشط للحوصلة",
+        "simpleDefinition": "A hormone that stimulates follicular growth and spermatogenesis.",
         "confidence": "high",
         "pages": [
           6
@@ -984,6 +1119,51 @@
         "confidence": "high",
         "pages": [
           9
+        ]
+      },
+      {
+        "en": "gastrin",
+        "ar": "جاسترين",
+        "simpleDefinition": "Stomach hormone stimulating gastric acid secretion.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "gastrointestinal hormones",
+        "ar": "هرمونات الجهاز الهضمي",
+        "simpleDefinition": "Hormones regulating digestion.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "gonadotrophs",
+        "ar": "خلايا منمية الغدد التناسلية",
+        "simpleDefinition": "Cells that secrete luteinizing hormone and follicle-stimulating hormone.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "growth hormone",
+        "ar": "هرمون النمو",
+        "simpleDefinition": "Hormone promoting body growth.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "H&E",
+        "ar": "صبغة الهيماتوكسيلين والإيوسين",
+        "simpleDefinition": "Common histological stains used to visualize tissue structures.",
+        "confidence": "high",
+        "pages": [
+          5
         ]
       },
       {
@@ -1005,6 +1185,15 @@
         ]
       },
       {
+        "en": "hypophysial portal veins",
+        "ar": "الأوردة البوابية النخامية",
+        "simpleDefinition": "Veins carrying blood from the primary to the secondary plexus.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
         "en": "hypothalamic-hypophyseal portal system",
         "ar": "الجهاز البوابي تحت المهادي النخامي",
         "simpleDefinition": "Vascular system connecting the hypothalamus and anterior pituitary.",
@@ -1014,12 +1203,75 @@
         ]
       },
       {
+        "en": "hypothalamic-hypophyseal tract",
+        "ar": "المسار تحت المهادي النخامي",
+        "simpleDefinition": "Bundle of axons running from the hypothalamus to the posterior pituitary.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "I cells",
+        "ar": "خلايا I",
+        "simpleDefinition": "Intestinal cells secreting cholecystokinin.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
         "en": "infundibulum",
         "ar": "قمع النخامية",
         "simpleDefinition": "Stalk connecting the hypothalamus to the pituitary gland.",
         "confidence": "high",
         "pages": [
           7
+        ]
+      },
+      {
+        "en": "interstitial glial cells",
+        "ar": "خلايا الدبق العصبية الخلالية",
+        "simpleDefinition": "Supporting cells within the pineal gland.",
+        "confidence": "high",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "en": "Islets of Langerhans",
+        "ar": "جزر لانغرهانس",
+        "simpleDefinition": "Clusters of endocrine cells in the pancreas.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "juxtaglomerular granular cells",
+        "ar": "الخلايا الحبيبية المجاورة للكبيبة",
+        "simpleDefinition": "Renal cells secreting renin.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "lactotrophs",
+        "ar": "خلايا منمية الحليب",
+        "simpleDefinition": "Acidophilic cells that produce prolactin.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "luteinizing hormone",
+        "ar": "الهرمون الملوتن",
+        "simpleDefinition": "A hormone regulating gonadal function.",
+        "confidence": "high",
+        "pages": [
+          6
         ]
       },
       {
@@ -1041,6 +1293,15 @@
         ]
       },
       {
+        "en": "oxytocin",
+        "ar": "أوكسيتوسين",
+        "simpleDefinition": "Hormone stimulating uterine contractions and milk ejection.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
         "en": "paracrine control",
         "ar": "تحكم نظير صراوي",
         "simpleDefinition": "Hormonal action on adjacent or nearby cells.",
@@ -1050,8 +1311,17 @@
         ]
       },
       {
+        "en": "paraventricular nucleus",
+        "ar": "النواة المجاورة للبطين",
+        "simpleDefinition": "Hypothalamic nucleus synthesizing oxytocin.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
         "en": "pars distalis",
-        "ar": "الجزء البعضي / الجزء القاصي",
+        "ar": "الجزء البعضي",
         "simpleDefinition": "The large anterior part of the adenohypophysis.",
         "confidence": "high",
         "pages": [
@@ -1077,9 +1347,108 @@
         ]
       },
       {
+        "en": "pinealocytes",
+        "ar": "الخلايا الصنوبرية",
+        "simpleDefinition": "Secretory cells of the pineal gland.",
+        "confidence": "high",
+        "pages": [
+          8
+        ]
+      },
+      {
         "en": "pituicytes",
         "ar": "خلايا النخامية",
         "simpleDefinition": "Modified glial cells in the posterior pituitary.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "primary plexus",
+        "ar": "الضفيرة الأولية",
+        "simpleDefinition": "Capillary network in the infundibulum.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "prolactin",
+        "ar": "برولاكتين",
+        "simpleDefinition": "Hormone stimulating milk production.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "pulmonary neuroendocrine cells",
+        "ar": "الخلايا العصبية الصنوبرية الرئوية",
+        "simpleDefinition": "Endocrine cells within the respiratory epithelium.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "regulatory peptides",
+        "ar": "ببتيدات تنظيمية",
+        "simpleDefinition": "Signaling molecules that stimulate or inhibit hormone release.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "renin",
+        "ar": "رينين",
+        "simpleDefinition": "Enzyme regulating blood pressure produced by the kidney.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "respiratory epithelium",
+        "ar": "الظهارة التنفسية",
+        "simpleDefinition": "Lining of the respiratory tract.",
+        "confidence": "high",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "en": "S cells",
+        "ar": "خلايا S",
+        "simpleDefinition": "Intestinal cells secreting secretin.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "secondary capillary plexus",
+        "ar": "الضفيرة الشعيرية الثانوية",
+        "simpleDefinition": "Capillary network inside the pars distalis.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "secretin",
+        "ar": "سيكريتين",
+        "simpleDefinition": "Hormone stimulating pancreatic bicarbonate release.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "secretory granules",
+        "ar": "حبيبات إفرازية",
+        "simpleDefinition": "Vesicles storing hormones prior to release.",
         "confidence": "high",
         "pages": [
           6
@@ -1093,224 +1462,329 @@
         "pages": [
           5
         ]
+      },
+      {
+        "en": "stem and progenitor cells",
+        "ar": "خلايا جذعية وأسلاف",
+        "simpleDefinition": "Undifferentiated cells capable of dividing and differentiating.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "superior hypophyseal arteries",
+        "ar": "الشرايين النخامية العلوية",
+        "simpleDefinition": "Arteries supplying the infundibulum and pituitary stalk.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "supraoptic nucleus",
+        "ar": "النواة فوق البصرية",
+        "simpleDefinition": "Hypothalamic nucleus synthesizing antidiuretic hormone.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "thyroid-stimulating hormone",
+        "ar": "الهرمون المنبه للدرقية",
+        "simpleDefinition": "Hormone stimulating the thyroid gland.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "thyrotrophs",
+        "ar": "خلايا منمية الدرقية",
+        "simpleDefinition": "Cells that secrete thyroid-stimulating hormone.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "unmyelinated axons",
+        "ar": "محاور غير مغمدة بالنخاعين",
+        "simpleDefinition": "Axons lacking a myelin sheath.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
       }
     ],
     "flashcards": [
       {
-        "front": "What are the two major control systems that regulate body functions?",
-        "back": "The endocrine system and the nervous system.",
-        "page": 1
-      },
-      {
-        "front": "Are steroid hormones stored in intracellular vesicles after synthesis?",
-        "back": "No, steroid hormones are synthesized on demand from cholesterol and are not stored.",
+        "front": "What are the three major chemical classifications of hormones based on synthesis and storage?",
+        "back": "Peptides/glycopeptides, amines, and steroids.",
         "page": 3
       },
       {
-        "front": "What are the two main subdivisions of the pituitary gland?",
+        "front": "Do steroid hormones get stored in intracellular vesicles?",
+        "back": "No, they are synthesized on demand from cholesterol.",
+        "page": 3
+      },
+      {
+        "front": "What type of capillaries are abundantly found in endocrine glands?",
+        "back": "Fenestrated capillaries.",
+        "page": 3
+      },
+      {
+        "front": "What are the two major divisions of the pituitary gland?",
         "back": "Adenohypophysis and neurohypophysis.",
         "page": 4
       },
       {
-        "front": "What hormone is produced by somatotrophs in the pars distalis?",
-        "back": "Growth hormone (GH).",
+        "front": "What are the three subdivisions of the adenohypophysis?",
+        "back": "Pars distalis, pars tuberalis, and pars intermedia.",
+        "page": 4
+      },
+      {
+        "front": "What are the two main cell categories identified in pars distalis by H&E staining affinity?",
+        "back": "Chromophils and chromophobes.",
         "page": 5
       },
       {
-        "front": "What percentage of chromophils do acidophils represent in the pars distalis?",
-        "back": "37% of cells.",
+        "front": "What percentage of chromophils do acidophils represent, and what do they include?",
+        "back": "They represent 65-70% of chromophils (or 37% overall) and include somatotrophs and lactotrophs.",
+        "page": 5
+      },
+      {
+        "front": "Which cells produce growth hormone (GH)?",
+        "back": "Somatotrophs.",
+        "page": 5
+      },
+      {
+        "front": "Which cells produce prolactin?",
+        "back": "Lactotrophs.",
+        "page": 5
+      },
+      {
+        "front": "What hormones are secreted by basophils?",
+        "back": "FSH, LH, TSH, and ACTH.",
         "page": 6
       },
       {
-        "front": "What is the function of chromophobes in the anterior pituitary?",
-        "back": "They lack secretory granules and represent stem/progenitor cells or degranulated chromophils.",
+        "front": "What is the function of chromophobes?",
+        "back": "They lack secretory granules and serve as stem/progenitor cells or degranulated chromophils.",
         "page": 6
       },
       {
-        "front": "What neural structures give rise to unmyelinated axons in the pars nervosa?",
-        "back": "Large secretory neurons in the supraoptic and paraventricular nuclei of the hypothalamus.",
+        "front": "What are pituicytes?",
+        "back": "Modified branched glial cells found in the pars nervosa.",
+        "page": 6
+      },
+      {
+        "front": "Which hypothalamic nuclei synthesize ADH and oxytocin?",
+        "back": "Supraoptic nucleus and paraventricular nucleus.",
         "page": 6
       },
       {
         "front": "What are Herring bodies?",
-        "back": "Axonal swellings along the hypothalamic-hypophyseal tract that accumulate neurosecretory granules in the pars nervosa.",
+        "back": "Axonal swellings along the hypothalamic-hypophyseal tract that accumulate neurosecretory granules.",
+        "page": 6
+      },
+      {
+        "front": "What arteries supply the infundibulum to form the primary capillary plexus?",
+        "back": "Superior hypophyseal arteries.",
         "page": 7
       },
       {
-        "front": "What are pituicytes?",
-        "back": "Modified branched glial cells lacking secretory functions located in the posterior pituitary.",
+        "front": "What is the primary function of the hypophysial portal system?",
+        "back": "To transport hypothalamic regulatory peptides directly to the adenohypophysis.",
         "page": 7
       },
       {
-        "front": "What is the function of the hypothalamic-hypophyseal portal system?",
-        "back": "It provides a direct vascular pathway for hypothalamic releasing and inhibiting factors to regulate adenohypophysis hormone secretion.",
-        "page": 7
-      },
-      {
-        "front": "What hormone is secreted by pinealocytes?",
-        "back": "Melatonin, secreted in a circadian rhythm.",
+        "front": "What alternative name is given to the pineal gland?",
+        "back": "Epiphysis cerebri.",
         "page": 8
       },
       {
-        "front": "What is brain sand (corpora arenacea)?",
-        "back": "Calcium crystal masses that accumulate in the pineal gland in older individuals without impairing function.",
+        "front": "What hormone do pinealocytes secrete and under what rhythm?",
+        "back": "Melatonin, secreted following a circadian rhythm.",
         "page": 8
       },
       {
-        "front": "What are enteroendocrine cells also called due to their reaction with silver salts?",
+        "front": "What are corpora arenacea?",
+        "back": "Brain sand calcium deposits that accumulate in the pineal gland with age.",
+        "page": 8
+      },
+      {
+        "front": "What are enteroendocrine cells in the gut also called due to silver staining?",
         "back": "Argentaffin cells.",
         "page": 9
       },
       {
-        "front": "What do G cells, S cells, and I cells secrete respectively?",
-        "back": "Gastrin, secretin, and cholecystokinin.",
+        "front": "What hormone do G cells secrete?",
+        "back": "Gastrin.",
         "page": 9
       },
       {
-        "front": "Where are juxtaglomerular granular cells located, and what do they produce?",
-        "back": "In the kidney, producing renin.",
+        "front": "What hormone do S cells secrete?",
+        "back": "Secretin.",
+        "page": 9
+      },
+      {
+        "front": "What hormone do I cells secrete?",
+        "back": "Cholecystokinin.",
+        "page": 9
+      },
+      {
+        "front": "Which cells in the heart secrete atrial natriuretic peptide?",
+        "back": "Atrial cardiac muscle cells.",
+        "page": 10
+      },
+      {
+        "front": "Which cells in the kidney produce renin?",
+        "back": "Juxtaglomerular granular cells.",
         "page": 10
       }
     ],
     "mcqs": [
       {
-        "question": "Which of the following characteristics best describes endocrine glands histologically?",
+        "question": "A researcher is studying the mechanism of synthesis for various hormones. Which of the following hormone classes is correctly matched with its storage characteristic?",
         "options": [
-          "Presence of abundant duct systems and stratified squamous lining",
-          "Ductless structure with a rich network of fenestrated capillaries and scanty reticular stroma",
-          "Composed entirely of unmyelinated nerve endings and glial support cells",
-          "Exclusively containing tightly packed steroid-storing vesicles"
-        ],
-        "correctIndex": 1,
-        "explanation": "Endocrine glands are ductless glands featuring a well-defined collection of parenchymal cells supported by abundant fenestrated capillaries and a scanty reticular stroma.",
-        "page": 2
-      },
-      {
-        "question": "How are steroid hormones typically handled within endocrine cells prior to release?",
-        "options": [
-          "Synthesized in advance and stored in large RER-derived vesicles",
-          "Stored in Golgi-processed granules inside acidophilic regions",
-          "Synthesized on demand from cholesterol and not stored",
-          "Packed into Herring bodies along axonal tracts"
+          "Steroid hormones are stored extensively in RER-derived vesicles",
+          "Peptide hormones are synthesized on demand and not stored",
+          "Peptide hormones are stored in secretory vesicles after Golgi processing",
+          "Amine hormones are never stored in vesicles"
         ],
         "correctIndex": 2,
-        "explanation": "Steroid hormones are synthesized on demand from cholesterol via mitochondrial and smooth ER enzymes and are not stored intracellularly.",
+        "explanation": "Peptides and glycopeptides pass through the RER and Golgi apparatus and are stored in secretory vesicles, whereas steroid hormones are synthesized on demand and not stored.",
         "page": 3
       },
       {
-        "question": "Which cell type constitutes about half of the chromophils in the human pars distalis?",
+        "question": "A 32-year-old female presents with galactorrhea and amenorrhea. Histological evaluation of a resected pituitary lesion shows a predominance of hormone-producing cells that stain with acidic dyes and account for roughly half of the pars distalis chromophils. Which specific cell type is most likely involved?",
         "options": [
-          "Lactotrophs",
           "Somatotrophs",
-          "Gonadotrophs",
-          "Thyrotrophs"
+          "Lactotrophs",
+          "Thyrotrophs",
+          "Gonadotrophs"
         ],
         "correctIndex": 1,
-        "explanation": "Somatotrophs make up about half of the pars distalis chromophils in humans and produce growth hormone.",
+        "explanation": "Lactotrophs are acidophilic cells that produce prolactin, and excess prolactin leads to galactorrhea and amenorrhea. Somatotrophs produce GH.",
         "page": 5
       },
       {
-        "question": "What is the structural nature and functional significance of chromophobes in the adenohypophysis?",
+        "question": "During a lecture on anterior pituitary cytology, a student asks about cells that show very weak or absent staining affinity and contain no secretory granules. What is the accepted function of these cells?",
         "options": [
-          "They are mature hormone-packed cells responsible for massive basal secretion.",
-          "They display strong affinity for basic dyes and secrete gonadotropins.",
-          "They lack secretory granules and represent stem/progenitor cells or degranulated chromophils.",
-          "They are modified glial cells forming brain sand."
+          "Secretion of releasing factors",
+          "Production of growth hormone",
+          "Acting as stem/progenitor cells or degranulated chromophils",
+          "Phagocytosis of cellular debris in the pars nervosa"
         ],
         "correctIndex": 2,
-        "explanation": "Chromophobes show weak or no staining affinity, lack secretory granules, and represent stem/progenitor cells or degranulated chromophils.",
+        "explanation": "Chromophobes lack secretory granules and do not secrete hormones; they represent stem and progenitor cells or degranulated chromophils.",
         "page": 6
       },
       {
-        "question": "Which hypothalamic nuclei give rise to unmyelinated axons traveling via the hypothalamic-hypophyseal tract to the pars nervosa?",
+        "question": "In an experiment blocking axonal transport from the hypothalamus, histological sections of the posterior pituitary reveal a lack of distinctive axonal swellings filled with neurosecretory vesicles. What are these normal swellings called?",
         "options": [
-          "Supraoptic and paraventricular nuclei",
-          "Primary plexus and secondary capillary plexus",
-          "Pars tuberalis and pars intermedia",
-          "Infundulum and superior hypophyseal artery"
-        ],
-        "correctIndex": 0,
-        "explanation": "Unmyelinated axons in the pars nervosa originate from large secretory neurons located in the supraoptic and paraventricular nuclei of the hypothalamus.",
-        "page": 6
-      },
-      {
-        "question": "What is the correct sequence of blood flow in the hypothalamic-hypophyseal portal system?",
-        "options": [
-          "Secondary plexus -> Portal veins -> Primary plexus -> Superior hypophyseal artery",
-          "Superior hypophyseal artery -> Primary plexus -> Hypophysial portal veins -> Secondary capillary plexus",
-          "Inferior hypophyseal artery -> Pars nervosa -> Herring bodies -> Primary plexus",
-          "Hypophysial portal veins -> Infundibulum -> Superior hypophyseal artery -> Pars distalis"
+          "Corpora arenacea",
+          "Herring bodies",
+          "Primary plexus",
+          "Pituicytes"
         ],
         "correctIndex": 1,
-        "explanation": "Superior hypophyseal arteries supply the infundibulum branching into a primary plexus, which drains into hypophysial portal veins, leading to a secondary capillary plexus in the pars distalis.",
+        "explanation": "Herring bodies are axonal swellings along the hypothalamic-hypophyseal tract that accumulate neurosecretory granules in the pars nervosa.",
+        "page": 6
+      },
+      {
+        "question": "A pathology resident examines a slide of the posterior pituitary gland and identifies small, branching, non-secretory glial cells supporting unmyelinated nerve fibers. What are these cells?",
+        "options": [
+          "Pinealocytes",
+          "Pituicytes",
+          "Interstitial glial cells",
+          "Chromophobes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pituicytes are modified branched glial cells located in the pars nervosa that lack secretory functions and support unmyelinated axons.",
+        "page": 6
+      },
+      {
+        "question": "A pharmacological intervention blocks blood flow specifically within the vessels connecting the primary capillary plexus to the secondary capillary plexus of the anterior pituitary. What is the name of this vascular pathway?",
+        "options": [
+          "Superior hypophyseal arteries",
+          "Hypophysial portal veins",
+          "Inferior thyroid veins",
+          "Hypothalamic-hypophyseal tract"
+        ],
+        "correctIndex": 1,
+        "explanation": "The hypophysial portal veins carry blood from the primary capillary plexus in the infundibulum directly to the secondary capillary plexus in the pars distalis.",
         "page": 7
       },
       {
-        "question": "What is the primary histological feature and secretory product of the pineal gland?",
+        "question": "An autopsy of an elderly individual reveals numerous calcified deposits within the substance of a small midline brain gland covered by pia mater, without any history of endocrine failure. What are these deposits called?",
         "options": [
-          "Pituicytes secreting oxytocin",
-          "Pinealocytes secreting melatonin in a circadian rhythm",
-          "Argentaffin cells secreting secretin",
-          "Juxtaglomerular cells secreting renin"
+          "Herring bodies",
+          "Colloid follicles",
+          "Brain sand (corpora arenacea)",
+          "Argentaffin granules"
         ],
-        "correctIndex": 1,
-        "explanation": "The pineal gland contains pinealocytes that secrete the amine hormone melatonin following a circadian rhythm.",
+        "correctIndex": 2,
+        "explanation": "Brain sand (corpora arenacea) consists of calcium crystal masses that accumulate in the pineal gland with age without disrupting glandular function.",
         "page": 8
       },
       {
-        "question": "Which cells of the diffuse neuroendocrine system (DNES) are responsible for secreting gastrin?",
+        "question": "A biopsy of the gastric pylorus reveals specialized endocrine cells that secrete gastrin and precipitate silver salts when exposed to silver solutions. What are these cells classified as?",
         "options": [
-          "S cells",
-          "I cells",
-          "G cells",
-          "Pulmonary neuroendocrine cells"
+          "Somatotrophs",
+          "Argentaffin cells / Enteroendocrine cells",
+          "Pituicytes",
+          "Pinealocytes"
         ],
-        "correctIndex": 2,
-        "explanation": "G cells in the pylorus secrete gastrin, while S cells secrete secretin and I cells secrete cholecystokinin.",
+        "correctIndex": 1,
+        "explanation": "Enteroendocrine cells in the GI tract secrete peptide hormones basally and are called argentaffin cells because they reduce silver salts.",
         "page": 9
       },
       {
-        "question": "What are pituicytes?",
+        "question": "A patient with severe hypertension undergoes specialized renal testing, revealing abnormal overproduction of renin. Which specific cells in the kidney are responsible for this secretion?",
         "options": [
-          "Acidophilic hormone-secreting cells in the pars distalis",
-          "Modified branched glial cells located in the posterior pituitary",
-          "Endocrine cells embedded in the respiratory epithelium",
-          "Calcium phosphate crystals found in the pineal gland"
+          "Enteroendocrine cells",
+          "Juxtaglomerular granular cells",
+          "Pulmonary neuroendocrine cells",
+          "Atrial cardiac muscle cells"
         ],
         "correctIndex": 1,
-        "explanation": "Pituicytes are modified branched glial cells lacking secretory functions found in the pars nervosa.",
-        "page": 6
+        "explanation": "Juxtaglomerular granular cells are part of the diffuse neuroendocrine system located in the kidney and produce renin.",
+        "page": 10
       },
       {
-        "question": "Which of the following hormones is produced by basophils in the anterior pituitary?",
+        "question": "Which of the following describes the correct path of hypothalamic factors regulating the adenohypophysis?",
         "options": [
-          "Growth hormone",
-          "Prolactin",
-          "Thyroid-stimulating hormone (TSH)",
-          "Melatonin"
+          "Supraoptic nucleus -> Hypothalamic-hypophyseal tract -> Pars nervosa",
+          "Superior hypophyseal artery -> Primary plexus -> Hypophysial portal veins -> Secondary plexus",
+          "Inferior hypophyseal artery -> Pars distalis -> Primary plexus -> Portal veins",
+          "Paraventricular nucleus -> Infundibulum -> Herring bodies -> Systemic veins"
         ],
-        "correctIndex": 2,
-        "explanation": "Basophils include thyrotrophs (secreting TSH), gonadotrophs, and corticotrophs. Growth hormone and prolactin are produced by acidophils.",
-        "page": 6
+        "correctIndex": 1,
+        "explanation": "Superior hypophyseal arteries supply the infundibulum forming a primary plexus, which drains into hypophysial portal veins and reaches the secondary plexus in the pars distalis.",
+        "page": 7
       }
     ],
     "clinicalCase": {
-      "stem": "A 45-year-old patient presents with symptoms related to a benign pituitary tumor located in the anterior pituitary. Histological analysis of a biopsy sample reveals a predominance of uniform acidophilic cells that stain positively with acidic dyes and account for roughly half of the chromophils. Further lab tests indicate abnormally high levels of a specific hormone normally produced by these cells.",
+      "stem": "A 45-year-old man presents with progressive visual field defects (bitemporal hemianopsia) and acromegaloid features, including coarsening of facial features and enlargement of the hands. Laboratory tests show significantly elevated growth hormone (GH) and insulin-like growth factor 1 (IGF-1) levels. MRI reveals a large pituitary macroadenoma. Biopsy of the resected tumor reveals a homogenous population of hyperplastic endocrine epithelial cells.",
       "questions": [
         {
-          "question": "What specific cell type is most likely over-proliferating in this anterior pituitary tumor?",
-          "answer": "Somatotrophs."
+          "question": "Which normal cell type of the pars distalis has undergone hyperplastic proliferation in this patient's tumor, and what is its typical staining affinity?",
+          "answer": "Somatotrophs have undergone proliferation; they are acidophilic cells that take up acidic dyes."
         },
         {
-          "question": "What hormone is excessively secreted by these proliferating acidophilic cells?",
-          "answer": "Growth hormone (GH)."
+          "question": "What structural feature normally separates these hormone-producing cells within the pars distalis to allow efficient entry of hormones into the bloodstream?",
+          "answer": "Abundant large-diameter fenestrated capillaries."
         },
         {
-          "question": "What vascular network directly delivers hypothalamic releasing factors to these anterior pituitary cells?",
-          "answer": "The hypothalamic-hypophyseal portal system."
+          "question": "If the tumor were instead originating from cells that secrete posterior pituitary hormones (such as ADH or oxytocin), where would their normal cellular bodies reside in the central nervous system?",
+          "answer": "In the supraoptic nucleus and paraventricular nucleus of the hypothalamus."
         }
       ],
       "pages": [
+        3,
         5,
         6,
         7
@@ -1400,6 +1874,16 @@
     ],
     "explained": 11,
     "warned": 0,
-    "missing": 0
+    "missing": 0,
+    "clampedPages": 0,
+    "figureCheck": {
+      "checked": 4,
+      "missingLabels": [
+        2,
+        7,
+        8,
+        9
+      ]
+    }
   }
 }

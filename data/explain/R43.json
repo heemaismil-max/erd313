@@ -15,14 +15,14 @@
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
     "promptVersions": {
-      "explain": "explain.v2.md",
+      "explain": "explain.v6.md",
       "synthesize": "synthesize.v1.md"
     },
-    "finishedAt": "2026-12-27T08:29:39.674Z",
+    "finishedAt": "2026-12-27T08:45:37.356Z",
     "requests": 4,
     "usage": {
-      "inputTokens": 22356,
-      "outputTokens": 13529,
+      "inputTokens": 6636,
+      "outputTokens": 5050,
       "thoughtTokens": 0
     }
   },
@@ -622,8 +622,8 @@
     }
   ],
   "synthesis": {
-    "overview": "This lecture covers the comprehensive anatomy of the bonny pelvis and pelvic cavity, detailing its osteology (hip bones, sacrum, and coccyx), joints, sexual dimorphism, and morphological variations (gynecoid, android, anthropoid, and platypelloid). It also examines the muscular pelvic floor (levator ani and coccygeus), pelvic fascia, neural pathways including the sacral and hypogastric plexuses, and the extensive pelvic vasculature and lymphatic drainage.",
-    "mindMap": "- Bonny Pelvis\n  - Hip Bones\n    - Ilium\n    - Ischium\n    - Pubic bone\n    - Acetabulum\n  - Sacrum\n  - Coccyx\n  - Cavities\n    - Greater (false) pelvis\n    - Lesser (true) pelvis\n  - Pelvic Morphological Types\n    - Gynecoid\n    - Android\n    - Anthropoid\n    - Platypelloid\n- Pelvic Soft Tissues\n  - Pelvic Floor\n    - Levator ani\n    - Coccygeus\n  - Pelvic Fascia\n    - Parietal\n    - Visceral\n  - Pelvic Nerves\n    - Sacral plexus\n    - Coccygeal plexus\n    - Hypogastric plexuses\n- Pelvic Vasculature and Lymphatics\n  - Arteries\n    - Internal iliac artery (Anterior and posterior divisions)\n    - Median sacral, ovarian, superior rectal\n  - Veins\n    - Internal iliac veins, iliolumbar, median sacral, asymmetrical ovarian veins\n  - Lymphatics\n    - Internal and external iliac lymph nodes",
+    "overview": "This lecture covers the anatomy of the pelvis, detailing the bony structures of the pelvis, sacrum, and coccyx, the division between false and true pelvis, and morphological pelvic types. It outlines pelvic joints, the pelvic floor muscles such as the levator ani, pelvic fascia, and neural pathways including the sacral plexus. Finally, it reviews the arterial blood supply, venous drainage with specific anatomical asymmetry for the ovarian veins, and pelvic lymphatic drainage.",
+    "mindMap": "- Anatomy of the Pelvis\n  - Bonny Pelvis\n    - Innominate Hip Bones (Ilium, Ischium, Pubic Bone)\n    - Sacrum\n    - Coccyx\n  - Pelvic Cavities & Apertures\n    - Greater (False) Pelvis\n    - Lesser (True) Pelvis (Pelvic Inlet to Pelvic Outlet)\n  - Morphological Types\n    - Gynecoid\n    - Android\n    - Anthropoid\n    - Platypelloid\n  - Joints & Orientation\n    - Symphysis Pubis\n    - Sacroiliac Joints\n  - Pelvic Floor\n    - Levator Ani (Iliococcygeus, Pubococcygeus, Puborectalis)\n    - Coccygeus\n  - Neurovascular Supply\n    - Sacral Plexus\n    - Internal Iliac Artery & Vein Branches\n    - Ovarian Vein Drainage Asymmetry\n    - Lymphatic Drainage",
     "glossary": [
       {
         "en": "acetabulum",
@@ -670,6 +670,7 @@
         "confidence": "high",
         "pages": [
           1,
+          2,
           6
         ]
       },
@@ -737,7 +738,8 @@
         "confidence": "high",
         "pages": [
           1,
-          4
+          4,
+          5
         ]
       },
       {
@@ -953,48 +955,53 @@
         "page": 1
       },
       {
-        "front": "What structures form the boundary of the pelvic brim?",
+        "front": "What structures form the pelvic brim (pelvic inlet)?",
         "back": "Sacral promontory behind, iliopectineal lines laterally, and symphysis pubis anteriorly.",
         "page": 1
       },
       {
+        "front": "What is the difference in shape of the superior pelvic aperture between males and females?",
+        "back": "Heart-shaped in males, oval or rounded in females.",
+        "page": 2
+      },
+      {
         "front": "What type of joint is the symphysis pubis?",
-        "back": "Secondary cartilaginous joint.",
+        "back": "A secondary cartilaginous joint.",
         "page": 2
       },
       {
         "front": "What type of joint is the sacroiliac joint?",
-        "back": "Synovial joint.",
+        "back": "A synovial joint.",
         "page": 2
       },
       {
-        "front": "Which morphological pelvis type is described as the typical female pelvis?",
-        "back": "Gynecoid type.",
+        "front": "What are the four morphological types of the bonny pelvis?",
+        "back": "Gynecoid, android, anthropoid, and platypelloid.",
         "page": 3
       },
       {
-        "front": "Which pelvic morphological type features a funnel shape with a contracted outlet, resembling a male pelvis?",
-        "back": "Android type.",
+        "front": "Which pelvic type is described as long, narrow, and oval-shaped?",
+        "back": "Anthropoid type.",
         "page": 3
       },
       {
-        "front": "What are the three parts of the levator ani muscle?",
+        "front": "What muscle components make up the levator ani muscle?",
         "back": "Iliococcygeus, pubococcygeus, and puborectalis.",
         "page": 7
       },
       {
-        "front": "What nerve roots innervate the pelvic surface of the levator ani muscle?",
+        "front": "What nerve roots innervate the levator ani muscle's pelvic surface?",
         "back": "Ventral ramus of S4.",
         "page": 7
       },
       {
-        "front": "Where does the parietal pelvic fascia lie?",
-        "back": "Between the peritoneum and the muscles of the pelvic walls and floor.",
+        "front": "What are the two major divisions of the pelvic fascia?",
+        "back": "Parietal fascia and visceral fascia.",
         "page": 8
       },
       {
-        "front": "What muscle forms the posterior pelvic wall directly in front of which the sacral plexus lies?",
-        "back": "Piriformis muscle.",
+        "front": "Where does the sacral plexus lie on the posterior pelvic wall?",
+        "back": "In front of the piriformis muscle.",
         "page": 9
       },
       {
@@ -1003,23 +1010,23 @@
         "page": 9
       },
       {
-        "front": "From which nerve roots do the pelvic splanchnic nerves arise?",
-        "back": "S2-S4.",
+        "front": "Which nerve roots form the pudendal nerve?",
+        "back": "S2, S3, and S4.",
         "page": 9
       },
       {
-        "front": "What are the three main branches arising from the posterior division of the internal iliac artery?",
+        "front": "What are the primary branches of the posterior division of the internal iliac artery?",
         "back": "Iliolumbar artery, lateral sacral artery, and superior gluteal artery.",
         "page": 10
       },
       {
-        "front": "Where does the left ovarian vein terminate?",
-        "back": "Left renal vein.",
+        "front": "Where does the left ovarian vein drain?",
+        "back": "The left renal vein.",
         "page": 11
       },
       {
-        "front": "Where does the right ovarian vein drain directly?",
-        "back": "Inferior vena cava.",
+        "front": "Where does the right ovarian vein drain?",
+        "back": "Directly into the inferior vena cava.",
         "page": 11
       },
       {
@@ -1028,167 +1035,161 @@
         "page": 12
       },
       {
-        "front": "What morphological pelvic type is wide and flattened at the brim with a forward-pushed sacral promontory?",
-        "back": "Platypelloid type.",
-        "page": 3
+        "front": "What does the arcuate line on the medial surface of the hip bone contribute to?",
+        "back": "The brim of the pelvis / linea terminalis.",
+        "page": 5
       },
       {
-        "front": "What shape is the superior pelvic aperture in a male pelvis?",
-        "back": "Heart-shaped.",
+        "front": "How does the anatomical position affect the orientation of the symphysis pubis?",
+        "back": "The pelvic surface of the symphysis pubis faces upward and backward.",
         "page": 2
       },
       {
-        "front": "What shape is the superior pelvic aperture in a female pelvis?",
-        "back": "Oval or rounded.",
+        "front": "What structure bounds the pelvic outlet anteriorly?",
+        "back": "Symphysis pubis.",
         "page": 2
-      },
-      {
-        "front": "Which bone consists of 3-5 fused vertebrae and has an inverted triangle shape with cornua?",
-        "back": "Coccyx.",
-        "page": 1
       }
     ],
     "mcqs": [
       {
-        "question": "A patient presents with weakness in hip extension and impaired gluteus maximus function following a deep pelvic injury. Which branch of the internal iliac artery or sacral plexus is most directly associated with supplying the gluteus maximus?",
+        "question": "A 28-year-old pregnant woman is evaluated for pelvic architecture. Which pelvic morphological type is considered the typical female pelvis with an optimal shape for childbirth?",
         "options": [
-          "Superior gluteal nerve",
-          "Inferior gluteal nerve",
-          "Obturator nerve",
-          "Pudendal nerve"
+          "Android",
+          "Gynecoid",
+          "Anthropoid",
+          "Platypelloid"
         ],
         "correctIndex": 1,
-        "explanation": "The inferior gluteal nerve supplies the gluteus maximus muscle, whereas the superior gluteal nerve supplies the gluteus medius, minimus, and tensor fasciae latae.",
-        "page": 9
-      },
-      {
-        "question": "During anatomical positioning of the pelvis, what is the orientation of the pelvic surface of the symphysis pubis and the anterior surface of the sacrum?",
-        "options": [
-          "Symphysis pubis faces downward and forward; sacrum faces upward and backward",
-          "Symphysis pubis faces upward and backward; sacrum faces forward and downward",
-          "Both face directly anteriorly in the same coronal plane",
-          "Both face directly inferiorly"
-        ],
-        "correctIndex": 1,
-        "explanation": "In the anatomical position, the pubic symphysis faces upward and backward, and the anterior surface of the sacrum is directed forward and downward.",
-        "page": 2
-      },
-      {
-        "question": "Which of the following describes the anatomical characteristics of the anthropoid pelvic type?",
-        "options": [
-          "Wide pelvis flattened at the brim",
-          "Male or funnel-shaped pelvis with a contracted outlet",
-          "Long, narrow, and oval-shaped pelvis",
-          "Typical rounded female pelvis with wide transverse diameter"
-        ],
-        "correctIndex": 2,
-        "explanation": "The anthropoid pelvis is characterized by being long, narrow, and oval shaped.",
+        "explanation": "The gynecoid type is defined as the typical female pelvis.",
         "page": 3
       },
       {
-        "question": "A medical student is tracking venous drainage during a pelvic dissection. Unlike the right ovarian vein, which drains straight into the inferior vena cava, where does the left ovarian vein drain?",
+        "question": "During a surgical procedure in the true pelvis, a resident is asked to identify the components forming the pelvic brim. Which of the following does NOT contribute to the pelvic brim?",
         "options": [
-          "Left common iliac vein",
-          "Left internal iliac vein",
-          "Left renal vein",
-          "Inferior mesenteric vein"
+          "Sacral promontory",
+          "Iliopectineal lines",
+          "Ischial tuberosities",
+          "Symphysis pubis"
         ],
         "correctIndex": 2,
-        "explanation": "The left ovarian vein joins the left renal vein due to asymmetry, whereas the right ovarian vein drains directly into the inferior vena cava.",
-        "page": 11
+        "explanation": "The pelvic brim is formed by the sacral promontory, iliopectineal lines, and symphysis pubis. Ischial tuberosities form parts of the pelvic outlet.",
+        "page": 1
       },
       {
-        "question": "Which muscle forms part of the pelvic floor (pelvic diaphragm) and has three subdivisions: iliococcygeus, pubococcygeus, and puborectalis?",
+        "question": "A patient experiences pelvic organ prolapse following difficult childbirth due to weakening of the pelvic floor. Which muscle primarily forms the pelvic diaphragm and supports these viscera?",
         "options": [
-          "Obturator internus",
           "Piriformis",
+          "Obturator internus",
           "Levator ani",
-          "Coccygeus"
+          "Quadratus femoris"
         ],
         "correctIndex": 2,
-        "explanation": "The levator ani muscle is subdivided into the iliococcygeus, pubococcygeus, and puborectalis.",
+        "explanation": "The pelvic floor is formed by the levator ani and coccygeus muscles, with the levator ani being the primary muscular shelf supporting pelvic contents.",
         "page": 7
       },
       {
-        "question": "A patient has an occlusion in the posterior division of the internal iliac artery. Which of the following sets of arteries would be directly affected?",
+        "question": "A medical student is tracing the branches of the internal iliac artery. Which of the following branches arises from the posterior division of the internal iliac artery?",
         "options": [
-          "Umbilical, obturator, and uterine arteries",
-          "Iliolumbar, lateral sacral, and superior gluteal arteries",
-          "Inferior vesical, middle rectal, and internal pudendal arteries",
-          "Median sacral and superior rectal arteries"
+          "Superior gluteal artery",
+          "Obturator artery",
+          "Umbilical artery",
+          "Internal pudendal artery"
         ],
-        "correctIndex": 1,
-        "explanation": "The posterior division of the internal iliac artery gives rise to the iliolumbar artery, lateral sacral artery, and superior gluteal artery.",
+        "correctIndex": 0,
+        "explanation": "The posterior division gives rise to the iliolumbar artery, lateral sacral artery, and superior gluteal artery. The others arise from the anterior division.",
         "page": 10
       },
       {
-        "question": "What is the structural classification and mobility status of the symphysis pubis joint?",
+        "question": "While studying venous drainage variations, a researcher notes a striking asymmetry in where the gonadal veins terminate. Where does the left ovarian vein terminate?",
         "options": [
-          "Primary cartilaginous joint, freely movable",
-          "Secondary cartilaginous joint, usually immobile",
-          "Synovial plane joint, slightly movable",
-          "Fibrous syndesmosis, completely rigid"
+          "Inferior vena cava",
+          "Left common iliac vein",
+          "Left renal vein",
+          "Internal iliac vein"
+        ],
+        "correctIndex": 2,
+        "explanation": "The left ovarian vein joins the left renal vein, whereas the right ovarian vein drains directly into the inferior vena cava.",
+        "page": 11
+      },
+      {
+        "question": "A patient sustains an injury affecting the nerve roots S2, S3, and S4, which form the pudendal nerve and contribute to the sacral plexus. Which of the following structures is supplied by branches from these segments?",
+        "options": [
+          "Gluteus maximus",
+          "Perineum",
+          "Tensor fasciae latae",
+          "Quadratus femoris"
+        ],
+        "correctIndex": 1,
+        "explanation": "The pudendal nerve supplies the perineum. Gluteus maximus is supplied by the inferior gluteal nerve.",
+        "page": 9
+      },
+      {
+        "question": "What type of joint connects the two pubic bones anteriorly?",
+        "options": [
+          "Plane synovial joint",
+          "Secondary cartilaginous joint",
+          "Primary cartilaginous joint",
+          "Fibrous syndesmosis"
         ],
         "correctIndex": 1,
         "explanation": "The symphysis pubis is a secondary cartilaginous joint that is usually immobile.",
         "page": 2
       },
       {
-        "question": "Which nerve provides parasympathetic innervation to the pelvic viscera and arises from sacral spinal nerve roots S2 to S4?",
+        "question": "When an individual stands in the anatomic position, how is the symphysis pubis oriented?",
         "options": [
-          "Pudendal nerve",
-          "Pelvic splanchnic nerves",
-          "Superior gluteal nerve",
-          "Obturator nerve"
-        ],
-        "correctIndex": 1,
-        "explanation": "The pelvic splanchnic nerves are parasympathetic nerves arising from S2-S4.",
-        "page": 9
-      },
-      {
-        "question": "Lymphatic drainage from deep pelvic structures primarily empties into which of the following lymph node groups?",
-        "options": [
-          "Superficial inguinal and popliteal lymph nodes",
-          "Aortic and cisterna chyli only",
-          "Internal iliac and external iliac lymph nodes",
-          "Celiac and superior mesenteric lymph nodes"
+          "Faces straight forward",
+          "Faces completely downward",
+          "Faces upward and backward",
+          "Faces straight upward"
         ],
         "correctIndex": 2,
-        "explanation": "Pelvic structures primarily drain into the internal iliac lymph nodes and external iliac lymph nodes.",
-        "page": 12
+        "explanation": "In the anatomic position, the pelvic surface of the symphysis pubis faces upward and backward.",
+        "page": 2
       },
       {
-        "question": "A clinical presentation of pelvic organ prolapse and urinary incontinence is most directly caused by weakness or tearing of which anatomical structure?",
+        "question": "Which of the following morphological types of the pelvis features a wide shape flattened at the brim with the sacral promontory pushed forward?",
         "options": [
-          "Sacroiliac joint capsules",
-          "Pelvic floor (pelvic diaphragm)",
-          "Obturator membrane",
-          "Arcuate line of the ileum"
+          "Android",
+          "Anthropoid",
+          "Platypelloid",
+          "Gynecoid"
+        ],
+        "correctIndex": 2,
+        "explanation": "The platypelloid type is described as a wide pelvis flattened at the brim.",
+        "page": 3
+      },
+      {
+        "question": "Pelvic structures and organs primarily empty their lymphatic fluid into which main groups of lymph nodes?",
+        "options": [
+          "Lumbar and aortic nodes",
+          "Internal iliac and external iliac lymph nodes",
+          "Superficial inguinal nodes only",
+          "Celiac lymph nodes"
         ],
         "correctIndex": 1,
-        "explanation": "The pelvic floor supports pelvic organs, and damage or weakness leads to prolapse of pelvic contents and incontinence.",
-        "page": 7
+        "explanation": "Pelvic lymphatic drainage primarily empties into internal iliac lymph nodes and external iliac lymph nodes.",
+        "page": 12
       }
     ],
     "clinicalCase": {
-      "stem": "A 34-year-old multiparous woman presents to the urogynecology clinic complaining of a dragging sensation in her pelvis and mild stress urinary incontinence following a difficult vaginal delivery. Physical examination reveals descent of the anterior vaginal wall and weakness of the muscular shelf supporting her pelvic viscera.",
+      "stem": "A 34-year-old multiparous woman presents to the urogynecology clinic complaining of a heavy sensation in her vagina and stress urinary incontinence following a difficult vaginal delivery. Pelvic examination reveals weakness of the pelvic diaphragm and downward displacement of pelvic organs.",
       "questions": [
         {
-          "question": "What primary anatomical muscular structure forming the pelvic floor is most likely damaged or weakened in this patient?",
-          "answer": "The levator ani muscle (specifically components such as the pubococcygeus and iliococcygeus)."
+          "question": "What is the primary muscular structure forming the pelvic floor whose damage or weakness is responsible for this condition?",
+          "answer": "The levator ani muscle (along with the coccygeus muscle)."
         },
         {
-          "question": "What are the three specific subdivisions that make up this muscle?",
+          "question": "What are the three component parts of this major pelvic floor muscle?",
           "answer": "Iliococcygeus, pubococcygeus, and puborectalis."
         },
         {
-          "question": "Into which primary group of lymph nodes do structures of the pelvic cavity typically drain?",
-          "answer": "Internal iliac lymph nodes and external iliac lymph nodes."
+          "question": "What is the clinical term used to describe the downward displacement of pelvic contents due to pelvic floor weakness?",
+          "answer": "Prolapse."
         }
       ],
       "pages": [
-        7,
-        12
+        7
       ],
       "label": "AI-generated practice case"
     }
@@ -1282,6 +1283,17 @@
     ],
     "explained": 12,
     "warned": 0,
-    "missing": 0
+    "missing": 0,
+    "clampedPages": 0,
+    "figureCheck": {
+      "checked": 5,
+      "missingLabels": [
+        1,
+        7,
+        8,
+        9,
+        11
+      ]
+    }
   }
 }

@@ -15,14 +15,14 @@
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
     "promptVersions": {
-      "explain": "explain.v2.md",
+      "explain": "explain.v6.md",
       "synthesize": "synthesize.v1.md"
     },
-    "finishedAt": "2026-12-27T08:32:10.601Z",
+    "finishedAt": "2026-12-27T08:46:20.656Z",
     "requests": 4,
     "usage": {
-      "inputTokens": 15011,
-      "outputTokens": 11454,
+      "inputTokens": 6747,
+      "outputTokens": 5972,
       "thoughtTokens": 0
     }
   },
@@ -652,8 +652,8 @@
   ],
   "warnings": [],
   "synthesis": {
-    "overview": "This lecture provides a comprehensive overview of the female reproductive cycle, focusing on the uterine cycle and ovarian hormones. It covers the duration and phases of the menstrual cycle—including menstruation, the proliferative phase, and the secretory phase—alongside the specific hormonal drivers like estrogen and progesterone. The roles of the hypothalamus and pituitary gland in secreting GnRH, FSH, and LH are detailed, including feedback control loops. The clinical consequences of puberty and menopause, such as the loss of ovarian steroids and resulting bone resorption, are also examined.",
-    "mindMap": "- Uterine Cycle and Ovarian Hormones\n  - Uterine Cycle Overview\n    - Duration: 28 +/- 7 days\n    - Phases\n      - Menstruation (Days 1-5)\n      - Proliferative Phase (Days 5-14)\n      - Secretory Phase (Days 14-28)\n  - Ovarian Hormones\n    - Estrogens (Estradiol, Estrone, Estriol)\n      - Secretion sites: Theca interna, granulosa cells, corpus luteum, placenta\n      - Actions: Reproductive organs, secondary sex characteristics, bone metabolism\n    - Progesterone\n      - Secretion sites: Corpus luteum, placenta\n      - Actions: Secretory endometrium, thermogenic effect, tubal and cervical changes\n  - Hypothalamic-Pituitary Control\n    - GnRH pulsatile release\n    - FSH and LH functions and surge\n    - Feedback mechanisms: Negative feedback and mid-cycle positive feedback\n  - Puberty and Menopause\n    - Puberty: Stages (thelarche, pubarche, menarche, growth spurt)\n    - Menopause: Ovarian exhaustion, elevated gonadotropins, clinical consequences like osteoporosis",
+    "overview": "This lecture provides a comprehensive overview of the female reproductive system, focusing on the uterine cycle and ovarian hormones. It covers the normal 28-day menstrual cycle, dividing it into menstruation, the proliferative phase, and the secretory phase, and details the hormonal control driven by estrogen, progesterone, FSH, and LH. Key physiological effects of these ovarian hormones on target organs such as the uterus, fallopian tubes, vagina, and bones are explored, alongside the axes of hypothalamic-pituitary control, the developmental milestones of puberty, and the endocrine consequences of menopause.",
+    "mindMap": "- Uterine and Ovarian Cycle\n  - Uterine Cycle Phases\n    - Menstruation (Days 1-5)\n      - Caused by corpus luteum regression\n      - Estrogen and progesterone withdrawal\n      - Prostaglandin-induced vasoconstriction and uterine contractions\n      - Normal blood loss 50-150 ml, prevented from clotting by fibrinolysin\n      - Presence of leukocytes (Leucorrhea)\n    - Proliferative Phase (Days 5-14)\n      - Driven by estrogen from growing follicles\n      - Endometrial repair and thickening to 3-4 mm\n    - Secretory Phase (Days 14-28)\n      - Driven by progesterone and estrogen from the corpus luteum\n      - Coiled, tortuous glands and glycogen/lipid accumulation\n      - Endometrial thickness reaches 5-8 mm\n  - Ovarian Hormones\n    - Estrogens\n      - Types: Estradiol, estrone, estriol (estradiol most potent)\n      - Secretion: Theca interna, granulosa cells, corpus luteum, placenta\n      - Peaks: Preovulatory and midluteal\n      - Effects: Endometrial proliferation, myometrial growth/oxytocin sensitivity, cervical mucus thinning, tubal motility, vaginal keratinization, breast development, feminine habitus, bone osteoblast stimulation and epiphyseal closure\n    - Progesterone\n      - Secretion: Corpus luteum, placenta\n      - Effects: Secretory endometrial changes, decreased myometrial contractions, thickened cervical mucus, breast lobuloalveolar growth, reduced GI motility, and a 0.5 °C thermogenic temperature rise\n  - Hypothalamic-Pituitary Control & Feedback\n    - Pulsatile GnRH stimulates anterior pituitary FSH and LH\n    - FSH: Granulosa cell proliferation, estrogen production, LH receptor induction, inhibin synthesis\n    - LH: Final follicular maturation, LH surge, corpus luteum formation\n    - Feedback mechanisms: Early/mid-follicular negative feedback by estrogen/inhibin; preovulatory positive feedback triggering the LH surge\n  - Puberty and Menopause\n    - Puberty: Gonadotropin increase, thelarche, pubarche, menarche (ages 11-16)\n    - Menopause: Ovarian exhaustion, amenorrhea for 12 consecutive months, high FSH/LH, low estrogen/progesterone, and risk of osteoporosis and myocardial infarction",
     "glossary": [
       {
         "en": "atresia",
@@ -1036,237 +1036,222 @@
     ],
     "flashcards": [
       {
-        "front": "What is the normal duration and starting reference point of the uterine cycle?",
-        "back": "28 plus or minus 7 days, measured starting from the first day of menses.",
+        "front": "What is the normal duration range of the uterine cycle?",
+        "back": "28 plus or minus 7 days.",
         "page": 1
       },
       {
-        "front": "What primary event triggers the onset of menstruation?",
-        "back": "The degeneration of the corpus luteum, which causes a drop in estrogen and progesterone levels.",
+        "front": "What direct physiological trigger causes menstruation to start?",
+        "back": "The degeneration of the corpus luteum leading to a drop in estrogen and progesterone levels.",
         "page": 2
       },
       {
-        "front": "What role does prostaglandin play during menstruation?",
-        "back": "It causes vasoconstriction of endometrial vessels, tissue necrosis, and mild rhythmic uterine contractions.",
-        "page": 2
-      },
-      {
-        "front": "What is the average blood loss during normal menstruation and how are clots prevented?",
-        "back": "50-150 ml; clots are rapidly dissolved within the uterine cavity by fibrinolysin before passing out.",
+        "front": "What role does fibrinolysin play during menstruation?",
+        "back": "It rapidly dissolves blood clots within the uterine cavity before blood passes out.",
         "page": 3
       },
       {
-        "front": "When does the proliferative phase occur and what hormone drives it?",
-        "back": "From the end of menses until ovulation (approximately days 5 to 14), driven by estrogen.",
+        "front": "What hormone drives the proliferative phase, and what is its typical duration?",
+        "back": "Driven by estrogen; spans from the end of menses to ovulation (approximately days 5 to 14).",
         "page": 3
       },
       {
-        "front": "What is the typical endometrial thickness achieved by the end of the secretory phase?",
-        "back": "5 to 8 mm.",
+        "front": "What histological changes characterize the uterine glands during the secretory phase?",
+        "back": "They become coiled, tortuous, and full of secretory substances.",
         "page": 4
       },
       {
-        "front": "Name the three naturally occurring estrogens and state which is the most potent.",
-        "back": "Estradiol, estrone, and estriol; estradiol is the most potent.",
+        "front": "Which estrogen is the most potent?",
+        "back": "Estradiol.",
         "page": 5
       },
       {
-        "front": "What are the two distinct peaks of estrogen secretion during the menstrual cycle?",
+        "front": "Name the two distinct peaks of estrogen secretion during the menstrual cycle.",
         "back": "Just before ovulation and during the midluteal phase.",
         "page": 5
       },
       {
-        "front": "How do estrogens affect the myometrium?",
-        "back": "They increase blood flow, muscle mass, contractile proteins, and enhance oxytocin sensitivity.",
+        "front": "How does estrogen affect the vaginal epithelium?",
+        "back": "It transforms the epithelium from cuboidal to stratified squamous.",
         "page": 6
       },
       {
-        "front": "What effect do estrogens have on the vaginal epithelium?",
-        "back": "They transform the epithelium from cuboidal to stratified squamous, enhancing resistance to trauma and infection.",
+        "front": "What effect do estrogens have on bone epiphyseal plates?",
+        "back": "They stimulate osteoblastic activity and cause early closure of the epiphysis.",
         "page": 6
       },
       {
-        "front": "What are the bone-related effects of estrogens?",
-        "back": "They stimulate osteoblastic activity, inhibit osteoclastic activity, and cause early closure of the epiphysis.",
-        "page": 6
-      },
-      {
-        "front": "In non-pregnant females, what is the primary source of progesterone?",
+        "front": "What is the primary site of progesterone secretion in non-pregnant females?",
         "back": "The corpus luteum.",
         "page": 7
       },
       {
-        "front": "What is the thermogenic effect of progesterone during the menstrual cycle?",
-        "back": "It causes a rise in basal body temperature by approximately 0.5 °C during the luteal phase.",
+        "front": "What is the thermogenic effect of progesterone during the luteal phase?",
+        "back": "It causes a rise in basal body temperature by approximately 0.5 °C.",
         "page": 8
       },
       {
-        "front": "What are the primary functions of FSH in the ovary?",
-        "back": "Granulosa cell proliferation, antral follicle development, estrogen production, LH receptor induction, and inhibin synthesis.",
+        "front": "What are the primary ovarian functions of FSH?",
+        "back": "Granulosa cell proliferation, antral follicle development, estrogen production, induction of LH receptors, and inhibin synthesis.",
         "page": 8
       },
       {
-        "front": "What mechanism triggers the preovulatory LH surge 36-48 hours before ovulation?",
-        "back": "A positive feedback effect driven by high blood levels of estrogen.",
+        "front": "What feedback mechanism triggers the preovulatory LH surge?",
+        "back": "A positive feedback effect driven by high blood levels of estrogens 36-48 hours before ovulation.",
         "page": 9
       },
       {
-        "front": "What is Stage 1 of puberty?",
+        "front": "What milestone defines Stage 1 of puberty?",
         "back": "Thelarche (breast development).",
         "page": 10
       },
       {
         "front": "How is menopause clinically defined?",
-        "back": "The cessation of menstruation when no menstrual periods occur for 12 consecutive months, typically between ages 48 and 54.",
+        "back": "The cessation of menstruation when no menstrual periods occur for 12 consecutive months.",
         "page": 10
       },
       {
-        "front": "Why are FSH and LH levels significantly elevated in postmenopausal women?",
+        "front": "Why are FSH and LH levels elevated in postmenopausal women?",
         "back": "Due to the loss of negative feedback inhibition by estrogen on the hypothalamic-pituitary axis.",
-        "page": 11
-      },
-      {
-        "front": "What physiological changes lead to osteoporosis following the loss of ovarian steroids in menopause?",
-        "back": "Increased osteoclastic activity, decreased bone matrix, and decreased bone deposition of calcium and phosphate.",
         "page": 11
       }
     ],
     "mcqs": [
       {
-        "question": "A 26-year-old woman presents with regular 28-day menstrual cycles. On which days does the proliferative phase typically occur under normal conditions?",
+        "question": "A 26-year-old woman presents with normal regular 28-day menstrual cycles. Which of the following best describes the hormonal driver and endometrial thickness during days 14 to 28?",
         "options": [
-          "Days 1 to 5",
-          "Days 5 to 14",
-          "Days 14 to 28",
-          "Days 21 to 28"
+          "Estrogen alone; 3-4 mm",
+          "Progesterone and estrogen; 5-8 mm",
+          "Prostaglandin alone; thin basal layer only",
+          "LH and FSH surge; 1-2 mm"
         ],
         "correctIndex": 1,
-        "explanation": "The proliferative phase begins from the end of menses until ovulation, spanning approximately from the 5th to the 14th day of the cycle.",
-        "page": 3
-      },
-      {
-        "question": "During the normal menstrual cycle, what is the direct cause of endometrial tissue necrosis and the onset of menses?",
-        "options": [
-          "A sudden peak in luteinizing hormone",
-          "Withdrawal of estrogen and progesterone due to corpus luteum degeneration",
-          "High levels of circulating inhibin",
-          "Direct action of fibrinolysin on stromal cells"
-        ],
-        "correctIndex": 1,
-        "explanation": "The degeneration of the corpus luteum leads to a drop in estrogen and progesterone levels, whose withdrawal deprives the endometrium of hormonal support and releases prostaglandins that cause vasoconstriction and necrosis.",
-        "page": 2
-      },
-      {
-        "question": "Which of the following describes the histological changes of the uterine glands during the secretory phase?",
-        "options": [
-          "Short, straight, and non-secretory",
-          "Absent due to stromal degeneration",
-          "Coiled, tortuous, and full of secretory substances",
-          "Converted entirely from columnar to cuboidal cells"
-        ],
-        "correctIndex": 2,
-        "explanation": "During the secretory phase, influenced by progesterone and estrogen, uterine glands become coiled, tortuous, and full of secretory substances.",
+        "explanation": "The secretory phase (days 14-28) is characterized by large quantities of progesterone and estrogen secreted by the corpus luteum, causing the endometrium to reach a thickness of 5-8 mm.",
         "page": 4
       },
       {
-        "question": "An investigator is studying the structural changes in the reproductive tract driven by estrogens. Which change is expected in the fallopian tubes?",
+        "question": "During menstruation, why do blood clots normally not pass through the vagina despite profuse tissue destruction?",
         "options": [
-          "Decreased motility and ciliary loss",
-          "Increase in tubal motility, ciliary activity, and ciliary numbers",
-          "Transformation of epithelium into stratified squamous",
-          "Thickening of mucus secretion to block sperm migration"
-        ],
-        "correctIndex": 1,
-        "explanation": "Estrogens increase fallopian tube motility, ciliary activity, and ciliary numbers to help propel the ovum.",
-        "page": 6
-      },
-      {
-        "question": "A researcher tracks basal body temperatures in a normally cycling woman to identify ovulation. Which hormone is directly responsible for the 0.5 °C temperature rise during the luteal phase?",
-        "options": [
-          "Estradiol",
-          "FSH",
-          "Progesterone",
-          "Oxytocin"
+          "Progesterone prevents platelet aggregation in the uterine cavity",
+          "High leukocyte counts release heparin",
+          "Fibrinolysin rapidly dissolves blood clots within the uterine cavity",
+          "Prostaglandins completely inhibit the coagulation cascade systemically"
         ],
         "correctIndex": 2,
-        "explanation": "The thermogenic effect of progesterone causes a rise in basal body temperature by approximately 0.5 °C during the luteal phase by acting on the preoptic area of the hypothalamus.",
+        "explanation": "Blood shed during menstruation is rapidly dissolved within the uterine cavity by fibrinolysin before passing out, unless bleeding is so profuse that it overwhelms the enzyme.",
+        "page": 3
+      },
+      {
+        "question": "Which specific cell type in the non-pregnant ovary is primarily responsible for secreting progesterone during the luteal phase?",
+        "options": [
+          "Theca interna cells",
+          "Granulosa cells",
+          "Corpus luteum cells",
+          "Adrenal cortex cells"
+        ],
+        "correctIndex": 2,
+        "explanation": "In non-pregnant females, progesterone is secreted primarily by the corpus luteum.",
+        "page": 7
+      },
+      {
+        "question": "A patient tracking her basal body temperature for fertility awareness notes a sudden temperature rise of 0.5 °C midway through her cycle. Which hormone is directly responsible for this thermogenic shift?",
+        "options": [
+          "Estradiol",
+          "Progesterone",
+          "FSH",
+          "Oxytocin"
+        ],
+        "correctIndex": 1,
+        "explanation": "Progesterone has a thermogenic effect by acting on the preoptic area of the hypothalamus to reset the body's thermostat upward after ovulation.",
         "page": 8
       },
       {
-        "question": "Which of the following best characterizes the feedback loop operating 36-48 hours before ovulation?",
+        "question": "What primary mechanism causes the preovulatory LH surge 36 to 48 hours before ovulation?",
         "options": [
-          "Low estrogen negative feedback on FSH",
-          "High inhibin negative feedback on LH",
-          "High estrogen positive feedback triggering the LH surge",
-          "High progesterone negative feedback on GnRH"
+          "Negative feedback of inhibin on the anterior pituitary",
+          "Positive feedback of high blood estrogen levels on the hypothalamic-pituitary axis",
+          "Sudden withdrawal of progesterone from the regressing follicle",
+          "Pulsatile inhibition of GnRH by low testosterone levels"
         ],
-        "correctIndex": 2,
-        "explanation": "At 36-48 hours before ovulation, high blood estrogen levels trigger a positive feedback effect that causes the LH surge and subsequent ovulation.",
+        "correctIndex": 1,
+        "explanation": "High blood levels of estrogen just before ovulation exert a positive feedback effect that triggers the LH surge and subsequent ovulation.",
         "page": 9
       },
       {
-        "question": "A 52-year-old woman complains of hot flushes and night sweats, and she has had no menses for the past 14 months. Laboratory tests reveal markedly elevated serum FSH and LH levels. What explains these elevated gonadotropin levels?",
+        "question": "Why do girls generally reach their final adult height slightly earlier and end up slightly shorter than boys?",
         "options": [
-          "An estrogen-secreting ovarian tumor",
-          "Loss of negative feedback inhibition by estrogen and progesterone due to ovarian follicular exhaustion",
-          "Hyperstimulation of GnRH neurons by high mid-cycle progesterone peaks",
-          "An anterior pituitary adenoma secreting excess gonadotropins"
+          "Estrogens cause early closure of the epiphyseal plate in bones",
+          "Progesterone inhibits osteoblastic activity throughout childhood",
+          "Growth hormone secretion ceases earlier in biological females",
+          "Androgens delay epiphyseal fusion in males indefinitely"
         ],
-        "correctIndex": 1,
-        "explanation": "During menopause, ovarian reserve is exhausted, causing estrogen and progesterone levels to fall drastically. This leads to a loss of negative feedback inhibition on the hypothalamus and anterior pituitary, causing high circulating FSH and LH levels.",
-        "page": 11
-      },
-      {
-        "question": "Which of the following is a direct consequence of estrogen action on bone tissue during puberty?",
-        "options": [
-          "Inhibition of osteoblastic activity",
-          "Stimulation of osteoclastic activity",
-          "Early closure of the epiphysis",
-          "Widening of the epiphyseal plate and delayed bone maturation"
-        ],
-        "correctIndex": 2,
-        "explanation": "Estrogens stimulate osteoblastic activity, inhibit osteoclastic activity, and cause early closure of the epiphysis.",
+        "correctIndex": 0,
+        "explanation": "Estrogens stimulate osteoblasts and cause early closure of the epiphysis, meaning girls reach adult height earlier than boys whose epiphyses close later.",
         "page": 6
       },
       {
-        "question": "What is the primary function of inhibin during the ovarian cycle?",
+        "question": "A 52-year-old woman presents with hot flushes, night sweats, and amenorrhea for the past 14 months. Laboratory tests reveal very high serum FSH and LH levels with very low estradiol and progesterone. What is the cause of the elevated gonadotropins?",
         "options": [
-          "To stimulate the preovulatory LH surge",
-          "To selectively inhibit FSH secretion",
-          "To induce the proliferation of granulosa cells",
-          "To promote myometrial oxytocin sensitivity"
+          "A pituitary gonadotroph adenoma secreting excess LH and FSH",
+          "Loss of negative feedback inhibition by estrogen and progesterone on the hypothalamus and pituitary",
+          "Upregulation of GnRH receptors due to chronic progesterone therapy",
+          "Hypersecretion of inhibin by depleted ovarian atretic follicles"
         ],
         "correctIndex": 1,
-        "explanation": "FSH stimulates inhibin synthesis, and inhibin functions to inhibit FSH secretion.",
-        "page": 9
+        "explanation": "Menopause results in the loss of negative feedback inhibition by estrogen on the anterior pituitary and hypothalamus, leading to high circulating FSH and LH levels.",
+        "page": 11
       },
       {
-        "question": "During which stage of puberty does menarche typically occur?",
+        "question": "What is the primary action of FSH on the developing ovarian follicle?",
         "options": [
-          "Stage 1",
-          "Stage 2",
-          "Stage 3",
-          "Stage 4"
+          "Inducing the preovulatory LH surge",
+          "Causing vasoconstriction of endometrial vessels",
+          "Promoting granulosa cell proliferation, antral follicle development, and estrogen production",
+          "Decreasing myometrial sensitivity to oxytocin"
         ],
         "correctIndex": 2,
-        "explanation": "According to the puberty stages table, Stage 1 is thelarche, Stage 2 is pubarche, Stage 3 is menarche, and Stage 4 is the growth spurt.",
-        "page": 10
+        "explanation": "FSH functions include granulosa cell proliferation, antral follicle development, estrogen production, induction of LH receptors, and stimulation of inhibin synthesis.",
+        "page": 8
+      },
+      {
+        "question": "During the proliferative phase of the uterine cycle, which of the following changes occurs in the endometrium?",
+        "options": [
+          "Glands become highly coiled and tortuous with massive glycogen accumulation",
+          "Surface epithelium undergoes re-epithelialization and proliferation, reaching 3-4 mm in thickness",
+          "Stromal cells undergo extensive necrosis due to prostaglandin release",
+          "Myometrial oxytocin sensitivity decreases significantly"
+        ],
+        "correctIndex": 1,
+        "explanation": "During the proliferative phase, the surface epithelium repairs itself, glands elongate, and endometrial thickness increases to 3-4 mm due to the proliferation of stromal cells, glands, and blood vessels.",
+        "page": 3
+      },
+      {
+        "question": "Which of the following describes a characteristic cervical mucus change induced by progesterone during the luteal phase?",
+        "options": [
+          "Thin, watery, and alkaline mucus production",
+          "Complete cessation of all glandular secretions",
+          "Thิก, viscous, and cellular mucus with decreased secretion",
+          "Spinnbarkeit mucus pattern optimized for sperm penetration"
+        ],
+        "correctIndex": 2,
+        "explanation": "Progesterone decreases cervical mucus secretion, making it thick, viscous, and cellular (in contrast to the thin, alkaline mucus stimulated by estrogen).",
+        "page": 7
       }
     ],
     "clinicalCase": {
-      "stem": "A 51-year-old woman visits her gynecologist reporting that her menstrual periods have become increasingly irregular over the past year and have now completely stopped for the past 12 consecutive months. She complains of frequent hot flushes, night sweats, vaginal dryness, and mood disturbances. Laboratory evaluations reveal significantly elevated serum concentrations of FSH and LH, alongside very low circulating levels of estradiol and progesterone.",
+      "stem": "A 51-year-old woman visits her primary care physician reporting that she has not experienced a menstrual period in 14 consecutive months. She complains of intermittent hot flushes, night sweats, vaginal dryness, and mood disturbances. Laboratory workup reveals markedly elevated serum FSH and LH levels, alongside very low serum estradiol and progesterone concentrations. A dual-energy X-ray absorptiometry (DEXA) scan shows a T-score indicative of reduced bone mineral density.",
       "questions": [
         {
-          "question": "What is the clinical diagnosis for this patient's condition?",
-          "answer": "Menopause, defined as the cessation of menstruation occurring when no menstrual periods occur for 12 consecutive months between ages 48 and 54 due to ovarian reserve exhaustion."
+          "question": "What is the clinical diagnosis for this patient's cessation of menses?",
+          "answer": "Menopause, diagnosed clinically by the absence of menstrual periods for 12 consecutive months between ages 48 and 54."
         },
         {
-          "question": "Why are her serum FSH and LH concentrations markedly elevated despite her ovaries producing very low levels of estrogen and progesterone?",
-          "answer": "The drastic fall in estrogen and progesterone removes negative feedback inhibition on the anterior pituitary and hypothalamus, leading to high circulating levels of FSH and LH."
+          "question": "Why are serum FSH and LH levels elevated despite very low circulating estrogen and progesterone?",
+          "answer": "The exhaustion of the ovarian reserve leads to a loss of negative feedback inhibition by estrogen and progesterone on the hypothalamus and anterior pituitary."
         },
         {
-          "question": "What underlying cellular mechanisms contribute to the increased risk of osteoporosis in this patient following the loss of ovarian steroids?",
-          "answer": "Osteoporosis results from increased osteoclastic activity in the bones, decreased bone matrix, and decreased bone deposition of calcium and phosphate due to the loss of estrogen."
+          "question": "What is the primary underlying mechanism for the reduced bone mineral density observed in this patient?",
+          "answer": "Increased osteoclastic activity in the bones, decreased bone matrix, and decreased bone deposition of calcium and phosphate resulting from the systemic loss of ovarian steroids."
         }
       ],
       "pages": [
@@ -1359,6 +1344,16 @@
     ],
     "explained": 11,
     "warned": 0,
-    "missing": 0
+    "missing": 0,
+    "clampedPages": 0,
+    "figureCheck": {
+      "checked": 4,
+      "missingLabels": [
+        3,
+        6,
+        7,
+        10
+      ]
+    }
   }
 }

@@ -15,14 +15,14 @@
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
     "promptVersions": {
-      "explain": "explain.v2.md",
+      "explain": "explain.v6.md",
       "synthesize": "synthesize.v1.md"
     },
-    "finishedAt": "2026-12-27T08:18:37.100Z",
+    "finishedAt": "2026-12-27T08:48:03.514Z",
     "requests": 2,
     "usage": {
-      "inputTokens": 6823,
-      "outputTokens": 7904,
+      "inputTokens": 7241,
+      "outputTokens": 8644,
       "thoughtTokens": 0
     }
   },
@@ -35,32 +35,26 @@
       "blocks": [
         {
           "type": "explanation",
-          "markdown": "The [[thyroid gland]] consists of [[follicular cells]] which synthesize and secrete thyroid hormones that increase metabolic rate, and [[parafollicular cells]] (C cells) which synthesize and secrete [[thyrocalcitonin]] to lower blood calcium levels. Grossly, it is a butterfly-shaped organ in the lower anterior neck with right and left lobes joined by an isthmus. Each lobe is pear-shaped and about 5 cm long, with an average total weight of 25 gm. The apex points superiorly to the oblique line of the thyroid cartilage, while the base extends inferiorly to the 6th tracheal ring."
-        },
-        {
-          "type": "explanation",
-          "markdown": "The gland is enclosed by two capsules: the [[true capsule]] (inner thin fibrous capsule enclosing the parenchyma) and the [[false capsule]] (outer layer derived from the pretracheal layer of deep cervical fascia). The false capsule attaches the gland to the larynx and trachea, which forces the gland to move upward and downward during [[swallowing]]."
-        },
-        {
-          "type": "explanation",
-          "markdown": "The [[isthmus]] relations include skin, superficial fascia, and [[infrahyoid muscles]] (sternohyoid, sternothyroid) anteriorly, and the 2nd and 3rd tracheal rings posteriorly. The [[lobes]] possess a medial surface where superior relations contain the larynx and pharynx with the [[external laryngeal nerve]] passing between them, and inferior relations contain the trachea and esophagus with the [[recurrent laryngeal nerve]] running in the tracheoesophageal groove."
+          "markdown": "The [[thyroid gland]] is the largest endocrine gland in the body. Microscopically, it contains [[follicular cells]] which synthesize and secrete [[thyroid hormones]] (increasing metabolic rate) and [[parafollicular cells]] (C cells) which synthesize and secrete [[thyrocalcitonin]] to lower blood calcium levels. Grossly, the gland is butterfly-shaped in the lower anterior neck, weighing approximately 25 grams, and consists of right and left lobes joined by an [[isthmus]]. Each pear-shaped lobe is about 5 cm long, with its apex extending superiorly to the oblique line of the thyroid cartilage and its base extending inferiorly to the 6th tracheal ring. The gland possesses a true fibrous capsule enclosing its parenchyma and a false capsule derived from the pretracheal layer of deep cervical fascia, which attaches it to the larynx and trachea so it moves up and down during swallowing. The [[isthmus]] relates anteriorly to skin, superficial fascia, and infrahyoid muscles (sternohyoid, sternothyroid), and posteriorly to the 2nd and 3rd tracheal rings. The medial surface of each lobe relates superiorly to the larynx and pharynx (with the [[external laryngeal nerve]] passing between them) and inferiorly to the trachea and esophagus (with the [[recurrent laryngeal nerve]] running in the tracheoesophageal groove). The anterolateral surface is covered by skin, superficial fascia, sternocleidomastoid, sternohyoid, and sternothyroid muscles."
         }
       ],
       "keyPoints": [
-        "Follicular cells secrete thyroid hormones; C cells secrete thyrocalcitonin.",
-        "The gland has an average weight of 25 gm, extending from the oblique line of the thyroid cartilage down to the 6th tracheal ring.",
-        "The true capsule is fibrous; the false capsule is derived from pretracheal fascia and causes the gland to move during swallowing.",
-        "The external laryngeal nerve is superiorly related to the medial surface, while the recurrent laryngeal nerve runs inferiorly in the tracheoesophageal groove."
+        "Follicular cells secrete thyroid hormones; parafollicular C cells secrete thyrocalcitonin.",
+        "Butterfly-shaped gland in the lower anterior neck, averaging 25 gm with lobes ~5 cm long.",
+        "Apex reaches the oblique line of thyroid cartilage; base reaches the 6th tracheal ring.",
+        "True capsule is inner and fibrous; false capsule is outer from pretracheal fascia, causing movement during swallowing.",
+        "Isthmus relations: anteriorly skin, fascia, and infrahyoid muscles; posteriorly 2nd-3rd tracheal rings.",
+        "Medial relations involve laryngopharynx superiorly (with external laryngeal nerve) and tracheoesophagus inferiorly (with recurrent laryngeal nerve)."
       ],
       "questions": [
         {
-          "question": "What structural feature causes the thyroid gland to move up and down during swallowing?",
-          "answer": "The false capsule, which is derived from the pretracheal layer of deep cervical fascia and attaches the gland to the larynx and trachea.",
+          "question": "What is the function of the parafollicular cells of the thyroid gland?",
+          "answer": "They synthesize and secrete thyrocalcitonin, which lowers blood calcium levels.",
           "page": 1
         },
         {
-          "question": "Which nerve runs in the tracheoesophageal groove in relation to the inferior part of the medial surface of the thyroid lobe?",
-          "answer": "The recurrent laryngeal nerve.",
+          "question": "Why does the thyroid gland move up and down during swallowing?",
+          "answer": "Because its false capsule, derived from the pretracheal layer of deep cervical fascia, attaches the gland to the larynx and trachea.",
           "page": 1
         }
       ]
@@ -72,37 +66,30 @@
       ],
       "blocks": [
         {
-          "type": "explanation",
-          "markdown": "The anterolateral surface of the thyroid lobe is covered by skin, superficial fascia, sternocleidomastoid, sternohyoid, and sternothyroid muscles. The posterolateral surface relates to the parathyroid glands and the [[carotid sheath]], which contains the common carotid artery, internal jugular vein, and vagus nerve."
-        },
-        {
-          "type": "table",
-          "markdown": "| Vessel / Structure | Origin / Course | Drainage / Target |\n| --- | --- | --- |\n| [[Superior Thyroid Artery]] | Branch of external carotid artery | Descends to supply upper poles |\n| [[Inferior Thyroid Artery]] | Branch of thyrocervical trunk (subclavian artery) | Supplies lower poles and posterior surfaces |\n| [[Thyroid Ima Artery]] | Arises from brachiocephalic trunk or aortic arch (3-10% of people) | Ascends anterior to trachea to supply lower gland and isthmus |\n| [[Superior Thyroid Vein]] | Drains upper pole | Internal jugular vein |\n| [[Middle Thyroid Vein]] | Drains middle lobe | Internal jugular vein |\n| [[Inferior Thyroid Vein]] | Drains isthmus and lower poles | Left brachiocephalic vein |"
-        },
-        {
           "type": "diagram",
-          "markdown": "graph TD;\n    A[Lymphatic Channels] --> B[Prelaryngeal Nodes (Superiorly)]\n    A --> C[Pretracheal & Paratracheal Nodes (Inferiorly)]\n    B --> D[Deep Cervical Lymph Nodes]\n    C --> D"
+          "markdown": "Labels: sternothyroid, sternothyroid, omohyoid, sternocleidomastoid, recurrent laryngeal nerve, external jugular vein, common carotid artery, vagus nerve, isthmus of thyroid, investing layer of deep cervical fascia, pretracheal fascia, parathyroid gland, carotid sheath, sympathetic trunk, prevertebral fascia, trachea, esophagus"
         },
         {
           "type": "explanation",
-          "markdown": "Figure 1 illustrates a cross-section of the neck showing the relations of the lobes of the thyroid gland. The labels visible include: Sternothyroid, Sternohyoid, Omohyoid, Sternocleidomastoid, Recurrent laryngeal nerve, External jugular vein, Common carotid artery, Vagus nerve, Isthmus of thyroid, Investing layer of deep cervical fascia, Pretracheal fascia, Parathyroid gland, Carotid sheath, Sympathetic trunk, Trachea, Esophagus, Prevertebral fascia."
+          "markdown": "The posterolateral surface of each thyroid lobe is related to the [[parathyroid glands]] and the [[carotid sheath]], which contains the common carotid artery, internal jugular vein, and vagus nerve. The arterial supply comes from the [[superior thyroid artery]] (branch of the external carotid artery supplying upper poles), the [[inferior thyroid artery]] (branch of the thyrocervical trunk supplying lower poles and posterior surfaces), and occasionally the [[thyroid ima artery]] (present in 3-10% of individuals, arising from the brachiocephalic trunk or aortic arch to supply the lower portion and isthmus). Venous drainage is via the superior and middle thyroid veins draining into the internal jugular vein, and the inferior thyroid vein draining into the left brachiocephalic vein. Lymphatic channels drain superiorly into prelaryngeal nodes, inferiorly into pretracheal and parathyroid/paratracheal nodes, ultimately flowing into deep cervical lymph nodes."
         }
       ],
       "keyPoints": [
-        "The posterolateral surface contacts parathyroid glands and the carotid sheath.",
-        "The superior thyroid artery stems from the external carotid; the inferior thyroid artery comes from the thyrocervical trunk.",
-        "The thyroid ima artery is present in 3-10% of individuals and arises from the brachiocephalic trunk or aortic arch.",
-        "Lymph ultimately drains into deep cervical lymph nodes."
+        "Posterolateral surface relates to parathyroid glands and the carotid sheath.",
+        "Superior thyroid artery stems from external carotid; inferior thyroid artery stems from thyrocervical trunk.",
+        "Thyroid ima artery arises from brachiocephalic trunk or aortic arch in 3-10% of people.",
+        "Superior and middle thyroid veins drain to internal jugular vein; inferior thyroid vein drains to left brachiocephalic vein.",
+        "Lymphatics drain via prelaryngeal, pretracheal, and paratracheal nodes into deep cervical lymph nodes."
       ],
       "questions": [
         {
-          "question": "What is the origin of the inferior thyroid artery?",
-          "answer": "The thyrocervical trunk, which branches from the subclavian artery.",
+          "question": "Where does the inferior thyroid artery originate from?",
+          "answer": "From the thyrocervical trunk, which is a branch of the subclavian artery.",
           "page": 2
         },
         {
-          "question": "Where does the inferior thyroid vein drain?",
-          "answer": "Into the left brachiocephalic vein.",
+          "question": "Into which vessel does the inferior thyroid vein drain?",
+          "answer": "The left brachiocephalic vein.",
           "page": 2
         }
       ]
@@ -115,33 +102,28 @@
       ],
       "blocks": [
         {
-          "type": "clinical",
-          "markdown": "During thyroidectomy, the [[superior thyroid artery]] is ligated close to the upper pole to avoid injuring the [[external laryngeal nerve]], whereas the [[inferior thyroid artery]] is ligated far away from the gland to protect the [[recurrent laryngeal nerve]]. The [[thyroid ima artery]] presents a bleeding hazard during emergency tracheostomy. [[Retrosternal goiter]] occurs when the thyroid extends inferiorly behind the sternum due to the [[sternothyroid muscles]] restricting upward growth, leading to [[dyspnea]] and [[dysphagia]]."
-        },
-        {
           "type": "explanation",
-          "markdown": "The thyroid gland is endodermal in origin and forms as a thyroid diverticulum between the tuberculum impar and copula. It descends as a bilobed structure in front of the pharynx and hyoid bone, connected to the tongue by the [[thyroglossal duct]], which subsequently degenerates. A persistent [[pyramidal lobe]] is the most common variation. Follicles function by the 3rd month. Parafollicular cells derive from the ultimobranchial body (ventral 5th pharyngeal pouch)."
-        },
-        {
-          "type": "table",
-          "markdown": "| Congenital Anomaly | Description & Clinical Features |\n| --- | --- |\n| [[Agenesis]] | Complete failure of development, resulting in congenital hypothyroidism. |\n| [[Congenital hypofunction]] (Cretinism) | Caused by agenesis, dysgenesis, ectopic thyroid, dyshormonogenesis, or iodine deficiency. Features include mental retardation, stunted growth, protruding tongue, and coarse face. |\n| [[Congenital hyperfunction]] | Neonatal Graves' disease caused by transplacental maternal [[Thyroid-Stimulating Immunoglobulins]] (TSI). Resolves in 1-3 months as maternal IgG clears. |\n| [[Thyroglossal Cyst]] | Fluid-filled midline mass moving up on swallowing and tongue protrusion. Can form a sinus or fistula if infected or ruptured. |\n| [[Aberrant Thyroid Tissue]] | Lingual thyroid (base of tongue) or sublingual thyroid. Often serves as the only functioning thyroid tissue. |\n| [[Accessory Thyroid Tissue]] | Detached remnants along the descent path alongside a normal main gland. |"
+          "markdown": "Surgical ligation during thyroidectomy requires care: the [[superior thyroid artery]] is ligated close to the upper pole to avoid injuring the [[external laryngeal nerve]], while the [[inferior thyroid artery]] is ligated far away from the gland to protect the [[recurrent laryngeal nerve]]. The [[thyroid ima artery]] presents a bleeding hazard during emergency tracheostomy. A [[retrosternal goiter]] occurs when an enlarged thyroid extends into the superior mediastinum, directed downward by [[sternothyroid muscles]] attached to the thyroid cartilage, potentially compressing the trachea ([[dyspnea]]) and esophagus ([[dysphagia]]). Embryologically, the thyroid is the earliest endocrine gland, originating as a diverticulum between the tuberculum impar and copula. It descends in front of the pharynx and hyoid bone via the [[thyroglossal duct]], which subsequently obliterates. The [[pyramidal lobe]] is a common remnant. Follicles function by the 3rd month. Parafollicular cells derive from the ultimobranchial body of the 5th pharyngeal pouch. Congenital anomalies include agenesis, [[cretinism]] (hypofunction), neonatal Graves' disease ([[thyrotoxicosis]] caused by transplacental maternal [[thyroid-stimulating immunoglobulins]]), [[thyroglossal cyst]] (which moves up on swallowing and tongue protrusion, and can form sinuses or fistulae), [[ectopic thyroid tissue]] (such as [[lingual thyroid]]), and [[accessory thyroid tissue]]."
         }
       ],
       "keyPoints": [
-        "Ligate the superior thyroid artery close to the gland and the inferior thyroid artery far from the gland.",
-        "Retrosternal goiter is restricted upwardly by sternothyroid muscle attachments and compresses trachea and esophagus.",
-        "The thyroglossal duct connects the developing thyroid to the tongue before degenerating.",
-        "Lingual thyroid is the most common location for ectopic thyroid tissue."
+        "Superior thyroid artery is ligated close to the gland; inferior thyroid artery is ligated far away to protect nerves.",
+        "Sternothyroid muscle attachments direct retrosternal goiter growth downward into the mediastinum.",
+        "Thyroid develops from a midline diverticulum and descends along the thyroglossal duct path.",
+        "Pyramidal lobe is the most common anatomical variation, representing a remnant of the thyroglossal duct.",
+        "Parafollicular C cells originate from the ultimobranchial body (5th pharyngeal pouch).",
+        "Thyroglossal cysts present as midline masses that move upward on swallowing and tongue protrusion.",
+        "Lingual thyroid is the most common site of ectopic thyroid tissue and may be the only functioning thyroid tissue."
       ],
       "questions": [
         {
-          "question": "Why is the superior thyroid artery ligated close to the upper pole during thyroidectomy?",
-          "answer": "To prevent injury to the closely accompanying external laryngeal nerve.",
+          "question": "Why is the inferior thyroid artery ligated far away from the gland during thyroidectomy?",
+          "answer": "To protect the closely associated recurrent laryngeal nerve.",
           "page": 3
         },
         {
-          "question": "What is the most common location of aberrant ectopic thyroid tissue?",
-          "answer": "Lingual thyroid, located at the base of the tongue.",
+          "question": "What is the most common location for ectopic thyroid tissue?",
+          "answer": "Lingual thyroid (at the base of the tongue).",
           "page": 4
         }
       ]
@@ -154,27 +136,20 @@
       ],
       "blocks": [
         {
-          "type": "explanation",
-          "markdown": "The parathyroid glands are typically four small, yellowish-brown, ovoid bodies located on the posterior surface of the thyroid lobes, inside the pretracheal fascial capsule and outside the true fibrous capsule. Superior parathyroids lie at the middle of the posterior surface; inferior parathyroids lie near the inferior poles. They are supplied chiefly by branches of the [[inferior thyroid arteries]] and drained by thyroid veins into deep cervical nodes."
+          "type": "diagram",
+          "markdown": "Labels: Auditory tube, Primitive tympanic cavity, External auditory meatus, Palatine tonsil, Superior parathyroid gland (from 4th pouch), Inferior parathyroid gland (from 3rd pouch), Ultimobranchial body, Thymus, Ventral side of pharynx, Foramen cecum, Thyroid gland, Foregut"
         },
         {
           "type": "explanation",
-          "markdown": "Embryologically, parathyroid glands are endodermal derivatives of pharyngeal pouches. Inferior parathyroids (Parathyroid III) originate from the 3rd pharyngeal pouch and are pulled down by the migrating thymic primordium. Superior parathyroids (Parathyroid IV) originate from the 4th pharyngeal pouch; due to a shorter migration path, their anatomical location is more constant."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Figure 2 depicts the development of the parathyroid glands. Labels visible include: Auditory tube, Primitive tympanic cavity, External auditory meatus, Palatine tonsil, Superior parathyroid gland (from 4th pouch), Inferior parathyroid gland (from 3rd pouch), Ultimobranchial body, Thymus, Ventral side of pharynx, Foramen cecum, Thyroid gland, Foregut."
-        },
-        {
-          "type": "table",
-          "markdown": "| Parathyroid Anomaly | Description |\n| --- | --- |\n| [[Agenesis]] | Complete absence due to non-formation of 3rd or 4th pharyngeal pouches, leading to neonatal hypocalcemia and tetany. |\n| [[Hypoplasia]] | Incomplete development with reduced size and glandular tissue. |\n| [[Ectopic Parathyroid Glands]] | Abnormal or arrested migration during embryogenesis. |\n| [[Supernumerary Parathyroid Glands]] | Presence of 5 or 6 glands due to embryonic pouch fragmentation, frequently located in the thymus or neck fat. |"
+          "markdown": "The [[parathyroid glands]] are typically four small, yellowish-brown, ovoid bodies located on the posterior surface of the thyroid lobes inside its pretracheal fascial capsule and outside its true capsule. Superior parathyroids lie at the middle of the posterior surface, while inferior parathyroids lie near the inferior poles. They are supplied chiefly by the [[inferior thyroid arteries]] and drained by thyroid veins into deep cervical nodes via paratracheal and pretracheal channels. Embryologically, they are endodermal: the inferior parathyroid (Parathyroid III) originates from the 3rd pharyngeal pouch and is pulled down by the migrating thymic primordium, whereas the superior parathyroid (Parathyroid IV) originates from the 4th pharyngeal pouch with a shorter, more constant migration route. Congenital anomalies include agenesis (causing neonatal hypocalcemia and tetany), hypoplasia, ectopic glands, and [[supernumerary parathyroid glands]] (commonly 5 or 6 glands arising from pouch fragmentation)."
         }
       ],
       "keyPoints": [
-        "There are typically 4 parathyroid glands located inside the pretracheal fascia on the posterior thyroid surface.",
-        "Inferior parathyroids arise from the 3rd pouch and travel with the thymus; superior parathyroids arise from the 4th pouch.",
-        "Arterial supply is primarily from the inferior thyroid arteries.",
-        "Congenital agenesis of parathyroids causes severe neonatal hypocalcemia and tetany."
+        "Typically four parathyroid glands located inside the pretracheal capsule on the posterior surface of the thyroid lobes.",
+        "Arterial supply is mainly from inferior thyroid arteries.",
+        "Inferior parathyroids develop from the 3rd pharyngeal pouch and descend with the thymus.",
+        "Superior parathyroids develop from the 4th pharyngeal pouch with a more constant final location.",
+        "Congenital anomalies include agenesis, hypoplasia, ectopia, and supernumerary glands."
       ],
       "questions": [
         {
@@ -183,7 +158,7 @@
           "page": 4
         },
         {
-          "question": "What is the clinical consequence of parathyroid agenesis?",
+          "question": "What clinical consequence does parathyroid agenesis lead to?",
           "answer": "Severe neonatal hypocalcemia and tetany.",
           "page": 5
         }
@@ -192,136 +167,228 @@
   ],
   "terms": [
     {
-      "en": "External Laryngeal Nerve",
+      "en": "accessory thyroid tissue",
+      "ar": "نسيج درقي إضافي",
+      "simpleDefinition": "Detached remnants of thyroid tissue along the descent path.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "carotid sheath",
+      "ar": "غلاف السباتي",
+      "simpleDefinition": "A fibrous sheath containing the common carotid artery, internal jugular vein, and vagus nerve.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "cretinism",
+      "ar": "القصاع / القمأة",
+      "simpleDefinition": "Congenital hypothyroidism resulting in stunted growth and mental retardation.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "dysphagia",
+      "ar": "صعوبة البلع",
+      "simpleDefinition": "Difficulty swallowing, caused here by esophageal compression.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "dyspnea",
+      "ar": "ضيق التنفس",
+      "simpleDefinition": "Difficulty breathing, caused here by tracheal compression.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "external laryngeal nerve",
       "ar": "العصب الحنجري الخارجي",
-      "simpleDefinition": "A nerve closely associated with the superior thyroid artery and upper thyroid pole.",
+      "simpleDefinition": "A nerve passing near the superior pole of the thyroid and superior thyroid artery.",
       "confidence": "high",
       "page": 1
     },
     {
-      "en": "False Capsule",
-      "ar": "المحفظة الكاذبة",
-      "simpleDefinition": "An outer fascial layer derived from pretracheal fascia surrounding the thyroid.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Follicular Cells",
+      "en": "follicular cells",
       "ar": "الخلايا الجرابية",
       "simpleDefinition": "Cells in the thyroid that synthesize and secrete thyroid hormones.",
       "confidence": "high",
       "page": 1
     },
     {
-      "en": "Inferior Thyroid Artery",
+      "en": "inferior thyroid artery",
       "ar": "الشريان الدرقي السفلي",
-      "simpleDefinition": "Arterial branch from the thyrocervical trunk supplying the lower thyroid pole.",
+      "simpleDefinition": "Artery supplying the lower poles and posterior surfaces of the thyroid.",
       "confidence": "high",
       "page": 2
     },
     {
-      "en": "Lingual Thyroid",
-      "ar": "غدة درقية لسانيّة",
+      "en": "isthmus",
+      "ar": "برزخ الغدة الدرقية",
+      "simpleDefinition": "A narrow strip of tissue connecting the two lobes of the thyroid gland.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "lingual thyroid",
+      "ar": "غدة درقية لسانية",
       "simpleDefinition": "Ectopic thyroid tissue located at the base of the tongue.",
       "confidence": "high",
       "page": 4
     },
     {
-      "en": "Parafollicular Cells",
+      "en": "parafollicular cells",
       "ar": "الخلايا حول الجرابية",
       "simpleDefinition": "C-cells in the thyroid that secrete thyrocalcitonin to lower blood calcium.",
       "confidence": "high",
       "page": 1
     },
     {
-      "en": "Recurrent Laryngeal Nerve",
+      "en": "parathyroid glands",
+      "ar": "الغدد جارات الدرقية",
+      "simpleDefinition": "Small endocrine glands behind the thyroid that regulate calcium metabolism.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "recurrent laryngeal nerve",
       "ar": "العصب الحنجري الراجع",
-      "simpleDefinition": "A nerve running in the tracheoesophageal groove near the inferior thyroid artery.",
+      "simpleDefinition": "A nerve running in the tracheoesophageal groove close to the inferior thyroid artery.",
       "confidence": "high",
       "page": 1
     },
     {
-      "en": "Retrosternal Goiter",
-      "ar": "الدراق خلف القص",
-      "simpleDefinition": "Enlargement of the thyroid extending inferiorly behind the sternum.",
+      "en": "retrosternal goiter",
+      "ar": "دراق خلف القص",
+      "simpleDefinition": "Enlargement of the thyroid gland extending downward into the superior mediastinum.",
       "confidence": "high",
       "page": 3
     },
     {
-      "en": "Superior Thyroid Artery",
+      "en": "superior thyroid artery",
       "ar": "الشريان الدرقي العلوي",
-      "simpleDefinition": "Arterial branch from the external carotid supplying the upper thyroid pole.",
+      "simpleDefinition": "Artery supplying the upper poles of the thyroid gland.",
       "confidence": "high",
       "page": 2
     },
     {
-      "en": "Thyrocalcitonin",
+      "en": "supernumerary parathyroid glands",
+      "ar": "غدد جارات درقية إضافية",
+      "simpleDefinition": "Presence of more than four parathyroid glands.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "thyrocalcitonin",
       "ar": "ثيروكالسيتونين",
-      "simpleDefinition": "A hormone that lowers blood calcium levels.",
+      "simpleDefinition": "A hormone produced by C-cells that decreases blood calcium levels.",
       "confidence": "high",
       "page": 1
     },
     {
-      "en": "Thyroglossal Cyst",
+      "en": "thyroglossal cyst",
       "ar": "كيسة درقية لسانية",
-      "simpleDefinition": "Fluid-filled remnant of the thyroglossal duct presenting as a midline neck mass.",
+      "simpleDefinition": "A fluid-filled developmental cyst along the thyroglossal duct path.",
       "confidence": "high",
       "page": 3
     },
     {
-      "en": "Thyroglossal Duct",
+      "en": "thyroglossal duct",
       "ar": "القناة الدرقية اللسانية",
-      "simpleDefinition": "Embryonic canal connecting the developing thyroid to the tongue.",
+      "simpleDefinition": "An embryonic duct connecting the developing thyroid to the tongue.",
       "confidence": "high",
       "page": 3
     },
     {
-      "en": "Thyroid Ima Artery",
+      "en": "thyroid gland",
+      "ar": "الغدة الدرقية",
+      "simpleDefinition": "An endocrine gland in the neck that produces hormones regulating metabolism.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "thyroid ima artery",
       "ar": "الشريان الدرقي المفرد",
-      "simpleDefinition": "An anomalous midline arterial branch supplying the lower thyroid and isthmus.",
+      "simpleDefinition": "An anatomical variant artery ascending anterior to the trachea to the isthmus.",
       "confidence": "high",
       "page": 2
     },
     {
-      "en": "Thyroid-Stimulating Immunoglobulins",
-      "ar": "المناعة المحفزة للدرقية",
-      "simpleDefinition": "Autoantibodies against TSH receptors causing hyperthyroidism.",
+      "en": "thyroid-stimulating immunoglobulins",
+      "ar": "الجلوبيولينات المناعية المحفزة للدرقية",
+      "simpleDefinition": "Autoantibodies against the TSH receptor that drive thyroid hormone overproduction.",
       "confidence": "high",
       "page": 3
     },
     {
-      "en": "True Capsule",
-      "ar": "المحفظة الحقيقية",
-      "simpleDefinition": "A thin fibrous capsule tightly enclosing the thyroid parenchyma.",
+      "en": "thyrotoxicosis",
+      "ar": "التسمم الدرقي",
+      "simpleDefinition": "Clinical condition caused by excess circulating thyroid hormones.",
       "confidence": "high",
-      "page": 1
+      "page": 3
     }
   ],
   "warnings": [],
   "synthesis": {
-    "overview": "This lecture details the gross anatomy, microscopic structure, relations, neurovascular supply, lymphatic drainage, embryological development, and congenital anomalies of the thyroid and parathyroid glands. Key clinical correlations include surgical hazards during thyroidectomy, the mechanisms of retrosternal goiter, and complications of embryological dysgenesis.",
-    "mindMap": "- Thyroid and Parathyroid Glands\n  - Thyroid Gland Anatomy\n    - Microscopic Structure\n      - Follicular cells (thyroid hormones)\n      - Parafollicular / C cells (thyrocalcitonin)\n    - Gross Anatomy\n      - Butterfly-shaped, average weight 25 gm\n      - Extends from oblique line of thyroid cartilage to 6th tracheal ring\n      - True capsule (fibrous) and False capsule (pretracheal fascia)\n    - Relations and Neurovascular Supply\n      - Superior thyroid artery (from external carotid)\n      - Inferior thyroid artery (from thyrocervical trunk)\n      - Thyroid ima artery (3-10% of people)\n      - External laryngeal nerve and Recurrent laryngeal nerve\n    - Development and Anomalies\n      - Thyroglossal duct and cyst\n      - Ectopic tissue (lingual thyroid)\n      - Congenital hypothyroidism and cretinism\n  - Parathyroid Glands Anatomy\n    - Gross Features\n      - Four small ovoid bodies on posterior thyroid lobes\n      - Inside pretracheal fascia, outside true capsule\n    - Development\n      - Superior parathyroids from 4th pharyngeal pouch\n      - Inferior parathyroids from 3rd pharyngeal pouch\n    - Anomalies\n      - Agenesis leading to neonatal hypocalcemia and tetany\n      - Supernumerary glands",
+    "overview": "This lecture covers the comprehensive anatomy, microscopic structure, relations, neurovascular supply, lymphatic drainage, embryology, and congenital anomalies of the thyroid and parathyroid glands. It highlights key surgical landmarks such as the capsule layers, nerve relations of the superior and inferior thyroid arteries, and clinical implications like retrosternal goiter and thyroglossal cysts.",
+    "mindMap": "- Thyroid and Parathyroid Glands\n  - Thyroid Gland Anatomy\n    - Microscopic Structure\n      - Follicular cells: synthesize thyroid hormones\n      - Parafollicular cells (C cells): synthesize thyrocalcitonin\n    - Gross Anatomy & Capsules\n      - Butterfly-shaped, ~25g, right and left lobes joined by isthmus\n      - True fibrous capsule\n      - False capsule derived from pretracheal deep cervical fascia\n    - Relations & Neurovascular Supply\n      - Arteries: Superior thyroid artery, inferior thyroid artery, and optional thyroid ima artery\n      - Veins: Superior, middle, and inferior thyroid veins\n      - Nerves: External laryngeal nerve, recurrent laryngeal nerve\n  - Embryology & Anomalies\n    - Thyroid development via thyroglossal duct\n    - Congenital anomalies: Pyramidal lobe, lingual thyroid, thyroglossal cyst, retrosternal goiter\n  - Parathyroid Glands\n    - Anatomy: Four small ovoid bodies on the posterior thyroid surface\n    - Vascular supply: Inferior thyroid arteries\n    - Development: Inferior from 3rd pouch, superior from 4th pouch\n    - Anomalies: Agenesis, hypoplasia, supernumerary glands",
     "glossary": [
       {
-        "en": "External Laryngeal Nerve",
+        "en": "accessory thyroid tissue",
+        "ar": "نسيج درقي إضافي",
+        "simpleDefinition": "Detached remnants of thyroid tissue along the descent path.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "carotid sheath",
+        "ar": "غلاف السباتي",
+        "simpleDefinition": "A fibrous sheath containing the common carotid artery, internal jugular vein, and vagus nerve.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "cretinism",
+        "ar": "القصاع / القمأة",
+        "simpleDefinition": "Congenital hypothyroidism resulting in stunted growth and mental retardation.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "dysphagia",
+        "ar": "صعوبة البلع",
+        "simpleDefinition": "Difficulty swallowing, caused here by esophageal compression.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "dyspnea",
+        "ar": "ضيق التنفس",
+        "simpleDefinition": "Difficulty breathing, caused here by tracheal compression.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "external laryngeal nerve",
         "ar": "العصب الحنجري الخارجي",
-        "simpleDefinition": "A nerve closely associated with the superior thyroid artery and upper thyroid pole.",
+        "simpleDefinition": "A nerve passing near the superior pole of the thyroid and superior thyroid artery.",
         "confidence": "high",
         "pages": [
           1
         ]
       },
       {
-        "en": "False Capsule",
-        "ar": "المحفظة الكاذبة",
-        "simpleDefinition": "An outer fascial layer derived from pretracheal fascia surrounding the thyroid.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "Follicular Cells",
+        "en": "follicular cells",
         "ar": "الخلايا الجرابية",
         "simpleDefinition": "Cells in the thyroid that synthesize and secrete thyroid hormones.",
         "confidence": "high",
@@ -330,17 +397,26 @@
         ]
       },
       {
-        "en": "Inferior Thyroid Artery",
+        "en": "inferior thyroid artery",
         "ar": "الشريان الدرقي السفلي",
-        "simpleDefinition": "Arterial branch from the thyrocervical trunk supplying the lower thyroid pole.",
+        "simpleDefinition": "Artery supplying the lower poles and posterior surfaces of the thyroid.",
         "confidence": "high",
         "pages": [
           2
         ]
       },
       {
-        "en": "Lingual Thyroid",
-        "ar": "غدة درقية لسانيّة",
+        "en": "isthmus",
+        "ar": "برزخ الغدة الدرقية",
+        "simpleDefinition": "A narrow strip of tissue connecting the two lobes of the thyroid gland.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "lingual thyroid",
+        "ar": "غدة درقية لسانية",
         "simpleDefinition": "Ectopic thyroid tissue located at the base of the tongue.",
         "confidence": "high",
         "pages": [
@@ -348,7 +424,7 @@
         ]
       },
       {
-        "en": "Parafollicular Cells",
+        "en": "parafollicular cells",
         "ar": "الخلايا حول الجرابية",
         "simpleDefinition": "C-cells in the thyroid that secrete thyrocalcitonin to lower blood calcium.",
         "confidence": "high",
@@ -357,131 +433,158 @@
         ]
       },
       {
-        "en": "Recurrent Laryngeal Nerve",
+        "en": "parathyroid glands",
+        "ar": "الغدد جارات الدرقية",
+        "simpleDefinition": "Small endocrine glands behind the thyroid that regulate calcium metabolism.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "recurrent laryngeal nerve",
         "ar": "العصب الحنجري الراجع",
-        "simpleDefinition": "A nerve running in the tracheoesophageal groove near the inferior thyroid artery.",
+        "simpleDefinition": "A nerve running in the tracheoesophageal groove close to the inferior thyroid artery.",
         "confidence": "high",
         "pages": [
           1
         ]
       },
       {
-        "en": "Retrosternal Goiter",
-        "ar": "الدراق خلف القص",
-        "simpleDefinition": "Enlargement of the thyroid extending inferiorly behind the sternum.",
+        "en": "retrosternal goiter",
+        "ar": "دراق خلف القص",
+        "simpleDefinition": "Enlargement of the thyroid gland extending downward into the superior mediastinum.",
         "confidence": "high",
         "pages": [
           3
         ]
       },
       {
-        "en": "Superior Thyroid Artery",
+        "en": "superior thyroid artery",
         "ar": "الشريان الدرقي العلوي",
-        "simpleDefinition": "Arterial branch from the external carotid supplying the upper thyroid pole.",
+        "simpleDefinition": "Artery supplying the upper poles of the thyroid gland.",
         "confidence": "high",
         "pages": [
           2
         ]
       },
       {
-        "en": "Thyrocalcitonin",
+        "en": "supernumerary parathyroid glands",
+        "ar": "غدد جارات درقية إضافية",
+        "simpleDefinition": "Presence of more than four parathyroid glands.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "thyrocalcitonin",
         "ar": "ثيروكالسيتونين",
-        "simpleDefinition": "A hormone that lowers blood calcium levels.",
+        "simpleDefinition": "A hormone produced by C-cells that decreases blood calcium levels.",
         "confidence": "high",
         "pages": [
           1
         ]
       },
       {
-        "en": "Thyroglossal Cyst",
+        "en": "thyroglossal cyst",
         "ar": "كيسة درقية لسانية",
-        "simpleDefinition": "Fluid-filled remnant of the thyroglossal duct presenting as a midline neck mass.",
+        "simpleDefinition": "A fluid-filled developmental cyst along the thyroglossal duct path.",
         "confidence": "high",
         "pages": [
           3
         ]
       },
       {
-        "en": "Thyroglossal Duct",
+        "en": "thyroglossal duct",
         "ar": "القناة الدرقية اللسانية",
-        "simpleDefinition": "Embryonic canal connecting the developing thyroid to the tongue.",
+        "simpleDefinition": "An embryonic duct connecting the developing thyroid to the tongue.",
         "confidence": "high",
         "pages": [
           3
         ]
       },
       {
-        "en": "Thyroid Ima Artery",
+        "en": "thyroid gland",
+        "ar": "الغدة الدرقية",
+        "simpleDefinition": "An endocrine gland in the neck that produces hormones regulating metabolism.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "thyroid ima artery",
         "ar": "الشريان الدرقي المفرد",
-        "simpleDefinition": "An anomalous midline arterial branch supplying the lower thyroid and isthmus.",
+        "simpleDefinition": "An anatomical variant artery ascending anterior to the trachea to the isthmus.",
         "confidence": "high",
         "pages": [
           2
         ]
       },
       {
-        "en": "Thyroid-Stimulating Immunoglobulins",
-        "ar": "المناعة المحفزة للدرقية",
-        "simpleDefinition": "Autoantibodies against TSH receptors causing hyperthyroidism.",
+        "en": "thyroid-stimulating immunoglobulins",
+        "ar": "الجلوبيولينات المناعية المحفزة للدرقية",
+        "simpleDefinition": "Autoantibodies against the TSH receptor that drive thyroid hormone overproduction.",
         "confidence": "high",
         "pages": [
           3
         ]
       },
       {
-        "en": "True Capsule",
-        "ar": "المحفظة الحقيقية",
-        "simpleDefinition": "A thin fibrous capsule tightly enclosing the thyroid parenchyma.",
+        "en": "thyrotoxicosis",
+        "ar": "التسمم الدرقي",
+        "simpleDefinition": "Clinical condition caused by excess circulating thyroid hormones.",
         "confidence": "high",
         "pages": [
-          1
+          3
         ]
       }
     ],
     "flashcards": [
       {
-        "front": "What type of cells in the thyroid gland secrete thyrocalcitonin?",
-        "back": "Parafollicular cells (C cells).",
+        "front": "What cells in the thyroid gland secrete thyrocalcitonin?",
+        "back": "Parafollicular cells (C cells)",
         "page": 1
       },
       {
-        "front": "What is the average total weight of the normal thyroid gland?",
-        "back": "25 gm.",
+        "front": "What anatomical structure provides the false capsule of the thyroid gland?",
+        "back": "The pretracheal layer of deep cervical fascia",
         "page": 1
       },
       {
-        "front": "Which fascial layer forms the false capsule of the thyroid gland?",
-        "back": "The pretracheal layer of deep cervical fascia.",
+        "front": "Between which levels do the apices and bases of the thyroid lobes extend?",
+        "back": "Apices extend to the oblique line of the thyroid cartilage; bases extend to the 6th tracheal ring.",
         "page": 1
       },
       {
-        "front": "What anatomical structures cause the thyroid gland to move up and down during swallowing?",
-        "back": "The larynx and trachea, via the false capsule attachments.",
+        "front": "What is the primary relationship of the thyroid isthmus posteriorly?",
+        "back": "The 2nd and 3rd tracheal rings",
         "page": 1
       },
       {
-        "front": "Where does the recurrent laryngeal nerve run in relation to the thyroid lobe?",
-        "back": "In the tracheoesophageal groove.",
+        "front": "Which nerve runs in the tracheoesophageal groove in close relationship with the medial surface of the thyroid lobe?",
+        "back": "The recurrent laryngeal nerve",
         "page": 1
       },
       {
         "front": "What is the origin of the superior thyroid artery?",
-        "back": "The external carotid artery.",
+        "back": "The external carotid artery",
         "page": 2
       },
       {
         "front": "What is the origin of the inferior thyroid artery?",
-        "back": "The thyrocervical trunk (branch of the subclavian artery).",
+        "back": "The thyrocervical trunk",
         "page": 2
       },
       {
-        "front": "What percentage of people have a thyroid ima artery, and where does it arise?",
-        "back": "3-10% of people; arises from the brachiocephalic trunk or aortic arch.",
+        "front": "What percentage of individuals possess a thyroid ima artery, and where does it arise?",
+        "back": "Present in 3-10% of individuals; arises from the brachiocephalic trunk or aortic arch.",
         "page": 2
       },
       {
-        "front": "Where does the inferior thyroid vein drain?",
-        "back": "Into the left brachiocephalic vein.",
+        "front": "Into which vessel does the inferior thyroid vein drain?",
+        "back": "The left brachiocephalic vein",
         "page": 2
       },
       {
@@ -490,109 +593,119 @@
         "page": 3
       },
       {
-        "front": "Why is the inferior thyroid artery ligated far away from the gland during thyroidectomy?",
+        "front": "Why is the inferior thyroid artery ligated far away from the gland during surgery?",
         "back": "To protect the recurrent laryngeal nerve.",
         "page": 3
       },
       {
-        "front": "Which muscle restricts upward expansion of the thyroid gland, leading to retrosternal goiter?",
-        "back": "The sternothyroid muscle.",
+        "front": "Which muscle attachments direct a retrosternal goiter downward into the mediastinum?",
+        "back": "Sternothyroid muscles",
         "page": 3
       },
       {
-        "front": "What embryonic structure connects the developing thyroid gland to the base of the tongue?",
-        "back": "The thyroglossal duct.",
+        "front": "What is the embryonic origin of the parafollicular C cells?",
+        "back": "The ultimobranchial body of the 5th pharyngeal pouch",
         "page": 3
       },
       {
-        "front": "What is the most common location for ectopic (aberrant) thyroid tissue?",
-        "back": "Lingual thyroid (at the base of the tongue).",
+        "front": "What characteristic clinical sign helps distinguish a thyroglossal cyst from other neck masses?",
+        "back": "It moves upward on swallowing and tongue protrusion.",
+        "page": 3
+      },
+      {
+        "front": "What is the most common site of ectopic thyroid tissue?",
+        "back": "Lingual thyroid (at the base of the tongue)",
         "page": 4
       },
       {
-        "front": "Where are the superior parathyroid glands located on the posterior surface of the thyroid?",
-        "back": "At the middle of the posterior surface.",
+        "front": "Where are the parathyroid glands typically located relative to the thyroid capsules?",
+        "back": "On the posterior surface of the thyroid lobes, inside the pretracheal fascial capsule and outside the true fibrous capsule.",
         "page": 4
       },
       {
-        "front": "Which pharyngeal pouch gives rise to the inferior parathyroid glands?",
-        "back": "The 3rd pharyngeal pouch.",
+        "front": "Which pharyngeal pouch gives rise to the inferior parathyroid gland?",
+        "back": "The 3rd pharyngeal pouch",
         "page": 4
       },
       {
-        "front": "Which pharyngeal pouch gives rise to the superior parathyroid glands?",
-        "back": "The 4th pharyngeal pouch.",
+        "front": "Which pharyngeal pouch gives rise to the superior parathyroid gland?",
+        "back": "The 4th pharyngeal pouch",
         "page": 4
       },
       {
-        "front": "What is the consequence of complete parathyroid agenesis?",
-        "back": "Neonatal hypocalcemia and tetany.",
+        "front": "What is the primary arterial supply to the parathyroid glands?",
+        "back": "Inferior thyroid arteries",
+        "page": 4
+      },
+      {
+        "front": "What congenital consequence results from parathyroid agenesis?",
+        "back": "Neonatal hypocalcemia and tetany",
         "page": 5
       }
     ],
     "mcqs": [
       {
-        "question": "A surgeon is performing a thyroidectomy and needs to ligate the superior thyroid artery. To minimize the risk of damaging the external laryngeal nerve, where should the vessel be ligated?",
+        "question": "A patient undergoes a total thyroidectomy. Post-operatively, the surgeon notes that the patient has a weakened voice tone and fatigues easily when speaking loudly, due to an injury near the superior pole of the thyroid gland. Which nerve was most likely injured?",
         "options": [
-          "Far away from the gland",
-          "Close to the upper pole of the gland",
-          "At its origin from the subclavian artery",
-          "Directly within the tracheoesophageal groove"
+          "Recurrent laryngeal nerve",
+          "External laryngeal nerve",
+          "Vagus nerve",
+          "Hypoglossal nerve"
         ],
         "correctIndex": 1,
-        "explanation": "The superior thyroid artery should be ligated close to the upper pole of the thyroid gland during a thyroidectomy to avoid injuring the external laryngeal nerve.",
-        "page": 3
+        "explanation": "The external laryngeal nerve passes between the superior pole of the thyroid and the larynx/pharynx and is closely related to the superior thyroid artery, making it vulnerable during superior pole ligation.",
+        "page": 1
       },
       {
-        "question": "During a routine neck dissection, a vessel is identified ascending anterior to the trachea in the midline, originating directly from the brachiocephalic trunk. What is this vessel?",
+        "question": "During a routine neck dissection, a surgeon identifies an abnormal small vessel ascending directly from the aortic arch anterior to the trachea to reach the thyroid isthmus. What is this vessel?",
         "options": [
-          "Superior thyroid artery",
           "Thyroid ima artery",
           "Inferior thyroid artery",
-          "Middle thyroid vein"
+          "Superior thyroid artery",
+          "Thyrocervical trunk"
         ],
-        "correctIndex": 1,
-        "explanation": "The thyroid ima artery is an anomalous vessel that arises from the brachiocephalic trunk or aortic arch in 3-10% of people and ascends anterior to the trachea.",
+        "correctIndex": 0,
+        "explanation": "The thyroid ima artery is an anatomical variant present in 3-10% of individuals that arises from the brachiocephalic trunk or aortic arch and ascends to the isthmus.",
         "page": 2
       },
       {
-        "question": "A patient presents with a midline neck mass that moves superiorly when the patient swallows and protrudes their tongue. Which embryological remnant is most likely responsible?",
+        "question": "A patient presents with a midline anterior neck mass that moves superiorly when the patient protrudes their tongue. Which developmental structure is the origin of this pathology?",
         "options": [
-          "Thyroglossal duct cyst",
           "Ultimobranchial body",
-          "Thymic primordium",
-          "3rd pharyngeal pouch remnant"
+          "3rd pharyngeal pouch",
+          "Thyroglossal duct",
+          "Tuberculum impar"
         ],
-        "correctIndex": 0,
-        "explanation": "A thyroglossal cyst forms from remnants of the thyroglossal duct and presents as a midline neck mass that elevates on swallowing and tongue protrusion.",
+        "correctIndex": 2,
+        "explanation": "Thyroglossal cysts represent remnants of the embryonic thyroglossal duct along the path of thyroid descent and move upward with tongue protrusion.",
         "page": 3
       },
       {
-        "question": "An infant is born with congenital hypothyroidism, delayed milestone development, and severe facial deformities. Maternal antibodies are absent, and diagnostic imaging shows failure of the gland to form entirely. What is this condition termed?",
+        "question": "A patient with a large multinodular goiter has extension into the superior mediastinum (retrosternal goiter). Which muscle attached to the thyroid cartilage directs this downward path?",
         "options": [
-          "Neonatal Graves' disease",
-          "Thyroid agenesis",
-          "Lingual thyroid",
-          "Supernumerary parathyroid"
+          "Sternohyoid",
+          "Sternothyroid",
+          "Omohyoid",
+          "Thyrohyoid"
         ],
         "correctIndex": 1,
-        "explanation": "Agenesis represents the complete failure of the thyroid gland to develop, resulting in congenital hypothyroidism and cretinism.",
+        "explanation": "The sternothyroid muscles attach to the thyroid cartilage and direct the growth of a retrosternal goiter downward into the superior mediastinum.",
         "page": 3
       },
       {
-        "question": "During a total thyroidectomy, the surgeon takes care to preserve the blood supply to the parathyroid glands. These glands are primarily supplied by branches from which major arterial vessel?",
+        "question": "During a subtotal thyroidectomy, the surgeon needs to ligate the inferior thyroid artery. To minimize the risk of damaging the recurrent laryngeal nerve, where should the ligation be performed?",
         "options": [
-          "External carotid artery",
-          "Inferior thyroid artery",
-          "Thyroid ima artery",
-          "Internal jugular vein"
+          "Directly on the capsule of the lower pole",
+          "Far away from the medial border of the gland",
+          "At its origin from the external carotid artery",
+          "At the level of the sternal notch"
         ],
         "correctIndex": 1,
-        "explanation": "The parathyroid glands are supplied chiefly by branches of the inferior thyroid arteries.",
-        "page": 4
+        "explanation": "The inferior thyroid artery must be ligated far away from the gland to prevent injury to the nearby recurrent laryngeal nerve running in the tracheoesophageal groove.",
+        "page": 3
       },
       {
-        "question": "Which pharyngeal pouch is associated with the embryological descent of the inferior parathyroid glands alongside the thymus?",
+        "question": "A newborn presents with severe tetany and profound hypocalcemia. Genetic analysis reveals complete agenesis of the parathyroid glands. From which embryonic structures do the inferior parathyroid glands normally develop?",
         "options": [
           "1st pharyngeal pouch",
           "2nd pharyngeal pouch",
@@ -600,74 +713,76 @@
           "4th pharyngeal pouch"
         ],
         "correctIndex": 2,
-        "explanation": "The inferior parathyroids (Parathyroid III) originate from the 3rd pharyngeal pouch and are pulled down by the migrating thymic primordium.",
+        "explanation": "The inferior parathyroid glands (Parathyroid III) originate from the 3rd pharyngeal pouch alongside the thymic primordium.",
         "page": 4
       },
       {
-        "question": "A patient with a large multinodular goiter experiences compression symptoms, including dysphagia and dyspnea, due to inferior extension behind the sternum. Which muscle primarily restricts upward expansion, forcing the gland retrosternally?",
+        "question": "A patient is evaluated for hyperthyroidism and found to have high levels of thyroid-stimulating immunoglobulins. Which cells are primarily responsible for producing endogenous thyroid hormones?",
         "options": [
-          "Sternohyoid muscle",
-          "Sternothyroid muscle",
-          "Sternocleidomastoid muscle",
-          "Omohyoid muscle"
+          "Parafollicular cells",
+          "Follicular cells",
+          "C cells",
+          "Parathyroid chief cells"
         ],
         "correctIndex": 1,
-        "explanation": "The sternothyroid muscles restrict upward growth of the thyroid gland, which results in inferior extension behind the sternum (retrosternal goiter).",
-        "page": 3
-      },
-      {
-        "question": "Where do the inferior thyroid veins ultimately drain their blood?",
-        "options": [
-          "Internal jugular vein",
-          "External jugular vein",
-          "Left brachiocephalic vein",
-          "Superior vena cava directly"
-        ],
-        "correctIndex": 2,
-        "explanation": "The inferior thyroid veins drain the isthmus and lower poles into the left brachiocephalic vein.",
-        "page": 2
-      },
-      {
-        "question": "What is the primary functional difference between follicular cells and parafollicular cells of the thyroid gland?",
-        "options": [
-          "Follicular cells lower blood calcium; C cells increase metabolic rate.",
-          "Follicular cells increase metabolic rate; C cells lower blood calcium.",
-          "Follicular cells secrete thyrocalcitonin; C cells secrete thyrotropin.",
-          "Follicular cells originate from endoderm; C cells originate from mesoderm."
-        ],
-        "correctIndex": 1,
-        "explanation": "Follicular cells synthesize thyroid hormones that increase metabolic rate, while parafollicular (C) cells synthesize thyrocalcitonin to lower blood calcium.",
+        "explanation": "Follicular cells synthesize and secrete thyroid hormones, whereas parafollicular (C) cells secrete thyrocalcitonin.",
         "page": 1
       },
       {
-        "question": "A neonate presents with acute tetany and severe hypocalcemia due to complete non-formation of the 3rd and 4th pharyngeal pouches. Which glands are affected?",
+        "question": "Why does the entire thyroid gland move superiorly and inferiorly during swallowing?",
         "options": [
-          "Thyroid gland",
-          "Parathyroid glands",
-          "Submandibular glands",
-          "Adrenal glands"
+          "Direct attachment of the true capsule to the hyoid bone",
+          "Attachment of the false capsule derived from pretracheal fascia to the larynx and trachea",
+          "Contraction of the sternocleidomastoid muscle",
+          "Tension from the carotid sheath"
         ],
         "correctIndex": 1,
-        "explanation": "Parathyroid glands develop from the 3rd and 4th pharyngeal pouches; their agenesis leads to neonatal hypocalcemia and tetany.",
-        "page": 5
+        "explanation": "The false capsule, derived from the pretracheal layer of deep cervical fascia, attaches the gland to the larynx and trachea, causing it to move with swallowing.",
+        "page": 1
+      },
+      {
+        "question": "Where do the lymphatic channels from the inferior pole of the thyroid gland primarily drain first?",
+        "options": [
+          "Prelaryngeal nodes",
+          "Pretracheal and paratracheal nodes",
+          "Axillary lymph nodes",
+          "Infraclavicular nodes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lymphatic channels from the inferior parts drain into pretracheal and paratracheal/parathyroid nodes before reaching the deep cervical lymph nodes.",
+        "page": 2
+      },
+      {
+        "question": "A patient is diagnosed with a supernumerary parathyroid gland resulting from embryological variations. What is the most typical number of parathyroid glands found in a normal individual?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "Six"
+        ],
+        "correctIndex": 2,
+        "explanation": "Normally, there are four parathyroid glands located on the posterior surface of the thyroid lobes.",
+        "page": 4
       }
     ],
     "clinicalCase": {
-      "stem": "A 45-year-old woman undergoes a total thyroidectomy for a large multinodular goiter. During the procedure, the surgeon carefully ligates the inferior thyroid arteries far away from the gland to protect adjacent neural structures. Postoperatively, the patient experiences hoarseness of voice, and a physical examination reveals vocal cord immobility. Weeks later, she also displays signs of neuromuscular irritability and muscle spasms.",
+      "stem": "A 45-year-old woman presents to the clinic with a progressively enlarging anterior neck mass that moves upward when she swallows and when she sticks out her tongue. She also reports mild difficulty swallowing (dysphagia) and occasional shortness of breath (dyspnea) when lying flat. Imaging reveals that the mass extends retrosternally into the superior mediastinum.",
       "questions": [
         {
-          "question": "Which nerve was likely injured to cause the postoperative hoarseness and vocal cord immobility, and where is it typically located in relation to the thyroid gland?",
-          "answer": "The recurrent laryngeal nerve, which runs in the tracheoesophageal groove near the inferior thyroid artery."
+          "question": "What is the most likely embryological diagnosis for a midline anterior neck mass that moves upward with tongue protrusion?",
+          "answer": "A thyroglossal cyst."
         },
         {
-          "question": "What is the anatomical relationship of the parathyroid glands to the thyroid capsule that makes them vulnerable during thyroid surgery?",
-          "answer": "They lie on the posterior surface of the thyroid lobes inside the pretracheal fascial capsule and outside the true fibrous capsule."
+          "question": "Which muscle attachments are responsible for directing the thyroid enlargement downward into the superior mediastinum to cause retrosternal goiter?",
+          "answer": "The sternothyroid muscles attached to the thyroid cartilage."
+        },
+        {
+          "question": "What anatomical structures are being compressed to cause her symptoms of dysphagia and dyspnea?",
+          "answer": "The esophagus (causing dysphagia) and the trachea (causing dyspnea)."
         }
       ],
       "pages": [
-        1,
-        2,
-        4
+        3
       ],
       "label": "AI-generated practice case"
     }
@@ -713,6 +828,11 @@
     ],
     "explained": 5,
     "warned": 0,
-    "missing": 0
+    "missing": 0,
+    "clampedPages": 0,
+    "figureCheck": {
+      "checked": 0,
+      "missingLabels": []
+    }
   }
 }

@@ -15,14 +15,14 @@
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
     "promptVersions": {
-      "explain": "explain.v2.md",
+      "explain": "explain.v6.md",
       "synthesize": "synthesize.v1.md"
     },
-    "finishedAt": "2026-12-27T08:24:44.460Z",
+    "finishedAt": "2026-12-27T08:43:45.994Z",
     "requests": 3,
     "usage": {
-      "inputTokens": 17986,
-      "outputTokens": 15200,
+      "inputTokens": 6445,
+      "outputTokens": 6586,
       "thoughtTokens": 0
     }
   },
@@ -686,8 +686,8 @@
   ],
   "warnings": [],
   "synthesis": {
-    "overview": "This lecture covers the physiology of the thyroid gland, the hypothalamic-pituitary-thyroid axis, and the pharmacotherapy of hyperthyroidism. Key topics include the synthesis pathway of thyroid hormones (T3 and T4), the mechanisms of antithyroid drugs such as thioamides (propylthiouracil and methimazole), ionic inhibitors, radioactive iodine, beta-blockers, and iodides. Special clinical states like thyroid storm and management considerations in pregnancy are also emphasized.",
-    "mindMap": "- Thyroid Gland and Physiology\n  - Hormones: T4 (Thyroxine), T3 (Triiodothyronine), Calcitonin\n  - T3 Functions (4 B's): Brain maturation, Bone growth, Beta-adrenergic effects, Basal metabolic rate increases\n  - Synthesis Steps:\n    - Trapping by sodium-iodide symporter\n    - Oxidation by thyroidal peroxidase\n    - Iodination of thyroglobulin (MIT and DIT)\n    - Condensation (MIT + DIT -> T3; DIT + DIT -> T4)\n    - Storage\n    - Release via proteolysis\n- Hypothalamic-Pituitary-Thyroid Axis\n  - Hypothalamus releases TRH -> Pituitary releases TSH -> Thyroid releases T4/T3 -> Negative feedback\n- Pharmacotherapy of Hyperthyroidism\n  - Thioamides: Propylthiouracil (PTU), Methimazole, Carbimazole\n    - Mechanism: Inhibit thyroid peroxidase, organification, and coupling\n    - PTU additionally blocks peripheral T4 to T3 conversion\n    - Adverse effects: Agranulocytosis, rash, hyperplasia\n  - Iodides (KI, NaI, Lugol's Solution)\n    - Mechanism: Acute Wolff-Chaikoff effect, inhibits hormone release, decreases gland vascularity\n    - Adverse effects: Iodism, acneiform rash\n  - Radioactive Iodine (131I)\n    - Mechanism: Emits beta particles to destroy thyroid tissue\n  - Beta-Blockers & Corticosteroids\n    - Propranolol blocks sympathetic stimulation and peripheral T4-to-T3 conversion\n- Management of Special States\n  - Thyroid storm / crisis: IV propranolol, PTU, iodides, glucocorticoids\n  - Pregnancy: PTU preferred due to higher protein binding",
+    "overview": "This lecture covers thyroid physiology, the hypothalamic-pituitary-thyroid axis, and the pharmacotherapy of hyperthyroidism. Key topics include the synthesis pathway of thyroid hormones (T3 and T4), mechanisms and clinical uses of antithyroid drug classes (thioamides, radioactive iodine, ionic inhibitors, iodides, and beta-blockers), and management strategies for specific emergencies like thyroid storm and preoperative preparation.",
+    "mindMap": "- Thyroid Physiology and Synthesis\n  - Hormones: T4, T3, and calcitonin\n  - T3 functions (4 B's): Brain maturation, Bone growth, Beta-adrenergic effects, Basal metabolic rate increases\n  - Synthesis steps: Trapping by sodium-iodide symporter, Oxidation by thyroidal peroxidase, Iodination, Condensation (MIT+DIT->T3, DIT+DIT->T4), Storage, Proteolysis\n- Hypothalamic-Pituitary-Thyroid Axis\n  - Hypothalamus (TRH) -> Pituitary (TSH) -> Thyroid gland -> T3/T4 (Negative feedback)\n- Pharmacotherapy of Hyperthyroidism\n  - Thioamides (Propylthiouracil, Methimazole, Carbimazole)\n    - Mechanism: Inhibit thyroid peroxidase, block organification and coupling\n    - PTU additionally blocks peripheral T4 to T3 conversion\n    - Adverse effects: Agranulocytosis, rash, hyperplasia\n  - Radioactive Iodine (131I)\n    - Emits beta particles to destroy tissue\n  - Iodides / Lugol's Solution\n    - Mechanism: Acute Wolff-Chaikoff effect, decreases gland vascularity\n    - Adverse effects: Iodism, acneiform rash\n  - Beta-Blockers (Propranolol)\n    - Control adrenergic symptoms and inhibit peripheral conversion",
     "glossary": [
       {
         "en": "10% potassium iodide + 5% iodine",
@@ -1187,44 +1187,44 @@
     ],
     "flashcards": [
       {
-        "front": "What are the 4 B's representing the physiological functions of T3?",
+        "front": "What are the four B's representing T3 physiological functions?",
         "back": "Brain maturation, bone growth, beta-adrenergic effects, and basal metabolic rate increases.",
         "page": 2
       },
       {
-        "front": "Which enzyme oxidizes iodide to iodine in the thyroid synthesis pathway?",
-        "back": "Thyroidal peroxidase.",
+        "front": "Which enzyme oxidizes iodide to iodine in the thyroid?",
+        "back": "Thyroidal peroxidase (thyroid peroxidase).",
         "page": 2
       },
       {
-        "front": "What type of particles emitted by 131I destroy thyroid tissue in hyperthyroidism treatment?",
+        "front": "What type of particles emitted by radioactive iodine (131I) destroy thyroid tissue?",
         "back": "Beta particles.",
         "page": 3
       },
       {
-        "front": "Which thioamide inhibits both thyroid hormone synthesis and the peripheral conversion of T4 to T3?",
+        "front": "What is the primary difference in initial management between younger and elderly hyperthyroid patients receiving radioactive iodine?",
+        "back": "Younger patients are treated directly with radioactive iodine, whereas elderly patients are pretreated with methimazole.",
+        "page": 3
+      },
+      {
+        "front": "Which thioamide inhibits the peripheral conversion of T4 to T3?",
         "back": "Propylthiouracil (PTU).",
         "page": 4
       },
       {
-        "front": "What is the primary vascular effect of high-dose iodide when used before thyroid surgery?",
-        "back": "It rapidly decreases the vascularity and size of the thyroid gland.",
+        "front": "What cardiac/sympathetic agent is used intravenously in thyroid storm?",
+        "back": "Propranolol (or diltiazem if heart failure or asthma is present).",
         "page": 4
       },
       {
-        "front": "Into which active hormone is T4 converted enzymatically inside target cells?",
-        "back": "T3 (triiodothyronine).",
-        "page": 5
+        "front": "What effect do pharmacologic doses of iodide have on the thyroid gland acutely?",
+        "back": "The acute Wolff-Chaikoff effect, inhibiting organification and release, and rapidly decreasing gland vascularity.",
+        "page": 4
       },
       {
-        "front": "Which anions competitively inhibit the transport of iodide into the thyroid gland?",
-        "back": "Perchlorates and thiocyanates (SCN-, ClO4-).",
+        "front": "Which anions competitively inhibit iodide transport into the thyroid?",
+        "back": "Perchlorates and thiocyanates (ClO4-, SCN-).",
         "page": 6
-      },
-      {
-        "front": "Why is there a 3 to 4 week delay in the clinical response to thioamides?",
-        "back": "Because they block the synthesis of new hormones but stored hormones in the gland must first be depleted.",
-        "page": 7
       },
       {
         "front": "How much more potent is methimazole compared to propylthiouracil?",
@@ -1232,178 +1232,179 @@
         "page": 7
       },
       {
-        "front": "What is the most severe feared adverse reaction associated with thioamides?",
+        "front": "Why is there a delay of 3 to 4 weeks in the clinical onset of thioamides?",
+        "back": "Because they only prevent new hormone synthesis; preformed stored hormones must first be depleted.",
+        "page": 7
+      },
+      {
+        "front": "What is the most feared severe adverse reaction associated with thioamides?",
         "back": "Agranulocytosis.",
         "page": 8
       },
       {
-        "front": "Which thioamide is preferred during pregnancy and why?",
-        "back": "Propylthiouracil (PTU), because it is more strongly protein-bound and crosses the placenta less readily.",
+        "front": "Why is propylthiouracil preferred over methimazole during pregnancy?",
+        "back": "Because it is more strongly protein-bound and crosses the placenta less readily.",
         "page": 8
       },
       {
-        "front": "What is the composition of Lugol's solution?",
+        "front": "What are the exact constituents of Lugol's solution?",
         "back": "10% potassium iodide and 5% iodine.",
         "page": 8
       },
       {
-        "front": "What effect does pharmacologic dose iodide have on thyroid hormone synthesis?",
-        "back": "It induces the acute Wolff-Chaikoff effect, inhibiting iodination and hormone release.",
-        "page": 4
-      },
-      {
-        "front": "Which alternative drug is used instead of propranolol in thyroid storm patients with severe heart failure or asthma?",
-        "back": "Diltiazem.",
-        "page": 4
-      },
-      {
-        "front": "What is the most common adverse reaction to thioamides?",
-        "back": "Pruritic skin rash.",
+        "front": "How quickly do iodides reduce gland vascularity and size before surgery?",
+        "back": "Response is seen within 24 hours, with a maximum effect in 10-15 days.",
         "page": 8
+      },
+      {
+        "front": "What kind of dispenser is used on Lugol's solution glass bottles?",
+        "back": "A dropper cap.",
+        "page": 9
       }
     ],
     "mcqs": [
       {
-        "question": "A patient with hyperthyroidism is prescribed a thioamide that also inhibits the peripheral deiodination of T4 to T3. Which drug was most likely prescribed?",
+        "question": "A 35-year-old woman with Graves' disease is prescribed a thioamide. Which mechanism best describes the direct action of this drug class?",
         "options": [
-          "Methimazole",
-          "Carbimazole",
-          "Propylthiouracil",
-          "Potassium iodide"
-        ],
-        "correctIndex": 2,
-        "explanation": "Propylthiouracil (PTU) uniquely inhibits both thyroid peroxidase (blocking hormone synthesis) and the peripheral conversion of T4 to T3, unlike methimazole.",
-        "page": 4
-      },
-      {
-        "question": "Why do patients starting on thioamide therapy for hyperthyroidism experience a delayed clinical improvement of 3 to 4 weeks?",
-        "options": [
-          "The drugs take weeks to cross the cell membrane.",
-          "Preformed thyroid hormones stored in the gland must be depleted first.",
-          "Thioamides require bioactivation by hepatic enzymes over a month.",
-          "TSH levels take a month to drop."
+          "Inhibition of the sodium-iodide symporter",
+          "Inhibition of thyroid peroxidase-catalyzed organification and coupling",
+          "Direct destruction of thyroid follicular cells via beta emission",
+          "Destruction of preformed thyroglobulin storage stores"
         ],
         "correctIndex": 1,
-        "explanation": "Thioamides only inhibit the synthesis of new hormones and do not affect already stored thyroglobulin/hormones, which must first be depleted.",
+        "explanation": "Thioamides inhibit thyroid peroxidase, preventing both the oxidation/organification of iodine and the coupling (condensation) of iodotyrosines.",
         "page": 7
       },
       {
-        "question": "A pregnant woman in her first trimester is diagnosed with hyperthyroidism and requires medical therapy. Which medication is preferred and why?",
+        "question": "A pregnant patient in her first trimester is diagnosed with hyperthyroidism and requires medical therapy. Which drug is preferred and why?",
         "options": [
-          "Methimazole because of its 10-fold higher potency",
+          "Methimazole because of its longer half-life and single daily dosing",
           "Propylthiouracil because it is more strongly protein-bound and crosses the placenta less readily",
-          "Radioactive iodine-131 because it avoids systemic fetal side effects",
-          "Lugol's solution because it permanently ablates the gland"
+          "Radioactive iodine-131 because it provides definitive cure without fetal exposure",
+          "High-dose potassium iodide to permanently suppress fetal thyroid development"
         ],
         "correctIndex": 1,
-        "explanation": "Propylthiouracil is preferred in pregnancy because it binds strongly to plasma proteins and crosses the placenta less readily than methimazole.",
+        "explanation": "Propylthiouracil is preferred during pregnancy because its higher protein binding results in less placental transfer compared to methimazole.",
         "page": 8
       },
       {
-        "question": "A patient is scheduled for a subtotal thyroidectomy due to severe Graves disease. Which medication is given preoperatively to rapidly decrease the vascularity and size of the gland?",
+        "question": "A patient presents in thyroid storm with tachycardia and agitation. Alongside other agents, intravenous propranolol is administered. What dual benefits does propranolol provide in this setting?",
         "options": [
-          "Perchlorate",
-          "High-dose iodides (e.g., Lugol's solution)",
-          "Radioactive iodine",
-          "Levothyroxine"
+          "Decreases gland vascularity and blocks iodide trapping",
+          "Inhibits peripheral conversion of T4 to T3 and blunts widespread sympathetic stimulation",
+          "Destroys stored thyroglobulin and increases TSH release",
+          "Stimulates hepatic glucuronidation and blocks the sodium-iodide symporter"
         ],
         "correctIndex": 1,
-        "explanation": "Pharmacologic doses of iodides decrease gland size and vascularity within 24 hours, making them ideal for preoperative preparation.",
-        "page": 8
-      },
-      {
-        "question": "An ionic inhibitor that competitively inhibits the active transport of iodide into thyroid follicular cells is:",
-        "options": [
-          "Methimazole",
-          "Perchlorate",
-          "Propylthiouracil",
-          "Hydrocortisone"
-        ],
-        "correctIndex": 1,
-        "explanation": "Perchlorates and thiocyanates act as ionic inhibitors that competitively block iodide transport via the sodium-iodide symporter.",
+        "explanation": "Beta-blockers like propranolol blunt sympathetic hyperactivity and inhibit the peripheral conversion of T4 to T3.",
         "page": 6
       },
       {
-        "question": "A patient presents in thyroid storm with tachycardia and tremors, but also has a history of severe asthma. Which beta-blocker or alternative is best suited to manage their adrenergic symptoms?",
+        "question": "A patient is scheduled for a subtotal thyroidectomy. Lugol's solution is administered 10 days prior to surgery. What is the main surgical benefit of this intervention?",
         "options": [
-          "Propranolol intravenously",
-          "Diltiazem",
-          "High-dose methimazole",
-          "Potassium iodide alone"
+          "Induces permanent hypothyroidism to avoid post-op crisis",
+          "Rapidly decreases the size and vascularity of the hyperplastic gland",
+          "Depletes stored thyroglobulin within 24 hours",
+          "Inhibits the sodium-iodide symporter indefinitely"
         ],
         "correctIndex": 1,
-        "explanation": "Non-selective beta-blockers like propranolol can exacerbate asthma; therefore, diltiazem is used as an alternative in patients with asthma or heart failure.",
-        "page": 4
-      },
-      {
-        "question": "What is the primary cellular mechanism by which T4 exerts its action after entering a target cell?",
-        "options": [
-          "It binds directly to cell-surface G-protein coupled receptors.",
-          "It is converted to T3 intracellularly, binds nuclear receptors, and promotes protein synthesis.",
-          "It directly activates thyroid peroxidase inside the cytoplasm.",
-          "It inhibits proteolysis of thyroglobulin."
-        ],
-        "correctIndex": 1,
-        "explanation": "T4 dissociates from binding globulin, enters cells, is deiodinated to T3, enters the nucleus, and attaches to specific receptors to stimulate protein synthesis.",
-        "page": 5
-      },
-      {
-        "question": "Which of the following adverse effects is considered the most feared and dangerous complication of thioamide therapy?",
-        "options": [
-          "Acneiform rash",
-          "Agranulocytosis",
-          "Salivary gland swelling",
-          "Metallic taste"
-        ],
-        "correctIndex": 1,
-        "explanation": "Agranulocytosis is a severe and potentially fatal drop in white blood cells and is the most feared adverse reaction to thioamides.",
+        "explanation": "Pharmacologic doses of iodides decrease the vascularity and size of the hyperplastic gland, reducing intraoperative bleeding risk.",
         "page": 8
       },
       {
-        "question": "What is the mechanism responsible for the acute drop in thyroid hormone release caused by high doses of iodide?",
+        "question": "A patient taking a thioamide for hyperthyroidism develops a severe sore throat and fever. A complete blood count reveals a critical drop in white blood cells. Which condition has most likely occurred?",
         "options": [
-          "The Wolff-Chaikoff effect",
-          "Beta-adrenergic blockade",
-          "Competitive inhibition of the sodium-iodide symporter",
-          "Destruction of follicular cells by beta particles"
+          "Iodism",
+          "Thyroid hyperplasia",
+          "Agranulocytosis",
+          "Acneiform rash"
         ],
-        "correctIndex": 0,
-        "explanation": "Pharmacologic doses of iodide induce the acute Wolff-Chaikoff effect, inhibiting both iodination and hormone release.",
+        "correctIndex": 2,
+        "explanation": "Agranulocytosis is a feared, severe adverse reaction of thioamides characterized by a dangerous drop in white blood cells, presenting with fever and sore throat.",
+        "page": 8
+      },
+      {
+        "question": "Why is the therapeutic response to thioamides delayed by 3 to 4 weeks?",
+        "options": [
+          "They are slowly absorbed from the gastrointestinal tract",
+          "They only block new hormone synthesis and do not affect preformed hormone stores",
+          "They require weeks to accumulate in adequate concentrations within the pituitary gland",
+          "They stimulate the compensatory release of stored T3 and T4 initially"
+        ],
+        "correctIndex": 1,
+        "explanation": "Thioamides block synthesis but do not destroy or release stored hormone; the stored thyroid hormones must be depleted before clinical improvement shows.",
+        "page": 7
+      },
+      {
+        "question": "Which of the following agents acts as an ionic inhibitor by competitively blocking iodide transport into the thyroid gland?",
+        "options": [
+          "Propylthiouracil",
+          "Perchlorate",
+          "Lugol's solution",
+          "Carbimazole"
+        ],
+        "correctIndex": 1,
+        "explanation": "Perchlorates and thiocyanates are ionic inhibitors that competitively block the transport of iodide into the thyroid gland.",
+        "page": 6
+      },
+      {
+        "question": "A patient with severe asthma and heart failure presents with thyrotoxic symptoms requiring beta-adrenergic blockade. Which alternative agent should be used instead of propranolol?",
+        "options": [
+          "Atenolol",
+          "Diltiazem",
+          "Metoprolol",
+          "Carbimazole"
+        ],
+        "correctIndex": 1,
+        "explanation": "Diltiazem (a calcium channel blocker) is an alternative to beta-blockers in patients with heart failure or asthma.",
         "page": 4
       },
       {
-        "question": "A young adult patient with Graves disease is treated with radioactive iodine (131I) without prior methimazole pretreatment. What is the expected long-term endocrine outcome for most of these patients?",
+        "question": "What is the primary fate of T4 after it dissociates from thyroxine binding globulin and enters a target peripheral cell?",
         "options": [
-          "Permanent euthyroidism without medication",
-          "Permanent hypothyroidism requiring levothyroxine replacement",
-          "Chronic thyroid hyperplasia and hyperthyroidism relapse",
-          "Immediate development of a thyroid storm"
+          "It binds directly to cell-surface G-protein coupled receptors",
+          "It is enzymatically deiodinated to T3, which enters the nucleus to promote protein synthesis",
+          "It is oxidized by cellular peroxidase into calcitonin",
+          "It is immediately excreted via hepatic proteolysis"
         ],
         "correctIndex": 1,
-        "explanation": "Most patients treated with radioactive iodine eventually become hypothyroid and require lifelong replacement therapy with levothyroxine.",
-        "page": 3
+        "explanation": "Inside the target cell, T4 is deiodinated to T3, which enters the nucleus and attaches to specific receptors to promote protein synthesis.",
+        "page": 5
+      },
+      {
+        "question": "What happens to the thyroid gland structurally during long-term thioamide therapy when hormone levels drop?",
+        "options": [
+          "Permanent atrophy due to lack of substrate",
+          "Thyroid hyperplasia due to compensatory TSH feedback increase",
+          "Fibrosis and calcification due to ionic inhibition",
+          "Vascular thrombosis and localized necrosis"
+        ],
+        "correctIndex": 1,
+        "explanation": "Long-term thioamide use can lead to thyroid hyperplasia because lowered thyroid hormone levels trigger a compensatory increase in TSH feedback.",
+        "page": 7
       }
     ],
     "clinicalCase": {
-      "stem": "A 34-year-old pregnant woman in her 10th week of gestation presents with palpitations, tremors, heat intolerance, and weight loss. Laboratory investigations reveal elevated free T4 and T3 with suppressed TSH. She is diagnosed with hyperthyroidism.",
+      "stem": "A 24-year-old man presents to the clinic with progressive weight loss, hyperactivity, frequent diarrhea, and heat intolerance. Laboratory investigations reveal high serum T3 and T4 with suppressed TSH. A radioactive iodine uptake (RAIU) scan is negative, and the thyroid gland is non-tender. He is diagnosed with thyrotoxicosis and requires urgent management.",
       "questions": [
         {
-          "question": "Which antithyroid drug is preferred for this patient, and what is the pharmacological rationale?",
-          "answer": "Propylthiouracil (PTU) is preferred because it is more strongly protein-bound and crosses the placenta less readily than methimazole."
+          "question": "What regulatory feedback loop abnormality explains the suppressed TSH level in this patient?",
+          "answer": "Excess circulating thyroid hormones (T3 and T4) exert negative feedback on both the pituitary gland (suppressing TSH) and the hypothalamus (suppressing TRH)."
         },
         {
-          "question": "What is the primary cellular mechanism of action of the chosen thioamide?",
-          "answer": "It inhibits thyroidal peroxidase, thereby blocking oxidative processes required for iodination of tyrosyl groups and coupling of iodotyrosines; PTU also inhibits peripheral conversion of T4 to T3."
+          "question": "If this patient develops an acute thyroid storm, which combination of drug classes should be utilized to target multiple nodes of hormone synthesis, release, and peripheral action simultaneously?",
+          "answer": "Thioamides (to block new synthesis), iodides (to halt hormone release and decrease vascularity), beta-blockers like propranolol (to blunt sympathetic effects and peripheral T4-to-T3 conversion), and glucocorticoids (to protect against shock)."
         },
         {
-          "question": "Why must the patient be warned that her symptoms will not disappear immediately upon starting treatment?",
-          "answer": "Because thioamides only inhibit the synthesis of new hormones and do not affect already stored hormones in the gland, which take 3 to 4 weeks to deplete."
+          "question": "If instead of medical therapy, radioactive iodine (131I) is chosen for this younger patient, what mechanism leads to the destruction of thyroid tissue?",
+          "answer": "Radioactive iodine is selectively taken up by thyroid follicular cells and emits beta particles that destroy the surrounding thyroid tissue."
         }
       ],
       "pages": [
+        2,
+        3,
         4,
-        7,
-        8
+        6
       ],
       "label": "AI-generated practice case"
     }
@@ -1476,6 +1477,16 @@
     ],
     "explained": 9,
     "warned": 0,
-    "missing": 0
+    "missing": 0,
+    "clampedPages": 0,
+    "figureCheck": {
+      "checked": 4,
+      "missingLabels": [
+        2,
+        4,
+        5,
+        8
+      ]
+    }
   }
 }

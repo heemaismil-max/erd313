@@ -15,14 +15,14 @@
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
     "promptVersions": {
-      "explain": "explain.v2.md",
+      "explain": "explain.v6.md",
       "synthesize": "synthesize.v1.md"
     },
-    "finishedAt": "2026-12-27T08:26:50.635Z",
+    "finishedAt": "2026-12-27T08:44:31.259Z",
     "requests": 3,
     "usage": {
-      "inputTokens": 16092,
-      "outputTokens": 12276,
+      "inputTokens": 5689,
+      "outputTokens": 5421,
       "thoughtTokens": 0
     }
   },
@@ -545,8 +545,8 @@
   ],
   "warnings": [],
   "synthesis": {
-    "overview": "This lecture provides a comprehensive anatomical overview of the male reproductive system, covering the scrotum, testes, genital ducts, accessory glands (seminal vesicles, ejaculatory ducts, and prostate), penis, and spermatic cord. It details the layers of the scrotum and spermatic cord, vascular and nerve supplies, lymphatic drainage, histology and internal architecture of the testis, and specific clinical correlations such as cryptorchidism, benign prostatic hyperplasia, prostatic venous metastasis to the vertebral column, varicocele, and hydrocele.",
-    "mindMap": "- Male Reproductive System\n  - Scrotum\n    - Layers (Skin, Dartos muscle, Colles fascia, External spermatic fascia, Cremaster muscle and fascia, Internal spermatic fascia)\n    - Arterial, nerve, and lymphatic supply\n    - Temperature regulation (2-3 degrees below core)\n  - Testis & Genital Ducts\n    - Coverings (Tunica albuginea, Tunica vaginalis)\n    - Internal structure (Lobules, seminiferous tubules, tubuli recti, rete testis)\n    - Efferent ductules, epididymis (6 meters), ductus deferens (45 cm)\n    - Vascular supply & lumbar lymph nodes\n  - Accessory Glands\n    - Seminal vesicles (5 cm)\n    - Ejaculatory ducts (2 cm)\n    - Prostate (5 lobes, prostatic venous plexus, BPH, vertebral metastasis)\n    - Bulbourethral glands\n  - Penis\n    - Root and body\n    - Erectile bodies (two corpora cavernosa, one corpus spongiosum)\n    - Internal pudendal artery supply\n    - Innervation (Somatic, Parasympathetic erection via pelvic splanchnic, Sympathetic ejaculation)\n  - Spermatic Cord\n    - Ten contents\n    - Abdominal wall tissue derivations\n    - Clinical conditions (Varicocele, hydrocele)",
+    "overview": "This lecture provides a comprehensive overview of the anatomy of the male reproductive system, covering the scrotum, testes, genital ducts, accessory glands (seminal vesicles, ejaculatory ducts, and prostate), and the penis. It details their structural layers, arterial and nerve supplies, venous and lymphatic drainage, embryological derivations, and key clinical correlates such as cryptorchidism, benign prostatic hyperplasia, prostatic carcinoma metastasis via vertebral venous connections, varicocele, and hydrocele.",
+    "mindMap": "- Anatomy of the male reproductive system\n  - Scrotum\n    - Layers (Skin, Dartos muscle, Colles fascia, External spermatic fascia, Cremaster muscle and fascia, Internal spermatic fascia)\n    - Blood supply (External pudendal, perineal, cremasteric arteries)\n    - Nerve supply (Ilioinguinal, genitofemoral, perineal nerves)\n    - Lymphatic drainage (Superficial inguinal lymph nodes)\n    - Thermoregulation for spermatogenesis\n  - Testis and Genital Ducts\n    - Coverings and Tunica albuginea / Tunica vaginalis\n    - Internal structure (Lobules, seminiferous tubules, tubuli recti, rete testis)\n    - Efferent ductules, epididymis, and ductus deferens\n    - Vascular supply (Testicular artery, pampiniform venous plexus, lumbar lymph nodes)\n  - Accessory Glands\n    - Seminal vesicles and Ejaculatory ducts\n    - Prostate gland (Lobes, venous plexus, relation to internal vertebral venous plexus, BPH complications)\n    - Bulbourethral glands\n  - Penis and Bulbourethral Glands\n    - Root (Bulb and 2 crura) and Body (2 corpora cavernosa, 1 corpus spongiosum with urethra, glans penis)\n    - Vasculature (Internal pudendal branches, superficial and deep dorsal veins)\n    - Innervation (Dorsal nerve for sensation, parasympathetic S2-S4 for erection, sympathetic for ejaculation)\n  - Spermatic Cord\n    - Ten contents including ductus deferens, testicular vessels, cremasteric reflex pathways\n    - Abdominal wall derivations and clinical conditions (Varicocele, hydrocele)",
     "glossary": [
       {
         "en": "scrotum",
@@ -555,6 +555,15 @@
         "confidence": "high",
         "pages": [
           1
+        ]
+      },
+      {
+        "en": "testis",
+        "ar": "الخصية",
+        "simpleDefinition": "The male primary sex organ producing sperm and testosterone.",
+        "confidence": "high",
+        "pages": [
+          2
         ]
       },
       {
@@ -597,15 +606,6 @@
         "en": "superficial inguinal lymph nodes",
         "ar": "العقد الليمفاوية الإربية السطحية",
         "simpleDefinition": "Lymph nodes draining the superficial structures of the external genitalia.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "testis",
-        "ar": "الخصية",
-        "simpleDefinition": "The male primary sex organ producing sperm and testosterone.",
         "confidence": "high",
         "pages": [
           2
@@ -720,15 +720,6 @@
         ]
       },
       {
-        "en": "carcinoma of the prostate",
-        "ar": "سرطان البروستاتا",
-        "simpleDefinition": "Malignant tumor of the prostate gland.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
         "en": "colliculus seminalis",
         "ar": "الحدبة المنوية",
         "simpleDefinition": "Elevation on the posterior wall of the prostatic urethra.",
@@ -762,6 +753,15 @@
         "confidence": "high",
         "pages": [
           5
+        ]
+      },
+      {
+        "en": "carcinoma of the prostate",
+        "ar": "سرطان البروستاتا",
+        "simpleDefinition": "Malignant tumor of the prostate gland.",
+        "confidence": "high",
+        "pages": [
+          4
         ]
       },
       {
@@ -857,101 +857,156 @@
     ],
     "flashcards": [
       {
-        "front": "What are the six layers of the scrotum from outside inwards?",
+        "front": "What are the six superficial-to-deep layers of the scrotum?",
         "back": "1. Skin, 2. Dartos muscle, 3. Colles fascia, 4. External spermatic fascia, 5. Cremaster muscle and fascia, 6. Internal spermatic fascia.",
         "page": 1
       },
       {
-        "front": "Where does the lymphatic drainage of the scrotum go?",
+        "front": "What is the physiological significance of the scrotum's superficial temperature regulation?",
+        "back": "It maintains the testes at about 2-3 degrees Celsius below core body temperature, which is essential for normal spermatogenesis.",
+        "page": 1
+      },
+      {
+        "front": "Where does the lymphatic drainage of the scrotum empty?",
         "back": "Superficial inguinal lymph nodes.",
         "page": 2
       },
       {
-        "front": "What temperature difference is required in the scrotum for normal sperm production?",
-        "back": "About 2-3 degrees Celsius below core body temperature.",
-        "page": 1
-      },
-      {
-        "front": "Where does the left testicular vein drain?",
-        "back": "Renal vein.",
+        "front": "Where does the left testicular vein drain compared to the right?",
+        "back": "The left testicular vein drains into the renal vein, while the right drains directly into the inferior vena cava.",
         "page": 2
       },
       {
-        "front": "What is the length of the epididymis?",
+        "front": "What are the internal architectural subdivisions of the testis?",
+        "back": "Tunica albuginea sends septa to divide the testis into 200-300 lobules, each containing 1-3 seminiferous tubules.",
+        "page": 2
+      },
+      {
+        "front": "What is the approximate length of the epididymis?",
         "back": "6 meters long.",
         "page": 3
       },
       {
-        "front": "How long is the ductus (vas) deferens?",
-        "back": "About 45 cm long.",
+        "front": "What terminal structure is formed by the union of the vas deferens ampulla and the seminal vesicle duct?",
+        "back": "The ejaculatory duct.",
         "page": 3
       },
       {
-        "front": "What forms the ejaculatory duct?",
-        "back": "The union of the terminal ampulla of the vas deferens and the duct of the seminal vesicle.",
-        "page": 4
-      },
-      {
-        "front": "How many lobes does the prostate have and what are they?",
+        "front": "How many lobes make up the prostate gland, and what are they?",
         "back": "5 lobes: median, right, left, anterior, and posterior lobes.",
         "page": 4
       },
       {
-        "front": "Why does prostate cancer commonly metastasize to the vertebral bodies?",
+        "front": "Why does prostate cancer frequently metastasize to the vertebral bodies?",
         "back": "Because the prostatic venous plexus is connected to the internal vertebral venous plexus by valveless veins.",
         "page": 4
       },
       {
-        "front": "What is the root of the penis formed of?",
-        "back": "A bulb and 2 crura.",
+        "front": "What clinical complication arises when the enlarged median lobe of the prostate pushes upward into the bladder?",
+        "back": "It forms the uvula vesicae and creates a pouch of stagnant urine that frequently gets infected (cystitis).",
         "page": 5
       },
       {
-        "front": "What are the names of the three erectile bodies of the penis?",
+        "front": "What erectile tissues comprise the body of the penis?",
         "back": "Two dorsal corpora cavernosa and one ventral corpus spongiosum.",
         "page": 6
       },
       {
-        "front": "Which artery is the sole source of arterial supply to the penis?",
-        "back": "Internal pudendal artery.",
+        "front": "Which arterial vessel provides the entire arterial blood supply to the penis?",
+        "back": "The internal pudendal artery.",
         "page": 6
       },
       {
-        "front": "Which nerve and nerve roots provide parasympathetic innervation for penile erection?",
-        "back": "Pelvic splanchnic nerves (nervi erigentes), specifically S2, 3, 4.",
+        "front": "What nerve fibers and segments mediate penile erection?",
+        "back": "Parasympathetic innervation via pelvic splanchnic nerves (nervi erigentes), specifically S2, S3, and S4.",
         "page": 6
       },
       {
-        "front": "What structure is responsible for mediating the cremasteric reflex?",
-        "back": "Genital branch of the genitofemoral nerve.",
+        "front": "What nerve mediates the cremasteric reflex?",
+        "back": "The genital branch of the genitofemoral nerve.",
         "page": 7
       },
       {
-        "front": "What is a varicocele?",
-        "back": "Dilated, tortuous, and engorged pampiniform venous plexus.",
-        "page": 7
-      },
-      {
-        "front": "What layer of the anterior abdominal wall gives rise to the cremaster muscle?",
-        "back": "Internal oblique muscle.",
+        "front": "From which abdominal wall layer is the cremaster muscle derived?",
+        "back": "The internal oblique muscle.",
         "page": 8
       }
     ],
     "mcqs": [
       {
-        "question": "A 24-year-old male is evaluated for a left-sided scrotal swelling that feels like a bag of worms and worsens with standing. Dilatation of which specific vascular network is responsible for this condition?",
+        "question": "A 35-year-old male presents with a left-sided varicocele. Which anatomical feature best accounts for the left-sided prevalence of this venous engorgement?",
         "options": [
-          "Prostatic venous plexus",
-          "Pampiniform plexus",
-          "Internal pudendal veins",
-          "Superficial external pudendal veins"
+          "The left testicular vein drains directly into the inferior vena cava at a sharp angle",
+          "The left testicular vein drains into the left renal vein",
+          "The left testicular artery originates from the internal iliac artery",
+          "The left spermatic cord lacks an internal spermatic fascia layer"
         ],
         "correctIndex": 1,
-        "explanation": "A varicocele involves the abnormal dilation, tortuosity, and engorgement of the pampiniform plexus of veins within the spermatic cord.",
+        "explanation": "The left pampiniform venous plexus drains into the left testicular vein, which empties into the left renal vein, unlike the right side which drains directly into the inferior vena cava, predisposing the left side to higher hydrostatic pressure and varicocele formation.",
+        "page": 2
+      },
+      {
+        "question": "During a radical prostatectomy, a surgeon must be cautious of the prostatic venous plexus. Into which major vascular structure do these veins primarily drain?",
+        "options": [
+          "Internal iliac vein",
+          "External iliac vein",
+          "Inferior vena cava",
+          "Femoral vein"
+        ],
+        "correctIndex": 0,
+        "explanation": "Venous drainage of the prostate forms the prostatic venous plexus, which drains into the internal iliac vein.",
+        "page": 4
+      },
+      {
+        "question": "A patient with benign prostatic hyperplasia (BPH) suffers from urinary retention and recurrent cystitis. Which part of the prostate typically enlarges to form a pouch of stagnant urine behind the urethral orifice?",
+        "options": [
+          "Anterior lobe",
+          "Median lobe",
+          "Right lateral lobe",
+          "Posterior lobe"
+        ],
+        "correctIndex": 1,
+        "explanation": "The enlarged median lobe pushes upward into the bladder as the uvula vesicae, creating a pouch of stagnant urine behind the urethral opening that easily becomes infected.",
+        "page": 5
+      },
+      {
+        "question": "A spinal cord injury patient loses the ability to achieve a physiological erection. Which nerve fibers and spinal levels are primarily responsible for mediating penile erection?",
+        "options": [
+          "Sympathetic fibers from T10-L2",
+          "Parasympathetic fibers from S2-S4 via pelvic splanchnic nerves",
+          "Somatic fibers from the pudendal nerve (S2-S4)",
+          "Sympathetic fibers from the inferior hypogastric plexuses"
+        ],
+        "correctIndex": 1,
+        "explanation": "Parasympathetic innervation mediates erection through the pelvic splanchnic nerves (nervi erigentes, S2, 3, 4), while sympathetic fibers mediate ejaculation.",
+        "page": 6
+      },
+      {
+        "question": "During a routine physical examination, a medical student strokes the superomedial aspect of a patient's thigh, eliciting elevation of the testis (cremasteric reflex). Which nerve is responsible for the motor response of this reflex?",
+        "options": [
+          "Ilioinguinal nerve",
+          "Genital branch of the genitofemoral nerve",
+          "Pudendal nerve",
+          "Femoral nerve"
+        ],
+        "correctIndex": 1,
+        "explanation": "The genital branch of the genitofemoral nerve supplies the cremasteric muscle and is responsible for the motor limb of the cremasteric reflex.",
         "page": 7
       },
       {
-        "question": "During a surgical procedure on the anterior abdominal wall and inguinal canal, a surgeon identifies the layer that gives rise to the internal spermatic fascia. Which abdominal wall structure is the direct embryonic derivative of this fascia?",
+        "question": "When tracing the pathway of sperm from production to ejaculation, which sequence of structures within the testis and genital ducts is correct?",
+        "options": [
+          "Seminal vesicle -> Rete testis -> Efferent ductules -> Epididymis",
+          "Seminiferous tubules -> Tubuli recti -> Rete testis -> Efferent ductules",
+          "Efferent ductules -> Tubuli recti -> Rete testis -> Epididymis",
+          "Rete testis -> Seminiferous tubules -> Vas deferens -> Epididymis"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sperm are produced in seminiferous tubules, flow into tubuli recti, enter the rete testis in the mediastinum testis, and then pass through efferent ductules into the epididymis.",
+        "page": 3
+      },
+      {
+        "question": "A surgical resident is identifying the layers of the spermatic cord during a hernia repair. Which abdominal wall layer gives rise to the internal spermatic fascia?",
         "options": [
           "External oblique muscle aponeurosis",
           "Internal oblique muscle",
@@ -959,120 +1014,60 @@
           "Extraperitoneal fatty tissue"
         ],
         "correctIndex": 2,
-        "explanation": "The internal spermatic fascia is derived from the transversalis fascia during testicular descent.",
+        "explanation": "The internal spermatic fascia is derived from the transversalis fascia, whereas the external spermatic fascia comes from the external oblique aponeurosis and the cremaster muscle comes from the internal oblique.",
         "page": 8
       },
       {
-        "question": "A patient experiences loss of the cremasteric reflex following trauma to the pelvis and groin. Which specific nerve and nerve root origin are primarily responsible for supplying the cremasteric muscle?",
+        "question": "A 60-year-old man presents with bone back pain and advanced prostate cancer. Metastasis to the vertebral column from the pelvic basin is best explained by anatomical connections between which two venous systems?",
         "options": [
-          "Ilioinguinal nerve (L1)",
-          "Genital branch of genitofemoral nerve (L1/L2)",
-          "Pelvic splanchnic nerves (S2-S4)",
-          "Pudendal nerve (S2-S4)"
+          "Prostatic venous plexus and internal vertebral venous plexus",
+          "Renal venous plexus and inferior vena cava",
+          "External iliac veins and superficial inguinal veins",
+          "Internal pudendal veins and great saphenous vein"
         ],
-        "correctIndex": 1,
-        "explanation": "The cremasteric reflex and cremasteric muscle are innervated by the genital branch of the genitofemoral nerve.",
-        "page": 7
-      },
-      {
-        "question": "An elderly patient with benign prostatic hyperplasia presents with urinary retention and an elevated median lobe of the prostate. What specific intravesical structure is formed by this median lobe enlargement, creating a pouch of stagnant urine?",
-        "options": [
-          "Colliculus seminalis",
-          "Uvula vesicae",
-          "Prostatic utricle",
-          "Sphincter vesicae"
-        ],
-        "correctIndex": 1,
-        "explanation": "The enlarged median lobe pushes upward into the bladder as the uvula vesicae, creating a pouch of stagnant urine behind the urethral orifice.",
-        "page": 5
-      },
-      {
-        "question": "A 60-year-old man is diagnosed with advanced carcinoma of the prostate with subsequent metastasis to the lumbar vertebrae without evidence of pulmonary involvement. What anatomical pathway best explains this metastatic spread?",
-        "options": [
-          "Direct lymphatic drainage to lumbar nodes",
-          "Valveless venous connections between the prostatic venous plexus and internal vertebral venous plexus",
-          "Arterial embolization via the testicular artery",
-          "Direct extension through the urogenital diaphragm"
-        ],
-        "correctIndex": 1,
-        "explanation": "The prostatic venous plexus connects directly to the internal vertebral venous plexus via valveless veins, facilitating direct metastasis to the vertebrae.",
+        "correctIndex": 0,
+        "explanation": "The prostatic venous plexus is connected to the internal vertebral venous plexus by valveless veins, facilitating the spread of pelvic cancer cells directly to the vertebrae.",
         "page": 4
       },
       {
-        "question": "Which of the following embryonic layers gives rise to the tunica vaginalis of the testis?",
+        "question": "Which of the following structures is located entirely on the ventral side of the male urethra within the shaft of the penis?",
         "options": [
-          "Transversalis fascia",
-          "External oblique aponeurosis",
-          "Peritoneum",
-          "Internal oblique muscle"
+          "Corpus cavernosum",
+          "Corpus spongiosum",
+          "Tunica albuginea of the crura",
+          "Deep dorsal artery"
         ],
-        "correctIndex": 2,
-        "explanation": "The peritoneum pushes down during testicular descent to form the processus vaginalis, which gives rise to the tunica vaginalis.",
-        "page": 8
-      },
-      {
-        "question": "During penile erection, parasympathetic fibers stimulate the erectile tissues. From which nerve source do these preganglionic parasympathetic fibers originate?",
-        "options": [
-          "Dorsal nerve of the penis",
-          "Ilioinguinal nerve",
-          "Pelvic splanchnic nerves (S2, 3, 4)",
-          "Inferior hypogastric plexus sympathetic fibers"
-        ],
-        "correctIndex": 2,
-        "explanation": "Parasympathetic innervation mediating erection is provided by the pelvic splanchnic nerves (nervi erigentes, S2, 3, 4).",
+        "correctIndex": 1,
+        "explanation": "The corpus spongiosum is the ventral erectile body that encloses the spongy urethra and expands distally to form the glans penis.",
         "page": 6
       },
       {
-        "question": "A medical student is tracing the flow of sperm from the seminiferous tubules to the exterior. Through which structures do sperm pass immediately after leaving the seminiferous tubules?",
+        "question": "A patient diagnosed with a hydrocele has an abnormal fluid collection within which specific layer surrounding the testis?",
         "options": [
-          "Rete testis",
-          "Tubuli recti",
-          "Efferent ductules",
-          "Epididymis"
+          "Cavity of the tunica vaginalis",
+          "Space between dartos muscle and Colles fascia",
+          "Internal spermatic fascia",
+          "Pampiniform venous plexus"
         ],
-        "correctIndex": 1,
-        "explanation": "Seminiferous tubules empty into tubuli recti, which lead into the rete testis located in the mediastinum testis.",
-        "page": 3
-      },
-      {
-        "question": "Where does the right testicular vein drain anatomically?",
-        "options": [
-          "Left renal vein",
-          "Inferior vena cava",
-          "Internal iliac vein",
-          "Internal pudendal vein"
-        ],
-        "correctIndex": 1,
-        "explanation": "The right testicular vein drains directly into the inferior vena cava, whereas the left testicular vein drains into the left renal vein.",
-        "page": 2
-      },
-      {
-        "question": "Where do the lymphatic vessels of the testis ultimately drain?",
-        "options": [
-          "Superficial inguinal lymph nodes",
-          "Deep inguinal lymph nodes",
-          "Lateral aortic (lumbar) lymph nodes",
-          "Internal iliac lymph nodes"
-        ],
-        "correctIndex": 2,
-        "explanation": "Lymphatic drainage of the testis goes to the lateral aortic (lumbar) lymph nodes, unlike the scrotum which drains to superficial inguinal nodes.",
-        "page": 2
+        "correctIndex": 0,
+        "explanation": "A hydrocele is a collection of fluid specifically in the cavity of the tunica vaginalis.",
+        "page": 7
       }
     ],
     "clinicalCase": {
-      "stem": "A 68-year-old man presents to the urology clinic with a 6-month history of progressive urinary hesitancy, weak urinary stream, and nocturia. Rectal examination reveals a symmetrically enlarged, firm, non-tender prostate gland with a median sulcus. Serum PSA is mildly elevated, but subsequent biopsy is negative for malignancy, confirming benign prostatic hyperplasia (BPH). A pelvic MRI is ordered to evaluate urinary tract architecture.",
+      "stem": "A 68-year-old man presents to the urology clinic with complaints of progressive urinary hesitancy, a weak urinary stream, nocturia, and a sensation of incomplete bladder emptying over the past year. Digital rectal examination reveals a symmetrically enlarged, firm, non-tender prostate gland with a smooth surface. Pelvic ultrasound reveals an enlarged median lobe projecting into the bladder cavity, creating a post-void residual urine pouch. Further imaging is ordered to rule out bone metastasis due to a significantly elevated prostate-specific antigen (PSA).",
       "questions": [
         {
-          "question": "Which specific lobe of the prostate is particularly prone to pushing upward into the bladder, forming the uvula vesicae and creating a pouch of stagnant urine?",
-          "answer": "Enlarged median lobe"
+          "question": "What is the anatomical term for the projection of the enlarged median lobe into the bladder base, and what secondary local complication does it commonly cause?",
+          "answer": "It is called the uvula vesicae. It creates a pouch of stagnant urine behind the urethral orifice that frequently leads to infection (cystitis)."
         },
         {
-          "question": "Compression of which specific anatomical structure passing through the prostate leads to the patient's urinary symptoms?",
-          "answer": "Prostatic urethra"
+          "question": "How does the local venous drainage of the prostate explain why clinicians must evaluate for potential vertebral metastasis in advanced prostate cancer?",
+          "answer": "The prostatic venous plexus communicates directly with the internal vertebral venous plexus via valveless veins, allowing tumor cells to metastasize easily to the vertebral bodies."
         },
         {
-          "question": "If this patient had malignant prostatic carcinoma instead of BPH, what anatomical venous network and valve status would explain potential metastasis to the vertebral column?",
-          "answer": "Prostatic venous plexus connected via valveless veins to the internal vertebral venous plexus"
+          "question": "Compression of which specific part of the male urinary tract by the hyperplastic prostate is directly responsible for this patient's obstructive urinary symptoms?",
+          "answer": "The prostatic urethra."
         }
       ],
       "pages": [
@@ -1145,6 +1140,13 @@
     ],
     "explained": 8,
     "warned": 0,
-    "missing": 0
+    "missing": 0,
+    "clampedPages": 0,
+    "figureCheck": {
+      "checked": 1,
+      "missingLabels": [
+        7
+      ]
+    }
   }
 }

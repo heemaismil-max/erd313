@@ -15,14 +15,14 @@
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
     "promptVersions": {
-      "explain": "explain.v2.md",
+      "explain": "explain.v6.md",
       "synthesize": "synthesize.v1.md"
     },
-    "finishedAt": "2026-12-27T08:20:18.579Z",
+    "finishedAt": "2026-12-27T08:45:06.571Z",
     "requests": 5,
     "usage": {
-      "inputTokens": 23397,
-      "outputTokens": 14847,
+      "inputTokens": 7751,
+      "outputTokens": 4565,
       "thoughtTokens": 0
     }
   },
@@ -729,8 +729,8 @@
   ],
   "warnings": [],
   "synthesis": {
-    "overview": "This lecture covers the complete anatomy of the female reproductive system, including internal and external genitalia. It details the structure, relationships, vascular supply, and lymphatic drainage of the ovaries, uterine tubes, uterus, vagina, and female breast. In addition, it reviews clinical correlations such as ectopic pregnancy, surgical hazards involving the ureter, abnormal uterine positions, and key signs of breast carcinoma.",
-    "mindMap": "- Female Reproductive System\n  - Internal Genital Organs\n    - Ovary\n      - Structure & Location\n      - Blood Supply & Lymphatics\n    - Uterine Tube\n      - Parts (Infundibulum, Ampulla, Isthmus, Intramural)\n      - Clinical Relevance (Ectopic Pregnancy)\n    - Uterus\n      - Parts (Fundus, Body, Cervix)\n      - Position (Anteverted, Anteflexed)\n      - Supports & Blood Supply\n      - Clinical/Abnormal Positions (Retroversion, Retroflexion, Prolapse)\n    - Vagina\n      - Walls & Fornices\n      - Vasculature & Lymphatics\n  - External Genital Organs (Vulva)\n    - Mons Pubis, Labia Majora, Labia Minora\n    - Clitoris & Vestibule\n    - Greater Vestibular (Bartholin's) Glands\n  - Female Breast\n    - Structure & Mammary Glands\n    - Location & Retromammary Space\n    - Blood Supply & Lymphatic Drainage\n    - Pathology (Peau d'orange, Fixation)",
+    "overview": "This lecture provides a comprehensive overview of the anatomy of the female reproductive system, covering both internal and external genital organs as well as the female breast. It details the precise structural features, peritoneal relations, vascular supply, venous drainage, lymphatic pathways, and crucial surgical relationships of the ovaries, uterine tubes, uterus, vagina, vulva, and mammary glands, accompanied by key clinical correlations.",
+    "mindMap": "- Female Reproductive System\n  - Internal Genital Organs\n    - Ovary\n      - Structure & Location (Almond-shaped, 3x2 cm)\n      - Vascular Supply & Drainage (Ovarian artery from aorta, right vein to IVC, left vein to left renal vein)\n      - Clinical relation (Ureter medial to suspensory ligament)\n    - Uterine Tube\n      - Parts (Infundibulum with fimbriae, ampulla, isthmus, intramural)\n      - Site of fertilization (Ampulla)\n      - Ectopic pregnancy risk\n    - Uterus\n      - Parts (Fundus, Body, Cervix)\n      - Normal position (Anteverted and anteflexed)\n      - Supports (Cardinal, pubocervical, sacrocervical ligaments, diaphragms, perineal body)\n      - Vascular relation (Uterine artery crosses superior to ureter)\n    - Vagina\n      - Structure (Fibromuscular tube, 4 fornices)\n      - Relations (Anterior bladder/urethra, posterior rectovaginal pouch and rectum)\n  - External Genital Organs (Vulva)\n    - Mons Pubis\n    - Labia Majora and Minora\n    - Clitoris\n    - Vestibule and Greater Vestibular (Bartholin's) Glands\n  - Female Breast\n    - Structure (Mammary gland, 15-20 lobes, lactiferous ducts, nipple, areola)\n    - Location (Pectoralis major/serratus anterior, retromammary space)\n    - Blood Supply (Internal thoracic, lateral thoracic, thoracoacromial arteries)\n    - Lymphatic Drainage (75% to anterior axillary nodes, risk of Peau d'orange in carcinoma)",
     "glossary": [
       {
         "en": "Ovary",
@@ -787,20 +787,12 @@
         ]
       },
       {
-        "en": "Mesovarium",
-        "ar": "مساق المبيض",
-        "simpleDefinition": "The portion of the broad ligament of the uterus that suspends the ovary.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
         "en": "ovarian artery",
         "ar": "شريان المبيض",
         "simpleDefinition": "Arterial supply originating from the abdominal aorta to the ovary.",
         "confidence": "high",
         "pages": [
+          2,
           6
         ]
       },
@@ -823,30 +815,12 @@
         ]
       },
       {
-        "en": "Ectopic pregnancy",
-        "ar": "حمل خارج الرحم",
-        "simpleDefinition": "Implantation of the fertilized ovum outside the uterine cavity, commonly in the uterine tube.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
         "en": "Cervix",
         "ar": "عنق الرحم",
         "simpleDefinition": "The lower, narrow portion of the uterus opening into the vagina.",
         "confidence": "high",
         "pages": [
           5
-        ]
-      },
-      {
-        "en": "arbor vitae uteri",
-        "ar": "شجرة حياة الرحم",
-        "simpleDefinition": "Fold-like mucosal patterns inside the cervical canal.",
-        "confidence": "high",
-        "pages": [
-          6
         ]
       },
       {
@@ -891,15 +865,8 @@
         "simpleDefinition": "Tube carrying urine from kidney to bladder.",
         "confidence": "high",
         "pages": [
-          6
-        ]
-      },
-      {
-        "en": "pouch of Douglas",
-        "ar": "جيب دوغلاس",
-        "simpleDefinition": "Rectouterine pouch between the uterus and rectum.",
-        "confidence": "high",
-        "pages": [
+          2,
+          6,
           7
         ]
       },
@@ -922,48 +889,12 @@
         ]
       },
       {
-        "en": "uterine prolapse",
-        "ar": "هبوط الرحم",
-        "simpleDefinition": "Descent of the uterus down into or outside the vaginal canal.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
         "en": "4 fornices",
         "ar": "الأقبية الأربعة",
         "simpleDefinition": "Recesses formed at the top of the vagina around the cervix.",
         "confidence": "high",
         "pages": [
           9
-        ]
-      },
-      {
-        "en": "perineal body",
-        "ar": "الجسم العجاني",
-        "simpleDefinition": "Fibromuscular node at the center of the perineum.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "labia majora",
-        "ar": "الشفرين الكبيرين",
-        "simpleDefinition": "Outer skin folds of the external genitalia.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "labia minora",
-        "ar": "الشفرين الصغيرين",
-        "simpleDefinition": "Inner hairless skin folds flanking the vaginal vestibule.",
-        "confidence": "high",
-        "pages": [
-          10
         ]
       },
       {
@@ -1014,8 +945,8 @@
     ],
     "flashcards": [
       {
-        "front": "What are the dimensions and normal shape of the ovary before puberty?",
-        "back": "Almond-shaped, 3 by 2 cm, and smooth before puberty.",
+        "front": "What are the dimensions and shape of a normal adult ovary?",
+        "back": "Almond-shaped, measuring 3 by 2 cm.",
         "page": 2
       },
       {
@@ -1024,33 +955,28 @@
         "page": 2
       },
       {
-        "front": "Which critical structure runs just medial to the suspensory ligament of the ovary?",
+        "front": "What critical structure runs immediately medial to the suspensory ligament of the ovary?",
         "back": "The ureter.",
         "page": 2
       },
       {
-        "front": "What is the typical site of fertilization within the uterine tube?",
-        "back": "The ampulla.",
+        "front": "What is the usual site of fertilization in the female reproductive tract?",
+        "back": "The ampulla of the uterine tube.",
         "page": 4
       },
       {
-        "front": "What pathological consequence results from an ectopic pregnancy in the uterine tube?",
-        "back": "Rupture of the tube and profuse, life-threatening bleeding from the uterine and ovarian arteries.",
+        "front": "What complication arises if a fertilized ovum implants in the uterine tube?",
+        "back": "Ectopic pregnancy, leading to tubal rupture and profuse hemorrhage.",
         "page": 4
       },
       {
-        "front": "What organ lies directly on the anterior (vesical) surface of the body of the uterus?",
+        "front": "Which organ relates directly to the anterior (vesical) surface of the body of the uterus?",
         "back": "The urinary bladder.",
         "page": 5
       },
       {
-        "front": "What is the normal resting position of the uterus?",
+        "front": "What is the normal position of the uterus?",
         "back": "Anteverted and anteflexed.",
-        "page": 6
-      },
-      {
-        "front": "Name the supporting ligaments of the uterus.",
-        "back": "Pubocervical, sacrocervical, and Mackenrodt's (cardinal/transverse) ligaments, alongside the pelvic and urogenital diaphragms and perineal body.",
         "page": 6
       },
       {
@@ -1059,18 +985,18 @@
         "page": 6
       },
       {
-        "front": "What is the anatomical relationship between the ureter and the uterine artery near the cervix?",
-        "back": "The ureter passes inferior to the uterine artery ('water under the bridge').",
+        "front": "What is the anatomical relationship between the uterine artery and the ureter near the cervix?",
+        "back": "The uterine artery passes superior to the ureter ('water under the bridge').",
         "page": 7
       },
       {
-        "front": "What defines uterine retroversion?",
-        "back": "The fundus and body are bent backward into the rectouterine pouch (pouch of Douglas).",
+        "front": "What term describes the backward bending of the uterine body on the cervix?",
+        "back": "Retroflexion.",
         "page": 7
       },
       {
-        "front": "How many fornices does the vagina possess?",
-        "back": "Four fornices (anterior, posterior, and two lateral).",
+        "front": "How many fornices does the vagina possess, and what are they?",
+        "back": "Four fornices: anterior, posterior, and two lateral.",
         "page": 9
       },
       {
@@ -1085,176 +1011,171 @@
       },
       {
         "front": "Where do the ducts of the greater vestibular (Bartholin's) glands open?",
-        "back": "Close to the lateral sides of the vaginal orifice within the vestibule.",
+        "back": "Close to the lateral sides of the vaginal orifice in the vestibule.",
         "page": 10
       },
       {
-        "front": "How many lobes does the non-capsulated mammary gland contain?",
-        "back": "15-20 lobes.",
+        "front": "How many lobes typically compose the non-capsulated mammary gland?",
+        "back": "15 to 20 lobes.",
         "page": 11
       },
       {
-        "front": "What anatomical layer permits the breast to move freely over underlying deep fascia?",
-        "back": "The retromammary (submammary) space.",
+        "front": "What tissue plane allows the female breast to move freely over the underlying muscles?",
+        "back": "The retromammary (or submammary) space.",
         "page": 11
       },
       {
-        "front": "What are the three primary arterial supplies to the female breast?",
-        "back": "Internal thoracic artery, lateral thoracic artery, and thoracoacromial artery.",
-        "page": 11
-      },
-      {
-        "front": "Where does 75% of the lymph from the central and lateral parts of the breast drain?",
-        "back": "Into the anterior (pectoral) axillary lymph nodes.",
+        "front": "Where does the majority (75%) of the breast lymphatic drainage flow?",
+        "back": "Into the anterior axillary (pectoral) lymph nodes.",
         "page": 12
       },
       {
-        "front": "What causes the 'Peau d'orange' appearance in breast carcinoma?",
-        "back": "Contraction of the interlobar fibrous strands (suspensory ligaments) producing dimpling or pitting of the skin.",
+        "front": "What causes the 'Peau d'orange' skin appearance in breast carcinoma?",
+        "back": "Contraction of interlobar fibrous strands (suspensory ligaments).",
         "page": 12
       }
     ],
     "mcqs": [
       {
-        "question": "During a pelvic surgery, a surgeon needs to ligate the ovarian vessels within the suspensory ligament of the ovary. Which nearby structure must be carefully identified and protected to avoid severe urinary tract injury?",
+        "question": "A surgeon performing an oophorectomy must be extremely careful to protect which vital structure that courses just medial to the suspensory ligament of the ovary?",
         "options": [
           "Uterine artery",
           "Ureter",
-          "Round ligament of the uterus",
-          "Obturator nerve"
+          "Internal iliac vein",
+          "Round ligament of the uterus"
         ],
         "correctIndex": 1,
-        "explanation": "The ureter courses just medial to the suspensory ligament of the ovary and is at direct risk during vascular ligation.",
+        "explanation": "The ureter courses just medial to the suspensory ligament of the ovary and is at high risk of iatrogenic injury during ligation of ovarian vessels.",
         "page": 2
       },
       {
-        "question": "A 28-year-old patient presents with acute abdominal pain and hemodynamic instability. Diagnostic imaging reveals a tubal ectopic pregnancy. In which segment of the uterine tube does fertilization and subsequent common implantation failure usually occur?",
+        "question": "During a routine pelvic examination, a clinician notes the typical anatomical orientation of a healthy uterus. What defines this normal position?",
         "options": [
-          "Infundibulum",
-          "Ampulla",
-          "Isthmus",
-          "Intramural part"
+          "Retroverted and retroflexed",
+          "Anteverted and anteflexed",
+          "Axially aligned with the vagina",
+          "Tilted laterally towards the broad ligament"
         ],
         "correctIndex": 1,
-        "explanation": "The ampulla is the widest section of the uterine tube and is the usual site of fertilization.",
-        "page": 4
-      },
-      {
-        "question": "A medical student is reviewing pelvic relations and notes the precise crossing of the uterine artery and the ureter near the lateral border of the cervix. What is their relative anatomical orientation?",
-        "options": [
-          "The ureter passes superior to the uterine artery.",
-          "The ureter passes inferior to the uterine artery.",
-          "The uterine artery passes posterior to the ureter.",
-          "They run parallel without crossing."
-        ],
-        "correctIndex": 1,
-        "explanation": "The ureter passes inferior to the uterine artery, summarized clinically as 'water under the bridge'.",
-        "page": 7
-      },
-      {
-        "question": "A 45-year-old woman is evaluated for uterine descensus (prolapse). Which of the following anatomical structures does NOT provide direct support to keep the uterus in its normal position?",
-        "options": [
-          "Mackenrodt's ligament",
-          "Pubocervical ligament",
-          "Broad ligament",
-          "Pelvic diaphragm"
-        ],
-        "correctIndex": 2,
-        "explanation": "The broad ligament provides no structural support to the uterus; support is provided by the cardinal, pubocervical, and sacrocervical ligaments alongside the pelvic and urogenital diaphragms and perineal body.",
+        "explanation": "The normal uterus is anteverted (bent forward relative to the vagina at ~90 degrees) and anteflexed (uterine body bent forward relative to the cervix at the internal os).",
         "page": 6
       },
       {
-        "question": "A patient presents with a retroverted uterus. How is the anatomical axis of the uterus altered in this condition relative to the pelvis?",
+        "question": "A 28-year-old female presents with an acute abdomen and severe internal bleeding due to a ruptured ectopic pregnancy. In which segment of the uterine tube does fertilization and subsequent tubal implantation most commonly occur?",
         "options": [
-          "The fundus and body are bent backward into the rectouterine pouch.",
-          "The body is bent forward excessively over the bladder.",
-          "The uterine body is twisted along its vertical axis.",
-          "The angle between the vagina and the cervix is obliterated completely."
+          "Infundibulum",
+          "Isthmus",
+          "Ampulla",
+          "Intramural part"
+        ],
+        "correctIndex": 2,
+        "explanation": "The ampulla is the widest part of the uterine tube and is the usual site for fertilization.",
+        "page": 4
+      },
+      {
+        "question": "While tracing the path of the uterine artery during pelvic surgery, a resident recalls the mnemonic 'water under the bridge'. What does this refer to regarding relative positions?",
+        "options": [
+          "The ureter passes inferior to the uterine artery near the cervix",
+          "The uterine vein passes inferior to the ovarian artery",
+          "The ureter passes superior to the uterine artery",
+          "The round ligament crosses superficial to the ovarian vessels"
         ],
         "correctIndex": 0,
-        "explanation": "Retroversion is characterized by the fundus and body of the uterus being bent backward into the rectouterine pouch (pouch of Douglas).",
+        "explanation": "The uterine artery crosses superior to the ureter near the cervix, meaning the ureter ('water') is inferior ('under the bridge').",
         "page": 7
       },
       {
-        "question": "While examining the female external genitalia, a resident observes the homologue to the male scrotum. Which structure matches this description?",
+        "question": "A 45-year-old woman is evaluated for advanced breast cancer. The physician notes pitting and dimpling of the skin, termed Peau d'orange. This sign is caused by the involvement of which structure?",
         "options": [
-          "Labia minora",
-          "Labia majora",
-          "Clitoris",
-          "Vestibule"
-        ],
-        "correctIndex": 1,
-        "explanation": "The labia majora are skin and fatty folds homologous to the male scrotum.",
-        "page": 10
-      },
-      {
-        "question": "A surgeon performing a partial mastectomy notes the layer that allows the breast to move freely over the deep pectoral fascia. What is this space called?",
-        "options": [
+          "Lactiferous ducts",
           "Retromammary space",
-          "Perineal pouch",
-          "Rectouterine space",
-          "Vesico-uterine space"
-        ],
-        "correctIndex": 0,
-        "explanation": "The retromammary space (or submammary space) consists of loose areolar tissue that separates the mammary gland from the deep fascia of underlying muscles, allowing free mobility.",
-        "page": 11
-      },
-      {
-        "question": "In a patient with advanced breast carcinoma, metastatic spread typically targets regional lymph nodes first. From the central and lateral parts of the mammary gland, where does 75% of the lymphatic drainage flow?",
-        "options": [
-          "Internal thoracic nodes",
-          "Anterior axillary lymph nodes",
-          "Apical group of axillary nodes",
-          "Subdiaphragmatic lymphatics"
-        ],
-        "correctIndex": 1,
-        "explanation": "75% of the lymph from the central and lateral parts of the breast drains directly into the anterior axillary (pectoral) nodes.",
-        "page": 12
-      },
-      {
-        "question": "A patient with breast cancer exhibits 'Peau d'orange' skin changes over the tumor site. What is the underlying pathophysiological mechanism for this finding?",
-        "options": [
-          "Infection of the Bartholin's glands",
-          "Contraction of interlobar fibrous strands (suspensory ligaments)",
-          "Obstruction of the lactiferous ducts by milk stasis",
-          "Direct infiltration of the retromammary space"
-        ],
-        "correctIndex": 1,
-        "explanation": "Contraction of the interlobar fibrous strands pulls on the skin, producing dimpling or pitting known as Peau d'orange.",
-        "page": 12
-      },
-      {
-        "question": "Where do the greater vestibular (Bartholin's) glands empty their mucus secretions?",
-        "options": [
-          "Directly into the uterine cavity",
-          "Into the cervical canal near the external os",
-          "Into the vaginal vestibule close to the lateral sides of the vaginal orifice",
-          "Into the superior fornix of the vagina"
+          "Interlobar fibrous strands (suspensory ligaments)",
+          "Pectoralis major fascia"
         ],
         "correctIndex": 2,
-        "explanation": "The ducts of the greater vestibular glands open close to the lateral sides of the vaginal orifice within the vestibule.",
+        "explanation": "Contraction of the interlobar fibrous strands in breast carcinoma leads to the characteristic dimpling or pitting known as Peau d'orange.",
+        "page": 12
+      },
+      {
+        "question": "Where does the venous drainage of the left ovary primarily empty in a normal human anatomy?",
+        "options": [
+          "Inferior vena cava directly",
+          "Left renal vein",
+          "Left internal iliac vein",
+          "Left uterine vein"
+        ],
+        "correctIndex": 1,
+        "explanation": "The right ovarian vein drains into the inferior vena cava, while the left ovarian vein drains into the left renal vein.",
+        "page": 2
+      },
+      {
+        "question": "Which of the following ligaments provides structural support and helps maintain the uterus in its normal pelvic position?",
+        "options": [
+          "Broad ligament",
+          "Suspensory ligament of the ovary",
+          "Mackenrodt's (cardinal) ligament",
+          "Ovarian round ligament"
+        ],
+        "correctIndex": 2,
+        "explanation": "Mackenrodt's (cardinal/transverse cervical) ligament, along with the pubocervical and sacrocervical ligaments, provides vital support to the uterus. The broad ligament offers no support.",
+        "page": 6
+      },
+      {
+        "question": "A medical student is examining the anatomical relations of the vagina. Which statement correctly describes the posterior wall of the vagina?",
+        "options": [
+          "It is 7.5 cm long and relates to the urinary bladder.",
+          "Its lower fourth is separated from the anal canal by the perineal body.",
+          "It is completely covered by the peritoneum of the vesico-uterine pouch.",
+          "It has no relation to the rectum."
+        ],
+        "correctIndex": 1,
+        "explanation": "The posterior wall of the vagina is about 9 cm long; its upper fourth relates to the rectovaginal pouch, middle two-fourths to the rectum, and lower fourth is separated from the anal canal by the perineal body.",
+        "page": 9
+      },
+      {
+        "question": "During embryological discussion of external genitalia, the labia majora are noted to be homologous to which male anatomical structure?",
+        "options": [
+          "Penis",
+          "Scrotum",
+          "Bulbourethral glands",
+          "Testis"
+        ],
+        "correctIndex": 1,
+        "explanation": "The labia majora are homologous to the male scrotum.",
         "page": 10
+      },
+      {
+        "question": "What is the primary lymphatic drainage destination for 75% of the female breast (specifically the central and lateral parts)?",
+        "options": [
+          "Internal thoracic (parasternal) nodes",
+          "Superficial inguinal nodes",
+          "Anterior axillary (pectoral) lymph nodes",
+          "Lumbar lumbar nodes"
+        ],
+        "correctIndex": 2,
+        "explanation": "75% of the lymph from the central and lateral parts of the breast drains into the anterior axillary lymph nodes.",
+        "page": 12
       }
     ],
     "clinicalCase": {
-      "stem": "A 45-year-old female presents to the clinic complaining of a firm, dimpled mass in the upper outer quadrant of her left breast, accompanied by localized skin changes resembling orange peel (Peau d'orange). Diagnostic imaging and core needle biopsy confirm breast carcinoma. Pre-surgical planning requires a thorough review of the breast's anatomical borders, lymphatic pathways, and retromammary relationships.",
+      "stem": "A 48-year-old female presents to the gynecology clinic complaining of a persistent pelvic pressure sensation and a feeling of heaviness. Pelvic examination reveals uterine descent toward the vaginal canal, indicating uterine prolapse due to weakened pelvic supports. A subsequent surgical intervention is planned.",
       "questions": [
         {
-          "question": "What anatomical structure is responsible for the classic Peau d'orange skin dimpling seen in this patient's presentation?",
-          "answer": "Contraction of the interlobar fibrous strands (suspensory ligaments)."
+          "question": "Name two major suspensory ligaments of the uterus that provide structural support, and state whether the broad ligament contributes to this support.",
+          "answer": "Mackenrodt's (cardinal/transverse cervical) ligaments, pubocervical ligaments, and sacrocervical ligaments provide support. The broad ligament offers no support."
         },
         {
-          "question": "If the tumor invades the loose areolar tissue plane directly posterior to the mammary gland, what specific complication or clinical sign might be observed during physical examination?",
-          "answer": "Fixation of the breast to the underlying chest wall muscles and fascia due to invasion of the retromammary (submammary) space."
+          "question": "During the surgical procedure, the surgeon must ligate the uterine artery near the cervix. What is the critical anatomical relationship between the uterine artery and the ureter at this site?",
+          "answer": "The uterine artery crosses superior to the ureter ('water under the bridge'), meaning the ureter is inferior and must be actively protected."
         },
         {
-          "question": "Given that the tumor is located in the lateral quadrant of the breast, which group of regional lymph nodes receives the majority (75%) of the lymphatic drainage from this region?",
-          "answer": "Anterior (pectoral) axillary lymph nodes."
+          "question": "Where does the venous drainage of the uterus ultimately empty?",
+          "answer": "The uterine veins drain into the internal iliac veins."
         }
       ],
       "pages": [
-        11,
-        12
+        6,
+        7
       ],
       "label": "AI-generated practice case"
     }
@@ -1348,6 +1269,16 @@
     ],
     "explained": 12,
     "warned": 0,
-    "missing": 0
+    "missing": 0,
+    "clampedPages": 0,
+    "figureCheck": {
+      "checked": 5,
+      "missingLabels": [
+        6,
+        10,
+        11,
+        12
+      ]
+    }
   }
 }
