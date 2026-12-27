@@ -7,8 +7,12 @@
 //   The question data keeps stable names but is scoped to the build by the cache name itself: a new
 //   build starts an empty cache and refetches, so within a build the cached copy is always the
 //   right one and needs no request at all.
-const CACHE = 'erd313-v304';
-const CORE = ["./","./main.js?v=304","./main.css?v=304","./chunk-M2LNCUF7.js","./chunk-KFGQASWJ.js","./data/index.csv","./manifest.json"];
+const CACHE = 'erd313-v308';
+// The recordings live in their own cache, whose name does not carry the build number: a new build
+// must not make him download yesterday's lecture again. Their URL carries the recording's own size
+// in bytes, so a re-recorded file is a different URL and finds an empty slot by itself.
+const AUDIO = CACHE.replace(/-v[0-9]+$/, '-audio');
+const CORE = ["./","./main.js?v=308","./main.css?v=308","./chunk-M2LNCUF7.js","./chunk-KFGQASWJ.js","./data/index.csv","./manifest.json"];
 
 // A sign-in return, a magic link, a recovery link: never cached, never answered from a cache. These
 // are one-time secrets, and a cached copy of one is a link that has already been used.
@@ -29,7 +33,7 @@ self.addEventListener('message', (e) => {
 self.addEventListener('activate', (e) => {
   // The origin is shared with other sites: only our own old caches are removed.
   e.waitUntil(caches.keys()
-    .then((keys) => Promise.all(keys.filter((k) => k.startsWith('erd313-') && k !== CACHE).map((k) => caches.delete(k))))
+    .then((keys) => Promise.all(keys.filter((k) => k.startsWith('erd313-') && k !== CACHE && k !== AUDIO).map((k) => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
@@ -41,6 +45,43 @@ self.addEventListener('fetch', (e) => {
   // Only our own files, never the accounts server, and never a sign-in return address.
   if (e.request.method !== 'GET' || !url.href.startsWith(self.registration.scope)) return;
   if (AUTH_PARAMS.some((p) => url.searchParams.has(p))) return;
+
+  // A lecture recording: kept in its own cache, which no build clears, and answered with real byte
+  // ranges so the player can still seek and still resume where he left off. A media element always
+  // asks with a Range header; a partial answer cannot be stored usefully, so the file is fetched
+  // whole the first time and the slices are cut from the stored copy afterwards. The URL carries the
+  // recording's own size, so a re-recorded file is a different URL and finds an empty slot by itself.
+  if (url.pathname.includes('/data/explain/audio/')) {
+    e.respondWith((async () => {
+      const cache = await caches.open(AUDIO);
+      let full = await cache.match(e.request, { ignoreVary: true });
+      if (!full) {
+        const plain = new Request(e.request.url, { method: 'GET', credentials: 'same-origin' });
+        const res = await fetch(plain).catch(() => null);
+        if (!res || !res.ok) return res || Response.error();
+        e.waitUntil(cache.put(e.request, res.clone()).catch(() => {}));
+        full = res;
+      }
+      const type = full.headers.get('content-type') || 'audio/mp4';
+      const range = e.request.headers.get('range');
+      const m = range && /^bytes=(\d*)-(\d*)$/.exec(range.trim());
+      if (!m) return full;
+      const body = await full.clone().arrayBuffer();
+      const size = body.byteLength;
+      const start = m[1] ? Number(m[1]) : 0;
+      const end = m[2] ? Math.min(Number(m[2]), size - 1) : size - 1;
+      if (start >= size || start > end) return new Response(null, { status: 416, headers: { 'content-range': `bytes */${size}` } });
+      return new Response(body.slice(start, end + 1), {
+        status: 206,
+        headers: {
+          'content-type': type, 'accept-ranges': 'bytes',
+          'content-range': `bytes ${start}-${end}/${size}`,
+          'content-length': String(end - start + 1),
+        },
+      });
+    })());
+    return;
+  }
 
   if (e.request.mode === 'navigate') {
     e.respondWith(fetch(e.request).then((res) => {
