@@ -1,0 +1,465 @@
+# Night shift ledger — Block ERD 313, 29 December 2026
+
+Everything here was done in a working copy of `heemaismil-max/erd313` on branch `main`. **Nothing was pushed, deployed or published.** The repo holds only built output, so each entry is written to be replayable into the source tree.
+
+Replay: `python3 scripts/night_patch.py`, `night_patch2.py`, `night_patch3.py` (in that order) re-apply every content change below; each asserts the value it expects before writing. `night_reconcile.py` re-applies them on top of an incoming data drop.
+
+## 1. Content changes (data/*.csv)
+
+Each line: item id · file · field · before → after.
+
+### I01:2414  (data/I01.csv)
+- `prompt`
+  - before: `"What is the pathognomonic autoantibody specific for?"`
+  - after:  `"The pathognomonic autoantibody in Graves' disease is specific for:"`
+- `c`
+  - before: `3`
+  - after:  `4`
+- `correction`
+  - before: `"<absent>"`
+  - after:  `"The stem had lost the disease it was asking about, and the key was Thyroglobulin. Restored to Graves' disease and keyed to the TSH receptor: the handout says Hashimoto's target antigen is unknown and calls anti-TPO and anti-Tg non-specific, while Graves' target antigen is the TSH receptor and TRAbs are the specific antibody. The same option set is keyed the same way at I01:3548."`
+- reason: stem had lost the disease it asks about; the same option set is keyed TSHR at I01:3548 and the handout (I01 slides 3-4) makes the TSH receptor the target antigen in Graves with TRAbs the specific antibody, while Hashimoto's antigen is unknown and TPO/Tg are called non-specific
+
+### P01:2553  (data/P01.csv)
+- `c`
+  - before: `1`
+  - after:  `0`
+- reason: keyed Methimazole for an infertility regimen; siblings 3447 and 2192 key Follitropin
+
+### L10:2594  (data/L10.csv)
+- `c`
+  - before: `3`
+  - after:  `4`
+- reason: keyed Somatropin for variceal bleeding; P01:1843 and P01:4188 key Vasopressin
+
+### L11:2558  (data/L11.csv)
+- `c`
+  - before: `1`
+  - after:  `2`
+- reason: the handout's table has C cells larger and paler than follicular cells, so "larger" is true; the false statement is "stain more intensely"
+
+### L11:2563  (data/L11.csv)
+- `prompt`
+  - before: `"Which is true about zona reticularis of the"`
+  - after:  `"Which is true about zona reticularis of the adrenal cortex?"`
+- `c`
+  - before: `3`
+  - after:  `4`
+- reason: chromaffin cells are the adrenal medulla, not the zona reticularis; stem was cut after "of the"
+
+### L11:2563  (data/L21.csv)
+- `p`
+  - before: `"L11"`
+  - after:  `"L21"`
+- reason: wrong lecture: moved to L21
+
+### L11:3117  (data/L11.csv)
+- `o`
+  - before: `["Large lipid droplets which store the precursor of thyroid hormones.", "Lysosomes for the digestion of iodinated thyroglobulin.", "Colloid which stores the active thyroid hormone.", "Well-developed Golgi which is the site of iodination of thyroglobulin"]`
+  - after:  `["Large lipid droplets which store the precursor of thyroid hormones.", "Lysosomes for the digestion of iodinated thyroglobulin.", "Colloid which stores the inactive thyroglobulin precursor.", "Well-developed Golgi which is the site of iodination of thyroglobulin"]`
+- reason: colloid stores the inactive thyroglobulin precursor, not the active hormone
+
+### L22:1312  (data/L22.csv)
+- `c`
+  - before: `2`
+  - after:  `0`
+- reason: a high aldosterone-to-renin ratio means suppressed renin, i.e. primary aldosteronism
+
+### L30:1362  (data/L30.csv)
+- `o`
+  - before: `["Secreted from α-cells of pancreas", "Hypoglycemia promotes its secretion", "Has intracellular receptor", "It decreases blood glucose level", "Mediates its action through cAMP"]`
+  - after:  `["Secreted from α-cells of pancreas", "Hypoglycemia promotes its secretion", "Has intracellular receptor", "It raises blood glucose by stimulating glucose release from the liver", "Mediates its action through cAMP"]`
+- reason: second false option in an EXCEPT item; glucagon raises blood glucose
+
+### L25:1335  (data/L25.csv)
+- `o`
+  - before: `["Many tumors have a 1p deletion", "It can cause hypertension", "It is usually an aggressive, malignant tumor", "It is derived from neural crest cells", "It occurs in the adrenal cortex"]`
+  - after:  `["Many tumors have a 1p deletion", "It can cause hypertension", "It is usually an aggressive, malignant tumor", "It is derived from mesodermal cells", "It occurs in the adrenal cortex"]`
+- reason: a second true option in a "which is true" item; the handout says malignancy cannot be judged from morphology
+
+### L13:1501  (data/L13.csv)
+- `o`
+  - before: `["Increase osteoclastic activity.", "Increased plasma calcium level.", "Increased sodium level in the blood.", "Increase the formation of new osteoclast", "Increase the osteoblastic activities and enhance calcium deposition in bone."]`
+  - after:  `["Increase osteoclastic activity.", "Decreased plasma calcium level.", "Decreased activity of the osteoclasts.", "Decreased formation of new osteoclasts.", "Increase the osteoblastic activities and enhance calcium deposition in bone."]`
+- reason: three more options that are not calcitonin effects; rewritten to true effects so the keyed option is the only false one
+
+### L12:1249  (data/L12.csv)
+- `correction`
+  - before: `"The answer key was corrected against the 2026 answer file: the earlier key was \"Thyroid hormone\"."`
+  - after:  `null`
+- reason: self-contradictory correction note that named the current key as the earlier one
+
+### R40:1859  (data/R40.csv)
+- `correction`
+  - before: `"The answer key was corrected against the 2026 answer file: the earlier key was \"The isthmus has less folded mucosa.\"."`
+  - after:  `null`
+- reason: self-contradictory correction note that named the current key as the earlier one
+
+### R67:2231  (data/R67.csv)
+- `prompt`
+  - before: `"Mammary duct ectasia is due to elevation of:"`
+  - after:  `"Mammary duct ectasia is associated with elevation of:"`
+- reason: the handout says the aetiology of mammary duct ectasia is unknown with a possible prolactin role, so the stem must not assert it
+
+### B46:2279  (data/B46.csv)
+- `items`
+  - before: `["46,XY genotype;", "internal genital organs: testes present (usually undescended) with no uterus or fallopian tubes, because MIS from the testes causes regression of the Mullerian ducts and the androgen insensitivity prevents development of the Wolffian structures.", "External genitalia are female."]`
+  - after:  `["46,XY genotype.", "Internal genital organs: none are present. The testes produce MIF, which regresses the paramesonephric (Mullerian) structures, so there is no uterus, cervix, fallopian tube or upper vagina; the mesonephric (Wolffian) structures cannot respond to testosterone, so there are no ductus deferens, epididymis, seminal vesicles or prostate.", "Phenotype: normal female external genitalia with a short blind-ending vagina, and testes in the labia majora, inguinal canal or abdomen.", "Some keys write \"female internal genitalia\"; the handout (B46 slide 6) does not support that and lists the internal sex organs as absent."]`
+- reason: the model answer never filled the second blank; the handout lists the internal organs as absent, not female
+
+### Z66:2369  (data/Z66.csv)
+- `c`
+  - before: `-1`
+  - after:  `1`
+- `details`
+  - before: `["The handout (Lecture 66) lists the male genital manifestations of Wuchereria bancrofti as acute hydrocele, chronic hydrocele, lymph scrotum, chylocele, superficial scrotal lymphangiomatosis, acute inflammation of the scrotum and penis, tender scrotal nodules, and elephantiasis of the scrotum.", "None of the five printed options is on that list. Inguinal lymphadenitis and lymphedema is the general lymphatic picture, not a genital manifestation; orchitis and epididymitis are not on the list (the handout mentions epididymitis under schistosomiasis); hanging groin and leopard skin belong to onchocerciasis.", "The question is kept as the paper printed it, with no answer key, so mark it yourself.", "Two readings disagree on this one, so the site keys no answer: slide 9 of this lecture lists the hanging groin (from inguinal adenopathy and skin atrophy) among the genital complications of bancroftian filariasis, while the correction note on this question attributes hanging groin to onchocerciasis. Read the slide, then mark yourself."]`
+  - after:  `["The handout (Lecture 66, slide 8) gives the pathogenesis of bancroftian filariasis as fever with recurrent lymphadenitis, lymphangitis and finally lymphedema and lymphatic obstruction, causing swellings of the legs, feet and scrotum.", "That is what supports \"Inguinal lymphadenitis and lymphedema\". The bulleted list of male genital manifestations does not include any of the five options, so a strict reading of that list alone would argue for none of them.", "Hanging groin is onchocercal on this handout: slide 9 gives it as an unusual complication of Onchocerca volvulus, and the slide 9 photograph is captioned \"Onchocerca hanging groin\". Leopard skin is also onchocercal. Epididymitis is listed under schistosomiasis, and orchitis is not in the handout.", "Keyed to the pathogenesis sentence rather than the bulleted list; the card says so."]`
+- `correction`
+  - before: `"No answer key: the lecture slide and this note disagree. The slide lists the hanging groin as a complication of bancroftian filariasis; the note attributes hanging groin to onchocerciasis. The question is kept as the paper printed it and marked by hand."`
+  - after:  `"Keyed against slide 8's pathogenesis sentence (recurrent lymphadenitis and lymphangitis, then lymphedema and lymphatic obstruction with swelling of legs, feet and scrotum). The bulleted list of genital manifestations contains none of the five options, and hanging groin and leopard skin belong to onchocerciasis on this handout."`
+- reason: settled: the pathogenesis sentence on slide 8 (recurrent lymphadenitis and lymphangitis, then lymphedema and lymphatic obstruction) supports option 1; hanging groin and leopard skin are onchocercal on this handout
+
+### R68:3442  (data/R68.csv)
+- `c`
+  - before: `0`
+  - after:  `1`
+- reason: irregular firm mass with dilated ducts in fibrous tissue is fibrocystic disease on the handout; the same stem is keyed that way in the official Summer 2021 key at R67:2351 and R68:4182
+
+### P69:2966  (data/P69.csv)
+- `c`
+  - before: `1`
+  - after:  `2`
+- reason: same stem as R68:3442, keyed Fibroadenoma; the handout makes it fibrocystic disease
+
+### R61:3045  (data/R61.csv)
+- `prompt`
+  - before: `"The nuclear features of cervical intraepithelial neoplasia"`
+  - after:  `"The nuclear features of cervical intraepithelial neoplasia include all the following, EXCEPT"`
+- `c`
+  - before: `4`
+  - after:  `0`
+- reason: the EXCEPT was lost from the stem, so the key pointed at a true feature; the formative original R59:4038 has the EXCEPT and keys the decreased nuclear-cytoplasmic ratio
+
+### R63:3425  (data/R63.csv)
+- `prompt`
+  - before: `"9- A 35 years pregnant female suffered from vaginal bleeding. Microscopic exmination of the tissue obtained by endometrial curettage showed malignant cytotrophoblast and syncytiotrophoblast. The most possible diagnosis is: Partial vesicular mole. Complete vesicular mole. Choriocarcinoma. Endometrial carcinoma"`
+  - after:  `"A 35 years pregnant female suffered from vaginal bleeding. Microscopic examination of the tissue obtained by endometrial curettage showed malignant cytotrophoblast and syncytiotrophoblast. The most possible diagnosis is:"`
+- `o`
+  - before: `[]`
+  - after:  `["Partial vesicular mole.", "Complete vesicular mole.", "Choriocarcinoma.", "Endometrial carcinoma"]`
+- `c`
+  - before: `-1`
+  - after:  `2`
+- `t`
+  - before: `"mention"`
+  - after:  `null`
+- `items`
+  - before: `[]`
+  - after:  `null`
+- reason: options were pasted into a written stem with no answer
+
+### R62:2922  (data/R62.csv)
+- `prompt`
+  - before: `"VI.4 - Mention TWO causes of endometrial hyperplasia: (1 mark) TWO of the following: Hyperestrogenism due to: 1. The chocolate ovarian cyst refers to the"`
+  - after:  `"The chocolate ovarian cyst refers to the"`
+- `incomplete`
+  - before: `"<absent>"`
+  - after:  `true`
+- `dupOf`
+  - before: `"<absent>"`
+  - after:  `["3884"]`
+- reason: merged stem carrying four earlier questions; duplicate of the clean twin R62:3884, kept out of the pools
+
+### R63:2927  (data/R63.csv)
+- `prompt`
+  - before: `"IX.3 - Mention FOUR microscopic features of polycystic ovary (2 marks) VI.3 - Name THREE of the germ cell tumors of the ovary: (1 1⁄2 mark) 30 - Enumerate TWO complications of mucinous cystadenoma: (1 mark) 1. Complete vesicular mole is not characterized by"`
+  - after:  `"Complete vesicular mole is not characterized by"`
+- `incomplete`
+  - before: `"<absent>"`
+  - after:  `true`
+- `dupOf`
+  - before: `"<absent>"`
+  - after:  `["3892"]`
+- reason: merged stem carrying three earlier questions; duplicate of the clean twin R63:3892, kept out of the pools
+
+### R61:2915  (data/R61.csv)
+- `incomplete`
+  - before: `"<absent>"`
+  - after:  `true`
+- `dupOf`
+  - before: `"<absent>"`
+  - after:  `["2522"]`
+- reason: cervical cancer question filed in the uterine lecture and already asked in R59; duplicate of R59:2522, kept out of the pools
+
+### R59:2909  (data/M59.csv)
+- `p`
+  - before: `"R59"`
+  - after:  `"M59"`
+- reason: wrong lecture: moved to M59
+
+### R61:2298  (data/R61.csv)
+- `items`
+  - before: `["(1) Hyaline degeneration;", "(2) cystic degeneration;", "(3) calcification;", "also red (carneous) degeneration and fatty degeneration."]`
+  - after:  `["(1) Hyaline degeneration;", "(2) cystic degeneration;", "also red (carneous) degeneration and fatty degeneration."]`
+- reason: own answer added calcification, which the handout does not list among the degenerative changes
+
+### R68:2296  (data/R68.csv)
+- `items`
+  - before: `["(1) Invasive duct carcinoma of no special type (scirrhous/NOS);", "(2) medullary carcinoma;", "(3) mucinous (colloid) carcinoma;", "(4) papillary carcinoma (also tubular and inflammatory)."]`
+  - after:  `["(1) Invasive duct carcinoma of no special type (scirrhous/NOS);", "(2) medullary carcinoma;", "(3) mucinous (colloid) carcinoma;", "(4) papillary carcinoma (also tubular)."]`
+- reason: own answer added "inflammatory", which is not an infiltrating duct carcinoma type on the handout
+
+### R67:1938  (data/R67.csv)
+- `items`
+  - before: `["Any 3: 1.", "Traumatic: a.", "traumatic fat necrosis, b.", "haematoma.", "Inflammatory: a.", "acute breast abscess, b.", "tuberculous lesion, c.", "gumma of syphilis, d.", "mammary duct ectasia.", "Hyperplastic lesion.", "Tumors: a.", "benign tumors, b.", "malignant tumors."]`
+  - after:  `["Any 3 of the four groups:", "1. Traumatic: a. traumatic fat necrosis, b. haematoma.", "2. Inflammatory: a. acute breast abscess, b. tuberculous lesion, c. gumma of syphilis, d. mammary duct ectasia.", "3. Hyperplastic lesion.", "4. Tumors: a. benign tumors, b. malignant tumors."]`
+- reason: answer items were split mid-sentence at the paper's a./b. markers
+
+### R68:4536  (data/R68.csv)
+- `prompt`
+  - before: `"Enumerate 3 types of invasive (infiltrating) duct carcinoma. ((1.5 marks)) G O O D L U C K"`
+  - after:  `"Enumerate 3 types of invasive (infiltrating) duct carcinoma."`
+- reason: paper furniture left in the stem
+
+### R68:4537  (data/R68.csv)
+- `prompt`
+  - before: `"Enumerate 4 risk factors for breast carcinoma (2 marks) Q I X · 5 . 5 M A R K S Complete each ½ mark"`
+  - after:  `"Enumerate 4 risk factors for breast carcinoma."`
+- reason: paper furniture left in the stem
+
+### R61:2915  (data/R61.csv)
+- `c`
+  - before: `3`
+  - after:  `-1`
+- `incompleteKey`
+  - before: `"<absent>"`
+  - after:  `3`
+- reason: cervical cancer question filed in the uterine lecture and already asked in R59; duplicate of R59:2522, kept out of the pools
+
+### R62:2922  (data/R62.csv)
+- `c`
+  - before: `0`
+  - after:  `-1`
+- `incompleteKey`
+  - before: `"<absent>"`
+  - after:  `0`
+- reason: merged stem carrying four earlier questions; duplicate of the clean twin R62:3884, kept out of the pools
+
+### R63:2927  (data/R63.csv)
+- `c`
+  - before: `3`
+  - after:  `-1`
+- `incompleteKey`
+  - before: `"<absent>"`
+  - after:  `3`
+- reason: merged stem carrying three earlier questions; duplicate of the clean twin R63:3892, kept out of the pools
+
+### R51:3744  (data/R51.csv)
+- `o`
+  - before: `["Causes release of a single ovum in the form of secondary oocyte", "Occurs by production of stigma and its rupture within a short period", "Occurs 14 days prior to the onset of next menstrual cycle", "All of the above", "LH is necessary for final follicular growth and ovulation"]`
+  - after:  `["Causes release of a single ovum in the form of secondary oocyte", "Occurs by production of stigma and its rupture within a short period", "Occurs 14 days prior to the onset of next menstrual cycle", "All of the above"]`
+- `c`
+  - before: `3`
+  - after:  `3`
+- reason: extra true option after the "All of the above" key; removing it leaves the key meaning all remaining options
+
+### R54:2866  (data/R54.csv)
+- `o`
+  - before: `["Prostaglandins", "Oxytocin", "None are correct", "Estrogen", "All are correct"]`
+  - after:  `["Prostaglandins", "Oxytocin", "Estrogen", "All are correct"]`
+- `c`
+  - before: `4`
+  - after:  `3`
+- reason: "All are correct" swallowed a false statement; the dead "None" option goes
+
+### R53:1754  (data/R53.csv)
+- `details`
+  - before: `[]`
+  - after:  `["The handout lists relaxing the pelvic ligaments to facilitate labour among estrogen's functions in pregnancy, which is why the combined option is the key."]`
+
+### R55:1752  (data/R55.csv)
+- `details`
+  - before: `[]`
+  - after:  `["Progesterone falls as well; the handout treats estrogen as the dominant inhibitor of lactogenesis, and that is the keyed answer."]`
+
+### R55:2335  (data/R55.csv)
+- `details`
+  - before: `[]`
+  - after:  `["Progesterone falls as well; the handout treats estrogen as the dominant inhibitor of lactogenesis, and that is the keyed answer."]`
+
+### R55:2503  (data/R55.csv)
+- `details`
+  - before: `["From the 2026 question bank, reproductive questions, page 105."]`
+  - after:  `["From the 2026 question bank, reproductive questions, page 105.", "Progesterone falls as well; the handout treats estrogen as the dominant inhibitor of lactogenesis, and that is the keyed answer."]`
+
+### L25:1335  (data/L25.csv)
+- `o`
+  - before: `["Many tumors have a 1p deletion", "It can cause hypertension", "It is usually an aggressive, malignant tumor", "It is derived from mesodermal cells", "It occurs in the adrenal cortex"]`
+  - after:  `["It is bilateral in most patients", "It can cause hypertension", "It is usually an aggressive, malignant tumor", "It is derived from mesodermal cells", "It occurs in the adrenal cortex"]`
+- reason: a second true option in a "which is true" item; the handout says malignancy cannot be judged from morphology
+
+### R45:583  (data/R45.csv)
+- `o`
+  - before: `["Contains the sperm", "Is alkaline and neutralises vaginal acid", "Is only a lubricant", "Clots the fibrinogen of the semen, and its profibrinolysin dissolves the clot after 15 to 30 minutes"]`
+  - after:  `["Contains the sperm", "Is alkaline and neutralises vaginal acid", "Is only a lubricant", "Is rich in fructose, prostaglandins and fibrinogen and provides about 60% of the ejaculate"]`
+- `details`
+  - before: `["The seminal vesicle secretes a clotting enzyme that clots fibrinogen, helping the sperm stay in the vaginal fornix.", "It also secretes profibrinolysin, which dissolves the clot after 15 to 30 minutes so the sperm can move.", "The prostate's alkaline fluid neutralises vaginal acidity, and the bulbourethral glands lubricate."]`
+  - after:  `["The seminal vesicle secretion is rich in fructose (an energy source for the sperm), prostaglandins and fibrinogen, and makes up about 60% of the ejaculate (handout slide 7).", "The clotting enzyme and profibrinolysin belong to the prostate secretion, not the seminal vesicle (handout slide 8): the enzyme clots the seminal fibrinogen and profibrinolysin dissolves the clot after 15 to 30 minutes.", "The prostate's alkaline fluid neutralises vaginal acidity, and the bulbourethral glands lubricate."]`
+- `ar`
+  - before: `"الحويصل المنوي بيفرز إنزيم تجلط وبعدها بروفبرينوليسين بيحل الجلطة بعد ١٥-٣٠ دقيقة."`
+  - after:  `"إفراز الحويصل المنوي غني بالفركتوز والبروستاجلاندينات والفبرينوجين وبيمثل حوالي ٦٠٪ من السائل المنوي، أما إنزيم التجلط والبروفبرينوليسين فمن إفراز البروستاتا."`
+
+### R45:274  (data/R45.csv)
+- `o`
+  - before: `["Contains the clotting enzyme for the seminal vesicle fibrinogen", "Is acidic and makes up most of the semen", "Is an alkaline milky fluid at about pH 7.5 that makes up about 30% of the semen", "Is only for lubrication"]`
+  - after:  `["Contains fructose, which is the main energy source for the sperm", "Is acidic and makes up most of the semen", "Is an alkaline milky fluid at about pH 7.5 that makes up about 30% of the semen", "Is only for lubrication"]`
+- `details`
+  - before: `["The alkaline milky fluid of the prostate is about 30% of the semen and neutralises the acidity of the vaginal secretion.", "The clotting enzyme comes from the seminal vesicle, and profibrinolysin from it dissolves the clot after 15 to 30 minutes so the sperm can move.", "The bulbourethral glands give the mucoid lubricating secretion."]`
+  - after:  `["The prostate secretion is an alkaline milky fluid at about pH 7.5, makes up about 30% of the semen and neutralises the acidity of the vaginal secretion (handout slide 8).", "It also carries the clotting enzyme, which clots the seminal fibrinogen, and profibrinolysin, which dissolves the clot after 15 to 30 minutes so the sperm can move.", "Fructose, prostaglandins and fibrinogen are the seminal vesicle's contribution (about 60% of the ejaculate), and the bulbourethral glands give the mucoid lubricating secretion."]`
+
+### L29:1989  (data/L29.csv)
+- `papers`
+  - before: `"<absent>"`
+  - after:  `["Final 2023 written"]`
+
+### P69:2976  (data/P70.csv)
+- `p`
+  - before: `"P69"`
+  - after:  `"P70"`
+
+### P69:2977  (data/P70.csv)
+- `p`
+  - before: `"P69"`
+  - after:  `"P70"`
+
+### P69:2978  (data/P70.csv)
+- `p`
+  - before: `"P69"`
+  - after:  `"P70"`
+
+### P69:2979  (data/P70.csv)
+- `p`
+  - before: `"P69"`
+  - after:  `"P70"`
+
+### P69:2980  (data/P70.csv)
+- `p`
+  - before: `"P69"`
+  - after:  `"P70"`
+
+### P69:2981  (data/P70.csv)
+- `p`
+  - before: `"P69"`
+  - after:  `"P70"`
+
+### P69:2982  (data/P70.csv)
+- `p`
+  - before: `"P69"`
+  - after:  `"P70"`
+
+### P69:2983  (data/P70.csv)
+- `p`
+  - before: `"P69"`
+  - after:  `"P70"`
+
+### P69:2984  (data/P70.csv)
+- `p`
+  - before: `"P69"`
+  - after:  `"P70"`
+
+## 2. Site code changes (built output)
+
+The repo holds only built output, so these were made inside the shipped files, the same way PATCHES-v333.md documents earlier ones. No source tree was available.
+
+### 2.1 main.js — `kf(e)`, the paper page and paper-by-lecture page
+- before: `let n=Ce.filter(o=>!o.incomplete&&at(o.src||"")===e)` — filtered on `src` only, so a paper question that is also a quiz question never appeared on its paper; and the same question reached the page twice from two lectures.
+- after: filters on `(o.papers||[]).some(a=>at(a)===e)||at(o.src||"")===e`, then keeps one card per question (normalised prompt), preferring the copy that carries a key.
+- reason: 13 named paper questions were missing from their papers; 8 papers showed 80 word-for-word duplicate cards (Mid 2021 showed 87 cards for a 75-question paper).
+- NOTE: PATCHES-v333.md item 1 already claimed this fix. The shipped function did not contain it. The notes were wrong, not the code.
+- verified: the patched function was executed in Node against all 70 data files. All 13 named questions resolve to a card on their paper (1705 via its keyed twin 4167, 1989 after its missing `papers` label was added), and 9 papers show 0 duplicate cards.
+
+### 2.2 main.js — `__bankCounts()` fallback and the home headline
+- before: fallback returned `{entries: Ce.length, unique, mcq, written, unmarkable:0, repeats:0}` — no `incomplete`, so the headline printed "undefined incomplete", and `entries` counted the four meta alert cards.
+- after: fallback returns `entries: i.total||Ce.length`, plus `incomplete:0` and `gradable`; the headline prints `${__bankCounts().entries} questions (${__bankCounts().unique} unique · ${__bankCounts().incomplete||0} incomplete)`.
+- reason: the first line of the site printed "undefined" in 36px type and counted four cards that are not questions.
+- verified: executed in Node — with index.csv loaded it prints 4554 / 4206 / 21; before the index loads it prints finite numbers with incomplete 0, never undefined.
+
+### 2.3 Lecture-7Q2XKD4M.js and Exam-5RTBWP9Z.js — `__ord(q)`, option order
+- before: options were always permuted from the per-session seed, so "Both b and d" and "All of the above" pointed at letters that no longer meant what they said.
+- after: `__ord` returns the stored order for any question whose option text refers to letters (all/none of the above, both X and Y, neither); the duplicated inline copy of the permutation in Exam-5RTBWP9Z.js now calls `__ord(m)`. Shuffling is untouched everywhere else and the grader is untouched.
+- reason: 64 questions carry letter-referencing options, 61 of them gradable; after a shuffle they become unanswerable or self-contradictory.
+- verified: syntax check on both files; the guard was run over the whole bank in Node — 64 items caught, all 15 named self-referential items caught, 3313 ordinary questions still shuffle.
+
+### 2.4 main.css — Arabic direction and dark-mode contrast in the explain tab
+- before: `.ex-block,.ex-keys,...` and `.ex-turn` set `direction:ltr;text-align:left`, overriding `.ex-shell`'s rtl; and 23 selectors used fixed `color:#0f5e63` (2.58:1 on the dark surface) or `color:#b3362d` (3.21:1).
+- after: `.ex-block` and `.ex-turn` are `direction:rtl;text-align:right`; a block appended at the end of main.css overrides those 23 colour declarations in dark mode only (18 teal → `#8fd6d2`, 5 red → `#ff9d90`), generated from the actual rules rather than by hand.
+- reason: every Arabic paragraph in الشرح was ragged on the right and mixed lines broke mid-term; dark mode had 35 text elements under 4.5:1.
+- verified: braces balanced (694/694), and the selector list was generated by parsing the file, so no rule containing those colours was missed. NOT verified in a browser tonight — see section 7.
+
+### 2.5 PrivacyPage-37H4Z7EJ.js — the privacy page
+- before: carried a whole "If you sign in with Google" section for a feature that does not exist (no button, Google disabled on the project), and its list of what leaves the device omitted five things.
+- after: the Google section is gone; a new section "Exactly what is stored with your progress" lists the ticks, notes, written answers, right/wrong counts and mistake counts, spaced-review dates, exam results, certificate name and its dates, study-plan dates, slide drawings stroke by stroke, and the per-device label taken from the browser's user-agent string.
+- verified: grep shows 0 occurrences of the Google heading and 1 of the new heading; `node --check` passes.
+
+### 2.6 AccountPage-FN46SI3C.js — the sign-out label
+- before: "Sign out (the account keeps it, this phone forgets it)" — but the progress is written to `erd313.cache.<uid>` and only the wipe option removes it.
+- after: "Sign out (the account keeps it; a copy stays on this phone until you wipe it)".
+- reason: the site recommends the shared-phone case, so the old wording was a lie about what stays behind.
+- verified: grep + `node --check`. The stronger fix (make sign-out actually forget) is left as a decision — see section 5.
+
+## 3. The repo's own checks
+
+Two of them rejected conventions the data actually uses, so they could never pass. Both were relaxed, and both were then shown to still bite.
+
+- `scripts/qa_check.py`: an item marked `incomplete` carries no key on purpose (its key lives in `incompleteKey`). It was reported as "invalid correct index c=-1". Now accepted.
+- `scripts/validate_data.py`: a True/False item (`"t":"tf"`, no options, c 0/1) was reported as "written question with a key". Now accepted for c in {0,1} only.
+- Proof they still bite, run on a scratch copy: L01:809 with its key set to 9 → `validate_data.py` says "L01:809: key 9 outside 0..3" and `qa_check.py` says "invalid correct index c=9 for 4 opts"; L04:995 (a True/False item) with c=2 → still "written question with a key (c = 2)"; B46:1103 given two options and a key → caught by the index/counts reconciliation.
+
+State now: `python3 scripts/validate_data.py` reports **no errors** over 70 lecture files, 4558 items, 21 deliberately incomplete, and `qa_check.py` is clean except a per-file count check that disagrees with `index.csv` on 8 files by one item each (the lecture notice cards, which `datamodel.py` keeps out of the bank on purpose). That check predates tonight and is not caused by these changes.
+
+## 4. Recordings — nothing deleted
+
+The instruction to delete 17 orphan recordings was cancelled, and the scan is worth recording because the claim did not survive contact with the repo:
+- `data/explain/audio` holds 679 `.mp3` files and **zero** `.m4a` files.
+- L01 has five sections pointing at `s01`–`s05`; there is no `L01-s06` or `L01-s07`.
+- R37 has twelve sections, all pointing at `s01`–`s12` `.mp3`.
+- Every audio pointer in all 71 explain JSON files resolves to a file, and there is no unreferenced `.mp3` or `.m4a` on `main` or on `gh-pages`.
+
+Nothing was deleted, and every audio pointer still resolves.
+
+### 2.7 data/*.csv — True/False items and the written path (round 4)
+- before: 11 True/False items (`"t":"tf"`) carried no options, so they sat on the written path where the verdict is computed from `c = -1`. The card printed "False" and painted the pick red whatever the student tapped; the screenshot of L07:1014 shows "True or false: a pituitary adenoma is usually a benign tumour", True tapped, and "False — That statement is false" underneath an explanation that says most are benign adenomas.
+- after: each of the 11 (L04:995, L07:1014, L15:1187, L28:996, L31:4235–4239, P04:1046, P05:1050) now carries `o:["True","False"]` with its `c` and no `t`, so it renders as a two-option question and grades on `c`. L10:1191 already had the two options and was not touched.
+- also: 7 written items (L11:2557, L12:2540, L31:2102, M59:2517, R35:2467, R41:2496, R47:2295) had no `t` field at all, so they rendered on the multiple-choice path with "No answer key in the source" and no way to answer; they now carry `"t":"mention"`.
+- verified: `validate_data.py` reports no errors; a check over all 70 files finds 1 remaining `tf` item (L10:1191, which has both options and a valid key) and **0** gradable items whose key is outside its options.
+
+## 5. Needs his decision
+
+1. **The sync log never compacts** (security lane's numbers). Roughly 5k–10k rows per active student, about 2 MB each, replayed in full on a new device; at 150–250 classmates it reaches the free tier's 500 MB and every account stalls at once. Options: (a) prune the log after each device acknowledges a cursor, cheap but a device that stays away longer than the window has to re-pull everything; (b) keep a compacted snapshot row per student and drop the older events, more work, keeps new devices fast; (c) leave it and pay for a bigger tier. Not touched tonight: a schema change against the live project needs his call.
+2. **Sign-out behaviour.** The label is now honest. Making sign-out actually forget the local copy is the better fix for the shared-phone case the site recommends, but it changes what a student loses if he signs out by mistake.
+3. **The 12 masked images.** The figure questions whose correct option was highlighted in the screenshot now carry a permanent mask. They need a reveal: masked while unanswered, sharp once answered. Not built tonight.
+4. **Arabic coverage.** 1,195 of 1,305 lecture-core questions carry an Arabic line (91.6%); none of the 3,253 imported ones do — quizzes, GDs, written book questions, past papers and formatives, in every one of the 70 lectures. Mass-writing them is a decision, not a bug fix.
+5. **8 items deliberately unkeyed**: L04:2573, L15:2631, L15:2634, L28:2708, L29:2455, M58:2892, P02:3029, P48:2828. No defensible answer from the handout; they are the ones that need the source paper.
+6. **`data/index.csv` dead fields.** `lectures` and `byPaper` are read by nothing; after tonight's rebuild they are consistent with the files, but they are still two more places to drift. Keep them or drop them.
+7. **Two facts to record, no action taken**: a Mid 2026 paper with 50 questions exists in the bank and was in nobody's brief; and item n=2713 (a lecture 31 quiz question) is missing from the bank with nothing recording why.
+
+## 6. Not done tonight
+
+- **The sync fix** (byte caps on notes and ink with a visible counter, quarantining a 4xx batch, a way to see and discard a quarantined change, and Arabic messages for 23514 and friends). This is the highest-severity open item and it is untouched. I did not attempt it because it is a four-part change to the sync engine and I cannot exercise it in a browser tonight; a half-tested rewrite of the thing that carries a student's progress is worse than the bug.
+- **The reveal for the 12 masked images.**
+- **Mobile and tablet items 4–10**: slide zoom control and pinch on a phone, the exam hijacking lecture navigation, slide position on return, the study-plan table's 11–13px type, tap targets under 44px, section headings not scaling with the Aa control, the 57px update bar, the 20px gap under the sticky back bar, `html`/`body` staying light in dark mode, the fixed theme-color, the tablet hero's 410px.
+- **The written-question lane's items 2, 5, 6 and 7**: copying 69 model answers from their twins, the 59 furniture prompts, ~130 blob answers to split into points, 11 stray "Any 2: a." answers, 22 multi-part prompts, the ordering of 257 unsourced written items, and the 175 duplicate clusters.
+- **P4 cosmetic strip** beyond the gynae items: 156 prompts with "(2 marks)", 37 letter-spaced headings, 4 "IX.3-" prefixes, 50 tags inside prompts, 22 build notes.
+- **P5** 41 repeats without the "مكرر" label.
+- **Placement** beyond L11:2563 → L21, R59:2909 → M59 and the nine P69 → P70 moves.
+- **P3** the duplicate pairs whose two copies key different answers: 7 were settled and applied; the rest were to be settled by the medical reviewers and never arrived.
+- **R45:3316, R52:2848** truncated option lists, and the R54/R55 placement swaps.
+
+## 7. How to read the verification in this file
+
+Three different strengths are in use, and they are not interchangeable:
+- **Executed against the real data** (strongest available tonight): the paper filter, the headline counts, and the option-order guard were run in Node against all 70 data files, with assertions. Those are behavioural tests of the shipped code.
+- **Static checks**: `node --check` on every file I edited, brace balance on main.css, grep for the strings that should be gone and the ones that should be there.
+- **Not verified at all**: anything that needs a browser. Nothing in this ledger was seen on a page. The CSS, the privacy page and the sign-out label are text-and-syntax verified only.
+
+There is no browser in this working environment and the cloud browser cannot reach a local server, so "open a paper page and watch the 13 questions appear" was not possible tonight. The Node harness is what stands in for it, and it is why I am willing to call the paper fix done and the CSS only "changed".

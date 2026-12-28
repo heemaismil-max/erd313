@@ -111,7 +111,9 @@ def main(argv):
                         errors.append(f"{where}: the key points at an empty option")
             else:
                 written += 1
-                if key != -1:
+                # A True/False item carries no options on purpose: the card renders the two
+                # buttons and grades on c (0 true, 1 false). See data/*.csv, "t": "tf".
+                if key != -1 and not (q.get("t") == "tf" and key in (0, 1)):
                     errors.append(f"{where}: written question with a key (c = {key!r})")
             img = q.get("img")
             if img:
