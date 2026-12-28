@@ -596,3 +596,9 @@ Measured on disk rather than in a browser, so these are payload facts, not timin
 - The boot bundle is 11 files, 297 KB raw.
 - `data/index.csv` is 20 KB (2 KB gzipped), `coverage.json` 50 KB (10 KB gzipped), the new `slides.csv` 585 KB (187 KB gzipped) and fetched only on the first search.
 - I removed slimtext from the precache, then put it back. It is what Stats, Search, Week and Certificates read, so precaching it is what makes those pages work offline on a phone that has never opened them. Cutting 1 MB off every install at the cost of four pages offline is his call, not mine. Recorded as a decision.
+
+### Pass 17 (storage, progress, sync) — measured, not changed
+The localStorage keys the app uses, read out of the bundle: `erd313.auth`, `erd313.auth.keep`, `erd313.bar.dismissed`, `erd313.bar.seen`, `erd313.beforemerge.<uid>`, `erd313.cache.<uid>`, `erd313.conflicts.<uid>`, `erd313.cursor.<uid>`, `erd313.device`, `erd313.meta.<uid>`, `erd313.oauth.keep`, `erd313.outbox.<uid>`, `erd313.pkce`, `erd313.quarantine.<uid>`, `erd313.srs.<uid>`, `erd313.srs.guest`, `erd313.stale.<uid>`, `erd313.synced.<uid>`, `erd313.v`.
+- The question-level spaced review is `erd313.srs.<uid>`: its own key, outside the progress state, so it is not in `erd313.cache`, not in the backup file and not in the sync. That matches the feature lane's finding and explains why the lecture-level review travels and the question-level one does not.
+- **Not fixed tonight**, and the reason matters: the sync carries `kind`/`key`/`value` events into a server table that validates them, so a new kind is a server-side change, not a client one. Moving `srs` into the progress state would carry it in the backup and in the sync only if the server accepts the new kind — that has to be established against the live project first, and I am not going to guess at it.
+- The mid-session storage failure is fixed (2.11); the load-time case already had its own note.
