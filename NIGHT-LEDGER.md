@@ -589,3 +589,10 @@ Thirteen passes implemented and green: 1-10, 14, 16, 19. Passes 11-13 belong to 
 - **Discard control**: the status bar shows "امسح N تعديل مش بيتحفظ" whenever the engine holds quarantined events, and it calls `discardQuarantined()`. Without it he could see that something was stuck but not clear it.
 - **Still not done**: the ink payload cap. Slide drawings are capped by stroke count, not by bytes, so a heavily annotated slide can still exceed the limit — but it is now quarantined rather than blocking the account, and he can discard it.
 - Checklist lines 26 and 27 cover the storage warning and the quarantine; add 28 for the note cap: type more than 4,000 characters into My notes and the field must stop accepting at 4,000 and say so.
+
+### Pass 15 (speed) — measured, one decision for him
+Measured on disk rather than in a browser, so these are payload facts, not timings:
+- The precache is 36 entries and 1,925 KB raw. `data/slimtext.csv` alone is **1,002 KB raw / 241 KB gzipped**, and `Lecture-7Q2XKD4M.js` is 273 KB, `main.js` 193 KB, `main.css` 65 KB.
+- The boot bundle is 11 files, 297 KB raw.
+- `data/index.csv` is 20 KB (2 KB gzipped), `coverage.json` 50 KB (10 KB gzipped), the new `slides.csv` 585 KB (187 KB gzipped) and fetched only on the first search.
+- I removed slimtext from the precache, then put it back. It is what Stats, Search, Week and Certificates read, so precaching it is what makes those pages work offline on a phone that has never opened them. Cutting 1 MB off every install at the cost of four pages offline is his call, not mine. Recorded as a decision.
