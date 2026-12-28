@@ -23,7 +23,8 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-NOT_LECTURES = {"index", "slim", "slimtext"}
+# slides.csv is the search index built by scripts/build_slides.py, not a lecture file.
+NOT_LECTURES = {"index", "slim", "slimtext", "slides"}
 INDEX_PATH = os.path.join(DATA, "index.csv")
 COVERAGE_PATH = os.path.join(DATA, "coverage.json")
 
