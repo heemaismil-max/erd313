@@ -1,0 +1,1642 @@
+{
+  "schemaVersion": "2.0",
+  "lecture": {
+    "id": "L12",
+    "title": "Thyroid gland",
+    "subject": "Physiology",
+    "sourceFile": "10 slide images from slides/L12",
+    "sourceKind": "images",
+    "pages": 10,
+    "sha256": "8c423bc6e333f2923ab82ebf9aca361d7e838cf32662040cf3f054e500ac47fd",
+    "mode": "mastery",
+    "format": "dialogue",
+    "language": "en",
+    "doctor": "Prof. Dalia Gamal Eldin Mostafa",
+    "number": 12
+  },
+  "generated": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "promptVersions": {
+      "explain": "explain.v13.md",
+      "synthesize": "synthesize.v1.md"
+    },
+    "finishedAt": "2026-12-27T10:45:21.482Z",
+    "requests": 4,
+    "usage": {
+      "inputTokens": 21672,
+      "outputTokens": 13079,
+      "thoughtTokens": 0
+    }
+  },
+  "sections": [
+    {
+      "title": "Thyroid Hormones Overview and Metabolic and Growth Functions",
+      "pages": [
+        1
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Let us start the lecture on the thyroid gland by listing the two major hormones it secretes, which are thyroxine, also known as tetraiodothyronine or T4, and triiodothyronine or T3. We also have parafollicular cells, or C cells [الخلايا المجاورة للجريب], living between the follicles, and they secrete calcitonin, which we will discuss under calcium homeostasis.",
+          "page": 1
+        },
+        {
+          "speaker": "student",
+          "text": "Wait, do C cells do the same job as T3 and T4?",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "text": "Not at all. While T3 and T4 manage your overall energy expenditure and basal metabolic rate [معدل الأيض الأساسي], calcitonin is entirely focused on handling calcium levels in your blood.",
+          "page": 1
+        },
+        {
+          "speaker": "student",
+          "text": "Got it. So what do T3 and T4 actually do for metabolism?",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "text": "They drive up your metabolic rate, which means higher oxygen consumption and more heat production. To make that happen, they increase both the number and the activity of your mitochondria, along with ramping up sodium-potassium ATPase pumps.",
+          "page": 1
+        },
+        {
+          "speaker": "student",
+          "text": "How do they affect normal growth and skeletal development?",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "text": "They promote bone growth much more than soft tissues, and they are even required for normal synthesis and secretion of growth hormone.",
+          "page": 1
+        }
+      ],
+      "keyPoints": [
+        "Thyroid gland secretes T4 (tetraiodothyronine) and T3 (triiodothyronine).",
+        "Parafollicular C cells secrete calcitonin.",
+        "Thyroid hormones increase metabolic rate, oxygen consumption, heat production, mitochondrial activity, and Na/K-ATPase activity.",
+        "They promote skeletal development and bone growth, and are required for growth hormone synthesis."
+      ],
+      "questions": [
+        {
+          "question": "What are the two primary hormones secreted by the thyroid gland?",
+          "answer": "Thyroxine (T4) and triiodothyronine (T3).",
+          "page": 1
+        },
+        {
+          "question": "What is the function of parafollicular cells?",
+          "answer": "They secrete calcitonin hormone.",
+          "page": 1
+        }
+      ],
+      "audio": {
+        "file": "L12-s01.mp3",
+        "durationSeconds": 72.8,
+        "bytes": 291789,
+        "coverage": 0.919,
+        "gapCount": 1
+      }
+    },
+    {
+      "title": "Systemic Functions of Thyroid Hormones",
+      "pages": [
+        2
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Moving to the nervous system, thyroid hormones are essential for cerebral and cerebellar growth. They affect the terminal stages of brain differentiation, including synaptogenesis [تكوين المشابك العصبية], growth of dendrites and axons, and myelination.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "What happens if a baby lacks thyroid hormones during this developmental window?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "It leads to severe neurological deficits and stunted brain growth, which underscores why early screening is so critical in newborns.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "And how do they impact the cardiovascular and respiratory systems?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "They increase heart rate, myocardial contraction strength, and cardiac output through thermogenesis and heightened sensitivity to catecholamines. Systolic blood pressure goes up due to increased stroke volume, while diastolic pressure drops due to peripheral vasodilation.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "What about blood and breathing?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "They are essential for erythropoiesis [تكوين كريات الدم الحمراء] because they increase erythropoietin production, and they also increase both the rate and depth of respiration.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "Does this high metabolic state affect the gut and skeletal muscles too?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, in the gastrointestinal tract, they increase appetite, food intake, gut motility, and digestive juice secretion. In skeletal muscles, normal levels make muscles react efficiently, but excessive thyroid hormone causes muscle weakness from protein catabolism, while hypothyroidism makes muscles sluggish.",
+          "page": 2
+        }
+      ],
+      "keyPoints": [
+        "Thyroid hormones promote nervous system growth, synaptogenesis, dendrite/axon growth, and myelination.",
+        "They increase heart rate, myocardial contractility, cardiac output, systolic blood pressure, and decrease diastolic pressure.",
+        "They stimulate erythropoiesis and increase respiration rate and depth.",
+        "They increase appetite, GI motility, and digestive juice secretion.",
+        "They affect skeletal muscles, causing weakness in excess and sluggishness in deficiency."
+      ],
+      "questions": [
+        {
+          "question": "How do thyroid hormones affect blood pressure?",
+          "answer": "Systolic blood pressure increases due to higher stroke volume, and diastolic pressure decreases due to peripheral vasodilation.",
+          "page": 2
+        },
+        {
+          "question": "What is the effect of excessive thyroid hormone on skeletal muscles?",
+          "answer": "It causes muscle weakness due to excess protein catabolism.",
+          "page": 2
+        }
+      ],
+      "audio": {
+        "file": "L12-s02.mp3",
+        "durationSeconds": 96.1,
+        "bytes": 385005,
+        "coverage": 1.0,
+        "gapCount": 0
+      }
+    },
+    {
+      "title": "Milk Secretion, Endocrine Interactions, and Specific Metabolism",
+      "pages": [
+        3
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Thyroid hormones also stimulate milk secretion during lactation and enhance the secretory activity of most other endocrine glands.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "How do they break down carbohydrates and fats specifically?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "For carbohydrates, they increase intestinal absorption of glucose, speed up cellular uptake, and enhance glycogenolysis and gluconeogenesis [استحداث السكر] to raise blood glucose. For fats, they mobilize stored fats, increase plasma free fatty acids, deplete fat stores, speed up fat oxidation, and lower plasma cholesterol by increasing LDL receptors on the liver.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "Is there any interaction with vitamins?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, they are necessary for the hepatic conversion of carotene to vitamin A. Because thyroid hormone ups the number of various enzymes that rely on vitamins, high levels can actually trigger vitamin deficiencies.",
+          "page": 3
+        }
+      ],
+      "keyPoints": [
+        "Thyroid hormones stimulate milk secretion and enhance other endocrine gland secretions.",
+        "They increase carbohydrate absorption, glucose uptake, glycogenolysis, and gluconeogenesis.",
+        "They mobilize fat stores, increase free fatty acids, and decrease plasma cholesterol via hepatic LDL receptors.",
+        "They are required for carotene conversion to vitamin A and can induce vitamin deficiencies when secreted in excess."
+      ],
+      "questions": [
+        {
+          "question": "How do thyroid hormones affect plasma cholesterol levels?",
+          "answer": "They decrease plasma cholesterol by increasing LDL receptors on the liver.",
+          "page": 3
+        },
+        {
+          "question": "Why can excess thyroid hormone lead to vitamin deficiency?",
+          "answer": "Because it increases enzyme quantities that require vitamins, increasing the overall physiological need for them.",
+          "page": 3
+        }
+      ],
+      "audio": {
+        "file": "L12-s03.mp3",
+        "durationSeconds": 46.7,
+        "bytes": 187053,
+        "coverage": 0.767,
+        "gapCount": 3
+      }
+    },
+    {
+      "title": "Control of Thyroid Hormone Secretion and Neurogenic Stimuli",
+      "pages": [
+        4
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Let us look at how thyroid hormone secretion is controlled, starting with TSH, or thyrotropin, released from the anterior pituitary [الغدة النامية الأمامية]. TSH is crucial for gland growth and hormone synthesis, and it is itself driven by thyrotropin-releasing hormone from the hypothalamus.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "How does the negative feedback loop operate here?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "High plasma levels of thyroid hormones suppress TSH secretion, while a drop in thyroid hormones stimulates it.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "Do environmental factors like cold weather change this axis?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "Exposure to cold is one of the strongest stimuli for increasing TRH and TSH secretion. On the flip side, prolonged fasting lowers leptin, which inhibits TRH and saves energy, while anxiety stimulates the sympathetic nervous system and actually decreases TSH because the body is already generating heat.",
+          "page": 4
+        }
+      ],
+      "keyPoints": [
+        "TSH from the anterior pituitary stimulates thyroid growth and hormone release.",
+        "TRH from the hypothalamus controls TSH release.",
+        "Negative feedback: high thyroid hormones decrease TSH, low levels increase TSH.",
+        "Cold exposure increases TRH and TSH, prolonged fasting reduces TRH, and anxiety decreases TSH secretion."
+      ],
+      "questions": [
+        {
+          "question": "What is the effect of exposure to cold on TRH and TSH secretion?",
+          "answer": "It increases TRH and TSH secretion.",
+          "page": 4
+        },
+        {
+          "question": "Why does excitement and anxiety decrease TSH secretion?",
+          "answer": "Because these states increase metabolic rate and body heat, exerting an inverse effect on the heat control center.",
+          "page": 4
+        }
+      ],
+      "audio": {
+        "file": "L12-s04.mp3",
+        "durationSeconds": 59.9,
+        "bytes": 240045,
+        "coverage": 0.992,
+        "gapCount": 0
+      }
+    },
+    {
+      "title": "Hypothalamic-Pituitary-Thyroid Feedback Diagram, Iodine Supply, and Antithyroid Substances",
+      "pages": [
+        5
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Look at the diagram on this slide. At the top box, we have the hypothalamus releasing thyrotropin-releasing hormone, which travels down to stimulate the anterior pituitary [الغدة النامية الأمامية] box to release thyroid-stimulating hormone, which in turn acts on the thyroid box at the bottom to produce thyroxine, sending negative feedback loops back up to inhibit both levels.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "text": "Can you trace the feedback arrows on the right side of the diagram?",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "The dashed lines show thyroxine exerting negative feedback by inhibiting the responsiveness of the anterior pituitary to TRH and directly suppressing the hypothalamus.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "text": "How does dietary iodine supply affect this system?",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "If daily iodine intake falls below ten micrograms, hormone synthesis and secretion decline. Interestingly, a massive surge in plasma iodides temporarily decreases thyroid activity for a few weeks, which is known as the Wolff-Chaikoff effect.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "text": "Is there a clinical use for that Wolff-Chaikoff effect?",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, because this drop is more pronounced in thyrotoxic patients, iodides are given to them for two to three weeks before thyroid surgery to shrink the gland and reduce its vascularity [التروية الدموية]. Finally, antithyroid substances are drugs or natural goitrogens that block thyroid function and lead to increased goiter formation.",
+          "page": 5
+        }
+      ],
+      "keyPoints": [
+        "Hypothalamus-Pituitary-Thyroid feedback diagram shows TRH stimulating TSH, leading to thyroxine production with negative feedback loops.",
+        "Iodine deficiency below 10 micrograms per day reduces hormone synthesis.",
+        "Wolff-Chaikoff effect: high plasma iodides temporarily decrease thyroid activity.",
+        "Iodides are administered preoperatively in thyrotoxicosis to reduce gland size and vascularity.",
+        "Antithyroid substances and goitrogens inhibit thyroid function."
+      ],
+      "questions": [
+        {
+          "question": "What is the Wolff-Chaikoff effect?",
+          "answer": "A high concentration of plasma iodides that temporarily decreases the activity of the thyroid gland for a few weeks.",
+          "page": 5
+        },
+        {
+          "question": "Why are iodides given to thyrotoxic patients before surgery?",
+          "answer": "To reduce the size and vascularity of the thyroid gland.",
+          "page": 5
+        }
+      ],
+      "audio": {
+        "file": "L12-s05.mp3",
+        "durationSeconds": 81.6,
+        "bytes": 326733,
+        "coverage": 0.893,
+        "gapCount": 2
+      }
+    },
+    {
+      "title": "Pathophysiology of thyroid gland: Cretinism",
+      "pages": [
+        6
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Now we move to the pathophysiology of the thyroid gland, starting with hypothyroidism [قصور الغدة الدرقية] during fetal life, infancy, or childhood, which is called cretinism.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "Why does that happen? Is it always a genetic defect?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Not always. Causes include a genetic defect where the gland fails to produce thyroid hormone, congenital absence of the gland, or a simple lack of iodine [يود] in the diet.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "What do these kids look like clinically?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "They show delayed physical growth where skeletal growth is inhibited more than soft tissue growth, making them look short and obese like a dwarf.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "Does it affect their brain too?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, it causes mental retardation, speech defects, and urine and feces incontinence alongside delayed sexual growth and puberty.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "Are there any facial features I should look out for?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "They have puffy eyelids, narrowing of the palpebral fissure, thick lips, and a depressed nose with wide nostrils and a protruded tongue.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "What about their skin and metabolism?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Their skin is thick and dry, hair is coarse and scanty, and the nails are brittle. They also have decreased intestinal movement leading to constipation, a low metabolic rate, and elevated cholesterol levels.",
+          "page": 6
+        }
+      ],
+      "keyPoints": [
+        "Cretinism results from congenital hypothyroidism or iodine deficiency during development.",
+        "Features include disproportionate dwarfism, severe mental retardation, and characteristic facial dysmorphism."
+      ],
+      "questions": [
+        {
+          "question": "What are the main causes of cretinism?",
+          "answer": "Congenital absence of the gland, genetic defects in hormone production, or dietary iodine deficiency.",
+          "page": 6
+        }
+      ],
+      "audio": {
+        "file": "L12-s06.mp3",
+        "durationSeconds": 73.8,
+        "bytes": 295533,
+        "coverage": 0.862,
+        "gapCount": 2
+      }
+    },
+    {
+      "title": "Pathophysiology of thyroid gland: Myxedema",
+      "pages": [
+        7,
+        8
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Moving to slide seven, myxedema is hypothyroidism in adults. Its primary causes include iatrogenic removal of the gland during surgery, iodine deficiency, antithyroid drugs, and Hashimoto's thyroiditis [تهاب الغدة الدرقية هاشيموتو].",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "text": "Can secondary causes also lead to myxedema?",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, secondary causes involve decreased TSH secretion by the pituitary gland or hypothalamic deficiency of TRH.",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "text": "What are the physical signs of adult hypothyroidism?",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "text": "The hair is coarse and sparse, and the patient suffers from cold intolerance due to a decreased basal metabolic rate [معدل الأيض الأساسي].",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "text": "Why do these patients look swollen?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "Skin thickens because hyaluronic acid and chondroitin sulfate bind with protein to form excessive tissue gel in the interstitial spaces, increasing interstitial fluid and causing nonpitting oedema [استسقاء غير تأثري].",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "Does it affect their nervous system and circulation too?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "They show weight gain, dry yellowish skin from carotenemia, night blindness, a husky slow voice, poor memory, depressed reflexes, and extreme somnolence.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "What about their heart and bowels?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "All cardiac properties decrease, elevated cholesterol leads to arteriosclerosis, and decreased intestinal movement causes loss of appetite and constipation.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "How does it affect sexual function?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "Increased TRH drives hyperprolactinemia. In women this causes galactorrhea, menorrhagia, or amenorrhea, and in men it causes impotence, infertility, and gynecomastia.",
+          "page": 8
+        }
+      ],
+      "keyPoints": [
+        "Myxedema is adult hypothyroidism caused by primary glandular failure or secondary pituitary and hypothalamic issues.",
+        "Characterized by nonpitting edema due to accumulation of glycosaminoglycans, cold intolerance, and slowed metabolic and neurologic function."
+      ],
+      "questions": [
+        {
+          "question": "What causes the nonpitting edema in myxedema?",
+          "answer": "Accumulation of hyaluronic acid and chondroitin sulfate bound with protein in interstitial spaces forming tissue gel.",
+          "page": 8
+        }
+      ],
+      "audio": {
+        "file": "L12-s07.mp3",
+        "durationSeconds": 99.9,
+        "bytes": 399981,
+        "coverage": 0.907,
+        "gapCount": 2
+      }
+    },
+    {
+      "title": "Pathophysiology of thyroid gland: Hyperthyroidism and Graves' disease",
+      "pages": [
+        9
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Now on slide eight, we look at hyperthyroidism, also known as thyrotoxicosis. Primary causes include Graves' disease, an autoimmune condition where abnormal thyroid-stimulating immunoglobulins [المناعة المحفزة للدرقية] stimulate the gland just like TSH.",
+          "page": 9
+        },
+        {
+          "speaker": "student",
+          "text": "Are there other primary causes besides Graves'?",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, a thyroid tumor can cause high T3 and T4 with low TSH [هرمون تنشيط الدرقية], while secondary causes include TSH-secreting pituitary tumors resulting in high TSH, T3, and T4.",
+          "page": 9
+        },
+        {
+          "speaker": "student",
+          "text": "How do these patients present clinically?",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "text": "They show nervousness, anxiety, and insomnia because thyroid hormone increases the rapidity of cerebration and excites synapses.",
+          "page": 9
+        },
+        {
+          "speaker": "student",
+          "text": "Do they get tremors or heart problems?",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "text": "They develop fine tremors, exaggerated reflexes, increased heart rate, palpitations, arrhythmias, increased systolic pressure, and decreased diastolic pressure.",
+          "page": 9
+        },
+        {
+          "speaker": "student",
+          "text": "Do they lose weight despite eating more?",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "text": "Exactly, they experience hot intolerance, increased BMR, excessive sweating, loss of weight despite increased appetite, and diarrhea from increased intestinal motility.",
+          "page": 9
+        },
+        {
+          "speaker": "student",
+          "text": "What about their eyes?",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "text": "They get exophthalmos [جحوظ العينين], which is forward protrusion of the eyeballs due to edematous swelling of retro-orbital tissues and degenerative changes in extraocular muscles.",
+          "page": 9
+        },
+        {
+          "speaker": "student",
+          "text": "Does anything else happen besides eye signs?",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "text": "They also present with hyperglycemia, neck swelling or goiter, and oligomenorrhea.",
+          "page": 9
+        }
+      ],
+      "keyPoints": [
+        "Hyperthyroidism is characterized by excessive thyroid hormone production, most commonly due to Graves' disease.",
+        "Clinical manifestations include hypermetabolism, exophthalmos, tremors, tachycardia, and weight loss despite increased appetite."
+      ],
+      "questions": [
+        {
+          "question": "What causes exophthalmos in Graves' disease?",
+          "answer": "Edematous swelling of retro-orbital tissues and autoimmune degenerative changes in extraocular muscles.",
+          "page": 9
+        }
+      ],
+      "audio": {
+        "file": "L12-s08.mp3",
+        "durationSeconds": 98.6,
+        "bytes": 394797,
+        "coverage": 0.926,
+        "gapCount": 1
+      }
+    },
+    {
+      "title": "Clinical Phenotypes of Thyroid Disorders",
+      "pages": [
+        10
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "On slide ten, we have clinical photographs showing the three main phenotypes we discussed. The first image on the left shows cretinism with its characteristic facial appearance in an infant.",
+          "page": 10
+        },
+        {
+          "speaker": "student",
+          "text": "The middle image shows myxedema with facial puffiness and neck swelling.",
+          "page": 10
+        },
+        {
+          "speaker": "teacher",
+          "text": "Correct, and the image on the right clearly demonstrates Graves' disease with prominent exophthalmos [جحوظ العينين].",
+          "page": 10
+        }
+      ],
+      "keyPoints": [
+        "Visual comparison of cretinism, myxedema, and Graves' disease phenotypes.",
+        "Illustrates infant facial dysmorphism, adult myxedematous facies with goiter, and hyperthyroid exophthalmos."
+      ],
+      "questions": [
+        {
+          "question": "What does the rightmost photo on slide ten depict?",
+          "answer": "Graves' disease showing prominent exophthalmos.",
+          "page": 10
+        }
+      ],
+      "audio": {
+        "file": "L12-s09.mp3",
+        "durationSeconds": 23.6,
+        "bytes": 94701,
+        "coverage": 0.873,
+        "gapCount": 1
+      }
+    }
+  ],
+  "terms": [
+    {
+      "en": "anterior pituitary",
+      "ar": "الغدة النامية الأمامية",
+      "simpleDefinition": "The front portion of the pituitary gland that releases TSH.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "basal metabolic rate",
+      "ar": "معدل الأيض الأساسي",
+      "simpleDefinition": "The rate at which the body uses energy while at rest.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "erythropoiesis",
+      "ar": "تكوين كريات الدم الحمراء",
+      "simpleDefinition": "The process of producing new red blood cells.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "exophthalmos",
+      "ar": "جحوظ العينين",
+      "simpleDefinition": "Abnormal protrusion of the eyeballs.",
+      "confidence": "high",
+      "page": 9
+    },
+    {
+      "en": "nonpitting oedema",
+      "ar": "استسقاء غير تأثري",
+      "simpleDefinition": "Swelling that does not leave an indentation when pressed.",
+      "confidence": "high",
+      "page": 8
+    },
+    {
+      "en": "parafollicular cells",
+      "ar": "الخلايا المجاورة للجريب",
+      "simpleDefinition": "Cells located between thyroid follicles that secrete calcitonin.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "vascularity",
+      "ar": "التروية الدموية",
+      "simpleDefinition": "The blood vessel supply within a tissue or organ.",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "thyroxine",
+      "ar": "الثيروكسين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "tetraiodothyronine",
+      "ar": "رباعي يودوثيرونين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "T4",
+      "ar": "تي 4",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "triiodothyronine",
+      "ar": "ثلاثي يودوثيرونين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "T3",
+      "ar": "تي 3",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "C cells",
+      "ar": "خلايا سي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "calcitonin",
+      "ar": "الكالسيتونين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "mitochondria",
+      "ar": "الميتوكوندريا",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "sodium-potassium ATPase",
+      "ar": "مضخة الصوديوم والبوتاسيوم",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "growth hormone",
+      "ar": "هرمون النمو",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "synaptogenesis",
+      "ar": "تكوين المشابك العصبية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "dendrites",
+      "ar": "الزوائد الشجرية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "axons",
+      "ar": "المحاور العصبية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "myelination",
+      "ar": "تكوين الغلاف الميليني",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "myocardial contraction",
+      "ar": "انقباض عضلة القلب",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "cardiac output",
+      "ar": "نتاج القلب",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "catecholamines",
+      "ar": "كاتيكولامينات",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "systolic blood pressure",
+      "ar": "ضغط الدم الانقباضي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "stroke volume",
+      "ar": "حجم النفضة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "diastolic pressure",
+      "ar": "الضغط الانبساطي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "peripheral vasodilation",
+      "ar": "توسع الأوعية الدموية المحيطية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "erythropoietin",
+      "ar": "إريثروبويتين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "protein catabolism",
+      "ar": "تقويض البروتين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hypothyroidism",
+      "ar": "قصور الغدة الدرقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "glycogenolysis",
+      "ar": "تحلل الجليكوجين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "gluconeogenesis",
+      "ar": "استحداث السكر",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "LDL receptors",
+      "ar": "مستقبلات البروتين الدهني منخفض الكثافة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "carotene",
+      "ar": "كاروتين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "vitamin A",
+      "ar": "فيتامين أ",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "TSH",
+      "ar": "هرمون تنشيط الدرقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "thyrotropin",
+      "ar": "ثيروتروبين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "thyrotropin-releasing hormone",
+      "ar": "الهرمون المفرج للثيروتروبين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hypothalamus",
+      "ar": "تحت المهاد",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "TRH",
+      "ar": "تي آر إتش",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "leptin",
+      "ar": "لبتين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "sympathetic nervous system",
+      "ar": "الجهاز العصبي الودي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "iodine",
+      "ar": "يود",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Wolff-Chaikoff effect",
+      "ar": "تأثير وولف-شايكوف",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "thyrotoxic",
+      "ar": "سمي درقي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "goiter",
+      "ar": "دُّرَاق",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "cretinism",
+      "ar": "القزمية الدرقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "myxedema",
+      "ar": "وذمة مخاطية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Hashimoto's thyroiditis",
+      "ar": "تهاب الغدة الدرقية هاشيموتو",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hyaluronic acid",
+      "ar": "حمض الهيالورونيك",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "chondroitin sulfate",
+      "ar": "كوندرويتين سلفات",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "carotenemia",
+      "ar": "تسرطن الدم",
+      "simpleDefinition": "",
+      "confidence": "low",
+      "page": 1
+    },
+    {
+      "en": "arteriosclerosis",
+      "ar": "تصلب الشرايين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hyperprolactinemia",
+      "ar": "فرط برولاكتين الدم",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "galactorrhea",
+      "ar": "ثر اللبن",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "menorrhagia",
+      "ar": "غزارة الطمث",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "amenorrhea",
+      "ar": "انقطاع الطمث",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "impotence",
+      "ar": "عجز جنسي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "infertility",
+      "ar": "عقم",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "gynecomastia",
+      "ar": "تضدي الرجال",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hyperthyroidism",
+      "ar": "فرط درقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "thyrotoxicosis",
+      "ar": "تسمم درقي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Graves' disease",
+      "ar": "مرض غريفز",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "autoimmune",
+      "ar": "مناعي ذاتي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "thyroid-stimulating immunoglobulins",
+      "ar": "المناعة المحفزة للدرقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "palpitations",
+      "ar": "خفقان",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "arrhythmias",
+      "ar": "اضطراب النظم القلبي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hyperglycemia",
+      "ar": "فرط سكر الدم",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "oligomenorrhea",
+      "ar": "قلة الطمث",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    }
+  ],
+  "warnings": [
+    {
+      "page": 1,
+      "issue": "الصوت ناقص فيه 12 عبارة قصيرة في الأقسام 1 و 3 و 5 و 6 و 7 و 8 و 9 - هتترجع في مراجعة تانية."
+    }
+  ],
+  "synthesis": {
+    "overview": "This lecture provides a comprehensive review of the thyroid gland, detailing the synthesis, metabolic and systemic effects of thyroxine (T4) and triiodothyronine (T3), alongside the calcium-regulating function of calcitonin. It covers the hypothalamic-pituitary-thyroid axis and its regulation by feedback loops, iodine supply, and external stimuli. Furthermore, it explores the pathophysiology, clinical manifestations, and physical phenotypes associated with congenital hypothyroidism (cretinism), adult hypothyroidism (myxedema), and hyperthyroidism (Graves' disease).",
+    "mindMap": "- Thyroid Gland\n  - Hormones & Secretion\n    - Follicular Cells: T3 (triiodothyronine) & T4 (tetraiodothyronine)\n    - Parafollicular C Cells: Calcitonin\n  - Metabolic & Systemic Functions\n    - Energy & Mitochondria: Increases metabolic rate, oxygen consumption, heat production, Na/K-ATPase activity\n    - Growth: Promotes skeletal growth, required for growth hormone synthesis, essential for brain development and myelination\n    - Cardiovascular & Respiratory: Increases heart rate, contractility, cardiac output, systolic BP, erythropoiesis, and respiration depth\n    - GI & Muscle: Increases appetite, gut motility, causes muscle weakness in excess or sluggishness in deficiency\n    - Specific Metabolism: Increases glycogenolysis, gluconeogenesis, glucose absorption, and lowers plasma cholesterol via hepatic LDL receptors\n  - Control of Secretion\n    - Hypothalamus-Pituitary Axis: TRH stimulates anterior pituitary to release TSH, which drives thyroid hormone synthesis\n    - Feedback Loop: Negative feedback by circulating T4/T3\n    - Modulating Factors: Cold exposure increases TRH/TSH; prolonged fasting decreases TRH; anxiety decreases TSH\n    - Iodine & Drugs: Deficiency drops hormone synthesis; Wolff-Chaikoff effect from massive iodide surge temporarily reduces activity\n  - Pathophysiology\n    - Cretinism: Congenital hypothyroidism / iodine deficiency leading to dwarfism and mental retardation\n    - Myxedema: Adult hypothyroidism featuring nonpitting edema from glycosaminoglycans, cold intolerance, and slowed reflexes\n    - Hyperthyroidism (Graves' disease): Autoimmune condition driven by thyroid-stimulating immunoglobulins causing exophthalmos, tremors, tachycardia, and weight loss",
+    "glossary": [
+      {
+        "en": "anterior pituitary",
+        "ar": "الغدة النامية الأمامية",
+        "simpleDefinition": "The front portion of the pituitary gland that releases TSH.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "basal metabolic rate",
+        "ar": "معدل الأيض الأساسي",
+        "simpleDefinition": "The rate at which the body uses energy while at rest.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "erythropoiesis",
+        "ar": "تكوين كريات الدم الحمراء",
+        "simpleDefinition": "The process of producing new red blood cells.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "exophthalmos",
+        "ar": "جحوظ العينين",
+        "simpleDefinition": "Abnormal protrusion of the eyeballs.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "en": "nonpitting oedema",
+        "ar": "استسقاء غير تأثري",
+        "simpleDefinition": "Swelling that does not leave an indentation when pressed.",
+        "confidence": "high",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "en": "parafollicular cells",
+        "ar": "الخلايا المجاورة للجريب",
+        "simpleDefinition": "Cells located between thyroid follicles that secrete calcitonin.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "vascularity",
+        "ar": "التروية الدموية",
+        "simpleDefinition": "The blood vessel supply within a tissue or organ.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "thyroxine",
+        "ar": "الثيروكسين",
+        "simpleDefinition": "Major thyroid hormone also known as T4.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "triiodothyronine",
+        "ar": "ثلاثي يودوثيرونين",
+        "simpleDefinition": "Active thyroid hormone also known as T3.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "calcitonin",
+        "ar": "الكالسيتونين",
+        "simpleDefinition": "Hormone secreted by C cells involved in calcium homeostasis.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "synaptogenesis",
+        "ar": "تكوين المشابك العصبية",
+        "simpleDefinition": "Formation of synapses between neurons in the nervous system.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "erythropoietin",
+        "ar": "إريثروبويتين",
+        "simpleDefinition": "Hormone stimulating red blood cell production.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "gluconeogenesis",
+        "ar": "استحداث السكر",
+        "simpleDefinition": "Generation of glucose from non-carbohydrate carbon substrates.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "Wolff-Chaikoff effect",
+        "ar": "تأثير وولف-شايكوف",
+        "simpleDefinition": "Temporary decrease in thyroid hormone synthesis caused by high iodine levels.",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "en": "cretinism",
+        "ar": "القزمية الدرقية",
+        "simpleDefinition": "Severe hypothyroidism in infants causing stunted growth and mental retardation.",
+        "confidence": "high",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "en": "myxedema",
+        "ar": "وذمة مخاطية",
+        "simpleDefinition": "Hypothyroidism in adults characterized by interstitial tissue gel accumulation.",
+        "confidence": "high",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      {
+        "en": "Graves' disease",
+        "ar": "مرض غريفز",
+        "simpleDefinition": "Autoimmune hyperthyroidism caused by stimulating immunoglobulins.",
+        "confidence": "high",
+        "pages": [
+          9
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What are the two major hormones secreted by the thyroid gland follicles?",
+        "back": "Thyroxine (T4) and triiodothyronine (T3).",
+        "page": 1
+      },
+      {
+        "front": "Which cells secrete calcitonin and where are they located?",
+        "back": "Parafollicular C cells, located between the thyroid follicles.",
+        "page": 1
+      },
+      {
+        "front": "How do thyroid hormones affect cellular mitochondria and Na/K-ATPase?",
+        "back": "They increase both the number and activity of mitochondria, and ramp up sodium-potassium ATPase pumps.",
+        "page": 1
+      },
+      {
+        "front": "What role do thyroid hormones play in skeletal development?",
+        "back": "They promote bone growth more than soft tissue and are required for normal growth hormone synthesis.",
+        "page": 1
+      },
+      {
+        "front": "What neurological developmental processes are driven by thyroid hormones?",
+        "back": "Synaptogenesis, dendrite/axon growth, and myelination.",
+        "page": 2
+      },
+      {
+        "front": "How do thyroid hormones affect systolic and diastolic blood pressure?",
+        "back": "Systolic blood pressure increases (due to stroke volume), and diastolic pressure decreases (due to peripheral vasodilation).",
+        "page": 2
+      },
+      {
+        "front": "What is the effect of thyroid hormones on erythropoiesis?",
+        "back": "They stimulate erythropoiesis by increasing erythropoietin production.",
+        "page": 2
+      },
+      {
+        "front": "How do thyroid hormones affect plasma cholesterol levels?",
+        "back": "They decrease plasma cholesterol by increasing the number of LDL receptors on the liver.",
+        "page": 3
+      },
+      {
+        "front": "What is the hypothalamic-pituitary axis sequence controlling the thyroid?",
+        "back": "Hypothalamus releases TRH -> Anterior pituitary releases TSH -> Thyroid produces T4/T3.",
+        "page": 4
+      },
+      {
+        "front": "What is the Wolff-Chaikoff effect?",
+        "back": "A massive surge in plasma iodides that temporarily decreases thyroid activity for a few weeks.",
+        "page": 5
+      },
+      {
+        "front": "Why are iodides administered to thyrotoxic patients for 2 to 3 weeks pre-surgery?",
+        "back": "To shrink the gland size and reduce its vascularity.",
+        "page": 5
+      },
+      {
+        "front": "What are the primary clinical features of cretinism?",
+        "back": "Disproportionate dwarfism, severe mental retardation, delayed puberty, and characteristic facial dysmorphism.",
+        "page": 6
+      },
+      {
+        "front": "What causes the nonpitting edema seen in myxedema?",
+        "back": "Accumulation of hyaluronic acid and chondroitin sulfate bound with protein, forming excessive tissue gel in interstitial spaces.",
+        "page": 8
+      },
+      {
+        "front": "What are the reproductive side effects of myxedema in women due to hyperprolactinemia?",
+        "back": "Galactorrhea, menorrhagia, or amenorrhea.",
+        "page": 8
+      },
+      {
+        "front": "What is the primary autoimmune mechanism causing Graves' disease?",
+        "back": "Antibodies called thyroid-stimulating immunoglobulins stimulate the thyroid gland similarly to TSH.",
+        "page": 9
+      },
+      {
+        "front": "What causes exophthalmos in Graves' disease?",
+        "back": "Edematous swelling of retro-orbital tissues and degenerative changes in extraocular muscles.",
+        "page": 9
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "A patient presents with weight loss, heat intolerance, fine tremors, and palpitations, but has increased appetite. Which cellular mechanism best accounts for these findings?",
+        "options": [
+          "Decreased mitochondrial activity and reduced ATP turnover",
+          "Upregulation of Na/K-ATPase pumps and heightened mitochondrial oxidation",
+          "Suppression of hepatic LDL receptors leading to hypercholesterolemia",
+          "Inhibition of glycogenolysis and reduced basal metabolic rate"
+        ],
+        "correctIndex": 1,
+        "explanation": "Thyroid hormones drive up metabolic rate, oxygen consumption, and heat production by increasing mitochondrial number and activity, alongside ramping up Na/K-ATPase pumps.",
+        "page": 1
+      },
+      {
+        "question": "How do thyroid hormones typically alter the cardiovascular hemodynamics in a healthy individual?",
+        "options": [
+          "Increase both systolic and diastolic blood pressure due to vasoconstriction",
+          "Decrease cardiac output and reduce myocardial contraction strength",
+          "Increase systolic blood pressure via stroke volume and decrease diastolic pressure via vasodilation",
+          "Lower heart rate and suppress catecholamine sensitivity"
+        ],
+        "correctIndex": 2,
+        "explanation": "Thyroid hormones increase heart rate, stroke volume, and cardiac output, raising systolic pressure while lowering diastolic pressure due to peripheral vasodilation.",
+        "page": 2
+      },
+      {
+        "question": "An infant is brought in with severe developmental delays, coarse hair, a protruding tongue, and disproportionate dwarfism due to congenital hypothyroidism. What is this clinical syndrome termed?",
+        "options": [
+          "Myxedema",
+          "Graves' disease",
+          "Cretinism",
+          "Hashimoto's thyroiditis"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cretinism refers to hypothyroidism occurring during fetal life, infancy, or childhood, resulting in stunted skeletal growth and mental retardation.",
+        "page": 6
+      },
+      {
+        "question": "Why are high doses of iodides given to thyrotoxic patients for 2 to 3 weeks prior to a thyroidectomy?",
+        "options": [
+          "To permanently destroy thyroid follicles via radiation",
+          "To induce the Wolff-Chaikoff effect, reducing gland size and vascularity",
+          "To stimulate endogenous TRH production from the hypothalamus",
+          "To prevent postsurgical vitamin A deficiency"
+        ],
+        "correctIndex": 1,
+        "explanation": "High plasma iodides trigger the Wolff-Chaikoff effect, which temporarily decreases thyroid activity and is used clinically to shrink gland size and reduce vascularity prior to surgery.",
+        "page": 5
+      },
+      {
+        "question": "A 45-year-old woman presents with cold intolerance, a slow husky voice, weight gain, and nonpitting facial swelling. Laboratory tests reveal elevated interstitial accumulation of hyaluronic acid and chondroitin sulfate. What is the diagnosis?",
+        "options": [
+          "Graves' disease",
+          "Cretinism",
+          "Myxedema",
+          "Hyperprolactinemia"
+        ],
+        "correctIndex": 2,
+        "explanation": "Myxedema is adult hypothyroidism where hyaluronic acid and chondroitin sulfate bind with proteins to create tissue gel causing nonpitting edema.",
+        "page": 8
+      },
+      {
+        "question": "Which environmental or physiological stimulus is known to directly increase TRH and TSH secretion?",
+        "options": [
+          "Exposure to cold weather",
+          "Anxiety and emotional stress",
+          "Prolonged fasting leading to low leptin",
+          "High circulating levels of thyroxine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Exposure to cold is one of the strongest physiological stimuli for increasing TRH and TSH secretion to boost heat production.",
+        "page": 4
+      },
+      {
+        "question": "What is the direct effect of thyroid hormones on plasma cholesterol metabolism?",
+        "options": [
+          "They decrease hepatic LDL receptors, raising plasma cholesterol",
+          "They increase hepatic LDL receptors, clearing plasma cholesterol",
+          "They inhibit the conversion of carotene to vitamin A",
+          "They completely block lipid oxidation and fat mobilization"
+        ],
+        "correctIndex": 1,
+        "explanation": "Thyroid hormones mobilize stored fats and lower plasma cholesterol specifically by increasing the number of LDL receptors on the liver.",
+        "page": 3
+      },
+      {
+        "question": "A patient with Graves' disease develops prominent exophthalmos. What is the underlying pathology responsible for this eye sign?",
+        "options": [
+          "Destruction of the optic nerve by circulating TSH",
+          "Edematous swelling of retro-orbital tissues and autoimmune changes in extraocular muscles",
+          "Excessive accumulation of subcutaneous fat in the eyelids",
+          "Severe vitamin A deficiency causing night blindness"
+        ],
+        "correctIndex": 1,
+        "explanation": "Exophthalmos is caused by edematous swelling of retro-orbital tissues and degenerative changes in extraocular muscles due to autoimmune processes.",
+        "page": 9
+      },
+      {
+        "question": "How do thyroid hormone levels interact with carbohydrate metabolism?",
+        "options": [
+          "They decrease intestinal glucose absorption and inhibit glycogenolysis",
+          "They promote hypoglycemia by suppressing cellular glucose uptake",
+          "They increase intestinal glucose absorption, cellular uptake, glycogenolysis, and gluconeogenesis",
+          "They have no significant effect on blood glucose or glycogen stores"
+        ],
+        "correctIndex": 2,
+        "explanation": "Thyroid hormones increase intestinal glucose absorption, cellular uptake, glycogenolysis, and gluconeogenesis to raise blood glucose.",
+        "page": 3
+      },
+      {
+        "question": "What is the primary hormonal mechanism preventing runaway high thyroid hormone production under normal physiological feedback?",
+        "options": [
+          "High T3/T4 inhibit anterior pituitary responsiveness to TRH and suppress the hypothalamus",
+          "High T3/T4 stimulate the release of more TSH from the anterior pituitary",
+          "High T3/T4 block the conversion of carotene to vitamin A",
+          "High T3/T4 activate sympathetic nervous system pathways to suppress TRH synthesis"
+        ],
+        "correctIndex": 0,
+        "explanation": "High plasma levels of thyroid hormones exert negative feedback by suppressing the anterior pituitary's responsiveness to TRH and directly inhibiting the hypothalamus.",
+        "page": 4
+      }
+    ],
+    "clinicalCase": {
+      "stem": "A 38-year-old female presents to the endocrine clinic complaining of persistent fatigue, weight gain despite a poor appetite, cold intolerance, and a deepening, husky voice over the past six months. She also notes severe constipation and irregular, heavy menstrual periods. On physical examination, her skin is dry and thick, her hair is coarse and sparse, and she exhibits nonpitting facial puffiness. Laboratory workup reveals elevated TSH and low circulating free T4 levels.",
+      "questions": [
+        {
+          "question": "What is the primary clinical diagnosis for this patient based on her presentation and lab findings?",
+          "answer": "Myxedema (adult hypothyroidism)."
+        },
+        {
+          "question": "What mechanism explains her nonpitting facial swelling and dry skin?",
+          "answer": "Hyaluronic acid and chondroitin sulfate bind with protein to form excessive tissue gel in the interstitial spaces, increasing interstitial fluid and causing nonpitting edema."
+        },
+        {
+          "question": "Why does she experience menorrhagia and reproductive disturbances?",
+          "answer": "Decreased thyroid hormone levels lead to increased TRH, which drives hyperprolactinemia, causing menstrual abnormalities such as menorrhagia in women."
+        }
+      ],
+      "pages": [
+        7,
+        8
+      ],
+      "label": "AI-generated practice case"
+    }
+  },
+  "coverage": {
+    "pages": [
+      {
+        "page": 1,
+        "status": "explained",
+        "sectionTitles": [
+          "Thyroid Hormones Overview and Metabolic and Growth Functions"
+        ]
+      },
+      {
+        "page": 2,
+        "status": "explained",
+        "sectionTitles": [
+          "Systemic Functions of Thyroid Hormones"
+        ]
+      },
+      {
+        "page": 3,
+        "status": "explained",
+        "sectionTitles": [
+          "Milk Secretion, Endocrine Interactions, and Specific Metabolism"
+        ]
+      },
+      {
+        "page": 4,
+        "status": "explained",
+        "sectionTitles": [
+          "Control of Thyroid Hormone Secretion and Neurogenic Stimuli"
+        ]
+      },
+      {
+        "page": 5,
+        "status": "explained",
+        "sectionTitles": [
+          "Hypothalamic-Pituitary-Thyroid Feedback Diagram, Iodine Supply, and Antithyroid Substances"
+        ]
+      },
+      {
+        "page": 6,
+        "status": "explained",
+        "sectionTitles": [
+          "Pathophysiology of thyroid gland: Cretinism"
+        ]
+      },
+      {
+        "page": 7,
+        "status": "explained",
+        "sectionTitles": [
+          "Pathophysiology of thyroid gland: Myxedema"
+        ]
+      },
+      {
+        "page": 8,
+        "status": "explained",
+        "sectionTitles": [
+          "Pathophysiology of thyroid gland: Myxedema"
+        ]
+      },
+      {
+        "page": 9,
+        "status": "explained",
+        "sectionTitles": [
+          "Pathophysiology of thyroid gland: Hyperthyroidism and Graves' disease"
+        ]
+      },
+      {
+        "page": 10,
+        "status": "explained",
+        "sectionTitles": [
+          "Clinical Phenotypes of Thyroid Disorders"
+        ]
+      }
+    ],
+    "explained": 10,
+    "warned": 0,
+    "missing": 0,
+    "clampedPages": 0,
+    "figureCheck": {
+      "checked": 0,
+      "missingLabels": []
+    },
+    "arabicGloss": {
+      "turns": 73,
+      "glossedTurns": 17,
+      "inBand": true
+    }
+  }
+}

@@ -1,0 +1,996 @@
+{
+  "schemaVersion": "2.0",
+  "lecture": {
+    "id": "L11",
+    "title": "Histology of thyroid and parathyroid",
+    "subject": "Histology",
+    "sourceFile": "8 slide images from slides/L11",
+    "sourceKind": "images",
+    "pages": 8,
+    "sha256": "effcd6b11f057fd14ecb4892ea316fe312287a699ad5198dc3d81689d74808f0",
+    "mode": "mastery",
+    "format": "dialogue",
+    "language": "en",
+    "doctor": "Prof. Manal M. Shehata",
+    "number": 11
+  },
+  "generated": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "promptVersions": {
+      "explain": "explain.v13.md",
+      "synthesize": "synthesize.v1.md"
+    },
+    "finishedAt": "2026-12-27T19:40:16.401Z",
+    "requests": 4,
+    "usage": {
+      "inputTokens": 14389,
+      "outputTokens": 7819,
+      "thoughtTokens": 0
+    }
+  },
+  "sections": [
+    {
+      "title": "Introduction and Objectives",
+      "pages": [
+        1
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Welcome to lecture eleven on the histology of the thyroid and parathyroid glands [الغدد جار الدرقية]. Let us look at our learning objectives on the first slide.",
+          "page": 1
+        },
+        {
+          "speaker": "student",
+          "text": "Are we focusing mainly on the follicular structure and cells today?",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "text": "Yes, we will describe the microscopic structure of thyroid follicles, enumerate their cells, and then examine the parathyroid gland.",
+          "page": 1
+        }
+      ],
+      "keyPoints": [
+        "Histology of thyroid and parathyroid glands",
+        "Microscopic structure of thyroid follicles",
+        "Cell types in thyroid and parathyroid glands"
+      ],
+      "questions": [
+        {
+          "question": "What are the main topics of this lecture?",
+          "answer": "Thyroid gland structure, thyroid follicle cells, and parathyroid gland histology.",
+          "page": 1
+        }
+      ],
+      "audio": {
+        "file": "L11-s01.mp3",
+        "durationSeconds": 22.5,
+        "bytes": 90573,
+        "coverage": 0.889,
+        "gapCount": 1
+      }
+    },
+    {
+      "title": "Thyroid Gland General Architecture",
+      "pages": [
+        2
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Moving to slide two, the thyroid gland consists of two lobes united by an isthmus [البرزخ]. It is covered by a fibrous capsule that sends septa inside to divide the gland into lobules.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "What fills the inside of these lobules histologically?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "They are packed with spherical structures called thyroid follicles, which hold a gelatinous acidophilic colloid [الغرواني].",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "What is that colloid made of mostly?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "The major constituent is thyroglobulin, the glycoprotein precursor for our thyroid hormones.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "And on the slide figure, what do those arrows point to?",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "On this H and E stain figure, the arrows point to the follicular cells lining the follicle and the capillary running in the sparse connective tissue between them.",
+          "page": 2
+        }
+      ],
+      "keyPoints": [
+        "Two lobes united by an isthmus",
+        "Fibrous capsule and septa forming lobules",
+        "Thyroid follicles filled with acidophilic colloid",
+        "Colloid contains thyroglobulin"
+      ],
+      "questions": [
+        {
+          "question": "What is the main substance inside the follicular lumen?",
+          "answer": "Gelatinous acidophilic colloid, mainly composed of thyroglobulin.",
+          "page": 2
+        }
+      ],
+      "audio": {
+        "file": "L11-s02.mp3",
+        "durationSeconds": 44.8,
+        "bytes": 179661,
+        "coverage": 0.92,
+        "gapCount": 1
+      }
+    },
+    {
+      "title": "Thyroid Follicular Cells Structure and Function",
+      "pages": [
+        3
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Slide three covers the thyroid follicular cells, also known as thyrocytes [ الخلايا الدرقية].",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "How do they look under the light microscope?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "They are usually cuboidal with round central nuclei and basophilic cytoplasm, though their shape changes from squamous to low columnar depending on how active the gland is.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "What about their ultrastructure under the electron microscope?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "They show features of active protein synthesis, including abundant rough endoplasmic reticulum, well-developed Golgi bodies, secretory granules, lysosomes, and apical microvilli [الزغيبات القمية].",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "How do they actually make and release T3 and T4 step by step?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "First, they synthesize thyroglobulin from tyrosine in the rough endoplasmic reticulum, modify it in the Golgi, and release it into the lumen. Then, they pump iodide from capillaries into the cell, push it into the lumen, and oxidize it to iodine to iodinate the thyroglobulin.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "And then how do the hormones get back out into the blood?",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "The follicular cells engulf the iodinated thyroglobulin back by phagocytosis, digest it with lysosomal enzymes to free T3 and T4, and then transport those active hormones out into the blood.",
+          "page": 3
+        }
+      ],
+      "keyPoints": [
+        "Thyrocytes vary from squamous to columnar based on activity",
+        "EM shows features of intense protein synthesis and secretion",
+        "Hormone synthesis involves thyroglobulin production, iodide uptake, and iodination in the lumen",
+        "Hormones are released after lysosomal digestion of stored colloid"
+      ],
+      "questions": [
+        {
+          "question": "Where does iodination of thyroglobulin take place?",
+          "answer": "In the follicular lumen after iodide is oxidized to iodine.",
+          "page": 3
+        }
+      ],
+      "audio": {
+        "file": "L11-s03.mp3",
+        "durationSeconds": 68.7,
+        "bytes": 275373,
+        "coverage": 0.847,
+        "gapCount": 2
+      }
+    },
+    {
+      "title": "Parafollicular Cells and Synthesis Diagram",
+      "pages": [
+        4
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Slide four shows a detailed diagram of these synthetic and reabsorptive processes on top, and describes parafollicular cells on the bottom.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "Where do these parafollicular cells, or C cells, come from developmentally?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "They are derived from the neural crest, and they synthesize and secrete the peptide hormone calcitonin [هرمون الكالسيتونين].",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "Where do we find them positioned relative to the follicles?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "They lie in the epithelium between the follicular cells and the basement membrane, so their apical portions do not reach the follicular lumen.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "How do they look compared to regular follicular cells?",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "They are larger in size and paler in staining, and their cytoplasm contains small secretory granules filled with calcitonin [هرمون الكالسيتونين].",
+          "page": 4
+        }
+      ],
+      "keyPoints": [
+        "Diagram shows left side synthesis and right side reabsorption",
+        "Parafollicular cells derive from neural crest",
+        "C cells secrete calcitonin",
+        "Located between follicular cells and basement membrane, not reaching the lumen"
+      ],
+      "questions": [
+        {
+          "question": "What hormone do parafollicular cells secrete and what is its origin?",
+          "answer": "They secrete calcitonin and are derived from the neural crest.",
+          "page": 4
+        }
+      ],
+      "audio": {
+        "file": "L11-s04.mp3",
+        "durationSeconds": 42.2,
+        "bytes": 169293,
+        "coverage": 0.789,
+        "gapCount": 2
+      }
+    },
+    {
+      "title": "Comparison of Follicular and Parafollicular Cells",
+      "pages": [
+        5
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "On slide five, we have illustrations of both cell types alongside a summary table comparing follicular and parafollicular cells.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "text": "Can you quickly summarize the main functional difference from this table?",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "Follicular cells form the main epithelium and secrete T3 and T4, while parafollicular cells are scattered individually and secrete calcitonin [هرمون الكالسيتونين] to lower blood calcium levels.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "text": "And what about their position and staining differences?",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "Follicular cells reach the lumen and have basophilic cytoplasm, whereas parafollicular cells do not reach the lumen, are larger, and have lightly stained cytoplasm with dense granules.",
+          "page": 5
+        }
+      ],
+      "keyPoints": [
+        "Follicular cells secrete T3 and T4 and reach the lumen",
+        "Parafollicular cells secrete calcitonin and do not reach the lumen",
+        "Follicular cells are cuboidal/columnar/squamous with basophilic cytoplasm",
+        "Parafollicular cells are larger with lightly stained cytoplasm and dense granules"
+      ],
+      "questions": [
+        {
+          "question": "What is the primary function of calcitonin secreted by C cells?",
+          "answer": "It lowers blood calcium levels.",
+          "page": 5
+        }
+      ],
+      "audio": {
+        "file": "L11-s05.mp3",
+        "durationSeconds": 37.3,
+        "bytes": 149613,
+        "coverage": 0.833,
+        "gapCount": 2
+      }
+    },
+    {
+      "title": "Parathyroid Glands",
+      "pages": [
+        6
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Moving to slide six, let us look at the parathyroid glands [الغدد جار الدرقية].",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "Are they just part of the thyroid gland since they sit right next to it?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Not at all, they are four small and distinct glands attached to the posterior aspect of the thyroid gland.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "What are they made of structurally?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "They are connective tissue-encapsulated structures that contain two main populations of cells: chief cells and oxyphil cells.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "Let us start with the chief cells. What do they look like under the microscope?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Chief cells are the predominant cell population in the parathyroid gland, and they are small polygonal cells arranged into cords separated by fenestrated capillaries.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "Do they have any special staining characteristics?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "They have round nuclei and pale-staining cytoplasm containing few secretory granules.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "What do those granules release into the blood?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "They secrete the polypeptide parathyroid hormone, also known as parathormone or PTH.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Now let us walk through the figure on this slide. At the top left, label 1 points to the thyroid tissue, followed by label 2 for the connective tissue capsule.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "And label 3 shows the parathyroid gland itself, right?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Exactly. On the right side, labels 4 and 5 point to thyroid follicles with colloid [الغرواني] and follicular cells.",
+          "page": 6
+        },
+        {
+          "speaker": "student",
+          "text": "What about the rest of the labels near the bottom right?",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "Label 6 is the connective tissue trabeculae, label 7 points to chief or principal cells, label 8 is a blood vessel, label 9 points to capillaries, and label 10 shows the oxyphil cells.",
+          "page": 6
+        }
+      ],
+      "keyPoints": [
+        "Parathyroid glands are four small glands on the posterior surface of the thyroid gland.",
+        "They contain chief cells and oxyphil cells.",
+        "Chief cells are the predominant cells and secrete parathormone."
+      ],
+      "questions": [
+        {
+          "question": "What is the primary function of chief cells?",
+          "answer": "They secrete parathyroid hormone.",
+          "page": 6
+        }
+      ],
+      "audio": {
+        "file": "L11-s06.mp3",
+        "durationSeconds": 81.6,
+        "bytes": 327021,
+        "coverage": 0.777,
+        "gapCount": 4
+      }
+    },
+    {
+      "title": "Oxyphil Cells and References",
+      "pages": [
+        7
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Slide seven covers oxyphil cells and lists our references.",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "text": "How do oxyphil cells compare in number to chief cells?",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "text": "Oxyphil cells constitute a much smaller cell population and are more frequently observed in the parathyroids of older individuals.",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "text": "How can I tell them apart from chief cells under the microscope?",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "text": "They are larger than chief cells, often present in clusters, and have a very acidophilic cytoplasm because they contain a high number of mitochondria [الميتوكوندريا].",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "text": "Do oxyphil cells produce any hormones?",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "text": "They are suggested to be modified chief cells that lost their ability to secrete hormones, and their exact function remains unknown.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "text": "Looking at the photomicrograph figure here, label a on the left shows the parathyroid gland at low magnification next to a thyroid follicle.",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "text": "And label b on the right shows the high magnification with H and E stain.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "text": "Correct, where you can clearly see the pale chief cells and the darker oxyphil cells grouped together.",
+          "page": 7
+        }
+      ],
+      "keyPoints": [
+        "Oxyphil cells are larger, less numerous, and increase with age.",
+        "They feature acidophilic cytoplasm packed with mitochondria.",
+        "Their function is currently unknown."
+      ],
+      "questions": [
+        {
+          "question": "Why do oxyphil cells show strong acidophilia?",
+          "answer": "Due to their high content of mitochondria.",
+          "page": 7
+        }
+      ],
+      "audio": {
+        "file": "L11-s07.mp3",
+        "durationSeconds": 59.8,
+        "bytes": 239757,
+        "coverage": 0.936,
+        "gapCount": 1
+      }
+    },
+    {
+      "title": "Self Assessment",
+      "pages": [
+        8
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "Slide eight gives us a self-assessment to check our understanding.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "Let us test the first question about secretion and protein storage in endocrine cells.",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "The correct answer points to the thyroid gland due to its unique extracellular storage of colloid [الغرواني] proteins.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "What about the second question regarding parafollicular cells?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "Those are the cells derived from the neural crest that secrete calcitonin [هرمون الكالسيتونين].",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "text": "And the final question asks what the parathyroid gland is formed of?",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "text": "It is formed of principal or chief cells and oxyphil cells, wrapping up our study of these endocrine structures.",
+          "page": 8
+        }
+      ],
+      "keyPoints": [
+        "Thyroid gland stores protein extracellularly as colloid.",
+        "Parafollicular cells secrete calcitonin.",
+        "Parathyroid glands consist of chief and oxyphil cells."
+      ],
+      "questions": [
+        {
+          "question": "What cell types form the parathyroid gland?",
+          "answer": "Principal and oxyphil cells.",
+          "page": 8
+        }
+      ],
+      "audio": {
+        "file": "L11-s08.mp3",
+        "durationSeconds": 42.8,
+        "bytes": 171597,
+        "coverage": 1.0,
+        "gapCount": 0
+      }
+    }
+  ],
+  "terms": [
+    {
+      "en": "calcitonin",
+      "ar": "هرمون الكالسيتونين",
+      "simpleDefinition": "A hormone produced by C cells that lowers blood calcium.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "colloid",
+      "ar": "الغرواني",
+      "simpleDefinition": "The gel-like material inside thyroid follicles storing hormone precursors.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "isthmus",
+      "ar": "البرزخ",
+      "simpleDefinition": "The narrow tissue bridge connecting the two thyroid lobes.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "microvilli",
+      "ar": "الزغيبات القمية",
+      "simpleDefinition": "Small cell surface projections increasing absorption area.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "mitochondria",
+      "ar": "الميتوكوندريا",
+      "simpleDefinition": "Cellular organelles that generate chemical energy.",
+      "confidence": "high",
+      "page": 7
+    },
+    {
+      "en": "parathyroid glands",
+      "ar": "الغدد جار الدرقية",
+      "simpleDefinition": "Four small endocrine glands situated behind the thyroid gland.",
+      "confidence": "high",
+      "page": 6
+    },
+    {
+      "en": "thyrocytes",
+      "ar": "الخلايا الدرقية",
+      "simpleDefinition": "The main epithelial cells forming the thyroid follicles.",
+      "confidence": "high",
+      "page": 3
+    }
+  ],
+  "warnings": [
+    {
+      "page": 1,
+      "issue": "الصوت ناقص فيه 13 عبارة قصيرة في الأقسام 1 و 2 و 3 و 4 و 5 و 6 و 7 - هتترجع في مراجعة تانية."
+    }
+  ],
+  "synthesis": {
+    "overview": "This lecture covers the micro-anatomy and histology of the thyroid and parathyroid glands. It details the thyroid's architecture, including lobes, the isthmus, lobules, and colloid-filled follicles lined by thyrocytes. It contrasts follicular cells (secreting T3/T4) with neural crest-derived parafollicular C cells (secreting calcitonin). Finally, it examines the four parathyroid glands, their connective tissue capsules, and their cellular components: chief cells, which secrete parathormone, and oxyphil cells, which are rich in mitochondria.",
+    "mindMap": "- Thyroid Gland Structure\n  - Lobes united by isthmus\n  - Fibrous capsule and septa forming lobules\n  - Thyroid follicles with acidophilic colloid\n  - Colloid composed of thyroglobulin\n- Thyroid Cell Types\n  - Follicular Cells (Thyrocytes)\n    - Squamous to low columnar depending on activity\n    - Apical microvilli and RER for protein synthesis\n    - Synthesize T3 and T4 via iodination and lysosomal digestion\n  - Parafollicular Cells (C Cells)\n    - Neural crest derived\n    - Located between follicular cells and basement membrane\n    - Secrete calcitonin to lower blood calcium\n- Parathyroid Glands\n  - Four small glands on posterior thyroid\n  - Chief Cells\n    - Predominant, polygonal, pale-staining\n    - Secrete parathyroid hormone (PTH)\n  - Oxyphil Cells\n    - Larger, less numerous, increase with age\n    - Acidophilic cytoplasm due to abundant mitochondria\n    - Unknown exact function",
+    "glossary": [
+      {
+        "en": "calcitonin",
+        "ar": "هرمون الكالسيتونين",
+        "simpleDefinition": "A hormone produced by C cells that lowers blood calcium.",
+        "confidence": "high",
+        "pages": [
+          4,
+          5,
+          8
+        ]
+      },
+      {
+        "en": "colloid",
+        "ar": "الغرواني",
+        "simpleDefinition": "The gel-like material inside thyroid follicles storing hormone precursors.",
+        "confidence": "high",
+        "pages": [
+          2,
+          6,
+          8
+        ]
+      },
+      {
+        "en": "isthmus",
+        "ar": "البرزخ",
+        "simpleDefinition": "The narrow tissue bridge connecting the two thyroid lobes.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "microvilli",
+        "ar": "الزغيبات القمية",
+        "simpleDefinition": "Small cell surface projections increasing absorption area.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "mitochondria",
+        "ar": "الميتوكوندريا",
+        "simpleDefinition": "Cellular organelles that generate chemical energy.",
+        "confidence": "high",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "en": "parathyroid glands",
+        "ar": "الغدد جار الدرقية",
+        "simpleDefinition": "Four small endocrine glands situated behind the thyroid gland.",
+        "confidence": "high",
+        "pages": [
+          1,
+          6,
+          7
+        ]
+      },
+      {
+        "en": "thyrocytes",
+        "ar": "الخلايا الدرقية",
+        "simpleDefinition": "The main epithelial cells forming the thyroid follicles.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What connects the two lobes of the thyroid gland?",
+        "back": "The isthmus.",
+        "page": 2
+      },
+      {
+        "front": "What is the major constituent of the thyroid colloid?",
+        "back": "Thyroglobulin.",
+        "page": 2
+      },
+      {
+        "front": "What determines the shape of thyroid follicular cells?",
+        "back": "The activity level of the gland (ranging from squamous to low columnar).",
+        "page": 3
+      },
+      {
+        "front": "Where does the iodination of thyroglobulin take place?",
+        "back": "In the follicular lumen after iodide is oxidized to iodine.",
+        "page": 3
+      },
+      {
+        "front": "How are active T3 and T4 released from the colloid?",
+        "back": "By phagocytosis of iodinated thyroglobulin followed by lysosomal digestion.",
+        "page": 3
+      },
+      {
+        "front": "What is the embryological origin of parafollicular cells?",
+        "back": "Neural crest.",
+        "page": 4
+      },
+      {
+        "front": "Do parafollicular cells reach the follicular lumen?",
+        "back": "No, they lie between the follicular cells and the basement membrane.",
+        "page": 4
+      },
+      {
+        "front": "What hormone do parafollicular cells secrete?",
+        "back": "Calcitonin.",
+        "page": 4
+      },
+      {
+        "front": "What is the main physiological effect of calcitonin?",
+        "back": "It lowers blood calcium levels.",
+        "page": 5
+      },
+      {
+        "front": "Where are the parathyroid glands anatomically located?",
+        "back": "On the posterior aspect of the thyroid gland.",
+        "page": 6
+      },
+      {
+        "front": "What are the two main cell populations in the parathyroid gland?",
+        "back": "Chief cells and oxyphil cells.",
+        "page": 6
+      },
+      {
+        "front": "What hormone do chief cells secrete?",
+        "back": "Parathyroid hormone (parathormone or PTH).",
+        "page": 6
+      },
+      {
+        "front": "Why do oxyphil cells exhibit strong acidophilia?",
+        "back": "Due to their high content of mitochondria.",
+        "page": 7
+      },
+      {
+        "front": "How do oxyphil cell populations change with age?",
+        "back": "They become more frequently observed in older individuals.",
+        "page": 7
+      },
+      {
+        "front": "What is the primary feature that distinguishes the thyroid gland storage mechanism?",
+        "back": "Unique extracellular storage of protein as colloid.",
+        "page": 8
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "A researcher is analyzing the ultrastructure of a thyrocyte. Which of the following features is most indicative of active thyroid hormone synthesis?",
+        "options": [
+          "Abundant rough endoplasmic reticulum and apical microvilli",
+          "Sparse smooth endoplasmic reticulum and dense lipid droplets",
+          "Large intracellular glycogen stores and few mitochondria",
+          "A prominent keratinized cell membrane layer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Thyrocytes are active protein-synthesizing cells characterized by an abundant rough endoplasmic reticulum, well-developed Golgi bodies, and apical microvilli.",
+        "page": 3
+      },
+      {
+        "question": "During a histological examination of the thyroid gland, a cell is identified located between the follicular cells and the basement membrane, without reaching the lumen. What is its likely secretion?",
+        "options": [
+          "Thyroglobulin",
+          "Calcitonin",
+          "Parathyroid hormone",
+          "Thyroxine (T4)"
+        ],
+        "correctIndex": 1,
+        "explanation": "Parafollicular (C) cells lie between follicular cells and the basement membrane, do not reach the lumen, and secrete calcitonin.",
+        "page": 4
+      },
+      {
+        "question": "What is the functional role of the colloid found within the thyroid follicles?",
+        "options": [
+          "To provide lubrication for glandular movement",
+          "To store protein precursors extracellularly as thyroglobulin",
+          "To act as a physical cushion against blood vessel expansion",
+          "To supply direct lymphatic drainage to the lobes"
+        ],
+        "correctIndex": 1,
+        "explanation": "The thyroid follicles hold an acidophilic colloid whose major constituent is thyroglobulin, serving as an extracellular storage form for hormone precursors.",
+        "page": 2
+      },
+      {
+        "question": "A tissue section of the parathyroid gland shows clusters of large cells with strongly acidophilic cytoplasm. What organelle is primarily responsible for this staining characteristic?",
+        "options": [
+          "Ribosomes",
+          "Lysosomes",
+          "Mitochondria",
+          "Golgi apparatus"
+        ],
+        "correctIndex": 2,
+        "explanation": "Oxyphil cells contain a high number of mitochondria, which give their cytoplasm a very strong acidophilic appearance.",
+        "page": 7
+      },
+      {
+        "question": "Which of the following cell types is the predominant cell population in the parathyroid glands?",
+        "options": [
+          "Parafollicular cells",
+          "Chief cells",
+          "Oxyphil cells",
+          "Thyrocytes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chief cells (or principal cells) are the predominant cell population in the parathyroid glands.",
+        "page": 6
+      },
+      {
+        "question": "What is the developmental origin of the cells responsible for calcitonin production in the thyroid area?",
+        "options": [
+          "Endoderm lining",
+          "Mesoderm",
+          "Neural crest",
+          "Surface ectoderm"
+        ],
+        "correctIndex": 2,
+        "explanation": "Parafollicular cells are derived from the neural crest.",
+        "page": 4
+      },
+      {
+        "question": "A patient has a pathology affecting the lysosomal enzymes inside thyroid follicular cells. Which step of thyroid hormone production will be directly impaired?",
+        "options": [
+          "Oxidation of iodide to iodine in the lumen",
+          "Synthesis of thyroglobulin in the rough endoplasmic reticulum",
+          "Digestion of reabsorbed colloid to free T3 and T4",
+          "Uptake of iodide from blood capillaries"
+        ],
+        "correctIndex": 2,
+        "explanation": "Follicular cells engulf iodinated thyroglobulin and digest it with lysosomal enzymes to free T3 and T4.",
+        "page": 3
+      },
+      {
+        "question": "How are the chief cells of the parathyroid gland typically arranged microscopically?",
+        "options": [
+          "In spherical follicles surrounding a fluid lumen",
+          "In cords separated by fenestrated capillaries",
+          "As isolated single cells scattered in loose connective tissue",
+          "In long branching ducts leading to the exterior"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chief cells are small polygonal cells arranged into cords separated by fenestrated capillaries.",
+        "page": 6
+      },
+      {
+        "question": "Which histological feature clearly differentiates follicular cells from parafollicular cells?",
+        "options": [
+          "Follicular cells never have basophilic cytoplasm",
+          "Parafollicular cells reach the follicular lumen",
+          "Follicular cells reach the lumen and have basophilic cytoplasm",
+          "Parafollicular cells are smaller than follicular cells"
+        ],
+        "correctIndex": 2,
+        "explanation": "Follicular cells reach the lumen and have basophilic cytoplasm, whereas parafollicular cells do not reach the lumen and are larger with lightly stained cytoplasm.",
+        "page": 5
+      },
+      {
+        "question": "What happens to the architectural shape of thyrocytes when the thyroid gland becomes highly active?",
+        "options": [
+          "They change from squamous or cuboidal to low columnar",
+          "They transform into oxyphil cells",
+          "They lose their microvilli completely",
+          "They detach and enter the follicular lumen"
+        ],
+        "correctIndex": 0,
+        "explanation": "Thyrocytes change their shape from squamous to low columnar depending on how active the gland is.",
+        "page": 3
+      }
+    ],
+    "clinicalCase": {
+      "stem": "A 58-year-old female undergoes a total thyroidectomy due to a multinodular goiter. During the surgical procedure, the surgeon takes care to preserve the four small endocrine glands attached to the posterior aspect of her thyroid. Histopathological analysis of these preserved posterior glands reveals a population of small polygonal cells arranged in cords, alongside clusters of larger cells packed with numerous mitochondria and showing strong acidophilia.",
+      "questions": [
+        {
+          "question": "What are the four small glands preserved on the posterior aspect of the thyroid called, and what are the two cell types described in the histopathology report?",
+          "answer": "They are the parathyroid glands. The two cell types described are chief (principal) cells and oxyphil cells."
+        },
+        {
+          "question": "What is the main hormone secreted by the predominant cell population of these glands, and what are the structural features of these cells?",
+          "answer": "They secrete parathyroid hormone (parathormone or PTH). They are small polygonal cells arranged into cords separated by fenestrated capillaries, featuring round nuclei and pale-staining cytoplasm containing few secretory granules."
+        }
+      ],
+      "pages": [
+        6,
+        7
+      ],
+      "label": "AI-generated practice case"
+    }
+  },
+  "coverage": {
+    "pages": [
+      {
+        "page": 1,
+        "status": "explained",
+        "sectionTitles": [
+          "Introduction and Objectives"
+        ]
+      },
+      {
+        "page": 2,
+        "status": "explained",
+        "sectionTitles": [
+          "Thyroid Gland General Architecture"
+        ]
+      },
+      {
+        "page": 3,
+        "status": "explained",
+        "sectionTitles": [
+          "Thyroid Follicular Cells Structure and Function"
+        ]
+      },
+      {
+        "page": 4,
+        "status": "explained",
+        "sectionTitles": [
+          "Parafollicular Cells and Synthesis Diagram"
+        ]
+      },
+      {
+        "page": 5,
+        "status": "explained",
+        "sectionTitles": [
+          "Comparison of Follicular and Parafollicular Cells"
+        ]
+      },
+      {
+        "page": 6,
+        "status": "explained",
+        "sectionTitles": [
+          "Parathyroid Glands"
+        ]
+      },
+      {
+        "page": 7,
+        "status": "explained",
+        "sectionTitles": [
+          "Oxyphil Cells and References"
+        ]
+      },
+      {
+        "page": 8,
+        "status": "explained",
+        "sectionTitles": [
+          "Self Assessment"
+        ]
+      }
+    ],
+    "explained": 8,
+    "warned": 0,
+    "missing": 0,
+    "clampedPages": 0,
+    "figureCheck": {
+      "checked": 0,
+      "missingLabels": []
+    },
+    "arabicGloss": {
+      "turns": 64,
+      "glossedTurns": 13,
+      "inBand": true
+    }
+  }
+}
