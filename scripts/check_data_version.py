@@ -15,8 +15,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MANIFEST = os.path.join(ROOT, 'data', '.manifest.json')
 
 
-def version():
-    sw = open(os.path.join(ROOT, 'sw.js'), encoding='utf-8').read()
+def version(ref=None):
+    import subprocess
+    if ref:
+        sw = subprocess.run(['git', 'show', '%s:sw.js' % ref], cwd=ROOT, capture_output=True).stdout.decode('utf-8', 'ignore')
+    else:
+        sw = open(os.path.join(ROOT, 'sw.js'), encoding='utf-8').read()
     m = re.search(r"erd313-v(\d+)", sw)
     return int(m.group(1)) if m else 0
 
@@ -49,6 +53,7 @@ def main(argv):
     if '--stamp' in argv:
         ref = argv[argv.index('--stamp') + 1] if len(argv) > argv.index('--stamp') + 1 else 'origin/main'
         fp = fingerprint(ref)
+        v = version(ref)
         json.dump({'version': v, 'files': fp, 'from': ref}, open(MANIFEST, 'w', encoding='utf-8'), indent=0, sort_keys=True)
         print('stamped %d data files at v%d from %s' % (len(fp), v, ref))
         return 0
