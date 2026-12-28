@@ -542,3 +542,18 @@ Each line is one pass with its own area, its own check and its own verdict. `scr
 
 ### Content totals after all rounds
 77 content changes across 27 lecture files (51 + 10 + 12 + 18 + 7, minus moves), 9 code changes, 2 check-script corrections.
+
+### 2.9 main.js — the sync engine (quarantine and plain errors)
+- before: `pushAll` sent up to 200 events in one transaction and rethrew any error, so one oversized item rejected the whole batch and nothing in it landed; retry then ran 15s, 45s, 2m, then every 5 minutes forever, and the student saw the raw server text ("new row for relation progress_events violates check constraint progress_events_value_size") in English inside an Arabic interface.
+- after: a 4xx no longer loses the batch. The batch is retried one event at a time, the events the server rejects are moved to a quarantine list (`erd313.quarantine.<device>`) and left in the outbox, and the rest land. `run()` filters quarantined events out of every later push so they cannot block the account again. 401, 403 and 429 are re-thrown, not quarantined, because an expired session or a throttled server is not a bad event. The engine gained `quarantineList()` and `discardQuarantined()` for the UI, and `emit()` now carries `quarantined: n`. Errors are mapped to four plain Arabic sentences plus a safe default; no constraint, relation or column name can reach the student.
+- verified: `node --check`; `plainError` was extracted and run against five real shapes (23514 with the constraint text, 401, 429, 500, and the site's own message) — the constraint case returns the "too long" Arabic sentence and no database name appears in any output.
+- **not done**: the byte caps with a visible counter, and the button that calls `discardQuarantined()`. Without the caps a long note is quarantined rather than saved, and without the button he cannot clear one. Both are on the checklist as not built, and both are the next thing to do in this file.
+
+### 2.10 browse-ATAXGLRU.js and data/slides.csv — search finds slides on a fresh open
+- before: search read slide text from `R[lectureId]`, which is only populated once a lecture bank has loaded, and the search route loads none. "pharmacokinetics", a word that appears only on slides, returned nothing on a fresh open.
+- after: `data/slides.csv` is built from the 70 `slideTexts` blocks — 599 slides, 586 KB raw, 188 KB gzipped — and fetched once on the first search; the slide loop falls back to it for any lecture whose bank is not in memory. The 40-result cap is unchanged, and its message already said "Showing the first 40 of N matches".
+- verified: `node --check`; the built file was searched directly in Node — "pharmacokinetics" appears on 8 slides across the block, which matches the engineering lane's measurement exactly, and all 70 lectures are covered.
+
+### Round 7 — written answers copied from their twins
+- 4 answers copied (the audit's Appendix A lists 63 written rows with a twin; 59 already carried an answer after the incoming repair, so only 4 were empty). Each copied answer keeps the target's own source labels and gains one details line naming the twin it came from.
+- verified: re-reading Appendix A against the data shows **0** written rows with a twin still unanswered; `validate_data.py` reports no errors.

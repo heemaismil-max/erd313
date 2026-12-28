@@ -6,7 +6,7 @@ is "written" and that name a twin are applied; the source labels on the target
 are left exactly as they are.
 """
 import json, glob, os, re, sys
-DATA='data'; SKIP={'index','slim','slimtext'}
+DATA='data'; SKIP={'index','slim','slimtext','slides'}
 AUDIT='/downloads/erd313-written-questions-audit-52e2b145.md'
 files={}
 for f in sorted(glob.glob(os.path.join(DATA,'*.csv'))):

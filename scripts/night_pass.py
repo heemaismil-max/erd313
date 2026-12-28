@@ -5,7 +5,7 @@
     python3 scripts/night_pass.py 3 7        # named areas only
 """
 import json, glob, os, re, sys
-DATA='data'; SKIP={'index','slim','slimtext'}
+DATA='data'; SKIP={'index','slim','slimtext','slides'}
 files={}
 for f in sorted(glob.glob(os.path.join(DATA,'*.csv'))):
     stem=os.path.basename(f)[:-4]

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Night-shift round 4: True/False verdicts and the written path (NIGHT-LEDGER.md)."""
 import json, glob, os, sys
-DATA='data'; SKIP={'index','slim','slimtext'}
+DATA='data'; SKIP={'index','slim','slimtext','slides'}
 files={}
 for f in sorted(glob.glob(os.path.join(DATA,'*.csv'))):
     stem=os.path.basename(f)[:-4]

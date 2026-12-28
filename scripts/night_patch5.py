@@ -7,7 +7,7 @@ GOOD LUCK, and a leading paper number such as "IX.3-". Every change is logged
 with its before and after, and a prompt that would be left empty is refused.
 """
 import json, glob, os, re, sys
-DATA='data'; SKIP={'index','slim','slimtext'}
+DATA='data'; SKIP={'index','slim','slimtext','slides'}
 files={}
 for f in sorted(glob.glob(os.path.join(DATA,'*.csv'))):
     stem=os.path.basename(f)[:-4]
