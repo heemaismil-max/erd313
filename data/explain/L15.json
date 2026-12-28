@@ -1,0 +1,1591 @@
+{
+  "schemaVersion": "2.0",
+  "lecture": {
+    "id": "L15",
+    "title": "Goitre and thyroid pathology",
+    "subject": "Pathology",
+    "sourceFile": "5 slide images from slides and L15",
+    "sourceKind": "images",
+    "pages": 5,
+    "sha256": "916bd584e4e3ca06a987b1823976a90357d818d5ca5175d1959726aacce70b67",
+    "mode": "mastery",
+    "format": "dialogue",
+    "language": "en",
+    "arabicShare": 76.3,
+    "arabicWords": 1637,
+    "englishWords": 508,
+    "arabicRewriteAttempts": 1,
+    "doctor": "Prof. Moemen Mostafa Hafez",
+    "number": 15
+  },
+  "generated": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "promptVersions": {
+      "explain": "explain.v17.md",
+      "synthesize": "synthesize.v1.md"
+    },
+    "finishedAt": "2026-12-28T01:03:17.325Z",
+    "requests": 3,
+    "usage": {
+      "inputTokens": 14631,
+      "outputTokens": 13016,
+      "thoughtTokens": 0
+    }
+  },
+  "sections": [
+    {
+      "title": "Goitre and Simple Goitre",
+      "pages": [
+        1
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "بص يا سيدي، ال goitre هي مجرد تضخم في ال thyroid gland ، ركز إننا بنستبعد ال inflammation وال neoplasm عشان نحدد إننا في منطقة ال non-toxic. الفكرة إن الغدة بتكبر ك compensatory mechanism عشان تحاول تحافظ على ال euthyroid state ، وده سؤال امتحان عشان تفرق بينها وبين ال malignancy.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "بالظبط، كبرت عشان ت compensate نقص معين. أنواعها بتتقسم حسب ال pathology ل diffuse و multinodular. خلي بالك، الفرق بينهم مش بس في الشكل، ده كمان في ال clinical course وال risk بتاع ال transformation ل toxic state ، وده اللي بنركز عليه في ال history.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "مقسمة لنوعين أساسيين. ال simple goitre وتكون non-toxic ، وال toxic goitre اللي ممكن تكون primary وتتعرف باسم Graves disease ، أو secondary وتتعرف باسم toxic nodular goitre.",
+          "page": 1,
+          "lang": "en"
+        },
+        {
+          "speaker": "student",
+          "text": "ال simple goitre هي تضخم غير ورمي وغير التهابي، والسبب الأساسي هو ال iodine deficiency. الفكرة إن الغدة بتحاول ت trap أي ذرة يود موجودة، فبيحصل hypertrophy لل follicular cells. الامتحان بيحب يسألك ليه الغدة بتكبر رغم إن ال hormone level في الأول بيكون normal.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "بالظبط، ال iodine deficiency سواء absolute أو relative بيخلي الغدة مش عارفة تصنع T3 و T4. في ال puberty أو ال pregnancy ، ال demand بيزيد فجأة، وده ال relative deficiency. الغلطة اللي الطلبة بتقع فيها هي نسيان إن ال physiological demand ده ممكن يخلي الغدة تكبر مؤقتاً ك adaptive response.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "الميكانزم ده هو ال feedback loop بتاع ال HPT axis. لما ال thyroid hormones تقل، ال pituitary بتفهم إن فيه نقص، فبتطلع TSH بزيادة. ال TSH ده مش بس بيحفز ال iodine uptake ، ده كمان بيعمل trophic effect على ال thyroid cells ، وده اللي بيخلي الغدة تكبر وتتضخم مع الوقت.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "زي ما وضحت، ال TSH بيعمل hyperplasia و hypertrophy. الغلطة هنا إن الطلبة بتفتكر إن الغدة بتكبر عشان ال TSH نفسه هو اللي بيعمل ال goitre ، الحقيقة هو محفز لنمو الخلايا عشان تعوض النقص. ده ال pathognomonic mechanism اللي بيفسر ليه ال TSH بيكون high وال T3 and T4 بيكونوا low أو low-normal.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "طبعاً، بنقسمها ل diffuse colloid goiter في البداية، وبعدين ممكن تتحول ل multinodular goiter مع الوقت. التقسيمة دي مهمة جداً لأن ال clinical presentation بيختلف، وال complication زي ال pressure symptoms بتظهر أكتر في ال multinodular.",
+          "page": 1,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "ال diffuse colloid goiter هي المرحلة الأولى. لو لحقنا المريض وعوضنا ال iodine ، الغدة بتعمل involution وال colloid اللي اتجمع ده بيقل وال follicles بترجع لحجمها. الامتحان بيحب يربط بين ال iodine intake وال histological appearance ، فخلي بالك من ال stage دي.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "ال gross appearance بيكون الغدة متضخمة بشكل uniform وناعمة. تحت ال microscope ، بتشوف ال follicles واسعة ومليانة colloid وال epithelium بيكون flattened. ده بيحصل نتيجة ال over-distension بال colloid ، وده الفرق الجوهري اللي بنشوفه عشان نشخص ال simple diffuse goiter ونفرقها عن ال toxic.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "بالعين المجردة gross بتكون diffuse symmetrical enlargement يعني الغدة متضخمة بالتساوي من الناحيتين، ومقطعها cut section بيكون brownish مع وجود cystic spaces مليانة مادة gelatinous colloid material.",
+          "page": 1,
+          "lang": "en"
+        }
+      ],
+      "keyPoints": [
+        "Goitre definition: non-inflammatory and non-neoplastic enlargement of the thyroid gland",
+        "Simple goitre is caused by absolute or relative iodine deficiency",
+        "Pathogenesis involves low iodine, low thyroid hormones, high TSH, and follicular hyperplasia",
+        "Diffuse colloid goitre shows symmetrical enlargement and gelatinous colloid material on cut section"
+      ],
+      "questions": [
+        {
+          "question": "ما هو تعريف ال goitre طبياً؟",
+          "answer": "Enlargement of thyroid gland which is neither inflammatory nor neoplastic",
+          "page": 1
+        },
+        {
+          "question": "ما هو سبب ال absolute iodine deficiency ؟",
+          "answer": "Lack of iodine in food in endemic areas away from the sea",
+          "page": 1
+        }
+      ],
+      "blocks": [],
+      "audio": {
+        "file": "L15-s01.mp3",
+        "durationSeconds": 206.6,
+        "bytes": 826893
+      }
+    },
+    {
+      "title": "Nodular Colloid Goitre and Hyperthyroidism",
+      "pages": [
+        2
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "نكمل كلامنا تحت الميكروسكوب microscopic لل diffuse colloid goiter هنلاقي فيها markedly enlarged variable sized follicles distended with deeply stained colloid وتكون متبطنة ب flat epithelium.",
+          "page": 2,
+          "lang": "en"
+        },
+        {
+          "speaker": "student",
+          "text": "ده النوع الأول من التضخم البسيط الغدة الدرقية، إمال النوع التاني الخطير من ال simple goitre اللي بيظهر عند المرضى عادة اسمه إيه يا شباب عشان نبقى فاهمين الفرق كويس؟ ركزوا معايا، ال simple goitre كان diffuse ، لكن النوع التاني ده بيقلب معانا ب nodular pattern وده اللي بيخلينا نقلق من ال malignancy أو ال toxic changes ، فالميكانيزم هنا بيتحول من مجرد استجابة ل TSH لعملية نمو عشوائي في الغدة، وده سؤال امتحانات مشهور عشان تفرقوا في ال clinical picture بين ال diffuse وال nodular.",
+          "page": 2,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "النوع التاني هو ال nodular colloid goiter أو ال multinodular goiter وده مرض مزمن بيحصل بسبب دورات ال hyperplasia وال involution نتيجة تكرار نقص اليود وتصحيحه، الميكانيزم هنا هو ال uneven response في ال follicles ، حتة تكبر وحتة لا، فبيحصل encapsulation ب fibrous bands. سريرياً، المريض بيجي ب neck swelling غير منتظم، وده بيخدعنا في ال physical examination ويخلينا نشك في ال thyroid neoplasm ، والخطأ الشائع هنا إن الطالب يفتكرها دايماً toxic ، وهي غالباً بتكون euthyroid في البداية.",
+          "page": 2,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "بص يا سيدي، بالعين المجردة الغدة بتبقى enlarged و multinodular ، وال cut section بيبين cysts مليانة colloid براق، ده ال hallmark بتاعها. تحت الميكروسكوب، الحويصلات بتبقى مختلفة الأحجام، فيه follicles كبيرة جداً مليانة colloid وفيه مناطق تانية ضامرة. الربط هنا إن ال fibrous septa هي اللي بتعمل ال nodules اللي بنحسها بالإيد، والامتحان بيحب يسألك عن ال gross appearance عشان تفرقها عن ال adenoma اللي بتكون single و encapsulated.",
+          "page": 2,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "بالعين المجردة بتكون asymmetrical enlargement مش متساوية، والسطح الخارجي فيه nodules بأحجام مختلفة بينهم fibrous tissue. ومقطعها cut section تلاقي nodules بعضها firm greyish pink والبعض تاني gelatinous cystic و brownish ، وممكن نلاقي مناطق فيها hemorrhage وتكلسات calcifications.",
+          "page": 2,
+          "lang": "en"
+        },
+        {
+          "speaker": "student",
+          "text": "تحت الميكروسكوب، بنشوف ال follicles متبطنة ب flattened epithelium نتيجة ضغط ال colloid المتراكم، وده دليل على ال involution. بنشوف كمان مناطق فيها hemorrhage أو calcification بسبب ال chronic nature. الميكانيزم هنا هو ال focal ischemia اللي بيحصل جوه ال nodules الكبيرة. الطالب بيغلط ويفتكر ال epithelium نشيط، لكن الحقيقة إن ال colloid الكتير ده بيضغط على الخلايا ويخليها خاملة، وده نقطة جوهرية في ال histopathology.",
+          "page": 2,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "بنلاقي multiple nodules مفصولة ب fibrous tissue ، وال follicles بأحجام مختلفة بعضها مليان colloid والتانية متبطنة ب tall columnar cells وفيها colloid قليل.",
+          "page": 2,
+          "lang": "en"
+        },
+        {
+          "speaker": "student",
+          "text": "المضاعفات هنا مش بس شكل، دي ممكن تعمل pressure symptoms ، يعني المريض يشتكي من dysphagia أو dyspnea لو ال goiter نزلت retrosternal. الأخطر بقى هو ال secondary thyrotoxicosis لو واحدة من ال nodules بدأت تفرز هرمون لوحدها بعيد عن ال TSH control. دي نقطة امتحان مهمة: ال Plummer's disease بيجي من ال MNG. لازم نتدخل جراحياً لو فيه suspicion of malignancy أو لو ال airway بقت compromised ، وده الفرق الجوهري بين المتابعة والقرار الجراحي.",
+          "page": 2,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "بسبب حجمها الكبير بتعمل pressure symptoms. بتضغط على ال trachea وتعمل dyspnea ، وعلى ال esophagus وتعمل dysphagia ، وتضغط على ال neck veins وتعمل congestion في الرأس، وعلى ال recurrent laryngeal nerve وتعمل hoarseness of voice. غير طبعا المشكلتين التانيين وهما ال cosmetic deformity وانها تتحول ل secondary toxic goiter.",
+          "page": 2,
+          "lang": "en"
+        },
+        {
+          "speaker": "student",
+          "text": "ننتقل لل hyperthyroidism ، وده عكس ال goiter اللي لسه قايلينه. هنا الغدة مش بس متضخمة، دي بقت hyperfunctioning. الميكانيزم هو زيادة ال T3 و T4 اللي بيعملوا metabolic storm في الجسم. بنربط ده بال simple goitre إن ال MNG ممكن يقلب ب toxic state. في الامتحان، لازم تفرق بين ال primary hyperthyroidism وال secondary ، والخطأ الشائع إن الطالب يربط ال hyperthyroidism دايماً بوجود تضخم كبير، مع إن الغدة ممكن تكون صغيرة في ال Graves' disease.",
+          "page": 2,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "هو hyperfunction مستمر مع زيادة في ال free T3 و T4 ، وده بيعمل hypermetabolic state. الميكانيزم هو زيادة ال sympathetic activity ، فالمريض تلاقيه عنده tachycardia ، tremors ، و heat intolerance. سريرياً، المريض بيفقد وزن رغم شهيته المفتوحة لأن ال basal metabolic rate عالي جداً. ده بيأثر على ال cardiac output وممكن يدخل المريض في atrial fibrillation. الامتحان بيركز على ال clinical presentation ، والخطأ الشائع إن الطالب ينسى ال sympathetic overactivity كسبب للأعراض.",
+          "page": 2,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "أسباب ال hyperthyroidism كتير، أشهرها ال Graves' disease وده autoimmune ، أو ال toxic multinodular goiter اللي لسه شارحينه، أو ال toxic adenoma. الميكانيزم في ال Graves هو ال TSH receptor antibodies اللي بتعمل stimulation مستمر للغدة. المريض بيجي ب palpitations و weight loss ، وده بيخلينا نطلب ال TSH وال free T4 فوراً. الامتحان بيحب يربط بين ال etiology وال physical signs زي ال exophthalmos في ال Graves ، والخطأ الشائع هو عدم التمييز بين أسباب ال hyperthyroidism المختلفة.",
+          "page": 2,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "خمس أسباب أساسية: Graves disease كأول نوع وأهمهم، وتاني نوع toxic nodular goiter ، وتالت نوع toxic thyroid adenoma ، ورابع نوع thyroiditis لما يحصل spilling للهرمونات المتخزنة، وخامس نوع هو ال TSH-secreting pituitary tumors.",
+          "page": 2,
+          "lang": "en"
+        }
+      ],
+      "keyPoints": [
+        "Nodular colloid goitre is caused by repeated cycles of hyperplasia and involution",
+        "Complications include pressure symptoms on trachea, esophagus, neck veins, and recurrent laryngeal nerve",
+        "Hyperthyroidism is hyperfunction of the thyroid gland with elevated T3 and T4 levels",
+        "Causes of hyperthyroidism include Graves disease, toxic nodular goiter, toxic thyroid adenoma, thyroiditis, and TSH tumors"
+      ],
+      "questions": [
+        {
+          "question": "ما هي أعراض الضغط pressure symptoms لل simple goitre ؟",
+          "answer": "Trachea causes dyspnea, esophagus causes dysphagia, neck veins cause congestion in head, and recurrent laryngeal nerve causes hoarseness of voice",
+          "page": 2
+        },
+        {
+          "question": "ما هو تعريف ال hyperthyroidism ؟",
+          "answer": "Hyperfunction of thyroid gland with increased levels of circulating thyroid hormones T3 and T4",
+          "page": 2
+        }
+      ],
+      "blocks": [],
+      "audio": {
+        "file": "L15-s02.mp3",
+        "durationSeconds": 351.6,
+        "bytes": 1407021
+      }
+    },
+    {
+      "title": "Graves Disease",
+      "pages": [
+        3,
+        4
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "ندخل بقى على أهم مرض فيهم وهو ال Graves disease أو ال primary toxic goiter اللي لازم نفهمه كويس جداً ونركز فيه عشان بيجيلنا كتير في ال MCQ والفخ بتاعه دايما في ال auto-immune origin بتاع ال hyperthyroidism ، ده مرض شائع بيتميز بزيادة إنتاج هرمونات الغدة عن النورمال بسبب خلل مناعي، وبيظهر أكتر في سن العشرين للاربعين، وبيبقى في الستات أكثر بكتير من الرجالة، وده بيلخبط الطلاب مع ال Hashimoto's في ال cases.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "إيه هي بقى الأعراض الإكلينيكية الكتيرة والمتنوعة اللي بتظهر على المريض وتخليه يشتكي للدكتور في العيادة وتستدعي تدخل سريع، عشان دي بتمثل ال clinical hook اللي بتجيلك في السكشن وبتكشف عن المريض من باب العيادة بس.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "المريض بيجيله أعراض هايبرثايروديزم كاملة بسبب زيادة الحرق ومعدل الايض في الجسم كله وزيادة ال sympathetic activity: tachycardia ، وعصبية nervousness واضحة جداً، وتعرق excessive sweating شديد، وعدم تحمل الحرارة heat intolerance ، وعلامات tremors في الإيد، مع diarrhea ونقص وزن ملحوظ في وجود شهية كويسة جداً، والغلطة الشائعة إن الطالب بيفتكر إن نقص الوزن معاه فقدان شهية.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "وفيه علامات تانية مميزة وظاهرة جداً في الكشف زي جحوظ العينين المعروف مثلاً بشكل واضح ولازم ناخد بالنا منها عشان دي بتتسأل بالنص في ال OSPE وتعتبر علامة فارقة لل Graves disease عن أي toxic goiter تانية.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "بظبط، بيحصل diffuse goiter ، وحاجة اسمها ophthalmopathy أو exophthalmos وهي جحوظ العين اللي في صورة رقم واحد، وده بسبب تجمع ال extracellular matrix components وتحديداً ال mucopolysaccharides مع ال oedema وال infiltration بال lymphocytes ورا العين.",
+          "page": 3,
+          "lang": "en"
+        },
+        {
+          "speaker": "student",
+          "text": "وهل فيه مشاكل تانية في الجلد وتغيرات مرضية ومورفولوجية بتظهر مع المرض ده ولا لأ ولازم نفحصها، زي ال pretibial myxedema اللي بيحصل بسبب ترسيب ال mucopolysaccharides ودي تركة امتحان بتيجي كتير.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "أيوة، dermopathy أو اللي بتسمي pretibial myxedema ، ودي بتتميز بتخنج الجلد بسبب تراكم ال extracellular matrix components وال lymphocytes.",
+          "page": 3,
+          "lang": "en"
+        },
+        {
+          "speaker": "student",
+          "text": "إيه هو بقى سبب المرض ده بالظبط من الناحية الطبية أو الباثوجينيسيس pathogenesis المسؤولة عنه وتطورات الخلوية والمناعية، وهنا لازم نفتكر إن ال mechanism مبنية على نوع ال type II hypersensitivity reaction.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "السبب autoimmune مناعي بالكامل وموثق علمياً. الجسم بيطلع auto-antibodies غلط تمسك في ال TSH receptors وتفصلها وتحفزها باستمرار كأنها ال TSH الحقيقي بالضبط وتخليه يشتغل زيادة عن اللزوم وده بيعمل continuous stimulation للغدة، وأهم أجسام مضادة هنا هي ال Thyroid-stimulating immunoglobulin وتختصر ب TSI ، والفخ هنا إننا نتلخبط بينها وبين ال anti-TPO اللي بتظهر في ال Hashimoto's.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "شكل الغدة بالعين المجردة مورفولوجي بيكون عامل إزاي وتكبر بالشكل الملحوظ ده ليه يا دكاترة وايه تفاصيل شكلها الخارجي، والغدة بتكون diffuse و symmetrical enlargement عشان التنبيه المناعي واصل لكل الخلايا بالتساوي.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "الغدة بتكون symmetrically enlarged ، و smooth و soft و capsule بتاعتها سليمة، ومقطعها cut section بيكون reddish وفلشي fleshy.",
+          "page": 3,
+          "lang": "en"
+        },
+        {
+          "speaker": "student",
+          "text": "وتحت الميكروسكوب في الصورة رقم اتنين نقدر نشوف إيه بالتحديد جوه الأنسجة والخلايا المفحوصة وازاي الخلايا بتتغير، وبنشوف columnar cells بتعبر عن ال hyperactivity وال hyperfunction الحاصل في الغدة.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "بنشوف marked diffuse epithelial hyperplasia ، و follicles لازقة في بعضها متبطنة ب columnar cells وفيها papillae formation من غير fibrovascular cores.",
+          "page": 4,
+          "lang": "en"
+        },
+        {
+          "speaker": "student",
+          "text": "وال colloid اللي جوه والستروما المحيطة بيه أخبارهم إيه وبيحصل فيهم إيه اثناء المرض وازاي بياثروا على الوظيفة، وال colloid بيحصله depletion وبيبقى باهت وفيه scalloping margins ودي علامة مميزة جداً تحت الميكروسكوب بيحبوا يجيبوها في ال spot diagnosis.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "ال colloid بيكون قليل وفاتح وفيه scalloped margins أو vacuolated من الأطراف، والستروما فيها increased vascularity مع ليمفاويات وفيها germinal centers.",
+          "page": 4,
+          "lang": "en"
+        },
+        {
+          "speaker": "student",
+          "text": "وبالنسبة لل toxic nodular goiter ؟",
+          "page": 4,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "دي بتكون ثانوية لل nodular goiter القديمة، وأكثر حدوثاً في كبار السن خصوصاً الستات الكبار في العائلات، ودي بتتوصف ك toxic multinodular goiter أو Plummer disease. شكلها nodules مش مؤلمة خالص بتعمل patchy uptake في ال thyroid scan ، وال exophthalmos مش بيكون موجود خالص وده الفرق الجوهري بينها وبين ال Graves ، لكن أعراض القلب والأوعية الدموية زي ال atrial fibrillation بتكون شائعة جداً وخطيرة في الكبار.",
+          "page": 4,
+          "lang": "ar"
+        }
+      ],
+      "keyPoints": [
+        "Graves disease is an autoimmune condition characterized by hyperthyroidism, exophthalmos, and pretibial myxedema",
+        "Pathogenesis involves Thyroid-stimulating immunoglobulin stimulating TSH receptors",
+        "Microscopy shows tall columnar epithelium, papillary infoldings without fibrovascular cores, and scalloped colloid",
+        "Toxic nodular goiter is secondary to nodular goiter, common in elderly women, without exophthalmos"
+      ],
+      "questions": [
+        {
+          "question": "ما هو الجسم المضاد الأساسي في ال Graves disease ؟",
+          "answer": "Thyroid-stimulating immunoglobulin TSI",
+          "page": 3
+        },
+        {
+          "question": "ما هو سبب ال exophthalmos في ال Graves disease ؟",
+          "answer": "Swelling of retro-orbital tissues due to accumulation of extracellular matrix components mucopolysaccharides, oedema, and lymphocytes",
+          "page": 3
+        }
+      ],
+      "blocks": [],
+      "audio": {
+        "file": "L15-s03.mp3",
+        "durationSeconds": 273.6,
+        "bytes": 1095021
+      }
+    },
+    {
+      "title": "Hypothyroidism, Cretinism, and Myxedema",
+      "pages": [
+        4,
+        5
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "نروح دلوقتي لموضوع ال hypothyroidism. ده عكس الهايبيرثايروديزم تماماً، نقص في إفراز الهرمونات بيقلل ال basal metabolic rate ، وبيعمل cretinism في الأطفال و myxedema في الكبار، وامتحانياً بيحبوا يقارنوا بينهم، والغلطة الشهيرة إننا نتلخبط في ال edema نوعها إيه.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "إيه هو سبب مرض ال cretinism في الأطفال؟ وعشان نفهم الميكانيزم ونعرف إن هرمونات الغدة أساسية لتطور ال central nervous system والعظام، وغيابها بيعمل تأخر عقلي دائم لو مالحقناهوش بدري كحالة إكلينيكية حرجة جداً.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "السبب نقص اليود أثناء الحمل في المناطق الوبائية، أو aplasia أو hypoplasia في الغدة، والامتحان بيركز على ال congenital iodine deficiency كسبب رئيسي، والغلطة إننا نفتكر إن التخلف العقلي ممكن يرجع طبيعي بعد العلاج لو اتأخرنا.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "وأهم الأعراض الإكلينيكية لل cretinism إيه؟ طفل قصير القامة dwarfism مع تخلف عقلي mental retardation و macroglossia و protruding umbilicus ، ودي علامات امتحان كلاسيكية بتفرق المرض عن أي تأخر نمو تاني.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "بيعمل تأخر عقلي وجسدي physical and mental retardation ، وقصر قامة مع ذراعين قصار dwarfism with short arms ، ولسان كبير بارز enlarged protruding tongue ، وبطن بارزة protruding abdomen.",
+          "page": 5,
+          "lang": "en"
+        },
+        {
+          "speaker": "student",
+          "text": "نيجي لل myxedema في البالغين، أسبابها إيه؟ غالباً autoimmune زي Hashimoto thyroiditis أو بعد جراحة استئصال، والميكانيزم إن نقص الهرمونات بيقلل حرق الجسم ويثبط الوظائف الحيوية تدريجياً لحد ال myxedematous coma الخطيرة.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "أسبابها تشمل ال thyroiditis وأهمها Hashimotos thyroiditis ، أو بعد استئصال الغدة جراحياً surgical removal ، أو العلاج باليود المشع radioactive iodine وأدوية مضادة للغدة antithyroid drugs.",
+          "page": 5,
+          "lang": "en"
+        },
+        {
+          "speaker": "student",
+          "text": "وما هي أعراض ال myxedema الإكلينيكية؟ بتأثر على كل أجهزة الجسم ببطء، والعيان بيجيلنا ب lethargy و weight gain مع أن الشهية قليلة، وده ربط مباشر ببطء ال metabolism اللي درسناه في أول المحاضرة.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "الجلد بيبقى خشن وجاف rough and dry مع nonpitting edema في الوجه والأطراف بسبب تجمع mucopolysaccharides في الأنسجة. كمان بيحصل cold intolerance ، و bradycardia ، وبطء وخمول apathy ، ونقص شهية وإمساك، وزيادة تصلب الشرايين بسبب ارتفاع الكوليسترول، ونيجي للتحاليل نلاقي هرمونات الغدة قليلة وال TSH عالي جدا.",
+          "page": 5,
+          "lang": "ar"
+        }
+      ],
+      "keyPoints": [
+        "Hypothyroidism is insufficient production of thyroid hormones causing cretinism in infants and myxedema in adults",
+        "Cretinism features include physical and mental retardation, dwarfism, enlarged protruding tongue, and protruding abdomen",
+        "Myxedema causes rough dry skin, nonpitting edema, cold intolerance, bradycardia, and high cholesterol",
+        "Myxedema laboratory findings show decreased T3 and T4 levels with increased TSH levels"
+      ],
+      "questions": [
+        {
+          "question": "ما هي أهم أعراض ال cretinism عند الأطفال؟",
+          "answer": "Physical and mental retardation, dwarfism with short arms, enlarged protruding tongue, and protruding abdomen",
+          "page": 5
+        },
+        {
+          "question": "ما هي أسباب ال myxedema عند الكبار؟",
+          "answer": "Thyroiditis especially Hashimoto thyroiditis, following surgical removal, and therapy with radioactive iodine and antithyroid drugs",
+          "page": 5
+        }
+      ],
+      "blocks": [],
+      "audio": {
+        "file": "L15-s04.mp3",
+        "durationSeconds": 154.0,
+        "bytes": 616461
+      }
+    }
+  ],
+  "terms": [
+    {
+      "en": "colloid",
+      "ar": "مادة غروية",
+      "simpleDefinition": "Gelatinous material inside thyroid follicles containing thyroglobulin",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "cretinism",
+      "ar": "قزامة الغدة الدرقية",
+      "simpleDefinition": "Hypothyroidism in infants causing physical and mental retardation",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "dysphagia",
+      "ar": "صعوبة البلع",
+      "simpleDefinition": "Difficulty in swallowing due to esophageal compression",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "dyspnea",
+      "ar": "صعوبة التنفس",
+      "simpleDefinition": "Difficulty in breathing due to tracheal compression",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "exophthalmos",
+      "ar": "جحوظ العين",
+      "simpleDefinition": "Swelling of retro-orbital tissues causing eye protrusion",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "goiter",
+      "ar": "تضخم الغدة الدرقية",
+      "simpleDefinition": "Enlargement of thyroid gland which is neither inflammatory nor neoplastic",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Graves disease",
+      "ar": "مرض جريفز",
+      "simpleDefinition": "Autoimmune primary toxic goiter causing hyperthyroidism",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hyperplasia",
+      "ar": "فرط التنسج",
+      "simpleDefinition": "Increase in the number of cells leading to enlargement",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hyperthyroidism",
+      "ar": "فرط نشاط الغدة الدرقية",
+      "simpleDefinition": "Hyperfunction of thyroid gland with increased T3 and T4",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "hypothyroidism",
+      "ar": "قصور الغدة الدرقية",
+      "simpleDefinition": "State of hypofunction with insufficient thyroid hormone production",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "involution",
+      "ar": "انكماش الغدة",
+      "simpleDefinition": "Decrease in size of follicles after correction of deficiency",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "multinodular goiter",
+      "ar": "تضخم الغدة عديد العقيدات",
+      "simpleDefinition": "Goiter characterized by multiple distinct nodules separated by fibrous bands",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "myxedema",
+      "ar": "الوذمة المخاطية",
+      "simpleDefinition": "Severe hypothyroidism in adults with nonpitting edema",
+      "confidence": "high",
+      "page": 5
+    },
+    {
+      "en": "pretibial myxedema",
+      "ar": "وذمة مخاطية أمام القصبة",
+      "simpleDefinition": "Thickening of dermis in lower leg due to extracellular matrix accumulation",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "T3",
+      "ar": "ثلاثي يودوثيرونين",
+      "simpleDefinition": "Active thyroid hormone triiodothyronine",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "T4",
+      "ar": "ثيروكسين",
+      "simpleDefinition": "Thyroid hormone thyroxine",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "TSH",
+      "ar": "الهرمون المحفز للغدة الدرقية",
+      "simpleDefinition": "Pituitary hormone that stimulates the thyroid gland",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "TSI",
+      "ar": "المناعة المحفزة للثيروئيد",
+      "simpleDefinition": "Thyroid-stimulating immunoglobulin autoantibody activating TSH receptors",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "goitre",
+      "ar": "تضخم الغدة الدرقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "inflammation",
+      "ar": "التهاب",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "neoplasm",
+      "ar": "ورم",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "simple goitre",
+      "ar": "تضخم الغدة الدرقية البسيط",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "non-toxic",
+      "ar": "غير سام",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "toxic goitre",
+      "ar": "تضخم الغدة الدرقية السام",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Grave's disease",
+      "ar": "مرض غريفز",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "toxic nodular goitre",
+      "ar": "تضخم الغدة الدرقية العقيدي السام",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "iodine deficiency",
+      "ar": "نقص اليود",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "puberty",
+      "ar": "سن البلوغ",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "pregnancy",
+      "ar": "الحمل",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "lactation",
+      "ar": "الرضاعة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "diffuse colloid goiter",
+      "ar": "تضخم الغدة الدرقية الغروي المنتشر",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "follicles",
+      "ar": "حويصلات",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "diffuse symmetrical enlargement",
+      "ar": "تضخم متماثل منتشر",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "cut section",
+      "ar": "مقطع",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "cystic spaces",
+      "ar": "فراغات كيسية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "gelatinous colloid material",
+      "ar": "مادة غروية جيلاتينية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "flat epithelium",
+      "ar": "ظهارة مسطحة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "nodular colloid goiter",
+      "ar": "تضخم الغدة الدرقية الغروي العقيدي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "nodules",
+      "ar": "عقيدات",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "fibrous bands",
+      "ar": "أشرطة ليفية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "asymmetrical enlargement",
+      "ar": "تضخم غير متماثل",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "fibrous tissue",
+      "ar": "نسيج ليفي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hemorrhage",
+      "ar": "نزيف",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "calcifications",
+      "ar": "تكلسات",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "tall columnar cells",
+      "ar": "خلايا عمادية طويلة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "pressure symptoms",
+      "ar": "أعراض ضغط",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "trachea",
+      "ar": "القصبة الهوائية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "esophagus",
+      "ar": "المريء",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "neck veins",
+      "ar": "أوردة الرقبة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "congestion",
+      "ar": "احتقان",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "recurrent laryngeal nerve",
+      "ar": "العصب الحنجري الراجع",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hoarseness of voice",
+      "ar": "بححة الصوت",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "cosmetic deformity",
+      "ar": "تشوه تجميلي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hyperfunction",
+      "ar": "فرط الوظيفة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "toxic thyroid adenoma",
+      "ar": "ورم غدي سام في الغدة الدرقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "thyroiditis",
+      "ar": "التهاب الغدة الدرقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "TSH-secreting pituitary tumors",
+      "ar": "أورام الغدة النخامية المفرزة للهرمون المنبه للدرقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "primary toxic goiter",
+      "ar": "تضخم الغدة الدرقية السام الأولي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "tachycardia",
+      "ar": "تسرع القلب",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "nervousness",
+      "ar": "عصبية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "excessive sweating",
+      "ar": "تعرق مفرط",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "heat intolerance",
+      "ar": "عدم تحمل الحرارة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "tremors",
+      "ar": "رعاش",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "diarrhea",
+      "ar": "إسهال",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "ophthalmopathy",
+      "ar": "اعتلال العين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "extracellular matrix components",
+      "ar": "مكونات المصفوفة خارج الخلية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "mucopolysaccharides",
+      "ar": "مخاطيات السكر المتعددة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "oedema",
+      "ar": "وذمة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "lymphocytes",
+      "ar": "خلايا ليمفاوية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "dermopathy",
+      "ar": "اعتلال الجلد",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "pathogenesis",
+      "ar": "آلية المرض",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "autoimmune",
+      "ar": "مناعي ذاتي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "auto-antibodies",
+      "ar": "أجسام مضادة ذاتية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "TSH receptors",
+      "ar": "مستقبلات الهرمون المنبه للدرقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Thyroid-stimulating immunoglobulin",
+      "ar": "الغلوبيولين المناعي المحفز للدرقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "capsule",
+      "ar": "محفظة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "fleshy",
+      "ar": "لحمي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "papillae formation",
+      "ar": "تكون حليمات",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "fibrovascular cores",
+      "ar": "نوى ليفية وعائية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "scalloped margins",
+      "ar": "حواف مسننة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "vacuolated",
+      "ar": "مفجوة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "stroma",
+      "ar": "السدوة",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "increased vascularity",
+      "ar": "زيادة التوعية الدموية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "germinal centers",
+      "ar": "مراكز جرثومية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "patchy uptake",
+      "ar": "امتصاص بقعي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "thyroid scan",
+      "ar": "مسح الغدة الدرقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "aplasia",
+      "ar": "تعذر التنسج",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "hypoplasia",
+      "ar": "نقص التنسج",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "physical and mental retardation",
+      "ar": "تأخر جسدي وعقلي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "dwarfism with short arms",
+      "ar": "تقزم مع قصر الذراعين",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "enlarged protruding tongue",
+      "ar": "لسان متضخم بارز",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "protruding abdomen",
+      "ar": "بطن بارز",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Hashimoto's thyroiditis",
+      "ar": "التهاب الغدة الدرقية هاشيموتو",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "surgical removal",
+      "ar": "استئصال جراحي",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "radioactive iodine",
+      "ar": "يود مشع",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "antithyroid drugs",
+      "ar": "أدوية مضادة للدرقية",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "rough and dry",
+      "ar": "خشن وجاف",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "nonpitting edema",
+      "ar": "وذمة غير مؤدية للتأقلم",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "cold intolerance",
+      "ar": "عدم تحمل البرد",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "bradycardia",
+      "ar": "بطء القلب",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "apathy",
+      "ar": "تبلد أو خمول",
+      "simpleDefinition": "",
+      "confidence": "high",
+      "page": 1
+    }
+  ],
+  "warnings": [
+    {
+      "page": 2,
+      "issue": "The slide spells the heading \"Hyperfuction\"; the correct term is hyperfunction, which is what the narration says."
+    },
+    {
+      "page": 2,
+      "issue": "The slide says \"spilling of performed hormones\"; it means preformed hormones. The term is not spoken in the narration."
+    },
+    {
+      "page": 3,
+      "issue": "The slide lists \"Tachycardia and palpation\"; it means palpitations, which is what the narration says."
+    },
+    {
+      "page": 4,
+      "issue": "The slide says \"The stoma shows increased vascularity\"; it means stroma. The term is not spoken in the narration."
+    }
+  ],
+  "synthesis": {
+    "overview": "This lecture covers the pathology and clinical manifestations of thyroid disorders, focusing on non-neoplastic, non-inflammatory enlargements known as goitres, hyperthyroidism, Graves disease, and hypothyroidism states such as cretinism and myxedema. It details the mechanisms of iodine deficiency, autoimmune stimulation via thyroid-stimulating immunoglobulins, morphological changes seen grossly and microscopically, and the resulting clinical and pressure symptoms.",
+    "mindMap": "Goitre and Thyroid Pathology - Goitre and Simple Goitre - Definition: non-inflammatory, non-neoplastic enlargement - Causes: absolute or relative iodine deficiency - Pathogenesis: low iodine -> low hormones -> high TSH -> follicular hyperplasia - Diffuse Colloid Goitre: symmetrical enlargement, gelatinous colloid - Nodular Colloid Goitre and Hyperthyroidism - Multinodular Goitre: repeated cycles of hyperplasia and involution, fibrous bands, nodules - Pressure Symptoms: trachea (dyspnea), esophagus (dysphagia), neck veins (congestion), recurrent laryngeal nerve (hoarseness) - Hyperthyroidism Causes: Graves disease, toxic nodular goiter, toxic thyroid adenoma, thyroiditis, TSH-secreting pituitary tumors - Graves Disease - Autoimmune condition with TSH receptor auto-antibodies (TSI) - Features: hyperthyroidism, exophthalmos (ophthalmopathy), pretibial myxedema (dermopathy) - Microscopy: tall columnar epithelium, papillary infoldings without fibrovascular cores, scalloped colloid, lymphocytic stroma - Hypothyroidism - Cretinism in infants: physical and mental retardation, dwarfism, protruding tongue and abdomen - Myxedema in adults: rough dry skin, nonpitting edema, cold intolerance, bradycardia, apathy, high TSH and low T3 and T4",
+    "glossary": [
+      {
+        "en": "goiter",
+        "ar": "تضخم الغدة الدرقية",
+        "simpleDefinition": "Enlargement of thyroid gland which is neither inflammatory nor neoplastic",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "simple goitre",
+        "ar": "تضخم الغدة الدرقية البسيط",
+        "simpleDefinition": "Non-toxic thyroid enlargement caused by absolute or relative iodine deficiency",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "diffuse colloid goiter",
+        "ar": "تضخم الغدة الدرقية الغروي المنتشر",
+        "simpleDefinition": "Symmetrical thyroid enlargement filled with gelatinous colloid material",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "multinodular goiter",
+        "ar": "تضخم الغدة الدرقية عديد العقيدات",
+        "simpleDefinition": "Goiter characterized by multiple distinct nodules separated by fibrous bands due to recurrent hyperplasia and involution",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "hyperthyroidism",
+        "ar": "فرط نشاط الغدة الدرقية",
+        "simpleDefinition": "Hyperfunction of thyroid gland with increased circulating levels of T3 and T4",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "Graves disease",
+        "ar": "مرض جريفز",
+        "simpleDefinition": "Autoimmune primary toxic goiter causing hyperthyroidism and exophthalmos",
+        "confidence": "high",
+        "pages": [
+          1,
+          3
+        ]
+      },
+      {
+        "en": "Thyroid-stimulating immunoglobulin",
+        "ar": "الغلوبيولين المناعي المحفز للدرقية",
+        "simpleDefinition": "Autoantibody that stimulates TSH receptors and causes Graves disease",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "exophthalmos",
+        "ar": "جحوظ العين",
+        "simpleDefinition": "Swelling of retro-orbital tissues causing eye protrusion in Graves disease",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "pretibial myxedema",
+        "ar": "وذمة مخاطية أمام القصبة",
+        "simpleDefinition": "Thickening of dermis in the lower leg due to extracellular matrix and lymphocyte accumulation",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "hypothyroidism",
+        "ar": "قصور الغدة الدرقية",
+        "simpleDefinition": "State of hypofunction with insufficient thyroid hormone production",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "cretinism",
+        "ar": "قزامة الغدة الدرقية",
+        "simpleDefinition": "Hypothyroidism in infants causing physical and mental retardation",
+        "confidence": "high",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "en": "myxedema",
+        "ar": "الوذمة المخاطية",
+        "simpleDefinition": "Severe hypothyroidism in adults with nonpitting edema and cold intolerance",
+        "confidence": "high",
+        "pages": [
+          5
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "What is the pathological definition of a goiter?",
+        "back": "Enlargement of the thyroid gland which is neither inflammatory nor neoplastic.",
+        "page": 1
+      },
+      {
+        "front": "What are the two main clinical types of iodine deficiency causing simple goiter?",
+        "back": "Absolute deficiency (in endemic areas far from the sea) and relative deficiency (increased demand during puberty, pregnancy, or lactation).",
+        "page": 1
+      },
+      {
+        "front": "What is the sequence of pathogenesis in iodine deficiency goiter?",
+        "back": "Low iodine -> low thyroid hormones -> increased TSH secretion -> follicular cell hyperplasia -> thyroid enlargement.",
+        "page": 1
+      },
+      {
+        "front": "What are the gross features of diffuse colloid goiter?",
+        "back": "Diffuse symmetrical enlargement with a brownish cut section containing cystic spaces filled with gelatinous colloid material.",
+        "page": 1
+      },
+      {
+        "front": "What causes nodular colloid goiter?",
+        "back": "Repeated cycles of hyperplasia and involution due to repeated episodes of iodine deficiency and correction.",
+        "page": 2
+      },
+      {
+        "front": "What pressure symptoms are caused by a large simple goiter pressing on the trachea?",
+        "back": "Dyspnea (difficulty breathing).",
+        "page": 2
+      },
+      {
+        "front": "What pressure symptoms are caused by a simple goiter pressing on the esophagus and recurrent laryngeal nerve?",
+        "back": "Esophagus compression causes dysphagia, and recurrent laryngeal nerve compression causes hoarseness of voice.",
+        "page": 2
+      },
+      {
+        "front": "What are five causes of hyperthyroidism?",
+        "back": "Graves disease, toxic nodular goiter, toxic thyroid adenoma, thyroiditis (spilling stored hormones), and TSH-secreting pituitary tumors.",
+        "page": 2
+      },
+      {
+        "front": "What age group and gender are most commonly affected by Graves disease?",
+        "back": "Ages 20 to 40 years, with a higher prevalence in women than men.",
+        "page": 3
+      },
+      {
+        "front": "What is the primary autoantibody involved in Graves disease pathogenesis?",
+        "back": "Thyroid-stimulating immunoglobulin (TSI), which stimulates TSH receptors.",
+        "page": 3
+      },
+      {
+        "front": "What causes exophthalmos in Graves disease?",
+        "back": "Swelling of retro-orbital tissues due to accumulation of extracellular matrix components (mucopolysaccharides), edema, and lymphocyte infiltration.",
+        "page": 3
+      },
+      {
+        "front": "What are the microscopic features of Graves disease?",
+        "back": "Marked diffuse epithelial hyperplasia, crowded follicles lined by tall columnar cells, papillary infoldings without fibrovascular cores, and scalloped colloid.",
+        "page": 4
+      },
+      {
+        "front": "How does toxic nodular goiter differ clinically from Graves disease?",
+        "back": "Toxic nodular goiter is secondary to nodular goiter, is more common in elderly women, and does not present with exophthalmos.",
+        "page": 4
+      },
+      {
+        "front": "What are the main clinical manifestations of cretinism in infants?",
+        "back": "Physical and mental retardation, dwarfism with short arms, enlarged protruding tongue, and a protruding abdomen.",
+        "page": 5
+      },
+      {
+        "front": "What are the common causes of myxedema in adults?",
+        "back": "Hashimoto's thyroiditis, surgical removal, radioactive iodine therapy, and antithyroid drugs.",
+        "page": 5
+      },
+      {
+        "front": "What are the typical laboratory findings in adult myxedema?",
+        "back": "Decreased T3 and T4 levels accompanied by increased TSH levels.",
+        "page": 5
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "A patient living in a mountainous area away from the sea presents with a diffuse, symmetrically enlarged thyroid gland. Laboratory tests show low serum thyroid hormones and elevated TSH. Which cellular process directly caused the enlargement?",
+        "options": [
+          "Metaplasia of follicular cells",
+          "Hyperplasia of follicular cells due to TSH stimulation",
+          "Neoplastic transformation of the thyroid epithelium",
+          "Granulomatous inflammation of the gland"
+        ],
+        "correctIndex": 1,
+        "explanation": "Absolute iodine deficiency causes reduced thyroid hormone production, prompting the pituitary to release more TSH, which leads to follicular cell hyperplasia and enlargement.",
+        "page": 1
+      },
+      {
+        "question": "A 45-year-old woman with a long-standing multinodular goiter presents with difficulty swallowing (dysphagia) and hoarseness of voice. These symptoms are primarily caused by:",
+        "options": [
+          "Autoimmune destruction of the recurrent laryngeal nerve",
+          "Local pressure effects of the enlarged thyroid on surrounding structures",
+          "Infiltration of retro-orbital mucopolysaccharides",
+          "Metastatic spread to cervical lymph nodes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pressure symptoms in simple or nodular goiters arise because the massive enlargement mechanically compresses nearby structures like the esophagus and recurrent laryngeal nerve.",
+        "page": 2
+      },
+      {
+        "question": "Which of the following conditions is classified as a primary cause of hyperthyroidism resulting from an autoimmune mechanism?",
+        "options": [
+          "Toxic nodular goiter",
+          "TSH-secreting pituitary tumor",
+          "Graves disease",
+          "Toxic thyroid adenoma"
+        ],
+        "correctIndex": 2,
+        "explanation": "Graves disease is the primary autoimmune toxic goiter characterized by antibodies stimulating TSH receptors.",
+        "page": 3
+      },
+      {
+        "question": "A patient with Graves disease develops ophthalmopathy and exophthalmos. The accumulation of which substance in the retro-orbital space is responsible for this finding?",
+        "options": [
+          "Amyloid fibrils",
+          "Mucopolysaccharides and extracellular matrix components with edema",
+          "Caseating granulomatous debris",
+          "Calcium phosphate crystals"
+        ],
+        "correctIndex": 1,
+        "explanation": "Exophthalmos in Graves disease is caused by the accumulation of extracellular matrix components, specifically mucopolysaccharides, along with edema and lymphocytes behind the eye.",
+        "page": 3
+      },
+      {
+        "question": "On microscopic examination of a thyroid specimen from a patient with hyperthyroidism, you note tall columnar epithelial lining, papillary formations lacking fibrovascular cores, and scalloped vacuolated colloid. This is characteristic of:",
+        "options": [
+          "Hashimoto thyroiditis",
+          "Diffuse colloid goiter",
+          "Graves disease",
+          "Nodular colloid goiter"
+        ],
+        "correctIndex": 2,
+        "explanation": "These specific microscopic features—tall columnar cells, papillary infoldings without fibrovascular cores, and scalloped and vacuolated colloid—are hallmark features of Graves disease.",
+        "page": 4
+      },
+      {
+        "question": "An infant is brought to the clinic exhibiting severe physical and mental retardation, dwarfism with short arms, an enlarged protruding tongue, and a protruding abdomen. The most likely diagnosis is:",
+        "options": [
+          "Cretinism",
+          "Myxedema",
+          "Graves disease",
+          "Diffuse colloid goiter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cretinism is congenital or infant-onset hypothyroidism characterized by developmental, mental, and skeletal stunting like dwarfism and a protruding tongue.",
+        "page": 5
+      },
+      {
+        "question": "An adult patient presents with rough and dry skin, nonpitting facial edema, cold intolerance, bradycardia, apathy, and high serum cholesterol levels. Which laboratory profile confirms the diagnosis of primary myxedema?",
+        "options": [
+          "High T3, High T4, Low TSH",
+          "Low T3, Low T4, High TSH",
+          "Normal T3, Normal T4, High TSH",
+          "High T3, High T4, High TSH"
+        ],
+        "correctIndex": 1,
+        "explanation": "Primary hypothyroidism (myxedema) presents with deficient peripheral thyroid hormones (low T3 and T4) and compensatory elevation of pituitary TSH.",
+        "page": 5
+      },
+      {
+        "question": "Why does a nodular colloid goiter demonstrate an asymmetrical enlargement on gross examination?",
+        "options": [
+          "Because it is caused by a malignant neoplasm destroying one lobe",
+          "Due to repeated, irregular cycles of hyperplasia and involution occurring patchily across the gland",
+          "Because of localized hemorrhage into the right lobe exclusively",
+          "Due to unilateral surgical removal of fibrous bands"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nodular colloid goiter shows asymmetrical enlargement because repeated cycles of hyperplasia and involution happen unevenly, creating variable nodules and fibrous bands.",
+        "page": 2
+      },
+      {
+        "question": "Which of the following lists the correct pair of clinical presentations caused by thyroid dermopathy in Graves disease and severe adult hypothyroidism respectively?",
+        "options": [
+          "Pretibial myxedema and nonpitting edema",
+          "Exophthalmos and pitting edema",
+          "Diffuse goiter and localized gangrene",
+          "Dysphagia and acromegaly"
+        ],
+        "correctIndex": 0,
+        "explanation": "Graves disease features pretibial myxedema (dermopathy), while adult hypothyroidism (myxedema) features nonpitting edema in the face and extremities.",
+        "page": 3
+      },
+      {
+        "question": "A patient presents with signs of hyperthyroidism, but thyroid scan reveals patchy radioiodine uptake and the patient lacks exophthalmos. The condition is most likely:",
+        "options": [
+          "Graves disease",
+          "Toxic nodular goiter",
+          "Cretinism",
+          "Diffuse colloid goiter"
+        ],
+        "correctIndex": 1,
+        "explanation": "Toxic nodular goiter is secondary to nodular goiter, occurs frequently in elderly women, shows patchy uptake on scans, and lacks exophthalmos.",
+        "page": 4
+      }
+    ],
+    "clinicalCase": {
+      "stem": "A 35-year-old female presents to the endocrine clinic complaining of nervousness, excessive sweating, heat intolerance, hand tremors, diarrhea, and significant weight loss despite having a good appetite. On physical examination, she is tachycardic, has a smooth symmetrically enlarged thyroid gland, and notable eye protrusion with a wide-eyed stare. Blood tests reveal elevated T3 and T4 levels alongside suppressed TSH.",
+      "questions": [
+        {
+          "question": "What is the most likely diagnosis for this patient?",
+          "answer": "Graves disease (primary toxic goiter)."
+        },
+        {
+          "question": "What is the underlying pathophysiological mechanism and key autoantibody responsible for her clinical presentation?",
+          "answer": "It is an autoimmune condition where auto-antibodies known as Thyroid-stimulating immunoglobulin (TSI) bind to and stimulate TSH receptors, causing hyperfunction."
+        },
+        {
+          "question": "What pathological process accounts for her eye signs (exophthalmos and ophthalmopathy) and skin changes?",
+          "answer": "Accumulation of extracellular matrix components (specifically mucopolysaccharides) combined with edema and lymphocyte infiltration in the retro-orbital tissues and dermis."
+        }
+      ],
+      "pages": [
+        1,
+        3,
+        4
+      ],
+      "label": "AI-generated practice case"
+    }
+  },
+  "coverage": {
+    "pages": [
+      {
+        "page": 1,
+        "status": "explained",
+        "sectionTitles": [
+          "Goitre and Simple Goitre"
+        ]
+      },
+      {
+        "page": 2,
+        "status": "explained",
+        "sectionTitles": [
+          "Nodular Colloid Goitre and Hyperthyroidism"
+        ]
+      },
+      {
+        "page": 3,
+        "status": "explained",
+        "sectionTitles": [
+          "Graves Disease"
+        ]
+      },
+      {
+        "page": 4,
+        "status": "explained",
+        "sectionTitles": [
+          "Graves Disease",
+          "Hypothyroidism, Cretinism, and Myxedema"
+        ]
+      },
+      {
+        "page": 5,
+        "status": "explained",
+        "sectionTitles": [
+          "Hypothyroidism, Cretinism, and Myxedema"
+        ]
+      }
+    ],
+    "explained": 5,
+    "warned": 0,
+    "missing": 0,
+    "clampedPages": 0,
+    "figureCheck": {
+      "checked": 0,
+      "missingLabels": []
+    },
+    "arabicGloss": {
+      "turns": 50,
+      "glossedTurns": 33,
+      "inBand": true
+    }
+  }
+}

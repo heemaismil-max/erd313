@@ -4,26 +4,28 @@
     "id": "L03",
     "title": "Signal transduction and hormone action",
     "subject": "Biochemistry",
-    "sourceFile": "14 slide images from slides/L03",
+    "sourceFile": "rebuilt from the shipped data/explain/L03.json",
     "sourceKind": "images",
     "pages": 14,
-    "sha256": "5e06c5c4f2b5b3c973a8ed3d7959c56802f14c867f653e2e3d6f85c2b0933c7d",
+    "sha256": "8f72067d6270890f270b6341abf58e8193e86bef02d6d03e992ff79a32219e13",
     "mode": "mastery",
     "format": "dialogue",
-    "language": "en"
+    "language": "en",
+    "doctor": "Not named on the slides",
+    "number": 3
   },
   "generated": {
-    "provider": "gemini",
-    "model": "gemini-3.5-flash-lite",
+    "provider": "instinct",
+    "model": "narrator-dialogue",
     "promptVersions": {
-      "explain": "explain.v13.md",
-      "synthesize": "synthesize.v1.md"
+      "explain": "narrator.manual.v3-ar80",
+      "synthesize": "reused from the shipped file"
     },
-    "finishedAt": "2026-12-27T19:36:59.438Z",
-    "requests": 7,
+    "finishedAt": "",
+    "requests": 0,
     "usage": {
-      "inputTokens": 26071,
-      "outputTokens": 10768,
+      "inputTokens": 0,
+      "outputTokens": 0,
       "thoughtTokens": 0
     }
   },
@@ -35,61 +37,67 @@
         2,
         3
       ],
+      "blocks": [],
       "turns": [
         {
           "speaker": "teacher",
-          "text": "Welcome to our lecture on signal transduction and hormone action. We begin by defining hormones as circulating peptides, proteins, amino acid derivatives, or steroids that trigger responses in target organs.",
-          "page": 1
-        },
-        {
-          "speaker": "student",
-          "text": "Is the pattern of secretion always the same, or does it vary depending on where the hormone travels?",
-          "page": 1
+          "text": "محاضرة تلاتة، signal transduction و hormone action ، وهي biochemistry. والفرق بينها وبين اللي فات إننا مش بنتكلم عن شكل الغدة، بنتكلم عن إزاي الهرمون بيدخل الخلية ويعمل تأثير جواها.",
+          "page": 1,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "It varies. We have neuroendocrine secretion where a neuron releases the hormone into the bloodstream, paracrine action on nearby cells, and autocrine action where the cell targets itself.",
-          "page": 1
+          "text": "Terminology for this lecture: peptide, steroid and amine hormones; neuroendocrine, paracrine and autocrine secretion; storage vesicles; carrier proteins.",
+          "page": 3,
+          "lang": "en"
         },
         {
           "speaker": "student",
-          "text": "How do we classify them chemically?",
-          "page": 2
+          "text": "ليه بنبدأ بتصنيف الهرمونات؟",
+          "page": 1,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Hormones fall into three main classes: peptides and proteins, steroids, and amines. Let us look at Table 1 on slide two, which compares their precursors, synthesis sites, and storage.",
-          "page": 2
+          "text": "لأن التصنيف هو اللي بيحدد طريقة العمل. الهرمونات بتنقسم ل peptides و steroids و amines ، والصفة الكيميائية هي اللي بتقرر هل الهرمون محتاج حبيبات تخزين ولا carrier proteins في الدم، وهل بيدخل الخلية ولا بيشتغل من على الغشاء. فلو مسكت التصنيف، باقي المحاضرة بيتفرع منه.",
+          "page": 1,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "What does the table say about peptide versus steroid storage?",
-          "page": 2
+          "text": "وأنماط الإفراز؟",
+          "page": 2,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Peptides are stored in vesicles and are water-soluble, whereas steroids are not stored and are produced on demand because of their lipid solubility.",
-          "page": 2
+          "text": "neuroendocrine ، يعني الخلية عصبية بتفرز في الدم. و paracrine ، يعني التأثير على خلايا مجاورة. و autocrine ، يعني التأثير على نفس الخلية. والفرق في المسافة مش في نوع الهرمون، وده مهم لأن نفس الهرمون ممكن يشتغل بأكتر من نمط حسب المكان.",
+          "page": 2,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "And what about carrier proteins in the blood?",
-          "page": 2
+          "text": "والصفة الكيميائية بتفرق إزاي؟",
+          "page": 2,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Peptides are mostly soluble in blood and do not need carriers, while steroids need to bind to plasma [بلازما الدم] carrier proteins due to their limited solubility.",
-          "page": 2
+          "text": "الهرمون الببتيدي محتاج حبيبات تخزين لأن حجمه كبير ومش بيعدي الغشاء، فبيتخزن لحد الإشارة. والستيرويدي دهني، بيعدي الغشاء، ومش بيتخزن، فبيتصنع عند الحاجة. والنتيجة العملية: غدة الستيرويد بتبان فيها vacuoles ، وغدة الببتيد بتبان فيها granules. الشكل بيقولك نوع الهرمون.",
+          "page": 3,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "Where do amine hormones fit into this comparison?",
-          "page": 3
+          "text": "وليه ده مهم في التشخيص؟",
+          "page": 3,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Amines derive mainly from tyrosine precursors. Epinephrine and norepinephrine act like peptide hormones, while thyroid hormone exhibits aspects of both peptide and steroid hormones.",
-          "page": 3
+          "text": "لأنه بيفرق في السرعة والتوقيت. الهرمون الستيرويدي بيأثر ببطء لكن تأثيره طويل، والهرمون الببتيدي بيأثر بسرعة وبيتكسر بسرعة. فالمريض اللي عنده زيادة هرمون ببتيدي بيتغير عنده المستوى بسرعة، والستيرويدي بيثبت لفترة. وده بيفرق في قراءة التحاليل.",
+          "page": 3,
+          "lang": "ar"
         }
       ],
       "keyPoints": [
@@ -111,8 +119,8 @@
       ],
       "audio": {
         "file": "L03-s01.mp3",
-        "durationSeconds": 86.5,
-        "bytes": 346413
+        "durationSeconds": 109.4,
+        "bytes": 438189
       }
     },
     {
@@ -121,61 +129,73 @@
         4,
         5
       ],
+      "blocks": [],
       "turns": [
         {
           "speaker": "teacher",
-          "text": "Now we move to the second classification method: according to mechanism of action, dividing hormones into Group I lipid-soluble and Group II water-soluble hormones in Table 2.",
-          "page": 4
+          "text": "الصفحة دي بتقسم الهرمونات لتاني تقسيم، وهو تقسيم وظيفي مش كيميائي: Group I و Group II. والفرق بينهم في طريقة العمل، وده اللي بيفتح باقي المحاضرة.",
+          "page": 4,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "Why do lipid-soluble hormones need carrier proteins in the plasma?",
-          "page": 4
+          "text": "Group I إيه؟",
+          "page": 4,
+          "lang": "en"
         },
         {
           "speaker": "teacher",
-          "text": "Most steroid and thyroid hormones are hydrophobic [كاريه للماء], meaning they do not mix well with water in the blood plasma. Therefore, specialized carrier proteins produced by the liver help them circulate safely.",
-          "page": 4
+          "text": "Group I هي الهرمونات الذائبة في الدهون، يعني الستيرويدية والهرمونات الدرقية. ودي محتاجة carrier proteins في البلازما عشان تنتقل، لأنها مش ذائبة في الماء. وبتعدي غشاء الخلية، وبترتبط ب receptors جوه الخلية، وبعدها بتغير transcription الجينات.",
+          "page": 4,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "Are those carrier proteins specific to a single hormone?",
-          "page": 4
+          "text": "وليه محتاجة carrier proteins ؟",
+          "page": 4,
+          "lang": "en"
         },
         {
           "speaker": "teacher",
-          "text": "They can be specific, like corticosteroid-binding globulin which has a high affinity for cortisol and aldosterone, or nonspecific, like albumin which binds a variety of steroid hormones equally.",
-          "page": 4
+          "text": "لأن الدم وسط مائي، والهرمون الدهني مش بيذوب فيه. فبيدور مربوط ببروتين، وده بيعمل حاجتين: بيخليه ينتقل، وبيخليه يفضل في الدم فترة أطول. والفترة الطويلة دي بتفسر ليه تأثير هرمونات الغدة الدرقية بيستمر أسابيع بعد ما الإفراز يقف.",
+          "page": 4,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "How do steroid hormones actually affect the target cell once they get inside?",
-          "page": 5
+          "text": "والتأثير على الجينات؟",
+          "page": 4,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Let us walk through Figure 1 on slide five. At the top right, a blood vessel [وعاء دموي] releases a steroid hormone like estrogen into the extracellular fluid [السائل الخارجي للخلية].",
-          "page": 5
+          "text": "الهرمون بيدخل ويتربط ب receptor في السيتوبلازم أو النواة، والمركب بيتحرك للنواة وبيتحكم في نسخ جينات معينة. وده معناه إن التأثير مش فوري، لأنه محتاج تصنيع بروتين جديد. عشان كده الستيرويدات بتاخد ساعات، لكن تأثيرها بيفضل بعد ما الهرمون نفسه يختفي.",
+          "page": 5,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "And then it crosses the cell membrane directly because it is lipid-soluble, right?",
-          "page": 5
+          "text": "و Group II ؟",
+          "page": 5,
+          "lang": "en"
         },
         {
           "speaker": "teacher",
-          "text": "Exactly. It passes through the cytoplasm [السيتوبلازم] to enter the nucleus [النواة], where it binds to its receptor to form a hormone-receptor complex.",
-          "page": 5
+          "text": "الهرمونات الذائبة في الماء: الببتيدية والأمينية. دي مش محتاجة carrier ، وبتشتغل على receptors على الغشاء، وبتستخدم second messengers جوه الخلية. والتأثير بيبقى سريع لأن مفيش تصنيع بروتين في الخطوة الأولى، لكنه قصير لأن الإشارة بتتكسر.",
+          "page": 5,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "What does that complex do to change cell function?",
-          "page": 5
+          "text": "فالتقسيم ده أهم من الكيميائي؟",
+          "page": 5,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "It acts on DNA to trigger the formation of a newly formed protein that produces specific effects, such as breast development in female adolescents, which takes time and makes steroid responses slow-acting.",
-          "page": 5
+          "text": "هو نفس التقسيم الكيميائي بس بصيغة وظيفية، وهو اللي بيبني المحاضرة. القاعدة اللي تحملها: دهني يعني carrier ونواة وتأثير بطيء طويل، ومائي يعني غشاء و second messenger وتأثير سريع قصير. وكل الصفحات الجاية تفريعات على القاعدة دي.",
+          "page": 5,
+          "lang": "ar"
         }
       ],
       "keyPoints": [
@@ -197,8 +217,8 @@
       ],
       "audio": {
         "file": "L03-s02.mp3",
-        "durationSeconds": 89.0,
-        "bytes": 356397
+        "durationSeconds": 113.0,
+        "bytes": 452493
       }
     },
     {
@@ -206,41 +226,55 @@
       "pages": [
         6
       ],
+      "blocks": [],
       "turns": [
         {
           "speaker": "teacher",
-          "text": "Let us look at Table 3 on hormone transport proteins. Carrier proteins like corticosteroid-binding globulin carry cortisol and aldosterone in the blood.",
-          "page": 6
-        },
-        {
-          "speaker": "student",
-          "text": "Why do these hormones even need a carrier protein?",
-          "page": 6
+          "text": "الصفحة دي قصيرة، وفيها نقطتين بس: نقل الهرمونات الدهنية ببروتينات، والهرمونات غير الستيرويدية كرسل أول. وهي أساس اللي جاي، فهنقولها بسرعة.",
+          "page": 6,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Steroid and thyroid hormones are hydrophobic [كاريه للماء], so they need a carrier to stay soluble in plasma. Their serum concentrations change in different conditions, such as pregnancy or liver disease.",
-          "page": 6
+          "text": "Transport vocabulary: albumin, binding globulins, free hormone fraction, first messenger, membrane receptor, second messenger.",
+          "page": 6,
+          "lang": "en"
         },
         {
           "speaker": "student",
-          "text": "What about non-steroid hormones? How do they travel?",
-          "page": 6
+          "text": "البروتينات الناقلة أنواعها؟",
+          "page": 6,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Non-steroid hormones are water-soluble proteins or amino acid derivatives, so they dissolve freely in the blood plasma [بلازما الدم] without any carrier protein.",
-          "page": 6
+          "text": "فيه بروتينات عامة زي ال albumin ، وبروتينات متخصصة زي ال binding globulins. والعام بيربط كتير لكن بقوة أقل، والمتخصص بيربط هرمون معين بقوة أعلى. والقوة دي بتحدد نسبة الهرمون الحر، والحر هو اللي بيشتغل، مش المربوط.",
+          "page": 6,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "And how do they affect the target cell?",
-          "page": 6
+          "text": "وليه ده مهم في التحاليل؟",
+          "page": 6,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "They act as first messengers. They bind to specific membrane receptors on the cell surface because they cannot cross the lipid bilayer.",
-          "page": 6
+          "text": "لأن التحليل بيقيس ال total ، واللي بيشتغل هو ال free. فلو المريض عنده تغير في البروتين الناقل، ال total بيتغير وال free ثابت، فتشخيصك بيغلط. وده بيحصل في الحمل وأمراض الكبد والكلى، ومش حالة نادرة.",
+          "page": 6,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "والرسل الأول؟",
+          "page": 6,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "الهرمون المائي هو first messenger ، بيربط receptor على الغشاء، وال receptor ده بيحول الإشارة لجوه. والهرمون نفسه مش بيدخل، فالإشارة محتاجة مترجم. والمترجم ده هو ال second messenger ، وهو موضوع باقي المحاضرة.",
+          "page": 6,
+          "lang": "ar"
         }
       ],
       "keyPoints": [
@@ -262,8 +296,8 @@
       ],
       "audio": {
         "file": "L03-s03.mp3",
-        "durationSeconds": 50.7,
-        "bytes": 203085
+        "durationSeconds": 76.7,
+        "bytes": 307149
       }
     },
     {
@@ -272,51 +306,61 @@
         7,
         8
       ],
+      "blocks": [],
       "turns": [
         {
           "speaker": "teacher",
-          "text": "On slide 2, Figure 2 shows a protein hormone acting as a first messenger at the membrane receptor. This interaction engages a trimeric G-protein inside the cell.",
-          "page": 7
+          "text": "الصفحة دي عن ال G-proteins ، وهي أهم صفحة في المحاضرة، لأن معظم الهرمونات المائية بتشتغل عن طريقها. وفكرة ال G-protein بسيطة: مفتاح بيتشغل لما الهرمون ييجي.",
+          "page": 7,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "Can you walk me through the steps of G-protein activation shown in Figure 3 on the next slide?",
-          "page": 8
+          "text": "تركيبها إيه؟",
+          "page": 7,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Look at step 1 in Figure 3. The inactive G protein has its alpha subunit bound to GDP while joined with the beta and gamma subunits.",
-          "page": 8
+          "text": "trimeric ، يعني تلات وحدات: alpha و beta و gamma. وال alpha هي اللي بتحمل ال GDP أو ال GTP ، ودي اللي بتتحكم في التشغيل. وال beta و gamma بيثبتوا المركب على الغشاء.",
+          "page": 7,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "So step 1 means the alpha subunit holds onto GDP when it is resting?",
-          "page": 8
+          "text": "والتشغيل بيحصل إزاي؟",
+          "page": 7,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Exactly. Then in step 2, when a hormone binds its receptor, GDP is replaced with GTP, causing the alpha subunit to dissociate from the beta and gamma subunits.",
-          "page": 8
+          "text": "الهرمون بيربط receptor ، فال receptor بيتغير شكله وبيحفز تبديل ال GDP ب GTP على ال alpha. وال alpha بقت نشطة، فبتنفصل وتروح تحفز إنزيم زي adenylate cyclase. والإنزيم ده بيعمل second messenger. فالتسلسل: هرمون، فر receptor ، ف G-protein ، ف إنزيم، ف second messenger.",
+          "page": 7,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "What happens after the alpha subunit separates?",
-          "page": 8
+          "text": "وإزاي بيتقفل؟",
+          "page": 7,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "In step 3, the activated alpha subunit alters the activity of adenylate cyclase [محول الأدينيلات], and the GTP is dephosphorylated back to GDP with the release of inorganic phosphate.",
-          "page": 8
+          "text": "ال alpha عندها نشاط GTPase ، بتحول ال GTP ل GDP بعد فترة، فبترجع لحالتها الخاملة وترجع لل beta و gamma. والتوقف ده مهم، لأن لو الإشارة فضلت شغالة، الخلية هتفضل في حالة تحفيز دائم. وفيه سموم بكتيرية بتشتغل بالتحديد على الخطوة دي وبتمنع الإيقاف.",
+          "page": 8,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "And step 4 wraps it all up?",
-          "page": 8
+          "text": "وليه ده مهم سريريًا؟",
+          "page": 8,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Yes, in step 4 the GDP-bound alpha subunit rebinds to the beta and gamma subunits, rendering the entire G protein inactive again.",
-          "page": 8
+          "text": "لأن أي خلل في خطوة من الخطوات بيعمل مرض. خلل في ال receptor بيعمل مقاومة للهرمون، وخلل في ال G-protein بيعمل إفراز مستمر، وخلل في الإنزيم بيغير كمية ال second messenger. فالمسار كله سلسلة، وأضعف حلقة فيه هي اللي بتحدد المرض.",
+          "page": 8,
+          "lang": "ar"
         }
       ],
       "keyPoints": [
@@ -338,8 +382,8 @@
       ],
       "audio": {
         "file": "L03-s04.mp3",
-        "durationSeconds": 61.2,
-        "bytes": 245229
+        "durationSeconds": 97.1,
+        "bytes": 388749
       }
     },
     {
@@ -347,31 +391,55 @@
       "pages": [
         9
       ],
+      "blocks": [],
       "turns": [
         {
           "speaker": "teacher",
-          "text": "Slide 4 gives us a summary table of second messenger pathways. For the cAMP pathway, the G protein is Gs or Gi, the enzyme is adenyl cyclase, and the second messenger is cAMP.",
-          "page": 9
-        },
-        {
-          "speaker": "student",
-          "text": "What about the PIP2 pathway?",
-          "page": 9
+          "text": "الصفحة دي بتجمع أنواع ال second messengers في جدول صغير، وهو أهم جدول في المحاضرة لأن كل مسار بيترتب تحته. وفيه تلات مسارات: cAMP ، و PIP2، و tyrosine kinase.",
+          "page": 9,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "That uses Gq, activates phospholipase C [أنزيم فوسفوليبيز سي], and produces DAG, IP3, and calcium ions as second messengers.",
-          "page": 9
+          "text": "Pathway vocabulary: Gs, Gi, adenyl cyclase, cyclic AMP, protein kinase A, Gq, phospholipase C, DAG, IP3, protein kinase C, intrinsic tyrosine kinase.",
+          "page": 9,
+          "lang": "en"
         },
         {
           "speaker": "student",
-          "text": "Do all these pathways use G proteins?",
-          "page": 9
+          "text": "نبدأ ب cAMP.",
+          "page": 9,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Not all. The cGMP pathway uses guanylyl cyclase without a traditional G protein, and insulin uses a monomeric p21ras with tyrosine kinase activity.",
-          "page": 9
+          "text": "مسار cAMP بيشتغل ب Gs أو Gi ، وبينشط adenyl cyclase ، واللي بيحوّل ال ATP ل cAMP ، وال cAMP بينشط Protein Kinase A. و Gs بتحفز، و Gi بتثبط. فهرمون واحد بيقدر يزود أو يقلل cAMP حسب نوع ال G-protein اللي بيشتغل.",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "ومسار PIP2؟",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "بيشتغل ب Gq ، واللي بينشط phospholipase C ، والإنزيم ده بيقسّم PIP2 لجزئين: DAG و IP3. ال DAG بيفضل في الغشاء وبينشط protein kinase C ، وال IP3 بيروح للشبكة الإندوبلازمية ويطلع كالسيوم. فمسار واحد بينتج إشارتين، وده اللي بيديه مرونة.",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "والأنسولين؟",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "receptor بتاعه intrinsic tyrosine kinase ، يعني الإنزيم جزء من ال receptor نفسه، مش إنزيم منفصل. وده فرق جوهري: في مسارات ال G-protein الإشارة بتعدي على وسيط، وهنا ال receptor بيفسفر نفسه بنفسه. عشان كده الأنسولين سريع ومحدد.",
+          "page": 9,
+          "lang": "ar"
         }
       ],
       "keyPoints": [
@@ -393,8 +461,8 @@
       ],
       "audio": {
         "file": "L03-s05.mp3",
-        "durationSeconds": 44.0,
-        "bytes": 176397
+        "durationSeconds": 99.6,
+        "bytes": 398733
       }
     },
     {
@@ -402,41 +470,49 @@
       "pages": [
         10
       ],
+      "blocks": [],
       "turns": [
         {
           "speaker": "teacher",
-          "text": "Slide 5 shows Figure 4, detailing the cAMP and PIP2 signal propagation mechanisms side by side. On the left, the cAMP system activates adenylate cyclase [محول الأدينيلات] to raise intracellular cAMP levels.",
-          "page": 10
+          "text": "الصفحة دي بتكمل المسارات لحد آخر الخطوة: إزاي الإشارة توصل للنواة وتغيّر التعبير الجيني. وده اللي بيربط ال biochemistry بالوظيفة.",
+          "page": 10,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "And how does that affect the cell nucleus?",
-          "page": 10
+          "text": "cAMP بيوصل إزاي للنواة؟",
+          "page": 10,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "cAMP activates Protein Kinase A, which phosphorylates CREB, and CREB then enters the nucleus to bind CRE and alter gene expression.",
-          "page": 10
+          "text": "ال cAMP بينشط PKA ، وال PKA بتفسفر transcription factors في النواة زي CREB. والفسفرة دي بتخلي العامل يشتغل ويبدأ النسخ. فالإشارة اللي بدأت من هرمون على الغشاء انتهت بتغيير في الجين، وده معنى transduction.",
+          "page": 10,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "What about the PIP2 system on the right side of the figure?",
-          "page": 10
+          "text": "والكالسيوم دوره إيه؟",
+          "page": 10,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "On the right, phospholipase C splits PIP2 into DAG and IP3. IP3 opens calcium channels on the endoplasmic reticulum [الشبكة الإندوبلازمية] to release calcium into the cytoplasm.",
-          "page": 10
+          "text": "ال IP3 بيفتح قنوات الكالسيوم في الشبكة الإندوبلازمية، فالكالسيوم بيطلع للسيتوبلازم. والكالسيوم نفسه second messenger ، وبيشتغل مع DAG على تنشيط protein kinase C. وده مثال على إن الإشارة ممكن تبقى كيميائية مش جزيء كبير.",
+          "page": 10,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "Does calcium work alone there?",
-          "page": 10
+          "text": "وليه الكالسيوم مهم لهذه الدرجة؟",
+          "page": 10,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "No, DAG and calcium together activate Protein Kinase C to phosphorylate target enzymes.",
-          "page": 10
+          "text": "لأن تركيزه بره الخلية أعلى بكتير من جواها، فأي فتح لقناة بيعمل فرق كبير وسريع. وده بيخليه إشارة مثالية للحاجات اللي محتاجة سرعة، زي انقباض العضلة وإفراز الحويصلات. ولو الكالسيوم اتظبط غلط، الخلية بتدخل في نشاط مستمر أو بتموت.",
+          "page": 10,
+          "lang": "ar"
         }
       ],
       "keyPoints": [
@@ -458,123 +534,157 @@
       ],
       "audio": {
         "file": "L03-s06.mp3",
-        "durationSeconds": 63.0,
-        "bytes": 252525
+        "durationSeconds": 64.7,
+        "bytes": 259149
       }
     },
     {
-      "title": "cGMP and JAK-STAT Pathways",
+      "title": "cGMP and JAK-STAT Pathways, and the Printed Quiz Items",
       "pages": [
         11,
         12,
         13,
         14
       ],
+      "blocks": [],
       "turns": [
         {
           "speaker": "teacher",
-          "text": "Nitric oxide is made by the vascular endothelium when vasodilators act on it, and it diffuses into the smooth muscle cells to activate soluble guanylate cyclase [محْلل الجوانيلات الذائب].",
-          "page": 11
+          "text": "الصفحة دي بتجمع مسارين مختلفين تمامًا عن اللي فات: cGMP وال JAK-STAT. والاتنين بيتسألوا كتفاصيل، لكن فكرتهم إن فيه مسارات مش بتعدي على G-proteins خالص.",
+          "page": 11,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "Why does it need to diffuse into the cell if it already binds a receptor?",
-          "page": 11
+          "text": "cGMP إزاي بيشتغل؟",
+          "page": 11,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "It bypasses the membrane receptor completely because the enzyme it activates is cytosolic, so no G protein is required.",
-          "page": 11
+          "text": "nitric oxide بينشط soluble guanylate cyclase مباشرة، من غير G-proteins. والإنزيم ده بيحوّل GTP ل cGMP ، وال cGMP بينشط protein kinase G. فالمسار قصير جدًا، وفيه خطوة واحدة أقل من مسار cAMP ، وده اللي بيديه سرعة.",
+          "page": 11,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "How do drugs like nitroglycerin fit into this pathway?",
-          "page": 11
+          "text": "وفين نشوفه في الجسم؟",
+          "page": 12,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "ده مش في المحاضرة، بس drugs like nitroprusside and nitroglycerin release nitric oxide directly, which increases cGMP and causes smooth muscle relaxation [انبساط العضلات الملساء].",
-          "page": 11
+          "text": "في تنظيم الأوعية، وده اللي بيخلي أدوية معينة تشتغل عن طريقه. ولأن المسار قصير، التأثير سريع جدًا: توسع وعائي في ثواني. وده يفسر ليه أي خلل فيه بيبان كتغير في ضغط الدم مش كتغير هرموني في التحاليل.",
+          "page": 12,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "Let me look at Figure 5. On the left is the ANF receptor spanning the membrane, and on the right is nitric oxide diffusing in to activate soluble guanylate cyclase.",
-          "page": 11
+          "text": "وبعدها JAK-STAT.",
+          "page": 13,
+          "lang": "en"
         },
         {
           "speaker": "teacher",
-          "text": "Spot on, and both pathways eventually lead to protein kinase G activation and vascular smooth muscle relaxation.",
-          "page": 11
+          "text": "المسار ده بيبدأ من cytokines ، وال receptor بيتكوّن من جزئين. لما ال cytokine بيربط، الجزئين بيقربوا من بعض ويعملوا dimerization ، وال JAKs المرتبطة بيهم بتقرب فبتفسفر بعضها، وده اسمه transphosphorylation. وبعدها ال JAKs بتفسفر tyrosines على ال receptor ، فال STATs بتتجذب عن طريق SH2 domains وبتتربط.",
+          "page": 13,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "What is the next pathway on slide 12?",
-          "page": 12
+          "text": "وبعدها؟",
+          "page": 14,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "That is the JAK-STAT pathway, which communicates signals from outside the cell directly to the nucleus to induce transcription [نسخ الجينات].",
-          "page": 12
+          "text": "ال STATs بتتففسفر بواسطة ال JAKs ، فبتكوّن dimers ، وبتنتقل للنواة، وبتنشط جينات مستهدفة. والفرق بين المسار ده واللي قبله إن مفيش second messenger صغير خالص: البروتين نفسه هو اللي بيتحرك. وده بيديه خصوصية عالية في اختيار الجينات.",
+          "page": 14,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "الصفحة دي تلخيص لمسار JAK-STAT ، وهي مكررة جزئيًا مع اللي فات، لكن فايدتها إنها بتعيد الترتيب كخطوات. فهنستخدمها كمراجعة ونضيف نقطة واحدة.",
+          "page": 12,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "What are the three key parts mentioned here?",
-          "page": 12
+          "text": "المكونات التلاتة؟",
+          "page": 12,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Janus kinases, signal transducer and activator of transcription [نسخ الجينات] proteins, and the cell-surface receptors that bind the ligands.",
-          "page": 12
+          "text": "Janus kinases ، و STAT proteins ، و cell-surface receptors. التلاتة دول بيكوّنوا المسار، وأي واحد فيهم لو ناقص أو متحور، الإشارة بتقف. وده اللي بيخلي المسار هدف دوائي، لأن تثبيط ال JAK بيوقف السلسلة من أولها.",
+          "page": 12,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "How do the Janus kinases get activated?",
-          "page": 12
+          "text": "والترتيب الكامل؟",
+          "page": 12,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Ligand binding causes receptors to dimerize, bringing JAKs close together so they can phosphorylate each other in a process called transphosphorylation [الفْسفَرَة المتبادلة].",
-          "page": 12
+          "text": "سيتوكين، فربط، ف dimerization ، ف transphosphorylation لل JAKs ، ففسفرة ال receptor ، فجذب ال STATs بال SH2 domains ، ففسفرة ال STATs ، ف dimer ، فدخول النواة، فتعبير جيني. عشر خطوات، ولو مسكتها بالترتيب، مش هتنسى أي واحدة.",
+          "page": 12,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "And what do the STAT proteins do after that?",
-          "page": 12
+          "text": "وليه المسار ده مهم في المرض؟",
+          "page": 12,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "STATs bind to the phosphorylated receptor via their SH2 domains, get phosphorylated by JAKs, form dimers, and move to the nucleus.",
-          "page": 12
+          "text": "لأنه المسار اللي بيشتغل في الالتهاب وتكوين الدم، وأي تنشيط دائم فيه بيعمل مرض. وده يفسر ليه أدوية تثبيط ال JAK بتستخدم في أمراض التهابية ومناعية، ولذلك لازم تعرف المسار قبل ما تحفظ الدواء.",
+          "page": 12,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "إن الطالب يفتكر إن ال STAT بيدخل النواة لوحده. الصح إنه لازم يكوّن dimer الأول، و ال dimer هو اللي بيتعرف على ال DNA. وغلطة تانية إنه يفتكر إن ال receptor بيفسفر نفسه، والصح إن ال JAK هو اللي بيفسفر ال receptor.",
+          "page": 12,
+          "lang": "ar"
         },
         {
           "speaker": "student",
-          "text": "Let me check Figure 6 on slide 13. At the top left, two separate receptors with unattached JAKs and STATs, then they dimerize at the top right after ligand binding.",
-          "page": 13
+          "text": "طيب الأسئلة المطبوعة في آخر السلايدين، نقراها واحدة واحدة؟",
+          "page": 13,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Correct, and then at the bottom right, JAKs phosphorylate the STATs, which then form dimers and travel to the nucleus to bind DNA as seen on the bottom left.",
-          "page": 13
-        },
-        {
-          "speaker": "student",
-          "text": "Now we have the quiz questions on slide 13 and 14. What is the answer for question 1?",
-          "page": 13
+          "text": "أيوه، دول أسئلة الدكتور نفسه، فهنقراها زي ما هي ونجاوب عليها. السؤال الأول: الهرمون اللي بيرتبط ب intracellular receptor هو: أ adrenocorticotropic hormone، ب Thyroxine، ج follicle stimulating hormone، د Glucagon. الإجابة ب، Thyroxine، لأنها هرمون دهني بيدخل الخلية ويرتبط بال receptor جوه النواة.",
+          "page": 13,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Thyroxine binds to intracellular receptors because it is hydrophobic and crosses the plasma membrane freely.",
-          "page": 13
-        },
-        {
-          "speaker": "student",
-          "text": "What about the complete sections on slide 14?",
-          "page": 14
+          "text": "السؤال التاني: كل العبارات دي عن الهرمونات صحيحة ما عدا واحدة. أ: كلهم محتاجين carriers في البلازما. ب: كلهم محتاجين receptors في الخلايا الهدف. ج: بعضهم بيتحكم بال feedback. د: بعضهم بيزود نسخ جينات معينة. والإجابة أ، لأن الهرمونات المائية مش محتاجة carriers، وال carriers للدهنية بس.",
+          "page": 13,
+          "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Exocrine glands secrete products into ducts, while endocrine glands are ductless and secrete hormones directly into intercellular spaces.",
-          "page": 14
+          "text": "السؤال التالت: كل العبارات دي عن ال steroid hormones صحيحة ما عدا واحدة. أ: إنها hydrophobic. ب: إنها محتاجة carriers في الدم. ج: إن ال receptors بتاعتها intracellular. د: إنها محتاجة cyclic AMP ك second messenger. والإجابة د، لأن ال cyclic AMP مسار الهرمونات المائية، والستيرويدية بتشتغل على الجينات مباشرة.",
+          "page": 13,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وبعدين جزء ال Complete على السلايد الرابعة عشر. الأول: ال glands اللي بتفرز في قنوات بتفتح على سطح أو تجويف هي exocrine glands. التاني: ال glands اللي مفيهاش قنوات وبتفرز موادها، واللي اسمها hormones، في المسافة بين الخلايا عشان تدخل الدم هي endocrine glands.",
+          "page": 14,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "التالت: مثال لنظام second messenger فيه تحويل ال ATP ل cyclic AMP، والإنزيم المسؤول هو adenylate cyclase. الرابع: ال receptors للهرمون غير الستيرويدي على ال cell membrane، وال receptors للستيرويدي جوه الخلية في النواة. وده آخر بند في السلايدات.",
+          "page": 14,
+          "lang": "ar"
         }
       ],
       "keyPoints": [
@@ -596,127 +706,15 @@
       ],
       "audio": {
         "file": "L03-s07.mp3",
-        "durationSeconds": 161.9,
-        "bytes": 648045
-      }
-    },
-    {
-      "title": "JAK/STAT Pathway Mechanism",
-      "pages": [
-        12
-      ],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "Let us look at slide twelve, which details the JAK/STAT pathway [مسار إشارات خلايا الدم والجهاز المناعي]. This pathway is a chain of interactions between proteins inside a cell that handles immunity, cell division, cell death, and tumor formation.",
-          "page": 12
-        },
-        {
-          "speaker": "student",
-          "text": "How does it actually move the signal from outside the cell all the way inside?",
-          "page": 12
-        },
-        {
-          "speaker": "teacher",
-          "text": "It takes chemical signals from outside and sends them straight to the cell nucleus to turn on genes. There are three key parts involved here: Janus kinases, signal transducer and activator of transcription [نسخ الجينات] proteins, and the cell-surface receptors.",
-          "page": 12
-        },
-        {
-          "speaker": "student",
-          "text": "What happens when a ligand first binds to the receptor?",
-          "page": 12
-        },
-        {
-          "speaker": "teacher",
-          "text": "When ligands like cytokines, interferons, or interleukins bind to the receptor, the receptors dimerize. This brings the receptor-associated JAKs into close proximity with each other.",
-          "page": 12
-        },
-        {
-          "speaker": "student",
-          "text": "And then the JAKs activate each other, right?",
-          "page": 12
-        },
-        {
-          "speaker": "teacher",
-          "text": "Exactly. The JAKs phosphorylate each other on tyrosine residues in regions called activation loops, through a process called transphosphorylation [الفْسفَرَة المتبادلة], which increases the activity of their kinase domains.",
-          "page": 12
-        },
-        {
-          "speaker": "student",
-          "text": "Once the JAKs are active, what do they do to the rest of the receptor complex?",
-          "page": 12
-        },
-        {
-          "speaker": "teacher",
-          "text": "The activated JAKs phosphorylate tyrosine residues on the receptor itself. This creates specific binding sites for proteins possessing SH2 domains.",
-          "page": 12
-        },
-        {
-          "speaker": "student",
-          "text": "Is that where the STAT proteins come in?",
-          "page": 12
-        },
-        {
-          "speaker": "teacher",
-          "text": "Yes, STATs bind to those phosphorylated tyrosines on the receptor using their SH2 domains. Then the JAKs tyrosine-phosphorylate the STATs, which causes the STATs to dissociate from the receptor.",
-          "page": 12
-        },
-        {
-          "speaker": "student",
-          "text": "Do the STATs stay single after they leave?",
-          "page": 12
-        },
-        {
-          "speaker": "teacher",
-          "text": "No, these activated STATs form hetero- or homodimers. The SH2 domain of each STAT binds to the phosphorylated tyrosine of the opposite STAT.",
-          "page": 12
-        },
-        {
-          "speaker": "student",
-          "text": "And that final dimer goes to the nucleus?",
-          "page": 12
-        },
-        {
-          "speaker": "teacher",
-          "text": "Precisely. The dimer translocates to the cell nucleus to induce transcription of target genes, completing the signal cascade.",
-          "page": 12
-        }
-      ],
-      "keyPoints": [
-        "The JAK/STAT pathway transmits signals from extracellular cytokines to nuclear transcription.",
-        "Three main components: Janus kinases, STAT proteins, and cell-surface receptors.",
-        "Receptor dimerization brings receptor-associated JAKs close together for transphosphorylation.",
-        "Activated JAKs phosphorylate receptor tyrosines, recruiting STAT proteins via SH2 domains.",
-        "STATs are phosphorylated by JAKs, form dimers, and translocate to the nucleus to activate target genes."
-      ],
-      "questions": [
-        {
-          "question": "What is the primary function of the JAK/STAT pathway?",
-          "answer": "It communicates information from extracellular chemical signals to the cell nucleus to activate gene transcription.",
-          "page": 12
-        },
-        {
-          "question": "What brings the receptor-associated JAKs into close proximity?",
-          "answer": "The binding of ligands like cytokines or interferons to cell-surface receptors, causing the receptors to dimerize.",
-          "page": 12
-        },
-        {
-          "question": "How do STAT proteins bind to the receptor?",
-          "answer": "They bind to phosphorylated tyrosines on the receptor using their SH2 domains.",
-          "page": 12
-        }
-      ],
-      "audio": {
-        "file": "L03-s08.mp3",
-        "durationSeconds": 115.1,
-        "bytes": 460845
+        "durationSeconds": 302.1,
+        "bytes": 1208973
       }
     }
   ],
   "terms": [
     {
       "en": "adenylate cyclase",
-      "ar": "محول الأدينيلات",
+      "ar": "إنزيم الأدينيلات سيكليز",
       "simpleDefinition": "An enzyme that converts ATP to cAMP.",
       "confidence": "high",
       "page": 8
@@ -744,14 +742,14 @@
     },
     {
       "en": "hydrophobic",
-      "ar": "كاريه للماء",
+      "ar": "كاره للماء",
       "simpleDefinition": "Repelling water, characteristic of lipid-soluble molecules.",
       "confidence": "high",
       "page": 4
     },
     {
       "en": "JAK/STAT pathway",
-      "ar": "مسار إشارات خلايا الدم والجهاز المناعي",
+      "ar": "مسار JAK/STAT",
       "simpleDefinition": "A protein interaction chain that takes extracellular chemical signals and turns on gene transcription in the nucleus.",
       "confidence": "high",
       "page": 12
@@ -772,7 +770,7 @@
     },
     {
       "en": "soluble guanylate cyclase",
-      "ar": "محْلل الجوانيلات الذائب",
+      "ar": "إنزيم الجوانيلات سيكليز الذائب",
       "simpleDefinition": "Enzyme activated by nitric oxide to produce cGMP",
       "confidence": "high",
       "page": 11
@@ -793,7 +791,7 @@
     },
     {
       "en": "vasodilation",
-      "ar": "انبساط العضلات الملساء",
+      "ar": "توسع الأوعية الدموية",
       "simpleDefinition": "Widening of blood vessels resulting in relaxation",
       "confidence": "high",
       "page": 11
@@ -805,17 +803,17 @@
       "issue": "Table 2 contains an empty dash cell under Group 1 which might confuse students regarding intermediate steps."
     },
     {
-      "page": 1,
-      "issue": "الصوت ناقص فيه 13 عبارة قصيرة في الأقسام 1 و 2 و 3 و 4 و 7 و 8 - هتترجع في مراجعة تانية."
+      "page": 8,
+      "issue": "The slide heading prints \"second massenger\" (misspelling of messenger) and carries an emoji in the title; the narration says second messenger correctly, so the spoken word is unaffected."
     }
   ],
   "synthesis": {
     "overview": "This lecture covers signal transduction and hormone action, categorized by chemical nature and mechanism of action. Hormones are grouped into peptides/proteins, steroids, and amines, or alternatively into Group I (lipid-soluble) and Group II (water-soluble). The lecture details transport mechanisms involving plasma carrier proteins, G-protein-coupled receptor pathways (cAMP and PIP2), cGMP signaling mediated by nitric oxide and ANF, and the JAK-STAT pathway transmitting extracellular signals directly to nuclear transcription.",
-    "mindMap": "- Signal Transduction and Hormone Action\n  - Hormone Classification\n    - Chemical Structure\n      - Peptides and proteins (stored in vesicles, water-soluble)\n      - Steroids (produced on demand, lipid-soluble)\n      - Amines (derived from tyrosine, e.g., epinephrine, thyroid hormone)\n    - Secretion Patterns\n      - Neuroendocrine\n      - Paracrine\n      - Autocrine\n    - Mechanism of Action\n      - Group I: Lipid-soluble\n      - Group II: Water-soluble\n  - Hormone Transport\n    - Hydrophobic Hormones\n      - Require plasma carrier proteins (e.g., corticosteroid-binding globulin, albumin)\n      - Soluble in serum\n    - Non-steroid Hormones\n      - Water-soluble proteins or amino acid derivatives\n      - Dissolve freely in blood plasma\n      - Act as first messengers binding membrane receptors\n  - Signal Transduction Mechanisms\n    - G-Protein Coupled Receptors\n      - Trimeric G-protein (alpha, beta, gamma subunits)\n      - GDP replaced by GTP on alpha subunit\n      - Adenylate cyclase and cAMP pathway (PKA, CREB)\n      - Phospholipase C and PIP2 pathway (DAG, IP3, calcium, PKC)\n    - cGMP Pathway\n      - Nitric oxide and soluble guanylate cyclase\n      - ANF pathway\n      - Protein kinase G activation and vascular smooth muscle relaxation\n    - JAK-STAT Pathway\n      - Ligand binding and receptor dimerization\n      - Janus kinases transphosphorylation\n      - STAT recruitment via SH2 domains, dimerization, and nuclear translocation",
+    "mindMap": "- Signal Transduction and Hormone Action\n - Hormone Classification\n - Chemical Structure\n - Peptides and proteins (stored in vesicles, water-soluble)\n - Steroids (produced on demand, lipid-soluble)\n - Amines (derived from tyrosine, e.g., epinephrine, thyroid hormone)\n - Secretion Patterns\n - Neuroendocrine\n - Paracrine\n - Autocrine\n - Mechanism of Action\n - Group I: Lipid-soluble\n - Group II: Water-soluble\n - Hormone Transport\n - Hydrophobic Hormones\n - Require plasma carrier proteins (e.g., corticosteroid-binding globulin, albumin)\n - Soluble in serum\n - Non-steroid Hormones\n - Water-soluble proteins or amino acid derivatives\n - Dissolve freely in blood plasma\n - Act as first messengers binding membrane receptors\n - Signal Transduction Mechanisms\n - G-Protein Coupled Receptors\n - Trimeric G-protein (alpha, beta, gamma subunits)\n - GDP replaced by GTP on alpha subunit\n - Adenylate cyclase and cAMP pathway (PKA, CREB)\n - Phospholipase C and PIP2 pathway (DAG, IP3, calcium, PKC)\n - cGMP Pathway\n - Nitric oxide and soluble guanylate cyclase\n - ANF pathway\n - Protein kinase G activation and vascular smooth muscle relaxation\n - JAK-STAT Pathway\n - Ligand binding and receptor dimerization\n - Janus kinases transphosphorylation\n - STAT recruitment via SH2 domains, dimerization, and nuclear translocation",
     "glossary": [
       {
         "en": "adenylate cyclase",
-        "ar": "محول الأدينيلات",
+        "ar": "إنزيم الأدينيلات سيكليز",
         "simpleDefinition": "An enzyme that converts ATP to cAMP.",
         "confidence": "high",
         "pages": [
@@ -853,7 +851,7 @@
       },
       {
         "en": "hydrophobic",
-        "ar": "كاريه للماء",
+        "ar": "كاره للماء",
         "simpleDefinition": "Repelling water, characteristic of lipid-soluble molecules.",
         "confidence": "high",
         "pages": [
@@ -863,7 +861,7 @@
       },
       {
         "en": "JAK/STAT pathway",
-        "ar": "مسار إشارات خلايا الدم والجهاز المناعي",
+        "ar": "مسار JAK/STAT",
         "simpleDefinition": "A protein interaction chain that takes extracellular chemical signals and turns on gene transcription in the nucleus.",
         "confidence": "high",
         "pages": [
@@ -893,7 +891,7 @@
       },
       {
         "en": "soluble guanylate cyclase",
-        "ar": "محْلل الجوانيلات الذائب",
+        "ar": "إنزيم الجوانيلات سيكليز الذائب",
         "simpleDefinition": "Enzyme activated by nitric oxide to produce cGMP",
         "confidence": "high",
         "pages": [
@@ -920,7 +918,7 @@
       },
       {
         "en": "vasodilation",
-        "ar": "انبساط العضلات الملساء",
+        "ar": "توسع الأوعية الدموية",
         "simpleDefinition": "Widening of blood vessels resulting in relaxation",
         "confidence": "high",
         "pages": [
@@ -1221,29 +1219,28 @@
         "page": 11,
         "status": "explained",
         "sectionTitles": [
-          "cGMP and JAK-STAT Pathways"
+          "cGMP and JAK-STAT Pathways, and the Printed Quiz Items"
         ]
       },
       {
         "page": 12,
         "status": "explained",
         "sectionTitles": [
-          "cGMP and JAK-STAT Pathways",
-          "JAK/STAT Pathway Mechanism"
+          "cGMP and JAK-STAT Pathways, and the Printed Quiz Items"
         ]
       },
       {
         "page": 13,
         "status": "explained",
         "sectionTitles": [
-          "cGMP and JAK-STAT Pathways"
+          "cGMP and JAK-STAT Pathways, and the Printed Quiz Items"
         ]
       },
       {
         "page": 14,
         "status": "explained",
         "sectionTitles": [
-          "cGMP and JAK-STAT Pathways"
+          "cGMP and JAK-STAT Pathways, and the Printed Quiz Items"
         ]
       }
     ],
@@ -1252,15 +1249,13 @@
     "missing": 0,
     "clampedPages": 0,
     "figureCheck": {
-      "checked": 1,
-      "missingLabels": [
-        12
-      ]
+      "checked": 14,
+      "missingLabels": []
     },
     "arabicGloss": {
-      "turns": 86,
-      "glossedTurns": 18,
-      "inBand": true
+      "turns": 76,
+      "glossedTurns": 0,
+      "inBand": false
     }
   }
 }

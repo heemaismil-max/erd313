@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0",
+  "schemaVersion": "2.0",
   "lecture": {
     "id": "P07",
     "title": "Pharmacotherapy of diabetes mellitus II: oral antidiabetic drugs",
@@ -7,1509 +7,1863 @@
     "sourceFile": "12 slide images from slides/P07",
     "sourceKind": "images",
     "pages": 12,
-    "sha256": "e9f27a91126db56d7d614527182c8ccf9c16935fb58077f2d50a8960ddcdf129",
+    "sha256": "5146668b113c8a69c01f3d2b7d6853cedee8994cd903255473b699135a64c029",
     "mode": "mastery",
-    "language": "en"
+    "format": "dialogue",
+    "language": "en",
+    "doctor": "Prof. Adel A. Gomaa",
+    "number": 33,
+    "narrationLanguages": [
+      "en",
+      "ar"
+    ],
+    "arabicShareTarget": "0.50-0.55 of speaking time"
   },
   "generated": {
-    "provider": "gemini",
-    "model": "gemini-3.5-flash-lite",
+    "provider": "instinct",
+    "model": "hand-written dialogue",
     "promptVersions": {
-      "explain": "explain.v6.md",
+      "explain": "explain.v13.md",
       "synthesize": "synthesize.v1.md"
     },
-    "finishedAt": "2026-12-27T08:44:05.746Z",
-    "requests": 4,
+    "finishedAt": "2026-12-28T00:52:16Z",
+    "requests": 12,
     "usage": {
-      "inputTokens": 8750,
-      "outputTokens": 7508,
+      "inputTokens": 0,
+      "outputTokens": 0,
       "thoughtTokens": 0
-    }
+    },
+    "note": "written directly from the slide images in the bilingual lane; token accounting does not apply"
   },
   "sections": [
     {
-      "title": "Oral Hypoglycemic Drugs Classification and Sulfonylureas Mechanism",
+      "title": "Six Families of Oral Antidiabetic Drugs",
       "pages": [
         1
       ],
-      "blocks": [
+      "blocks": [],
+      "turns": [
         {
-          "type": "explanation",
-          "markdown": "Oral hypoglycemic drugs are used in the treatment of type 2 diabetes and are classified into several main groups. The first group comprises drugs that primarily stimulate insulin secretion by binding to sulfonylurea receptors ([[SUR]]), acting as K+ ATP channel modulators or [[insulin secretagogues]]. These include [[Sulfonylureas]] (divided into first generation such as tolbutamide and chlorpropamide, and second generation such as glibenclamide, glimepiride, glipizide, and gliclazide, with glimepiride sometimes considered third generation) and nonsulfonylureas or [[meglitinides]] such as repaglinide and nateglinide. The second group consists of drugs that alter insulin action, including [[biguanides]] (which are [[AMPK]] activators like metformin) and [[thiazolidinediones]] (insulin sensitizers like rosiglitazone). The third group affects the absorption of glucose from the intestine, represented by alpha-glucosidase inhibitors like acarbose and miglitol. The fourth group includes [[glucagon like peptide-1]] agonists, which are incretin-like drugs such as exendin-4 (exenatide) and liraglutide. The fifth group features [[dipeptidyl peptidase-4 inhibitors]] ([[DPP-4 inhibitors]]) like sitagliptin, saxagliptin, and vildagliptin. Other agents form the sixth group, including pramlintide, bile acid binding resins, and bromocriptine. Sulfonylureas specifically stimulate insulin release from pancreatic beta cells by binding to sulfonylurea receptors on the cell surface, which leads to the closure of potassium channels and inhibition of K+ conductance, resulting in depolarization of the beta cell and calcium-dependent exocytosis of stored insulin."
+          "speaker": "teacher",
+          "text": "المحاضرة دي عن الأدوية اللي بتتاخد بالفم، والشريحة بتبدأ بتقسيم لازم تعرف تكتبه. والتقسيم مش عشوائي، هو بيجمع الأدوية حسب طريقة شغلها، مش حسب شكلها ولا اسم تجارتها.",
+          "page": 1,
+          "lang": "ar"
         },
         {
-          "type": "mechanism",
-          "markdown": "Sulfonylureas bind to [[SUR]] on the pancreatic beta cell surface, leading to the closure of ATP-sensitive potassium channels ([[KATP channels]]). This inhibition of K+ outflow causes membrane depolarization, the opening of voltage-gated calcium channels, an influx of extracellular [[Ca2+]], and the subsequent exocytosis of preformed [[insulin]] granules."
+          "speaker": "teacher",
+          "text": "العيلة الأولى هي ال insulin secretagogues، يعني اللي بتخلي خلية beta تفرز insulin. وفيهم عيلتين: ال sulfonylureas، وال meglitinides. والاتنين بيقفلوا نفس القناة، بس التركيب الكيميائي مختلف تماما.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وال sulfonylureas ليها جيل أول فيه tolbutamide و chlorpropamide، وجيل تاني فيه glibenclamide و glimepiride و glipizide و gliclazide. وفيه ناس بتعتبر ال glimepiride جيل تالت.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "والعيلة التانية بتشتغل على إيه؟",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "بتشتغل على حساسية الأنسجة لل insulin، مش على إفرازه. وفيها ال biguanides، وأشهرها metformin، وال thiazolidinediones أو TZD، وأشهرها rosiglitazone و pioglitazone. دول مش بيزودوا ال insulin، دول بيخلوا اللي موجود يشتغل أحسن.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والعيلة التالتة بتقلل امتصاص الكاربوهيدرات من الأمعاء: ال alpha glucosidase inhibitors، يعني acarbose و miglitol. فكرتهم إنهم بيشتغلوا على مصدر السكر مش على البنكرياس.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وبعدهم عيلتين على نظام ال incretin: ال GLP-1 receptor agonists زي exenatide و liraglutide، وال DPP-4 inhibitors زي sitagliptin و saxagliptin و vildagliptin.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وآخر خانة في الشريحة اسمها others، وده اعتراف إنهم مش داخلين في العيلات الكبيرة: pramlintide، و bile acid binding resins، و bromocriptine. المهم في المحاضرة دي إنك تعرف العيلات الستة وتفهم أول تلاتة كويس.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وخلينا نفهم ليه التقسيم بالميكانيزم مش بالشكل الكيميائي. لأن المريض بيجيلك بخلل معين، والدوا اللي بتختاره لازم يقابل الخلل ده. لو المشكلة نقص إفراز، تختار secretagogue. ولو المشكلة مقاومة، تختار دوا بيحسن الحساسية.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده بيفسر ليه بنستخدم أدوية من عيلات مختلفة مع بعض. مش لأن كل واحد ضعيف، لكن لأن كل واحد بيضرب حاجة مختلفة، والنتيجة بتبقى جمع مش تكرار.",
+          "page": 1,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Secretagogues: sulfonylureas, meglitinides. Insulin action: metformin, thiazolidinediones. Absorption: alpha glucosidase inhibitors. Incretin: GLP-1 agonists, DPP-4 inhibitors. Others: pramlintide, bile acid resins, bromocriptine.",
+          "page": 1,
+          "lang": "en"
         }
       ],
       "keyPoints": [
-        "Classification of oral antidiabetic drugs into six primary categories.",
-        "Sulfonylureas stimulate insulin release via SUR binding, KATP channel closure, and calcium-dependent exocytosis.",
-        "Examples include first and second generation sulfonylureas, meglitinides, biguanides, thiazolidinediones, alpha-glucosidase inhibitors, GLP-1 agonists, and DPP-4 inhibitors."
+        "Oral agents are classified by mechanism, not by chemical family.",
+        "Insulin secretagogues acting on SUR: sulfonylureas (first generation tolbutamide, chlorpropamide; second generation glibenclamide, glimepiride, glipizide, gliclazide) and nonsulfonylurea meglitinides (repaglinide, nateglinide).",
+        "Agents altering insulin action: biguanides (metformin, an AMPK activator) and thiazolidinediones (rosiglitazone, pioglitazone).",
+        "Alpha glucosidase inhibitors (acarbose, miglitol); GLP-1 agonists (exenatide, liraglutide); DPP-4 inhibitors (sitagliptin, saxagliptin, vildagliptin); others (pramlintide, bile acid binding resins, bromocriptine)."
       ],
       "questions": [
         {
-          "question": "What is the primary mechanism of action of sulfonylureas on pancreatic beta cells?",
-          "answer": "They bind to sulfonylurea receptors, closing KATP channels, depolarizing the cell, opening calcium channels, and triggering insulin exocytosis.",
+          "question": "Which two families are insulin secretagogues and how do they differ structurally?",
+          "answer": "Sulfonylureas and meglitinides; the meglitinides are structurally unrelated but close the same K-ATP channel.",
+          "page": 1
+        },
+        {
+          "question": "Name the three families that act on the incretin system or on glucose absorption rather than on insulin secretion.",
+          "answer": "GLP-1 receptor agonists and DPP-4 inhibitors act on the incretin system; alpha glucosidase inhibitors slow intestinal carbohydrate absorption.",
           "page": 1
         }
-      ]
+      ],
+      "audio": {
+        "file": "P07-s01.mp3",
+        "durationSeconds": 156.8,
+        "bytes": 627789
+      },
+      "arabicShare": 0.749,
+      "arabicMeasure": {
+        "spokenWords": 283,
+        "arabicSharePercent": 74.9,
+        "estimatedSeconds": 117.9,
+        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+      }
     },
     {
-      "title": "Sulfonylureas Cellular Pathway and Pharmacokinetics",
+      "title": "Sulfonylureas: Closing the Beta Cell Channel",
       "pages": [
-        2,
-        3
+        2
       ],
-      "blocks": [
+      "blocks": [],
+      "turns": [
         {
-          "type": "diagram",
-          "markdown": "graph TD\n    A[\"Glucose\"] --> B[\"GLUT2\"]\n    B --> C[\"Metabolism\"]\n    C --> D[\"ATP\"]\n    D --> E[\"K+ channel (Closes, depolarizes)\"]\n    F[\"Sulfonylurea drugs (block, depolarize)\"] --> E\n    E --> G[\"Ca2+ channel (depolarization opens)\"]\n    G --> H[\"Increases Ca2+\"]\n    H --> I[\"Exocytosis\"]\n    I --> J[\"Insulin\"]"
+          "speaker": "teacher",
+          "text": "الميكانيزم هو نفس الباب اللي شفناه في محاضرة ال insulin. ال sulfonylurea بتمسك ال SUR1، فال K-ATP channel بيتقفل، والغشاء بيتفرغ كهربيا، والكالسيوم يدخل، والحبيبات تطلع ال insulin.",
+          "page": 2,
+          "lang": "ar"
         },
         {
-          "type": "diagram",
-          "markdown": "graph TD\n    A[\"beta-cell receptor binding\"] --> B[\"closure of potassium channels\"]\n    B --> C[\"opening of calcium channels\"]\n    C --> D[\"increase in intracellular [Ca+2]\"]\n    D --> E[\"translocation of secretory granules to membrane surface\"]\n    E --> F[\"insulin release outside the cells\"]"
+          "speaker": "teacher",
+          "text": "والدوا مش بيصنع insulin جديد، هو بيفضي الحبيبات اللي موجودة أصلا. وعلشان كده بيشتغل كويس في أول المرض، وبعد سنين بيفشل، لأن خلايا beta بتبقى استنزفت.",
+          "page": 2,
+          "lang": "ar"
         },
         {
-          "type": "table",
-          "markdown": "| Pharmacokinetic Property | Characteristic |\n|---|---|\n| Absorption | Reduced by food and hyperglycemia |\n| Plasma Protein Binding | Highly bound (90-99%) |\n| Metabolism & Excretion | Metabolized in liver, metabolites excreted in urine |\n| Half-life & Duration | Short half-life (3-5 h) with an effect lasting 12-24 h, allowing once-daily dosing |"
+          "speaker": "student",
+          "text": "وفشلها ده اسمه إيه؟",
+          "page": 2,
+          "lang": "ar"
         },
         {
-          "type": "clinical",
-          "markdown": "Sulfonylureas are indicated for hyperglycemia in type 2 diabetes, particularly after failure of diet control alone. Secondary failure can occur over time due to changes in drug metabolism or progressive beta cell failure."
+          "speaker": "teacher",
+          "text": "اسمه secondary failure. والمريض بيكون استجاب في الأول، وبعد سنين الدوا بقى ما بيكفيش. والسبب مش الدوا، السبب إن خلايا beta نفسها بتتعب مع تقدم المرض، فالفشل مؤشر على طبيعة المرض.",
+          "page": 2,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده الفرق بينها وبين الأدوية اللي بتشتغل على الحساسية. ال metformin مثلا ما بينزلش السكر لوحده لأنه محتاج insulin يشتغل بيه. أما ال sulfonylurea فبتمسك المفتاح وتدوس، مش بتسأل إيه مستوى السكر دلوقتي.",
+          "page": 2,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Pathway: SUR1 binding, K channel closure, calcium channel opening, calcium entry, granule translocation, insulin release.",
+          "page": 2,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والرسم ده بيقولك إن الدوا بيبدأ من أول سهم. نفس الخطوات اللي شفتها في محاضرة ال insulin، بس المفتاح اللي بيقفل القناة دلوقتي دوا مش ATP.",
+          "page": 2,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "يعني الهبوط جاي من إن الدوا مش بيسأل؟",
+          "page": 2,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والسؤال اللي بيتكرر: ليه ال sulfonylurea بتفشل مع الوقت؟ لأنها بتعتمد على خلية beta فيها مخزون. ومع تقدم المرض، الخلية بتتعب والمخزون بيقل، فالدوا بيلاقي حاجة أقل يطلعها.",
+          "page": 2,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده بيفسر إن ال secondary failure مش علامة على إن الدوا وحش، لكن علامة على إن المرض تقدم. والمريض لازم يكون فاهم ده، عشان ما يفتكرش إنه كان بياخد دوا غلط سنين.",
+          "page": 2,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "بالظبط، وده أهم نتيجة سريرية. لأن الإفراز مش معتمد على مستوى السكر في اللحظة دي، ال insulin ممكن يطلع والسكر واطي أصلا. علشان كده ال hypoglycaemia هي العرض الجانبي المميز للفئة كلها.",
+          "page": 2,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Terms: sulfonylurea, SUR1, K-ATP channel, depolarisation, calcium channel, granule, exocytosis.",
+          "page": 2,
+          "lang": "en"
         }
       ],
       "keyPoints": [
-        "Food and hyperglycemia decrease sulfonylurea absorption.",
-        "Sulfonylureas exhibit high plasma protein binding (90-99%), hepatic metabolism, and renal excretion.",
-        "Short half-lives (3-5 hours) permit once-daily administration due to prolonged duration of clinical effect (12-24 hours).",
-        "Used for type 2 diabetes when diet control fails."
+        "Sulfonylureas bind the SUR1 subunit, close the K-ATP channel, depolarise the beta cell, and open calcium channels.",
+        "The calcium rise drives granule translocation and insulin release.",
+        "Release is independent of the ambient glucose level, so the class can cause hypoglycaemia.",
+        "The class needs functioning beta cells, so it fails as beta cell function declines (secondary failure)."
       ],
       "questions": [
         {
-          "question": "How does food affect the absorption of sulfonylureas?",
-          "answer": "Food and hyperglycemia can reduce the absorption of sulfonylureas.",
-          "page": 3
+          "question": "Which subunit do sulfonylureas bind and what does that do?",
+          "answer": "They bind SUR1, close the K-ATP channel, depolarise the cell, and let calcium in, which triggers insulin release.",
+          "page": 2
+        },
+        {
+          "question": "Why does a sulfonylurea cause hypoglycaemia while metformin rarely does?",
+          "answer": "Sulfonylureas force insulin out regardless of the glucose level; metformin needs insulin present and does not stimulate its release.",
+          "page": 2
         }
-      ]
+      ],
+      "audio": {
+        "file": "P07-s02.mp3",
+        "durationSeconds": 115.1,
+        "bytes": 460941
+      },
+      "arabicShare": 0.908,
+      "arabicMeasure": {
+        "spokenWords": 273,
+        "arabicSharePercent": 90.8,
+        "estimatedSeconds": 113.8,
+        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+      }
     },
     {
-      "title": "Sulfonylureas Adverse Effects, Drug Interactions, and Specific Agents",
+      "title": "Sulfonylureas: Kinetics, Uses and Secondary Failure",
+      "pages": [
+        3
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "الشريحة بتنتقل لل pharmacokinetics، وأول نقطة إن الامتصاص بيقل بالأكل وبال hyperglycaemia نفسها، فالحبة بتتاخد قبل الأكل بنص ساعة تقريبا.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "ولو المريض أخدها مع الأكل، المستوى في الدم بيبقى أقل والمفعول أضعف، وبعد كده يقولك الدوا ما بيعملش حاجة. والفكرة دي بتتكرر في كل دواء بيتاخد بالفم تقريبا.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "والربط بالبروتين هو اللي بيفسر التفاعلات؟",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "أيوه، وده مركز الموضوع. الدوا مرتبط بالبروتين بنسبة تسعين لتسعة وتسعين في المية، والجزء الحر بس هو اللي بيشتغل. فأي دوا تاني بيزاحمه على البروتين بيرفع الجزء الحر فجأة، والسكر ينزل من غير ما نغير الجرعة.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والتكسير في الكبد، والمركبات بتتخرج في البول. علشان كده القصور الكلوي عامل خطر للتراكم وللهبوط، والقصور الكبدي كمان لأن التكسير نفسه بيقل.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Half life three to five hours; effect twelve to twenty four hours.",
+          "page": 3,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده اللي بيخلي الجرعة مرة واحدة في اليوم كافية. مدة المفعول مش بتتحدد بنص العمر في الدم وبس، الدوا بيرتبط بالمستقبل ويقعد عليه، والخلية تفضل بتفرز.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والربط بالبروتين ليه نتيجة عملية في المريض اللي بياخد أدوية كتير. لو المريض بياخد aspirin أو sulfonamide، الجزء الحر بيرتفع فجأة، فالسكر ينزل من غير ما نغير جرعة ال sulfonylurea.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده بيفسر ليه بنسأل المريض عن كل الأدوية مش بس أدوية السكر. التفاعل مش في الكبد ولا في الكلى، هو في البروتين اللي شايل الدوا في الدم.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والاستخدام في الشريحة هو hyperglycaemia في النوع التاني، خصوصا بعد فشل ال diet. وبعدها بييجي ال secondary failure، وهو اللي بيخلي المريض في الآخر يروح لل insulin.",
+          "page": 3,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Terms: absorption, protein binding, hepatic metabolism, renal excretion, half life, secondary failure.",
+          "page": 3,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Terms: protein binding, displacement, sulfonamide, salicylate, ethanol, calcium channel blocker.",
+          "page": 3,
+          "lang": "en"
+        }
+      ],
+      "keyPoints": [
+        "Absorption is reduced by food and by hyperglycaemia, so sulfonylureas are taken about thirty minutes before meals.",
+        "They are 90-99% protein bound, hepatically metabolised, and excreted in urine.",
+        "Plasma half lives are short (3-5 h) but the effect lasts 12-24 h because the drug stays on the receptor, allowing once daily dosing.",
+        "Uses: type 2 hyperglycaemia, especially after failure of diet; secondary failure follows progression of beta cell failure."
+      ],
+      "questions": [
+        {
+          "question": "Why is a sulfonylurea given once daily when its plasma half life is only three to five hours?",
+          "answer": "The effect outlasts the plasma level because the drug remains bound to the receptor and the beta cell keeps secreting.",
+          "page": 3
+        },
+        {
+          "question": "What does secondary failure mean?",
+          "answer": "The patient responded initially, then the drug stopped being enough as beta cell function declined with disease progression.",
+          "page": 3
+        }
+      ],
+      "audio": {
+        "file": "P07-s03.mp3",
+        "durationSeconds": 115.6,
+        "bytes": 462669
+      },
+      "arabicShare": 0.867,
+      "arabicMeasure": {
+        "spokenWords": 256,
+        "arabicSharePercent": 86.7,
+        "estimatedSeconds": 106.7,
+        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+      }
+    },
+    {
+      "title": "Sulfonylureas: Adverse Effects and Interactions",
       "pages": [
         4
       ],
-      "blocks": [
+      "blocks": [],
+      "turns": [
         {
-          "type": "explanation",
-          "markdown": "Adverse effects of [[sulfonylureas]] include [[hypoglycemia]], especially in elderly patients with impaired hepatic or renal function taking long-acting agents, weight gain due to improved glycemic control, less frequent adverse events such as nausea, vomiting, cholestatic jaundice, agranulocytosis, aplastic and hemolytic anemias, and hypersensitivity reactions, as well as debates concerning potential increases in cardiovascular mortality. Drug interactions occur when agents like sulfonamides and salicylates displace sulfonylureas from plasma proteins, increasing free drug concentration and enhancing hypoglycemic effects, an action also enhanced by ethanol. Conversely, drugs like [[calcium channel blockers]], [[diazoxide]], and [[estrogens]] can reduce the glucose-lowering effect. First-generation sulfonylureas are rarely used, whereas second-generation agents are more potent and widely used. Specific agents include [[chlorpropamide]] (first generation, causing prolonged biological effect and severe hypoglycemia in the elderly), [[glipizide]] (rapidly absorbed from the intestine, but absorption is delayed by food, so it should be taken 30 minutes before meals), [[gliclazide]] ([[Diamicron]], an intermediate-acting agent with a 12-hour duration), and [[glimepiride]] ([[Amaryl]], a long-acting agent given once daily that is highly effective at lower doses)."
+          "speaker": "teacher",
+          "text": "ال hypoglycaemia هي أول عرض في الشريحة، والشريحة بتسمي الناس الأكتر عرضة: العجوز، ومريض الكبد أو الكلى، واللي واخد دوا طويل المفعول.",
+          "page": 4,
+          "lang": "ar"
         },
         {
-          "type": "table",
-          "markdown": "| Sulfonylurea Agent | Generation / Properties |\n|---|---|\n| Chlorpropamide | 1st Generation; prolonged effect, high hypoglycemia risk in elderly |\n| Glipizide | Rapid absorption; delayed by food, take 30 min before meals |\n| Gliclazide (Diamicron) | Intermediate acting; duration of about 12 hours |\n| Glimepiride (Amaryl) | Long duration; once daily, highly potent at low dose |"
+          "speaker": "teacher",
+          "text": "وده مش كلام نظري. العجوز اللي عنده كلى تعبانة وواخد دوا طويل المفعول هو بالظبط اللي بيوصل الطوارئ بسكر واطي. وكل حاجة بتخلي الدوا يقعد أكتر في الجسم بتزود الخطر.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "وزيادة الوزن جاية من إيه؟",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "من إن الدوا بيزود ال insulin، وال insulin هرمون تخزين. والمفارقة إن مريض النوع التاني غالبا زايد وزنه أصلا، فزيادة الوزن عنده مش تفصيلة، دي مشكلة بتزود المقاومة.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وبعد كده الشريحة بتحط حاجات أقل شيوعا لكنها خطيرة: nausea و vomiting، و cholestatic jaundice، و agranulocytosis، و aplastic و haemolytic anaemia، و hypersensitivity. دي نادرة، لكنها هي اللي بتخليك تعمل تحليل دم لو المريض جاله تكسير أو صفراء.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Cardiovascular mortality: a debate in the slide, not a finding.",
+          "page": 4,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وفيه دراسات قديمة ربطت بين ال sulfonylureas وبين زيادة الوفيات القلبية، ودراسات تانية ما لقيتش نفس الشيء. المهم إنك تعرف إنها نقطة خلاف، مش حقيقة مثبتة.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والخطر بيزيد مع مين بالظبط؟ العجوز، ومريض الكلى، ومريض الكبد، واللي بياكل قليل. والقاسم المشترك إن الدوا بيقعد أطول أو إن السكر مش بيتمده من الأكل.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والخلاف على ال cardiovascular mortality مهم تعرفه كخلاف مش كحقيقة. الامتحان بيسأل غالبا: هل فيه زيادة مؤكدة؟ الإجابة إن الموضوع متنازع عليه، ومين اللي بيقول كده.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والتفاعلات كلها بتشتغل بالمنطق اللي شرحناه. ال sulfonamides وال salicylates بيزاحموا على البروتين فالسكر ينزل. وال ethanol بيزود الهبوط لأنه بيثبط تكوين السكر في الكبد. وال calcium channel blockers وال diazoxide وال estrogens بيقللوا المفعول.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Terms: hypoglycaemia, weight gain, cholestatic jaundice, agranulocytosis, aplastic anaemia, haemolytic anaemia, hypersensitivity.",
+          "page": 4,
+          "lang": "en"
         }
       ],
       "keyPoints": [
-        "Major adverse effects are hypoglycemia and weight gain.",
-        "Displacement from plasma proteins by sulfonamides or salicylates increases hypoglycemia risk.",
-        "Chlorpropamide has prolonged effects and high risks in the elderly.",
-        "Glipizide must be administered 30 minutes before meals because food delays its absorption."
+        "Hypoglycaemia is the main risk, highest in the elderly, in hepatic or renal impairment, and with longer acting agents.",
+        "Weight gain is expected because insulin secretion is being increased.",
+        "Less common: nausea and vomiting, cholestatic jaundice, agranulocytosis, aplastic and haemolytic anaemia, hypersensitivity.",
+        "Interactions: sulfonamides and salicylates displace from protein; ethanol enhances hypoglycaemia; calcium channel blockers, diazoxide and oestrogens reduce the effect."
       ],
       "questions": [
         {
-          "question": "Why should glipizide be administered 30 minutes before meals?",
-          "answer": "Because food delays its rapid intestinal absorption.",
+          "question": "Which patients are at highest risk of sulfonylurea hypoglycaemia?",
+          "answer": "The elderly, patients with hepatic or renal impairment, and those on longer acting agents.",
+          "page": 4
+        },
+        {
+          "question": "Why does diazoxide reduce the effect of a sulfonylurea?",
+          "answer": "It opens the K-ATP channel that the sulfonylurea closes, so the two act in opposite directions on the same channel.",
           "page": 4
         }
-      ]
+      ],
+      "audio": {
+        "file": "P07-s04.mp3",
+        "durationSeconds": 112.2,
+        "bytes": 449229
+      },
+      "arabicShare": 0.915,
+      "arabicMeasure": {
+        "spokenWords": 259,
+        "arabicSharePercent": 91.5,
+        "estimatedSeconds": 107.9,
+        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+      }
     },
     {
-      "title": "Non-Sulfonylureas (Meglitinides) and Biguanides (Metformin)",
+      "title": "Choosing Among the Sulfonylureas",
+      "pages": [
+        4
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "الشريحة بتحط ملاحظات سريرية على كل دوا، والملاحظات دي هي اللي بتتبني عليها الروشتة، مش اسم العيلة اللي فوق.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "الجيل الأول بقى قليل الاستخدام دلوقتي، والجيل التاني أقوى وأكتر أمانا، والاختيار بينهم بقى بيتحدد بالمدة وبطريقة الإخراج.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "و chlorpropamide هو اللي الشريحة بتحذر منه: مفعوله طويل وبيخرج من الكلى، فبيسبب هبوط سكر شديد في العجوز. علشان كده اتسحب من الاستخدام اليومي في معظم البلاد.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "و glipizide ليه حكاية مع الأكل؟",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "أيوه، ودي تفصيلة صغيرة بتفرق. ال glipizide بيتامتص بسرعة، لكن الأكل بيأخر الامتصاص، فلو أخده مع الأكل القمة تتأخر والسكر بيطلع قبل ما الدوا يشتغل. علشان كده بيتاخد قبل الأكل بنص ساعة.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "و gliclazide، واسمه التجاري Diamicron، مدته متوسطة حوالي اتناشر ساعة، فبيتاخد مرة أو مرتين حسب الحالة. و glimepiride، واسمه Amaryl، مدته طويلة وبيتاخد مرة واحدة، والشريحة بتقول إنه الأكتر فاعلية بأقل جرعة.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Rule implied by the slide: frailer patient, shorter acting agent, lower dose.",
+          "page": 4,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده اللي بيتعمل في العيادة فعلا. المريض الكبير أو اللي كليته تعبانة، بنختار له دوا قصير المفعول بجرعة صغيرة، وبنشرح له علامات الهبوط، بدل ما نديله دوا طويل ونستغرب إنه جاله في الليل.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والاختيار العملي بين الأدوية مش بالاسم التجاري. المريض الكبير بجرعة صغيرة ودوا قصير المفعول، والمريض الشاب اللي عايز التزام أقل بدوا بيتاخد مرة واحدة.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده اللي بيفرق بين روشتة بتشتغل وروشتة بتتكتب. الدوا الصح للمريض الغلط بيعمل هبوط، والدوا الأضعف للمريض الصح بيعمل تحكم كويس.",
+          "page": 4,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "First generation rarely used; chlorpropamide prolonged hypoglycaemia in the elderly; glipizide delayed by food; gliclazide about twelve hours; glimepiride once daily.",
+          "page": 4,
+          "lang": "en"
+        }
+      ],
+      "keyPoints": [
+        "First generation sulfonylureas are rarely used now; second generation agents are more potent.",
+        "Chlorpropamide has a prolonged effect and causes severe hypoglycaemia in the elderly.",
+        "Glipizide absorption is delayed by food, so it is given thirty minutes before meals.",
+        "Gliclazide (Diamicron) is intermediate, about 12 h; glimepiride (Amaryl) is long acting, once daily, and most effective at the lowest dose."
+      ],
+      "questions": [
+        {
+          "question": "Which sulfonylurea is best avoided in an elderly patient with renal impairment, and why?",
+          "answer": "Chlorpropamide, because its prolonged effect and renal excretion cause severe hypoglycaemia.",
+          "page": 4
+        },
+        {
+          "question": "Why must glipizide be taken thirty minutes before a meal?",
+          "answer": "Food delays its absorption, so taking it with food delays the peak until after the post-meal glucose rise.",
+          "page": 4
+        }
+      ],
+      "audio": {
+        "file": "P07-s05.mp3",
+        "durationSeconds": 120.5,
+        "bytes": 482349
+      },
+      "arabicShare": 0.865,
+      "arabicMeasure": {
+        "spokenWords": 245,
+        "arabicSharePercent": 86.5,
+        "estimatedSeconds": 102.1,
+        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+      }
+    },
+    {
+      "title": "Meglitinides: Secretagogues Built for the Meal",
       "pages": [
         5
       ],
-      "blocks": [
+      "blocks": [],
+      "turns": [
         {
-          "type": "explanation",
-          "markdown": "Non-sulfonylureas ([[meglitinides]]), including [[repaglinide]] and [[nateglinide]], are structurally unrelated to sulfonylureas but share the same mechanism of closing ATP-sensitive potassium channels ([[KATP channels]]) in pancreatic beta cells to stimulate insulin release. They feature a rapid onset and short duration of action, allowing multiple preprandial (before meals) uses for glycemic control compared to classical sulfonylureas. They are metabolized primarily in the liver, requiring dose adjustment in hepatic insufficiency, and carry risks of hypoglycemia and secondary failure, making them no more therapeutically advantageous than sulfonylureas while being expensive. [[AMPK]] activators, specifically [[biguanides]] like [[metformin]], act primarily on the liver by increasing the activity of [[AMP-adenosine monophosphate-activated protein kinase]], an intracellular energy sensor activated when cellular energy stores decline. Activation of AMPK stimulates fatty acid oxidation, glucose uptake, and reduces lipogenesis and gluconeogenesis, culminating in increased glycogen storage in skeletal muscle, lower hepatic glucose production, enhanced insulin sensitivity, and reduced blood glucose levels. Metformin has minimal effect on normal blood glucose, does not trigger insulin or islet hormone release, and rarely causes hypoglycemia. Pharmacokinetically, metformin does not bind to plasma proteins and is excreted unchanged by the kidney with a half-life of about 2 hours; it is transported to target tissues like the liver and skeletal muscle by organic cation transporter 1 ([[OCT-1]]), while [[OCT-2]] handles its renal elimination. Therapeutically, metformin is effective as monotherapy or in combination with other oral agents or [[insulin]] for type 2 diabetes."
+          "speaker": "teacher",
+          "text": "ال meglitinides هما ال secretagogues التانية: repaglinide و nateglinide. مش sulfonylureas في التركيب خالص، لكنهم بيقفلوا نفس القناة.",
+          "page": 5,
+          "lang": "ar"
         },
         {
-          "type": "mechanism",
-          "markdown": "Metformin activates [[AMPK]], which downregulates hepatic gluconeogenesis and lipogenesis while upregulating fatty acid oxidation and peripheral glucose uptake in skeletal muscle, increasing glycogen storage without provoking insulin secretion."
+          "speaker": "teacher",
+          "text": "والفرق الحقيقي بينهم وبين ال sulfonylureas في السرعة والمدة مش في الميكانيزم. بيبدأوا بسرعة وبيخلصوا بسرعة، فبيتاخدوا قبل كل وجبة.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "والميزة في السرعة دي إيه؟",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "الميزة إن المريض لو فاته الأكل ما ياخدش الحبة. فمفيش insulin زيادة في وقت مفيش فيه سكر، وده اللي بيقلل الهبوط مقارنة بدوا بيشتغل اليوم كله.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والتكسير في الكبد، علشان كده الشريحة بتقول عدل الجرعة في ال hepatic insufficiency. وبيشيلوا نفس مخاطر ال sulfonylureas: hypoglycaemia و secondary failure.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Meglitinides: no therapeutic advantage over sulfonylureas, higher cost.",
+          "page": 5,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده التقييم العادل. الدوا مش شرير ولا سحري، هو أداة ليها مكان محدد. لو مريضك بياكل في مواعيد ملخبطة، أو بيعمل صيام متقطع، المرونة دي بتساوي حاجة. غير كده، ال sulfonylurea أرخص وبنفس الفاعلية.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "فمكانهم في العلاج محدود؟",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والمرونة هنا هي الفكرة كلها. مريض بيصوم أو بياكل مرة واحدة في اليوم مش محتاج دوا بيشتغل اليوم كله، محتاج دوا يشتغل مع الوجبة.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده بيفسر ليه ال meglitinides مكانهم محدود. مش أحسن من ال sulfonylurea في القوة، لكنهم أنسب في نمط حياة معين، والسعر هو اللي بيقلل استخدامهم.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "أيوه، ومحدد بسببين: الفاعلية مش أعلى، والسعر أعلى. فهم بيتحفظوا كبديل لما يكون فيه مشكلة مع ال sulfonylurea، أو لما يكون توقيت الأكل هو المشكلة الأساسية عند المريض.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Terms: repaglinide, nateglinide, preprandial dosing, hepatic impairment, secondary failure.",
+          "page": 5,
+          "lang": "en"
         }
       ],
       "keyPoints": [
-        "Meglitinides (repaglinide, nateglinide) act on KATP channels with a rapid onset for preprandial dosing.",
-        "Metformin is a biguanide that activates AMPK to reduce hepatic glucose production and improve insulin sensitivity.",
-        "Metformin does not cause hypoglycemia and is excreted unchanged via renal OCT-2 with a half-life of 2 hours."
+        "Meglitinides (repaglinide, nateglinide) are structurally unrelated to sulfonylureas but close the same K-ATP channel.",
+        "Rapid onset and short duration allow preprandial dosing, so a missed meal means a missed dose.",
+        "Hepatic metabolism, so the dose is adjusted in hepatic insufficiency.",
+        "Adverse effects are hypoglycaemia and secondary failure; they are not therapeutically superior to sulfonylureas and are more expensive."
       ],
       "questions": [
         {
-          "question": "What is the primary organ of action for metformin?",
-          "answer": "The liver, where it increases AMPK activity to reduce gluconeogenesis and lipogenesis.",
+          "question": "What is the practical advantage of a meglitinide over a sulfonylurea?",
+          "answer": "Its rapid onset and short duration allow dosing just before each meal, so a missed meal means a missed dose and less risk of hypoglycaemia.",
+          "page": 5
+        },
+        {
+          "question": "Why adjust the meglitinide dose in liver disease?",
+          "answer": "The liver metabolises the drug, so impairment prolongs its action and increases hypoglycaemia risk.",
           "page": 5
         }
-      ]
+      ],
+      "audio": {
+        "file": "P07-s06.mp3",
+        "durationSeconds": 107.4,
+        "bytes": 430221
+      },
+      "arabicShare": 0.843,
+      "arabicMeasure": {
+        "spokenWords": 223,
+        "arabicSharePercent": 84.3,
+        "estimatedSeconds": 92.9,
+        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+      }
     },
     {
-      "title": "PPARgamma Activators (Thiazolidinediones)",
+      "title": "Metformin: The Liver, AMPK and Insulin Sensitivity",
+      "pages": [
+        5
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "ال metformin هو الدوا اللي هتكتبه أكتر من أي دوا تاني، والشريحة بتحط تأثيره الأساسي في الكبد، عن طريق إنزيم اسمه AMP kinase، أو AMPK.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وال AMPK ده حساس للطاقة في الخلية. لما الطاقة تقل بيتفعل، ووظيفته إنه يقفل مسارات التخزين ويفتح مسارات إنتاج الطاقة. ال metformin بيفعله، فالخلية بتتصرف كأنها ناقصة طاقة حتى لو مش ناقصة.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "والنتيجة النهائية إيه على السكر؟",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "تلات حاجات: تخزين glycogen أكتر في العضلة، وإنتاج glucose أقل من الكبد، وحساسية أعلى لل insulin. يعني الدوا بيقلل اللي الكبد بيطلعه وبيزود اللي العضلة بتاخده.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Metformin against sulfonylurea: no stimulation of insulin release, little effect on normal glucose, hypoglycaemia rare alone.",
+          "page": 5,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده اللي بيخليه دوا مريح في البداية. لأنه محتاج insulin موجود عشان يشتغل، فلو السكر طبيعي مش هينزل أكتر، ولو المريض صايم مش هيعمل هبوط. علشان كده بيتقال عليه إنه بيخفض السكر لما يكون عالي بس.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وال kinetics بسيطة: مش مرتبط بالبروتين، فمفيش تفاعلات مزاحمة زي ال sulfonylureas. وبيتخرج زي ما هو عن طريق الكلى، فلو الكلى تعبانة الدوا بيتراكم، وده أصل أخطر مشكلة فيه.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده يفسر ليه ال metformin مش بيزود الوزن. هو مش بيجبر الخلية تفرز حاجة، هو بيقلل إنتاج السكر من الكبد وبيحسن استخدامه في العضلة، فمفيش هرمون زيادة بتخزن.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وكمان مش بيعمل هبوط لوحده، لأنه محتاج insulin موجود عشان يشتغل. لو السكر طبيعي، مفيش insulin زيادة، فمفيش هبوط. وده اللي بيخليه مناسب كأول دوا في معظم المرضى.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وبيدخل الخلية عن طريق ناقل اسمه OCT-1، والكلى عن طريق OCT-2. وأهم استخداماته: monotherapy أو مع أدوية تانية، من غير زيادة وزن، وفيه دراسات بتقول إنه بيقلل ال cardiovascular mortality.",
+          "page": 5,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Terms: AMPK, gluconeogenesis, lipogenesis, glycogen, OCT-1, OCT-2, insulin sensitivity.",
+          "page": 5,
+          "lang": "en"
+        }
+      ],
+      "keyPoints": [
+        "Metformin acts mainly on the liver by activating AMPK, the cellular energy sensor.",
+        "AMPK activation increases fatty acid oxidation and glucose uptake, and decreases lipogenesis and gluconeogenesis.",
+        "Net effect: more muscle glycogen storage, less hepatic glucose output, higher insulin sensitivity.",
+        "It does not stimulate insulin release, has little effect on normal glucose, and rarely causes hypoglycaemia alone.",
+        "Kinetics: not protein bound, excreted unchanged by the kidney, half life about 2 h; OCT-1 carries it into liver and muscle, OCT-2 into the kidney."
+      ],
+      "questions": [
+        {
+          "question": "What is AMPK and why does activating it lower glucose?",
+          "answer": "AMPK is the cellular energy sensor; activation switches off storage pathways and hepatic gluconeogenesis and increases glucose uptake and fatty acid oxidation.",
+          "page": 5
+        },
+        {
+          "question": "Why does metformin rarely cause hypoglycaemia on its own?",
+          "answer": "It does not stimulate insulin secretion and needs insulin present to act, so it has little effect on normal glucose.",
+          "page": 5
+        }
+      ],
+      "audio": {
+        "file": "P07-s07.mp3",
+        "durationSeconds": 120.0,
+        "bytes": 480333
+      },
+      "arabicShare": 0.905,
+      "arabicMeasure": {
+        "spokenWords": 264,
+        "arabicSharePercent": 90.5,
+        "estimatedSeconds": 110.0,
+        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+      }
+    },
+    {
+      "title": "Metformin: Gut Effects, Lactic Acidosis and Contraindications",
       "pages": [
         6
       ],
-      "blocks": [
+      "blocks": [],
+      "turns": [
         {
-          "type": "explanation",
-          "markdown": "Thiazolidinediones, also known as [[PPARgamma activators]], include drugs like rosiglitazone (Avandia) and pioglitazone (Actos). They are effective in managing fasting or postprandial hyperglycemia in obese diabetics without causing the weight gain typically associated with insulin or [[sulfonylurea]] therapy. Furthermore, they lower cardiovascular mortality compared with other oral antidiabetic agents, and they are used to treat infertility in women with [[polycystic ovary syndrome]] by improving ovulation and menstrual cyclicity while reducing circulating androgens."
+          "speaker": "teacher",
+          "text": "الأعراض الجانبية بتبدأ من المعدة: nausea، وانتفاخ، و diarrhoea، وتقلصات. ونصيحة الشريحة إنك تبدأ بجرعة صغيرة وتزود بالتدريج.",
+          "page": 6,
+          "lang": "ar"
         },
         {
-          "type": "mechanism",
-          "markdown": "[[Glitazones]] bind to nuclear hormone receptors called [[peroxisome proliferation activated receptor gamma]] ([[PPARgamma]]). These receptors affect the expression of genes related to glucose and lipid metabolism: a) In muscle and liver, they increase [[glucose transporter]] expression and insulin-mediated glucose uptake while decreasing hepatic glucose output, elevating tissue sensitivity to [[insulin]] and reducing hepatic glucose production. b) In adipose tissue, they promote adipocyte differentiation and [[adiponectin]] production from adipocytes. Adiponectin sensitizes tissues to the effects of insulin, promotes the uptake of circulating fatty acids into fat cells, and reduces lipolysis."
+          "speaker": "teacher",
+          "text": "ولو بدأت بجرعة كبيرة، المريض بيجيله إسهال وغازات ووجع في أول أسبوع وبيبطل الدوا لوحده. لو بدأت صغير وزدت بالتدريج، أغلب الناس بتتحمله كويس.",
+          "page": 6,
+          "lang": "ar"
         },
         {
-          "type": "table",
-          "markdown": "| Tissue | Mechanism of Action | Physiological Outcome |\n|---|---|---|\n| Muscle / Liver | Increase glucose transporter expression and insulin-mediated glucose uptake | Decrease hepatic glucose output, sensitize tissues to [[insulin]] |\n| Adipose Tissue | Promote adipocyte differentiation and adiponectin production | Promote fatty acid uptake into fat cells, reduce lipolysis |"
+          "speaker": "student",
+          "text": "والخطر الحقيقي هو ال lactic acidosis؟",
+          "page": 6,
+          "lang": "ar"
         },
         {
-          "type": "clinical",
-          "markdown": "Adverse effects include: 1. Gastrointestinal disturbances: nausea, abdominal distension, diarrhea, and/or abdominal cramps. 2. Lactic acidosis: a rare complication seen with higher doses of [[metformin]] when patients have concurrent diseases causing poor tissue perfusion, such as sepsis, myocardial infarction, congestive heart failure, or renal failure. 3. Reduced absorption of bile salts, glucose, and vitamin B12 due to drug-induced malabsorption, which can be overcome by starting at low doses and gradually titrating up. 4. Drug interactions: cationic drugs can compete with metformin for common renal transporter systems, such as cimetidine, furosemide, and nifedipine. Contraindications include: a) Type 1 diabetes. b) Type 2 diabetes in patients with hepatic or renal insufficiency, and alcoholism."
+          "speaker": "teacher",
+          "text": "أيوه، وهو نادر لكنه خطير. والشرط اللي بيفجره هو قلة وصول الدم للأنسجة: sepsis، أو myocardial infarction، أو heart failure، أو renal failure. ساعتها ال lactate بيتراكم، وال metformin بيبقى خطر ولازم يتوقف.",
+          "page": 6,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وكمان بيقلل امتصاص ال bile salts وال glucose و vitamin B12، وده حاجة بتتنسى. مريض على metformin سنين ممكن يجيله نقص فيتامين B12، ويظهر كأنيميا أو كتنميل في الأطراف، وحد يشوفه مضاعفة سكري وهو مش كده.",
+          "page": 6,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Interactions: cationic drugs on the same renal transporters, cimetidine, furosemide, nifedipine.",
+          "page": 6,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده تفاعل مختلف عن ال sulfonylureas. هنا المشكلة مش في البروتين، المشكلة في الناقل اللي بيدخل الدوا للكلى. لو دوا تاني استخدم نفس الناقل، ال metformin بيتخرج أبطأ وبيتراكم.",
+          "page": 6,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وال contraindications مكتوبة صريح: type 1 diabetes، و type 2 مع hepatic أو renal insufficiency، و alcoholism. والقايمة دي منطقية، لأن كل واحدة فيها معناها تراكم أو خطر lactate أعلى.",
+          "page": 6,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "فبنوقف الدوا أول ما المريض يتعب؟",
+          "page": 6,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وال lactic acidosis نادرة لكنها قاتلة، وعلشان كده بنوقف الدوا في أي حالة حادة. القاعدة إن العضو اللي بيخرج الدوا لازم يكون سليم، والأنسجة لازم تكون بتوصلها دم كفاية.",
+          "page": 6,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "ونقص ال vitamin B12 حاجة بتتنسى لأنها بتيجي بعد سنين. المريض بيجيلك بتنميل في الأطراف، وحد يشوفه neuropathy سكري وهو نقص فيتامين. فالمتابعة مش للسكر بس.",
+          "page": 6,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "بالظبط، وده اللي بيعمله الدكتور الشاطر. مريض داخل بألم في الصدر أو sepsis، أول حاجة يوقف ال metformin لحد ما الحالة تستقر، مش يستنى نتايج الكرياتينين.",
+          "page": 6,
+          "lang": "ar"
         }
       ],
       "keyPoints": [
-        "Thiazolidinediones include rosiglitazone and pioglitazone.",
-        "They activate PPARgamma receptors to improve insulin sensitivity.",
-        "They help treat infertility in polycystic ovary syndrome.",
-        "Adverse effects include gastrointestinal issues and rare lactic acidosis."
+        "Gastrointestinal effects (nausea, distension, diarrhoea, cramps) are common; start low and titrate.",
+        "Lactic acidosis is rare but occurs with higher doses and poor tissue perfusion: sepsis, myocardial infarction, heart failure, renal failure.",
+        "Reduced absorption of bile salts, glucose and vitamin B12; long term patients need B12 awareness.",
+        "Cationic drugs (cimetidine, furosemide, nifedipine) compete for the same renal transporters.",
+        "Contraindicated in type 1 diabetes, and in type 2 with hepatic or renal insufficiency or alcoholism."
       ],
       "questions": [
         {
-          "question": "What is the primary nuclear receptor targeted by thiazolidinediones?",
-          "answer": "Peroxisome proliferation activated receptor gamma (PPARgamma).",
+          "question": "When does metformin cause lactic acidosis?",
+          "answer": "With higher doses and poor tissue perfusion, as in sepsis, myocardial infarction, heart failure or renal failure.",
+          "page": 6
+        },
+        {
+          "question": "Why are the contraindications of metformin what they are?",
+          "answer": "Type 1 lacks insulin, so the drug has no substrate; hepatic or renal impairment causes accumulation; alcohol increases lactate and blocks hepatic glucose production.",
           "page": 6
         }
-      ]
+      ],
+      "audio": {
+        "file": "P07-s08.mp3",
+        "durationSeconds": 133.7,
+        "bytes": 535341
+      },
+      "arabicShare": 0.85,
+      "arabicMeasure": {
+        "spokenWords": 274,
+        "arabicSharePercent": 85.0,
+        "estimatedSeconds": 114.2,
+        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+      }
     },
     {
-      "title": "Thiazolidinediones Therapeutic Uses and Adverse Reactions",
+      "title": "Thiazolidinediones: PPAR Gamma and Gene Expression",
+      "pages": [
+        6,
+        7
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "ال thiazolidinediones هما rosiglitazone، واسمه التجاري Avandia، و pioglitazone، واسمه Actos. ودول بيشتغلوا على مستقبل جوه النواة، مش على قناة ولا على إنزيم.",
+          "page": 6,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "المستقبل اسمه PPAR gamma، ولما الدوا يمسكه الخلية بتغير مجموعة الجينات اللي بتقراها. يعني الدوا بيتحكم في التعبير الجيني، مش في نشاط إنزيم موجود.",
+          "page": 6,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "والنتيجة على الأنسجة إيه؟",
+          "page": 6,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "بيزود تكوين نواقل الجلوكوز وبيحسن ال insulin mediated uptake، وبيقلل إنتاج ال glucose من الكبد. وفي الدهن بيزود تكوين الخلايا الدهنية وبيزود ال adiponectin، وبيقلل تكسير الدهون.",
+          "page": 6,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Thiazolidinediones: slow onset, maximum effect at one to three months.",
+          "page": 6,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده فرق كبير عن ال sulfonylureas. المريض ما يحسش بفرق في أول أسبوع، فممكن يبطل الدوا أو الدكتور يزود الجرعة بسرعة. الصح إننا نقول للمريض إن الدوا ده بيشتغل بالشهر مش بالأسبوع.",
+          "page": 6,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والاستخدامات: لوحده أو مع ال insulin، أو مع ال metformin أو ال sulfonylurea. ومع ال metformin مفيش هبوط زيادة، لأن الاتنين مش منشطات إفراز.",
+          "page": 7,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والفرق بين ال TZD وباقي الأدوية إنه بيغير التعبير الجيني. يعني التأثير بيبني ببطء، وبيظهر في الأنسجة بعد أسابيع، مش في الدم بعد ساعات.",
+          "page": 7,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده بيفسر ليه بنحكم عليه بعد تلات شهور مش بعد أسبوعين. ولو حكمت بدري، هتزود الجرعة من غير داعي، وهتزود الأدوية معاها.",
+          "page": 7,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "أما مع ال insulin، فالشريحة بتقول نقلل جرعة ال insulin بتلاتين لخمسين في المية، لأن الاتنين بيشتغلوا في نفس الاتجاه، ولو ما قللتهاش الهبوط بيزيد.",
+          "page": 7,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Terms: PPAR gamma, gene expression, adipocyte, adiponectin, lipolysis, hepatic glucose output.",
+          "page": 6,
+          "lang": "en"
+        }
+      ],
+      "keyPoints": [
+        "Thiazolidinediones bind the nuclear receptor PPAR gamma and change gene expression.",
+        "Effects: more glucose transporter expression and insulin mediated uptake, less hepatic glucose output, more adipocyte differentiation and adiponectin, more fatty acid uptake into fat, less lipolysis.",
+        "Use alone or with insulin, metformin or a sulfonylurea; onset is slow with maximum effect at one to three months.",
+        "With metformin there is no added hypoglycaemia; with insulin the insulin dose is reduced by 30-50%."
+      ],
+      "questions": [
+        {
+          "question": "What is the molecular target of a thiazolidinedione?",
+          "answer": "The nuclear receptor PPAR gamma, which alters gene expression rather than channel or enzyme activity.",
+          "page": 6
+        },
+        {
+          "question": "Why reduce the insulin dose when starting a thiazolidinedione in a patient already on insulin?",
+          "answer": "Both increase insulin-mediated glucose disposal, so adding a TZD increases hypoglycaemia risk unless the insulin is reduced by about 30-50%.",
+          "page": 6
+        }
+      ],
+      "audio": {
+        "file": "P07-s09.mp3",
+        "durationSeconds": 103.4,
+        "bytes": 414189
+      },
+      "arabicShare": 0.907,
+      "arabicMeasure": {
+        "spokenWords": 226,
+        "arabicSharePercent": 90.7,
+        "estimatedSeconds": 94.2,
+        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+      }
+    },
+    {
+      "title": "Thiazolidinediones: Fluid, Heart Failure and Bone",
       "pages": [
         7
       ],
-      "blocks": [
+      "blocks": [],
+      "turns": [
         {
-          "type": "explanation",
-          "markdown": "Thiazolidinediones are effective either alone or combined with [[insulin]], [[metformin]], or [[sulfonylureas]] in treating type 2 diabetes. Their onset of action in glycemic control is slow, with maximal effect not appearing before 1 to 3 months. Combining them with metformin has the advantage of not causing hypoglycemia. When given with insulin in type 2 diabetes, the [[insulin dose]] can be reduced by 30-50%."
+          "speaker": "teacher",
+          "text": "الأعراض الجانبية هي اللي خلت الفئة دي تفقد مكانها: زيادة وزن، و oedema، و heart failure، وإشارة قلبية لل rosiglitazone، وكسور في العظام عند الستات.",
+          "page": 7,
+          "lang": "ar"
         },
         {
-          "type": "clinical",
-          "markdown": "Adverse reactions include: 1. Weight gain and edema; [[macular edema]] in the eye may occur, requiring periodic eye examinations. 2. Increased risk of heart failure due to edema and expansion of plasma volume. 3. [[Rosiglitazone]] (but not pioglitazone) increases the risk of myocardial infarction and stroke. 4. Increase in the risk of bone fracture in women. The FDA recommends using rosiglitazone in type 2 diabetic patients only when the disease is not controlled by other agents including pioglitazone, and the European market has nearly withdrawn rosiglitazone."
+          "speaker": "teacher",
+          "text": "والوزن بيزيد لأن الدوا بيوسع الخلايا الدهنية. وال oedema جاي من احتباس السوائل، واحتباس السوائل ده مش تجميل، ده بداية قصور قلب. علشان كده الدوا ممنوع في مريض عنده heart failure.",
+          "page": 7,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "والشريحة بتفرق بين rosiglitazone و pioglitazone؟",
+          "page": 7,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "أيوه، وده استثناء مهم. ال rosiglitazone هو اللي ارتبط بزيادة ال myocardial infarction وال stroke، وال pioglitazone ما ارتبطش بنفس الشيء. علشان كده السلطات الأوروبية قربت تسحبه، والأمريكان حطوا قيود على استخدامه.",
+          "page": 7,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وفيه كمان تحذير من ال macular oedema، مع توصية بفحص دوري للعين. لأن ال oedema بيحصل في الشبكية كمان مش في القدمين بس، ومريض السكري أصلا عنده خطر retinopathy.",
+          "page": 7,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Fractures in women, through an effect on bone forming cells.",
+          "page": 7,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده سبب إضافي إننا ما نستخدمهوش في ست كبيرة عندها خطر هشاشة. والنتيجة النهائية إن الفئة دي بقت خيار تالت، مش خيار أول، وبتتحفظ لمريض معين مفيش عنده قصور قلب ولا خطر كسور.",
+          "page": 7,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "فالخلاصة إن الفايدة بطيئة والخطر مش بسيط؟",
+          "page": 7,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والاحتباس هو الخطر الحقيقي، مش الوزن. السوائل بتتجمع في الرئتين والأنسجة، ومريض عنده قصور قلب ممكن يدخل في هبوط حاد. علشان كده بنسأل عن أي ضيق نفس أو تورم في القدمين.",
+          "page": 7,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده يفسر إن الفئة بقت خيار متأخر. الفايدة موجودة، لكن الخطر بيستدعي اختيار مريض معين، ومتابعة مستمرة، مش روشتة تتكتب وتتنسى.",
+          "page": 7,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "بالظبط، وده اللي لازم تقوله للمريض بصراحة. الفايدة بتيجي بعد شهر، والخطر بييجي مع الوقت، فالقرار محتاج متابعة مش مجرد روشتة.",
+          "page": 7,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Risks: weight gain, oedema, heart failure, macular oedema, fractures; rosiglitazone: myocardial infarction and stroke.",
+          "page": 7,
+          "lang": "en"
         }
       ],
       "keyPoints": [
-        "Onset of action is slow, taking 1 to 3 months for maximal effect.",
-        "Can be combined with insulin, allowing a 30-50% reduction in insulin dose.",
-        "Adverse reactions include weight gain, edema, heart failure risk, and increased bone fractures in women.",
-        "Rosiglitazone increases myocardial infarction and stroke risk, leading to severe regulatory restrictions."
+        "Adverse effects: weight gain, oedema, increased risk of heart failure, macular oedema (periodic eye examination), fractures in women.",
+        "Rosiglitazone, but not pioglitazone, was linked to increased myocardial infarction and stroke; its use was restricted in the United States and nearly withdrawn in Europe.",
+        "Fluid retention is the mechanism linking oedema to heart failure, so the class is avoided in heart failure.",
+        "Slow onset and these risks make the class a later choice rather than a routine one."
       ],
       "questions": [
         {
-          "question": "What is the timeline for the maximal glycemic effect of thiazolidinediones?",
-          "answer": "1 to 3 months.",
+          "question": "Why are thiazolidinediones avoided in heart failure?",
+          "answer": "They cause fluid retention and plasma volume expansion, which precipitate or worsen heart failure.",
+          "page": 7
+        },
+        {
+          "question": "Which thiazolidinedione carries the cardiovascular warning and what was it?",
+          "answer": "Rosiglitazone; an increased risk of myocardial infarction and stroke, which led to restrictions and near withdrawal in Europe.",
           "page": 7
         }
-      ]
+      ],
+      "audio": {
+        "file": "P07-s10.mp3",
+        "durationSeconds": 120.3,
+        "bytes": 481773
+      },
+      "arabicShare": 0.885,
+      "arabicMeasure": {
+        "spokenWords": 260,
+        "arabicSharePercent": 88.5,
+        "estimatedSeconds": 108.3,
+        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+      }
     },
     {
-      "title": "Glucagon-Like Peptide-1 (GLP-1) Agonists and DPP-4 Overview",
+      "title": "The Incretin Effect and the GLP-1 Agonists",
       "pages": [
-        8
+        8,
+        9
       ],
-      "blocks": [
+      "blocks": [],
+      "turns": [
         {
-          "type": "diagram",
-          "markdown": "graph TD\n    Xenatide[Xenatide (Byetta) inj] --> Incretin[Incretin, GLP-1]\n    DPP4[DPP-4 enzyme inactivates GLP-1] -.-> Incretin\n    DPP4Inhibitors[DPP-4 inhibitors (drugs) block DPP-4 and decrease glucose] --> DPP4\n    Vildagliptin[Vildagliptin] --> DPP4\n    Incretin --> StimulatesInsulin[Stimulates insulin release]\n    Incretin --> InhibitsGlucagon[Inhibits glucagon release]\n    StimulatesInsulin --> LoweringGlucose[Lowering of blood glucose]\n    InhibitsGlucagon --> LoweringGlucose"
+          "speaker": "teacher",
+          "text": "الشريحة التامنة بتقدم ال incretin effect: نفس كمية السكر، لو دخلت من الفم، بتعمل insulin response أعلى تلات لاربع مرات من لو دخلت في الوريد.",
+          "page": 8,
+          "lang": "ar"
         },
         {
-          "type": "explanation",
-          "markdown": "Oral glucose provokes a threefold to fourfold higher insulin response than an equivalent dose of intravenous glucose. This occurs because oral glucose triggers the release of gut hormones called [[incretins]], such as [[glucagon-like peptide-1]] ([[GLP-1]]) and glucose-dependent insulinotropic polypeptide (GIP), which amplify glucose-induced insulin release. This [[incretin effect]] is impaired in patients with type 2 diabetes due to impaired GLP-1 secretion. When [[GLP-1]] is infused in patients with type 2 diabetes, it stimulates insulin secretion and lowers glucose levels while carrying a lower risk for hypoglycemia due to its modest insulin-stimulatory effect."
+          "speaker": "teacher",
+          "text": "وده غريب لما تفكر فيه. نفس التركيز في الدم، لكن الإفراز أعلى بكتير لو السكر دخل من الأمعاء. يعني الأمعاء مش ماسورة، الأمعاء عضو بيحس بالسكر وبيبعت إشارة للبنكرياس.",
+          "page": 8,
+          "lang": "ar"
         },
         {
-          "type": "clinical",
-          "markdown": "Examples of synthetic [[GLP-1 receptor agonists]] include [[exenatide]] and [[liraglutide]]. They can be combined with [[metformin]], [[sulfonylureas]], or both. Common side effects include nausea, vomiting, and weight loss."
+          "speaker": "student",
+          "text": "والإشارة دي هي GLP-1؟",
+          "page": 8,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "أيوه، ومعاه GIP. ودورهم إنهم بيقووا إفراز ال insulin اللي السكر أصلا محفزه، مش إنهم بيطلعوه لوحدهم. علشان كده خطر الهبوط معاهم أقل، لأنهم محتاجين سكر عشان يشتغلوا. وال GLP-1 كمان بيقلل ال glucagon.",
+          "page": 8,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Incretin effect reduced in type two diabetes; GLP-1 secretion impaired.",
+          "page": 8,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده اللي خلى الفكرة تتحول لدوا. لو النظام ده ضعيف في مريض النوع التاني، يبقى تعويضه بمنشط للمستقبل منطقي. والشريحة بتقول إن حقن ال GLP-1 بيزود ال insulin وبيقلل السكر، والخطر معاه أقل من ال sulfonylurea.",
+          "page": 8,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والأدوية دي هي exenatide و liraglutide، وبيتحقنوا تحت الجلد لأنهم بيبتكسروا في المعدة لو اتاخدوا بالفم. وبيعملوا حاجتين زيادة: بيبطئوا تفريغ المعدة، وبيقللوا الشهية.",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "فالوزن بيقل معاهم؟",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وال incretin effect بيفسر حاجة عملية: الأكل بيعمل insulin response أكبر من نفس كمية السكر في الوريد. فالجسم بيستعد للوجبة قبل ما السكر يوصل، وده اللي بيخلي التحكم طبيعي.",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وفي النوع التاني، الاستعداد ده ضعيف. فالدوا اللي بيقوي الإشارة دي بيشتغل على نقص حقيقي في المرض، مش على زيادة صناعية.",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "أيوه، وده عكس ال sulfonylureas تماما. بس الغثيان هو التمن: بيبدأ في أول أسابيع الجرعة، وبيقل مع الوقت، وعلشان كده بنبدأ بجرعة صغيرة. والترجيع المتكرر ممكن يعمل جفاف وهبوط لو معاه sulfonylurea.",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Terms: incretin effect, GLP-1, GIP, exenatide, liraglutide, gastric emptying, satiety.",
+          "page": 8,
+          "lang": "en"
         }
       ],
       "keyPoints": [
-        "Oral glucose produces a stronger insulin response than IV glucose due to the incretin effect.",
-        "GLP-1 secretion is impaired in type 2 diabetes.",
-        "GLP-1 receptor agonists stimulate insulin, inhibit glucagon, and carry a low risk of hypoglycemia.",
-        "Examples include exenatide and liraglutide, which can cause nausea, vomiting, and weight loss."
+        "The incretin effect: oral glucose produces a 3-4 fold higher insulin response than intravenous glucose.",
+        "GLP-1 and GIP from the gut amplify glucose-induced insulin release; GLP-1 also suppresses glucagon.",
+        "The incretin effect is reduced in type 2 diabetes and GLP-1 secretion is impaired, which is the rationale for GLP-1 based drugs.",
+        "GLP-1 agonists (exenatide, liraglutide) are injected, lower glucose with a low hypoglycaemia risk, slow gastric emptying, reduce appetite and cause weight loss.",
+        "Adverse effects: nausea, vomiting, weight loss; can be combined with metformin or a sulfonylurea."
       ],
       "questions": [
         {
-          "question": "Why does oral glucose provoke a higher insulin response than intravenous glucose?",
-          "answer": "Because oral glucose causes the release of gut hormones (incretins) like GLP-1 and GIP that amplify insulin release.",
+          "question": "What is the incretin effect?",
+          "answer": "The same glucose load given orally produces a 3-4 fold larger insulin response than when given intravenously, because gut hormones amplify it.",
           "page": 8
+        },
+        {
+          "question": "Why do GLP-1 agonists cause weight loss while sulfonylureas cause weight gain?",
+          "answer": "GLP-1 agonists slow gastric emptying and reduce appetite; sulfonylureas increase insulin, an anabolic hormone.",
+          "page": 9
         }
-      ]
+      ],
+      "audio": {
+        "file": "P07-s11.mp3",
+        "durationSeconds": 123.7,
+        "bytes": 495213
+      },
+      "arabicShare": 0.922,
+      "arabicMeasure": {
+        "spokenWords": 257,
+        "arabicSharePercent": 92.2,
+        "estimatedSeconds": 107.1,
+        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+      }
     },
     {
-      "title": "Dipeptidyl Peptidase-4 (DPP-4) Inhibitors and Alpha-Glucosidase Inhibitors",
+      "title": "DPP-4 Inhibitors: Protecting the Body Own GLP-1",
       "pages": [
         9
       ],
-      "blocks": [
+      "blocks": [],
+      "turns": [
         {
-          "type": "explanation",
-          "markdown": "The [[dipeptidyl peptidase-4 enzyme]] ([[DPP-4 enzyme]]) is a protease enzyme widely distributed in the body that specifically inactivates the incretins, including [[glucagon-like peptide-1]] ([[GLP-1]]). Treatment with [[DPP-4 inhibitors]] like [[sitagliptin]], [[saxagliptin]], and [[vildagliptin]] elevates GLP-1 plasma concentrations, leading to increased insulin secretion and reduced glucagon levels, which improves both fasting and postprandial hyperglycemia."
+          "speaker": "teacher",
+          "text": "ال DPP-4 inhibitors بيمشوا في الطريق التاني لنفس النظام: بدل ما يحاكوا ال GLP-1، بيوقفوا الإنزيم اللي بيكسره.",
+          "page": 9,
+          "lang": "ar"
         },
         {
-          "type": "table",
-          "markdown": "| Drug | Pharmacokinetics & Profile | Adverse Effects |\n|---|---|---|\n| [[Sitagliptin]] | Oral bioavailability >85%, peak in 1–4 hours, half-life ~12 hours | Nasopharyngitis, upper respiratory infections, headaches; hypoglycemia if combined with secretagogues or insulin |\n| [[Saxagliptin]] | Given orally, peak in 2 hours (4 hours for active metabolite) | Increased infections, headaches, hypersensitivity reactions (urticaria, facial edema) |\n| [[Vildagliptin]] | Lowers HbA1c by 0.5–1% when added to regimen | Upper respiratory infections, nasopharyngitis, dizziness, headache, rare hepatitis |\n| [[Alpha-glucosidase inhibitors]] (Acarbose, Miglitol) | Inhibits intestinal brush border [[alpha-glucosidase enzyme]] | Malabsorption, flatulence, diarrhea |"
+          "speaker": "teacher",
+          "text": "وال DPP-4 إنزيم موجود في أماكن كتير في الجسم، ووظيفته إنه يقطع ال GLP-1 ويخليه غير فعال. لما نوقفه، ال GLP-1 الطبيعي اللي المريض بيفرزه بيفضل أطول، فال insulin يزيد وال glucagon يقل.",
+          "page": 9,
+          "lang": "ar"
         },
         {
-          "type": "mechanism",
-          "markdown": "Alpha-glucosidase inhibitors (such as [[acarbose]] and [[miglitol]]) inhibit the [[alpha-glucosidase enzyme]] located on the intestinal brush border. This slows carbohydrate absorption from the gastrointestinal tract and reduces the rate of rise of postprandial plasma glucose. [[Acarbose]] is minimally absorbed from the intestine. Because these drugs do not stimulate insulin release, they do not induce hypoglycemia when given alone."
+          "speaker": "student",
+          "text": "فالمفعول أهدى من المنشط؟",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "بالظبط، وده الفرق الأساسي. المنشط بيحقن كمية كبيرة من برة، فالمفعول قوي والغثيان معاه. والمثبط بيشتغل على المستوى الطبيعي، فالمفعول أهدى، والوزن ما بيقلش قوي، وخطر الهبوط شبه معدوم لو اتاخد لوحده.",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "و sitagliptin هو اللي الشريحة بتحط أرقامه: ال bioavailability أكتر من خمسة وتمانين في المية، وال peak بعد ساعة لأربع ساعات، وال half life حوالي اتناشر ساعة. والجرعة لازم تتظبط في القصور الكلوي.",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Sitagliptin: nasopharyngitis, upper respiratory infection, headache; hypoglycaemia only with a secretagogue or insulin.",
+          "page": 9,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "و saxagliptin بيوصل لأقصى تركيز بعد ساعتين، وميتابوليتة النشط بعد أربع ساعات، وآثاره التهابات وصداع وحساسية. و vildagliptin بينزل ال HbA1c نص لدرجة، وآثاره التهابات ودوخة وصداع، ونادرا hepatitis، فبنراقب وظائف الكبد.",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "فالفئة دي بتختار للتحمل مش للقوة؟",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والفرق بين المنشط والمثبط هو فرق في الشدة والتحمل. المنشط بيديك مفعول قوي بس بغثيان، والمثبط بيديك مفعول أهدى بتحمل أحسن. والاختيار بيعتمد على المريض.",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده بيفسر إن الفئة دي بتتكتب كتير في العجوز. مش لأنها الأقوى، لكن لأنها الأسهل في الاستخدام، وخطر الهبوط فيها لوحده شبه معدوم.",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وده وصف عادل. الدوا مش قوي زي المنشط، بس سهل على المريض: ما بيعملش هبوط لوحده، وما بيسببش غثيان. فمكانه في مريض عجوز، أو مريض ما يتحملش الغثيان، أو مريض عايز حبة مرة واحدة في اليوم.",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Terms: DPP-4, sitagliptin, saxagliptin, vildagliptin, bioavailability, half life, nasopharyngitis.",
+          "page": 9,
+          "lang": "en"
         }
       ],
       "keyPoints": [
-        "DPP-4 inhibitors block the degradation of GLP-1, raising insulin and lowering glucagon levels.",
-        "Sitagliptin, saxagliptin, and vildagliptin are key DPP-4 inhibitor examples.",
-        "Alpha-glucosidase inhibitors (acarbose, miglitol) slow carbohydrate absorption at the intestinal brush border.",
-        "Alpha-glucosidase inhibitors do not cause hypoglycemia when used alone but frequently cause flatulence and diarrhea."
+        "DPP-4 is a widely distributed protease that inactivates GLP-1.",
+        "DPP-4 inhibitors (sitagliptin, saxagliptin, vildagliptin) raise endogenous GLP-1, increase insulin and reduce glucagon, improving fasting and postprandial glucose.",
+        "Sitagliptin: bioavailability over 85%, peak 1-4 h, half life about 12 h; adverse effects nasopharyngitis, upper respiratory infection, headache, hypoglycaemia with secretagogues or insulin.",
+        "Saxagliptin: maximum concentration at 2 h with an active metabolite at 4 h. Vildagliptin lowers HbA1c by 0.5-1% and rarely causes hepatitis, so liver function is checked."
       ],
       "questions": [
         {
-          "question": "What is the primary mechanism of action of alpha-glucosidase inhibitors?",
-          "answer": "Inhibiting alpha-glucosidase enzyme on the intestinal brush border to slow carbohydrate absorption.",
+          "question": "How does a DPP-4 inhibitor differ in action from a GLP-1 agonist?",
+          "answer": "It blocks the enzyme that destroys endogenous GLP-1 rather than providing an exogenous agonist, so the effect is gentler and hypoglycaemia alone is rare.",
+          "page": 9
+        },
+        {
+          "question": "When does a DPP-4 inhibitor cause hypoglycaemia?",
+          "answer": "When combined with a sulfonylurea or insulin, not when used alone.",
           "page": 9
         }
-      ]
+      ],
+      "audio": {
+        "file": "P07-s12.mp3",
+        "durationSeconds": 124.5,
+        "bytes": 498573
+      },
+      "arabicShare": 0.917,
+      "arabicMeasure": {
+        "spokenWords": 264,
+        "arabicSharePercent": 91.7,
+        "estimatedSeconds": 110.0,
+        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+      }
     },
     {
-      "title": "SGLT2 Inhibitors, Pramlintide, and Complementary Medicine",
+      "title": "Alpha Glucosidase Inhibitors, SGLT2 Inhibitors and Pramlintide",
       "pages": [
+        9,
         10
       ],
-      "blocks": [
+      "blocks": [],
+      "turns": [
         {
-          "type": "explanation",
-          "markdown": "Glucose is freely filtered by renal glomeruli, and 90% is reabsorbed in the proximal tubules by sodium-glucose transporters (SGLTs). Inhibition of [[SGLT2]] causes [[glucosuria]] and lowers glucose levels in type 2 diabetes. Examples of [[SGLT2 inhibitors]] include [[canagliflozin]], [[dapagliflozin]], and [[empagliflozin]]. Their efficacy is reduced in chronic kidney disease, and canagliflozin and empagliflozin are contraindicated in patients with an estimated GFR less than 45 mL/min/1.73 m2. Main side effects include increased genital and urinary tract infections (affecting 8–9% of patients) and osmotic diuresis leading to intravascular volume contraction and hypotension."
+          "speaker": "teacher",
+          "text": "ال alpha glucosidase inhibitors، يعني acarbose و miglitol، بيشتغلوا في الأمعاء: بيثبطوا الإنزيم اللي بيشطر الكاربوهيدرات في ال brush border، فال glucose بيتامتص أبطأ.",
+          "page": 9,
+          "lang": "ar"
         },
         {
-          "type": "mechanism",
-          "markdown": "[[Pramlintide]] is a synthetic form of [[amylin]] that binds to amylin receptors, causing a reduction in glucagon release, delayed gastric emptying, and satiety. It is given as a subcutaneous injection prior to meals and is approved as an adjunct therapy in type 2 and type 1 diabetes. Pramlintide helps achieve weight loss, but when added to mealtime insulin it enhances the risk of hypoglycemia, though it allows a sparing effect on the insulin dose."
+          "speaker": "teacher",
+          "text": "وده معناه إن السكر ما بيطلعش بسرعة بعد الأكل، لكنه بيطلع برضه في النهاية. الدوا بيوزع الامتصاص على وقت أطول، فالقمة بعد الأكل بتبقى أقل.",
+          "page": 9,
+          "lang": "ar"
         },
         {
-          "type": "clinical",
-          "markdown": "Complementary medicine approaches include: Exercise, which is one of the best treatments to control type 2 diabetes and is recommended for Type 1 with caution regarding hypoglycemia risk. Diet control is also an effective complementary treatment. Food supplements and herbs (such as garlic, onion, ginseng, cinnamon, fenugreek, alpha-lipoic acid, Omega-3 fatty acids, chromium, and [[gymnemia]]) have shown minimal efficacy in research."
+          "speaker": "student",
+          "text": "والغازات والإسهال جايين من إيه؟",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "من إن النشويات اللي ما اتكسرتش بتوصل للقولون، والبكتيريا بتخمرها، فغازات وإسهال. وده أهم سبب إن الناس بتسيبه. ولوحده ما بيعملش هبوط سكر، لأن آلية عمله مش على ال insulin.",
+          "page": 9,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وبعد كده ال SGLT2 inhibitors. تسعين في المية من ال glucose المفلتر بيترجع يتامتص في ال proximal tubule، ولما نمنع الناقل ده، السكر بيتخرج في البول.",
+          "page": 10,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والأدوية هي canagliflozin و dapagliflozin و empagliflozin. والفاعلية بتقل في ال chronic kidney disease، و canagliflozin و empagliflozin ممنوعين لو ال eGFR أقل من خمسة وأربعين.",
+          "page": 10,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "SGLT2 inhibitors: genital and urinary infections eight to nine percent; osmotic diuresis, volume contraction, hypotension.",
+          "page": 10,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "و pramlintide هو آخر دوا في الشريحة: شكل صناعي من ال amylin، بيربط مستقبلات ال amylin فبيقلل ال glucagon، وبيبطئ تفريغ المعدة، وبيزود الشبع. وبيتحقن قبل الأكل.",
+          "page": 10,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وميزته إن الوزن بيقل، بس لأنه بيبطئ المعدة خطر الهبوط معاه بيزيد، فلازم نقلل جرعة ال insulin اللي مع الوجبة. وأهم عرض جانبي ليه هو الغثيان.",
+          "page": 10,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وكل دوا في الشريحة دي بيشتغل على مكان مختلف: الأمعاء، والكلى، والمعدة. وده اللي بيخلي الآثار الجانبية مختلفة تماما، لأن كل عضو ليه مشاكله.",
+          "page": 10,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وال SGLT2 تحديدا بيعتمد على الكلى، فلو الكلى تعبانة الفاعلية بتقل. وده مثال على إن الدوا مش بيتقاس بالاسم، بيتقاس بوظيفة العضو اللي بيشتغل عليه.",
+          "page": 10,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والشريحة بتقفل بالطب التكميلي: الرياضة، والدايت، وأعشاب ومكملات زي الثوم والبصل والجينسينج والقرفة والحلبة، وكلها فاعليتها ضعيفة. المهم إن المريض ما يسيبش الدوا المجرب ويمسك حاجة ما حدش أثبتها.",
+          "page": 10,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Terms: acarbose, miglitol, canagliflozin, dapagliflozin, empagliflozin, pramlintide, amylin.",
+          "page": 9,
+          "lang": "en"
         }
       ],
       "keyPoints": [
-        "SGLT2 inhibitors cause glucosuria by blocking renal glucose reabsorption in the proximal tubules.",
-        "Canagliflozin, dapagliflozin, and empagliflozin are SGLT2 inhibitors associated with UTI risks and volume depletion.",
-        "Pramlintide is a synthetic amylin analog that delays gastric emptying, reduces glucagon, and promotes weight loss.",
-        "Complementary therapies like exercise and diet are beneficial, whereas herbal supplements show minimal efficacy."
+        "Alpha glucosidase inhibitors (acarbose, miglitol) inhibit the brush border enzyme and slow carbohydrate absorption, lowering the postprandial glucose rise.",
+        "Acarbose is minimally absorbed; adverse effects are malabsorption, flatulence and diarrhoea; no hypoglycaemia when used alone.",
+        "SGLT2 inhibitors (canagliflozin, dapagliflozin, empagliflozin) block proximal tubular glucose reabsorption, producing glycosuria; efficacy falls in chronic kidney disease and canagliflozin and empagliflozin are contraindicated below an eGFR of 45.",
+        "SGLT2 adverse effects: genital and urinary infections in about 8-9%, and osmotic diuresis with volume contraction and hypotension.",
+        "Pramlintide is a synthetic amylin analogue given subcutaneously before meals, with weight loss but more hypoglycaemia unless the insulin dose is reduced."
       ],
       "questions": [
         {
-          "question": "What is the mechanism of action of SGLT2 inhibitors?",
-          "answer": "They inhibit sodium-glucose co-transporter 2 in the proximal renal tubules, causing glucosuria and lowering blood glucose.",
+          "question": "Why do alpha glucosidase inhibitors cause flatulence and diarrhoea?",
+          "answer": "Undigested carbohydrate reaches the colon and is fermented by bacteria.",
+          "page": 9
+        },
+        {
+          "question": "Why do SGLT2 inhibitors stop working in advanced chronic kidney disease?",
+          "answer": "They depend on filtered glucose reaching the proximal tubule, so efficacy falls as filtration falls, and they are contraindicated below an eGFR of 45.",
           "page": 10
         }
-      ]
+      ],
+      "audio": {
+        "file": "P07-s13.mp3",
+        "durationSeconds": 145.2,
+        "bytes": 581229
+      },
+      "arabicShare": 0.831,
+      "arabicMeasure": {
+        "spokenWords": 290,
+        "arabicSharePercent": 83.1,
+        "estimatedSeconds": 120.8,
+        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+      }
     },
     {
-      "title": "Clinical Case Review Questions Part Five",
+      "title": "Working Through the Slide Questions",
       "pages": [
-        11
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "This page continues the board-style clinical vignettes covering antidiabetic medications, their mechanisms, and therapeutic choices. Question A presents matching choices regarding drug mechanisms: A. [[DPP-4 inhibitor]] inhibits the breakdown of complex carbohydrates (incorrect, it inhibits [[DPP-4]] to prevent incretin degradation); B. [[Glinide]] increases insulin sensitivity (incorrect, glinides stimulate insulin secretion); C. [[Sulfonylurea]] increases insulin secretion (correct); D. [[Thiazolidinedione]] decreases hepatic gluconeogenesis (incorrect, they increase insulin sensitivity in peripheral tissues). Question 2 describes a 69-year-old male with type 2 diabetes and advanced chronic kidney disease ([[CKD]]), asking for a contraindication among [[Glipizide]], [[Insulin lispro]], [[Metformin]], and [[Saxagliptin]]. [[Metformin]] is contraindicated due to the high risk of [[lactic acidosis]] in renal dysfunction. Question 3 pairs drugs with adverse effects: [[Canagliflozin]] causing [[lactic acidosis]] (incorrect), [[Metformin]] causing [[urinary tract infections]] (incorrect, though [[SGLT2 inhibitors]] do), [[Nateglinide]] causing [[heart failure]] (incorrect), and [[Liraglutide]] causing [[pancreatitis]] (correct). Question 4 features a 64-year-old woman with type 2 diabetes and heart failure, asking for a poor choice of medication; [[Pioglitazone]] ([[Thiazolidinedione]]) is a poor choice because it causes fluid retention and exacerbates [[heart failure]]. Question 5 focuses on [[insulin glargine]]: it is a peakless long-acting basal insulin. Finally, the gestational diabetes vignette discusses a 32-year-old pregnant woman requiring pharmacotherapy where lifestyle interventions failed; insulin is the preferred agent in pregnancy, specifically options like [[insulin glargine]] or [[NPH insulin]]."
-        },
-        {
-          "type": "clinical",
-          "markdown": "In patients with advanced chronic kidney disease, [[Metformin]] must be avoided to prevent [[lactic acidosis]]. In patients with [[heart failure]], [[Thiazolidinediones]] such as [[Pioglitazone]] are contraindicated due to the risk of worsening fluid retention."
-        }
-      ],
-      "keyPoints": [
-        "Sulfonylureas work by increasing insulin secretion.",
-        "Metformin is contraindicated in patients with advanced chronic kidney disease due to lactic acidosis risk.",
-        "Liraglutide is associated with an increased risk of pancreatitis.",
-        "Thiazolidinediones like pioglitazone are contraindicated in heart failure.",
-        "Insulin glargine is a peakless basal insulin."
-      ],
-      "questions": [
-        {
-          "question": "Which diabetes medication is contraindicated in a patient with type 2 diabetes and advanced chronic kidney disease?",
-          "answer": "Metformin",
-          "page": 11
-        },
-        {
-          "question": "Which drug class is contraindicated in patients with heart failure due to fluid retention risks?",
-          "answer": "Thiazolidinediones (e.g., Pioglitazone)",
-          "page": 11
-        }
-      ]
-    },
-    {
-      "title": "Clinical Case Review Questions Part Six",
-      "pages": [
+        11,
         12
       ],
-      "blocks": [
+      "blocks": [],
+      "turns": [
         {
-          "type": "explanation",
-          "markdown": "This page presents the second part of the complex clinical case regarding a 59-year-old Asian American woman with a 3-year history of type 2 diabetes mellitus ([[T2DM]]). Her current lab results show an [[A1c]] of 8.1%, fasting blood glucose ([[FBG]]) of 320 mg/dL, LDL of 118 mg/dL, HDL of 32 mg/dL, and triglycerides of 325 mg/dL. Her physical exam and vitals are: BP 128/78 mmHg, HR 68 beats/min, weight 135 lb (61.4 kg), height 5'2\" (157 cm), and serum creatinine ([[SCr]]) of 1.9 mg/dL (168 umol/L), indicating significant renal impairment. Her current medications are: [[Glimepiride]] 2 mg once daily, [[Metformin]] 1000 mg twice daily, [[Exenatide]] 10 mcg twice daily, [[Sitagliptin]] 50 mg daily, [[Alendronate]] 70 mg/week, [[Simvastatin]] 20 mg once daily, [[Paroxetine]] 20 mg once daily, and [[Aspirin]] 81 mg once daily. The question asks which of her medications should be discontinued and for what reason. Given her [[SCr]] of 1.9 mg/dL and estimated glomerular filtration rate impairment, [[Metformin]] must be discontinued due to renal dysfunction to prevent [[lactic acidosis]]."
+          "speaker": "teacher",
+          "text": "آخر شريحتين فيهم أسئلة self test، ومفيش إجابة مطبوعة هنا، فخلينا نشوف إزاي نوصلها بالمنطق مش بالحفظ. والاستنتاج اللي هتسمعه ده استنتاجي أنا، مش مفتاح رسمي.",
+          "page": 11,
+          "lang": "ar"
         },
         {
-          "type": "clinical",
-          "markdown": "Monitoring [[SCr]] is vital when patients are on [[Metformin]]. An [[SCr]] of 1.9 mg/dL reflects significant renal impairment in this patient profile, making [[Metformin]] use unsafe."
+          "speaker": "teacher",
+          "text": "والسؤال الأول مش بيسأل عن دوا واحد بعينه. بيسأل عن الفئة اللي متطابقة أكتر مع الميكانيزم الأساسي بتاعها، يعني كل اختيار فيه فئة ومعاها آلية، وانت تختار الجوزة الصح. والإجابة هي sulfonylurea مع زيادة إفراز ال insulin، لأنها بتقفل قناة البوتاسيوم الحساسة لل ATP في خلية beta فبتزود الإفراز.",
+          "page": 11,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "والاختيارات التانية؟",
+          "page": 11,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "جوزات غلط. ال biguanide مش بيقفل القناة، ده بيشتغل على الكبد. وال alpha glucosidase inhibitor مش بيزود إفراز ال insulin، ده بيقلل امتصاص الكاربوهيدرات. وال thiazolidinedione مش بيمنع الامتصاص، ده بيشتغل على PPAR gamma.",
+          "page": 11,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "والسؤال التاني عن العجوز اللي عنده kidney disease؟",
+          "page": 11,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "أيوه، والإجابة هي ال metformin. لأن الدوا بيتخرج عن طريق الكلى زي ما هو، ولو الفلترة واطية بيتراكم وخطر ال lactic acidosis بيزيد. ولاحظ إن السؤال بيسأل عن وظيفة عضو، مش عن اسم دوا.",
+          "page": 11,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Third question: woman of sixty four, heart failure, poor choice.",
+          "page": 12,
+          "lang": "en"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وهنا الإجابة ال thiazolidinediones، يعني pioglitazone أو rosiglitazone. لأنهم بيعملوا احتباس سوائل وبيزودوا خطر قصور القلب. ولو عايز تعرف ليه السؤال اختار ست كبيرة، فده كمان بسبب خطر الكسور اللي الشريحة ذكرته.",
+          "page": 12,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "فالطريقة في التلاتة واحدة؟",
+          "page": 12,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وطريقة الحل في التلات أسئلة واحدة. ابدأ بالميكانيزم، وبعدها اسأل إيه العضو اللي الدوا بيعتمد عليه أو بيأذيه، وبعدها اختار. الخطوتين دول بيحلوا أغلب الأسئلة.",
+          "page": 12,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والغلطة الشائعة إن الطالب يختار الدوا اللي فاكره الأقوى. السؤال بيسأل عن المريض، مش عن الدوا. فالمريض اللي عنده قصور قلب أو كلى هو اللي بيحدد الإجابة.",
+          "page": 12,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "أيوه، وده اللي عايزك تخرج بيه من المحاضرة كلها. أي سؤال في الأدوية بيتحل بخطوتين: إيه الميكانيزم، وإيه العضو اللي الدوا بيعتمد عليه أو بيأذيه. لو عرفت الاتنين، تقدر تجاوب حتى لو الدوا مش في مذكرتك.",
+          "page": 12,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Two steps: the mechanism, then the organ the drug depends on or damages.",
+          "page": 12,
+          "lang": "en"
         }
       ],
       "keyPoints": [
-        "Patient presents with T2DM, high A1c, and elevated serum creatinine (1.9 mg/dL).",
-        "Metformin must be discontinued due to renal dysfunction.",
-        "Renal impairment increases the risk of metformin-associated lactic acidosis."
+        "Sulfonylureas and meglitinides are the classes that close the beta cell K-ATP channel.",
+        "Metformin is contraindicated in advanced chronic kidney disease because it is renally excreted unchanged and accumulates.",
+        "Thiazolidinediones are a poor choice in heart failure because of fluid retention, and in older women because of fracture risk.",
+        "Most oral agent questions reduce to two steps: identify the mechanism, then identify the organ the drug depends on or damages."
       ],
       "questions": [
         {
-          "question": "Which medication should be discontinued in a patient with T2DM, an A1c of 8.1%, and an SCr of 1.9 mg/dL?",
-          "answer": "Metformin—due to renal dysfunction",
+          "question": "A patient with advanced chronic kidney disease needs an oral agent. Which class is contraindicated and why?",
+          "answer": "Metformin, because it is excreted unchanged by the kidney, accumulates, and risks lactic acidosis.",
+          "page": 11
+        },
+        {
+          "question": "Why is a thiazolidinedione a poor choice in an elderly woman with heart failure?",
+          "answer": "Fluid retention worsens heart failure, and the class increases fracture risk in women.",
           "page": 12
         }
-      ]
+      ],
+      "audio": {
+        "file": "P07-s14.mp3",
+        "durationSeconds": 134.3,
+        "bytes": 537549
+      },
+      "arabicShare": 0.923,
+      "arabicMeasure": {
+        "spokenWords": 300,
+        "arabicSharePercent": 92.3,
+        "estimatedSeconds": 125.0,
+        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+      }
     }
   ],
   "terms": [
     {
-      "en": "acarbose",
-      "ar": "أكاربوز",
-      "simpleDefinition": "An alpha-glucosidase inhibitor acting in the intestinal brush border.",
+      "en": "sulfonylurea",
+      "ar": "سلفونيل يوريا",
+      "simpleDefinition": "Secretagogue that binds SUR1, closes the K-ATP channel and releases insulin.",
       "confidence": "high",
-      "page": 9
+      "page": 2
     },
     {
-      "en": "adiponectin",
-      "ar": "أديبونكتين",
-      "simpleDefinition": "A hormone secreted by fat tissue that increases insulin sensitivity.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "alpha-glucosidase enzyme",
-      "ar": "إنزيم ألفا-غلوكوسيديز",
-      "simpleDefinition": "An intestinal enzyme that breaks down complex carbohydrates into glucose.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "alpha-glucosidase inhibitors",
-      "ar": "مثبطات ألفا-غلوكوسيديز",
-      "simpleDefinition": "Drugs that delay carbohydrate digestion in the intestine.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "AMPK",
-      "ar": "بروتين كيناز المنشط بالأدينوزين أحادي الفوسفات",
-      "simpleDefinition": "An intracellular enzyme that senses cellular energy and regulates metabolism.",
+      "en": "meglitinide",
+      "ar": "ميجليتينيد",
+      "simpleDefinition": "Nonsulfonylurea secretagogue with rapid onset and short duration, dosed before meals.",
       "confidence": "high",
       "page": 5
     },
     {
-      "en": "amylin",
-      "ar": "أميلين",
-      "simpleDefinition": "A pancreatic hormone co-secreted with insulin that regulates gastric emptying and satiety.",
+      "en": "AMPK",
+      "ar": "إيه إم بي كاينيز",
+      "simpleDefinition": "Cellular energy sensor activated by metformin; switches off storage and hepatic glucose output.",
       "confidence": "high",
-      "page": 10
+      "page": 5
     },
     {
-      "en": "Biguanides",
-      "ar": "بيغوانيدات",
-      "simpleDefinition": "Antidiabetic medications like metformin that reduce hepatic glucose output.",
+      "en": "OCT-1",
+      "ar": "الناقل العضوي الموجب واحد",
+      "simpleDefinition": "Transporter that carries metformin into liver and muscle; OCT-2 handles renal elimination.",
       "confidence": "high",
-      "page": 1
+      "page": 5
     },
     {
-      "en": "canagliflozin",
-      "ar": "كاناغليفلوزين",
-      "simpleDefinition": "An SGLT2 inhibitor used in type 2 diabetes.",
+      "en": "PPAR gamma",
+      "ar": "بي بي إيه آر جاما",
+      "simpleDefinition": "Nuclear receptor bound by thiazolidinediones, changing gene expression and insulin sensitivity.",
       "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "Chlorpropamide",
-      "ar": "كلوربروباميد",
-      "simpleDefinition": "A first-generation sulfonylurea with a long half-life.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "CKD",
-      "ar": "مرض الكلى المزمن",
-      "simpleDefinition": "Chronic kidney disease.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "dapagliflozin",
-      "ar": "داباغليفلوزين",
-      "simpleDefinition": "An SGLT2 inhibitor.",
-      "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "dipeptidyl peptidase-4 enzyme",
-      "ar": "إنزيم ثنائي ببتيديل ببتيداز-4",
-      "simpleDefinition": "An enzyme that breaks down incretin hormones like GLP-1.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "Dipeptidyl peptidase-4 inhibitors",
-      "ar": "مثبطات إنزيم ثنائي ببتيديل بيبيداز-4",
-      "simpleDefinition": "Drugs that prolong the action of incretin hormones by blocking their breakdown.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "DPP-4 inhibitor",
-      "ar": "مثبط إنزيم ثنائي ببتيديل بيبيديز-4",
-      "simpleDefinition": "A drug that prevents the breakdown of incretin hormones, increasing insulin release.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "DPP-4 inhibitors",
-      "ar": "مثبطات إنزيم ثنائي ببتيديل ببتيداز-4",
-      "simpleDefinition": "Drugs that block DPP-4 to increase active incretin levels and lower blood glucose.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "empagliflozin",
-      "ar": "إمباغليفلوزين",
-      "simpleDefinition": "An SGLT2 inhibitor known for cardiovascular benefits.",
-      "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "exenatide",
-      "ar": "إكسيناتيد",
-      "simpleDefinition": "A synthetic GLP-1 receptor agonist used in type 2 diabetes.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "Gliclazide",
-      "ar": "غليكلازيد",
-      "simpleDefinition": "An intermediate-acting sulfonylurea.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "Glimepiride",
-      "ar": "غليميبيريد",
-      "simpleDefinition": "A long-acting second-generation sulfonylurea.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "Glipizide",
-      "ar": "غليبيزيد",
-      "simpleDefinition": "A second-generation sulfonylurea taken before meals.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "GLP-1 receptor agonists",
-      "ar": "ناهضات مستقبلات الببتيد المشابه للغلوكاجون-1",
-      "simpleDefinition": "Drugs that mimic GLP-1 to enhance glucose-dependent insulin secretion.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "Glucagon like peptide-1",
-      "ar": "الببتيد شبيه الغلوكاغون-1",
-      "simpleDefinition": "An incretin hormone that enhances glucose-dependent insulin secretion.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "glucagon-like peptide-1",
-      "ar": "الببتيد المشابه للغلوكاجون-1",
-      "simpleDefinition": "A gut hormone that stimulates insulin release and inhibits glucagon secretion.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "glucosuria",
-      "ar": "بيلة غلوكوزية",
-      "simpleDefinition": "Presence of glucose in the urine.",
-      "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "gymnemia",
-      "ar": "جيمنيما",
-      "simpleDefinition": "An herbal supplement sometimes used in traditional diabetes management.",
-      "confidence": "high",
-      "page": 10
+      "page": 6
     },
     {
       "en": "incretin effect",
       "ar": "تأثير الإنكريتين",
-      "simpleDefinition": "The greater insulin response to oral glucose compared to intravenous glucose due to gut hormones.",
+      "simpleDefinition": "The larger insulin response to oral glucose compared with intravenous glucose, mediated by GLP-1 and GIP.",
       "confidence": "high",
       "page": 8
     },
     {
-      "en": "Insulin glargine",
-      "ar": "إنسولين جلايجين",
-      "simpleDefinition": "A long-acting, peakless basal insulin analog.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "Insulin secretagogues",
-      "ar": "محفزات إفراز الأنسولين",
-      "simpleDefinition": "Substances that promote the release of insulin from the pancreas.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "KATP channels",
-      "ar": "قنوات البوتاسيوم الحساسة للأنسولين/ATP",
-      "simpleDefinition": "Potassium channels closed by ATP and sulfonylureas to trigger depolarization.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "Lactic acidosis",
-      "ar": "حماض لبني",
-      "simpleDefinition": "A dangerous buildup of lactic acid in the body.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "liraglutide",
-      "ar": "ليراغلوتايد",
-      "simpleDefinition": "A long-acting GLP-1 receptor agonist.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "macular edema",
-      "ar": "وذمة البقعة الصفراء",
-      "simpleDefinition": "Fluid accumulation in the macula of the retina causing vision impairment.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "Meglitinides",
-      "ar": "ميغليتينيدات",
-      "simpleDefinition": "Short-acting insulin secretagogues structurally distinct from sulfonylureas.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Metformin",
-      "ar": "ميتفورمين",
-      "simpleDefinition": "First-line biguanide drug for type 2 diabetes.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "miglitol",
-      "ar": "ميغليتول",
-      "simpleDefinition": "An alpha-glucosidase inhibitor for glycemic control.",
+      "en": "DPP-4",
+      "ar": "دي بي بي فور",
+      "simpleDefinition": "Protease that inactivates GLP-1; inhibiting it prolongs endogenous incretin action.",
       "confidence": "high",
       "page": 9
-    },
-    {
-      "en": "Nateglinide",
-      "ar": "ناتيغلينيد",
-      "simpleDefinition": "A meglitinide analog used for preprandial glycemic control.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "OCT-1",
-      "ar": "ناقل الكاتيون العضوي 1",
-      "simpleDefinition": "Transporter facilitating metformin entry into liver and muscle cells.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "OCT-2",
-      "ar": "ناقل الكاتيون العضوي 2",
-      "simpleDefinition": "Transporter mediating metformin renal elimination.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "peroxisome proliferation activated receptor gamma",
-      "ar": "مستقبل بروكسيسوم المنشط بالمكاثرة غاما",
-      "simpleDefinition": "A nuclear receptor that regulates genes involved in lipid and glucose homeostasis.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "polycystic ovary syndrome",
-      "ar": "متلازمة تكيس المبايض",
-      "simpleDefinition": "An endocrine disorder causing irregular periods, high androgens, and ovarian cysts.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "PPARgamma activators",
-      "ar": "منشطات مستقبلات الإبرا γ",
-      "simpleDefinition": "Drugs that bind to nuclear receptors to improve insulin sensitivity and glucose metabolism.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "pramlintide",
-      "ar": "براملينتايد",
-      "simpleDefinition": "A synthetic amylin analog used to lower postprandial glucose.",
-      "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "Repaglinide",
-      "ar": "ريپاغلينيد",
-      "simpleDefinition": "A short-acting meglitinide secretagogue.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "saxagliptin",
-      "ar": "ساكساغليپتين",
-      "simpleDefinition": "A DPP-4 inhibitor used for type 2 diabetes management.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "SCr",
-      "ar": "كرياتينين الدم",
-      "simpleDefinition": "Serum creatinine level used to assess kidney function.",
-      "confidence": "high",
-      "page": 12
     },
     {
       "en": "SGLT2",
-      "ar": "ناقل الصوديوم والغلوكاجون المشترك 2",
-      "simpleDefinition": "A transporter protein responsible for reabsorbing glucose in the renal proximal tubules.",
+      "ar": "إس جي إل تي تو",
+      "simpleDefinition": "Proximal tubular transporter reabsorbing most filtered glucose; blocking it produces glycosuria.",
       "confidence": "high",
       "page": 10
     },
     {
-      "en": "SGLT2 inhibitors",
-      "ar": "مثبطات ناقل الصوديوم والغلوكوز 2",
-      "simpleDefinition": "Drugs that block glucose reabsorption in the kidney, increasing urinary glucose excretion.",
+      "en": "pramlintide",
+      "ar": "براملينتيد",
+      "simpleDefinition": "Synthetic amylin analogue that slows gastric emptying, lowers glucagon and increases satiety.",
       "confidence": "high",
       "page": 10
-    },
-    {
-      "en": "sitagliptin",
-      "ar": "سيتاغليپتين",
-      "simpleDefinition": "An oral DPP-4 inhibitor.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "Sulfonylurea",
-      "ar": "سلفونيل يوريا",
-      "simpleDefinition": "A class of drugs that stimulate insulin secretion from pancreatic beta cells.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "Sulfonylureas",
-      "ar": "السلفونيل يوريا",
-      "simpleDefinition": "Oral drugs that stimulate insulin secretion from pancreatic beta cells.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "SUR",
-      "ar": "مستقبلات السلفونيل يوريا",
-      "simpleDefinition": "Receptors on pancreatic beta cells targeted by sulfonylureas.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "T2DM",
-      "ar": "السكري من النوع الثاني",
-      "simpleDefinition": "Type 2 diabetes mellitus.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "Thiazolidinedione",
-      "ar": "ثيازيدينديون",
-      "simpleDefinition": "A drug class that increases insulin sensitivity in muscle and adipose tissue.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "Thiazolidinediones",
-      "ar": "ثيازوليدينديونات",
-      "simpleDefinition": "Insulin sensitizers that bind to PPAR-gamma receptors.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "vildagliptin",
-      "ar": "فيلداغليپتين",
-      "simpleDefinition": "A DPP-4 inhibitor that reduces HbA1c levels.",
-      "confidence": "high",
-      "page": 9
     }
   ],
-  "warnings": [],
+  "warnings": [
+    {
+      "page": 6,
+      "issue": "Slide spelling errors: 'sysndrome' for syndrome in the polycystic ovary sentence, and 'ant diabetic' written as two words for antidiabetic. The narration teaches the metformin points without repeating either spelling."
+    },
+    {
+      "page": 7,
+      "issue": "Slide spelling error: 'piogliazone' for pioglitazone in the sentence on the FDA recommendation. The narration says pioglitazone."
+    },
+    {
+      "page": 10,
+      "issue": "Slide spelling error: 'Gymnemia' for Gymnema in the list of herbs and supplements. The narration names the supplement group without repeating the misspelling."
+    },
+    {
+      "page": 11,
+      "issue": "Slides 11 and 12 are self-test questions with no answer key printed. The closing section works the reasoning out in the narration and says so aloud; the answers are the narration's, not the professor's."
+    }
+  ],
   "synthesis": {
-    "overview": "This lecture covers the pharmacotherapy of type 2 diabetes mellitus, focusing on oral antidiabetic drugs and non-insulin injectable agents. It details six primary categories: insulin secretagogues (sulfonylureas and meglitinides), biguanides (metformin), thiazolidinediones (PPAR-gamma activators), alpha-glucosidase inhibitors, GLP-1 receptor agonists and DPP-4 inhibitors, alongside SGLT2 inhibitors and amylin analogs. Each class's mechanism of action, cellular pathways, pharmacokinetics, adverse effects, contraindications, and specific clinical considerations—such as the risk of lactic acidosis with metformin and fluid retention with thiazolidinediones—are comprehensively evaluated.",
-    "mindMap": "- Oral Antidiabetic Drugs\n  - Insulin Secretagogues\n    - Sulfonylureas\n      - Mechanism: SUR binding, KATP channel closure, Ca influx, insulin exocytosis\n      - Generations: 1st (chlorpropamide, tolbutamide) and 2nd (glibenclamide, glimepiride, glipizide, gliclazide)\n      - Adverse Effects: Hypoglycemia, weight gain\n    - Meglitinides\n      - Examples: Repaglinide, nateglinide\n      - Features: Rapid onset, short duration, preprandial dosing\n  - Insulin Sensitizers & Metformin\n    - Biguanides\n      - Example: Metformin\n      - Mechanism: AMPK activation, reduces hepatic gluconeogenesis and lipogenesis\n      - Features: Does not cause hypoglycemia, renal excretion via OCT-2, risk of lactic acidosis\n    - Thiazolidinediones (TZDs)\n      - Examples: Rosiglitazone, pioglitazone\n      - Mechanism: PPAR-gamma activation, increases adiponectin and glucose uptake\n      - Adverse Effects: Edema, heart failure, bone fractures\n  - Carbohydrate Absorption Inhibitors\n    - Alpha-Glucosidase Inhibitors\n      - Examples: Acarbose, miglitol\n      - Mechanism: Inhibition of brush border alpha-glucosidase enzyme\n      - Adverse Effects: Flatulence, diarrhea, malabsorption\n  - Incretin-Based Therapies\n    - GLP-1 Receptor Agonists\n      - Examples: Exenatide, liraglutide\n      - Mechanism: Mimic incretins, stimulate insulin, inhibit glucagon\n    - DPP-4 Inhibitors\n      - Examples: Sitagliptin, saxagliptin, vildagliptin\n      - Mechanism: Prevent degradation of endogenous GLP-1\n  - Renal and Amylin Agents\n    - SGLT2 Inhibitors\n      - Examples: Canagliflozin, dapagliflozin, empagliflozin\n      - Mechanism: Glucosuria via proximal tubule inhibition\n    - Pramlintide\n      - Feature: Amylin analog, slows gastric emptying and reduces glucagon",
+    "overview": "The lecture classifies every oral agent by mechanism and then walks each family through it: what it does to the beta cell, the liver, the gut or the kidney, what it costs in adverse effects, and who should not have it. The secretagogues close the K-ATP channel and buy insulin at the price of hypoglycaemia and weight. Metformin activates AMPK, lowers hepatic glucose output and is the safest first choice until the kidney fails. Thiazolidinediones change gene expression through PPAR gamma and lost ground to fluid retention and heart failure. The incretin drugs, GLP-1 agonists and DPP-4 inhibitors, amplify a physiological signal. Alpha glucosidase inhibitors, SGLT2 inhibitors and pramlintide work on absorption, renal loss and gastric emptying. The closing questions show the exam pattern: mechanism first, then the organ the drug depends on or damages.",
+    "mindMap": "- Oral antidiabetic drugs\n  - Secretagogues (close K-ATP)\n    - sulfonylureas: 1st gen tolbutamide, chlorpropamide; 2nd gen glibenclamide, glimepiride, glipizide, gliclazide\n    - meglitinides: repaglinide, nateglinide, preprandial\n  - Insulin action\n    - metformin: AMPK, liver, no weight gain, renal excretion\n    - TZD: PPAR gamma, slow, oedema, heart failure, fractures\n  - Gut absorption\n    - alpha glucosidase inhibitors: acarbose, miglitol, flatulence\n  - Incretin system\n    - GLP-1 agonists: exenatide, liraglutide, injection, nausea, weight loss\n    - DPP-4 inhibitors: sitagliptin, saxagliptin, vildagliptin, oral, gentle\n  - Kidney\n    - SGLT2 inhibitors: glycosuria, infections, volume loss\n  - Others\n    - pramlintide, bile acid resins, bromocriptine\n  - Exam pattern\n    - mechanism, then organ",
     "glossary": [
       {
-        "en": "acarbose",
-        "ar": "أكاربوز",
-        "simpleDefinition": "An alpha-glucosidase inhibitor acting inomey the intestinal brush border.",
+        "en": "sulfonylurea",
+        "ar": "سلفونيل يوريا",
+        "simpleDefinition": "Closes the beta cell K-ATP channel through SUR1.",
         "confidence": "high",
         "pages": [
-          9
+          2
         ]
       },
       {
-        "en": "adiponectin",
-        "ar": "أديبونكتين",
-        "simpleDefinition": "A hormone secreted by fat tissue that increases insulin sensitivity.",
+        "en": "secondary failure",
+        "ar": "الفشل الثانوي",
+        "simpleDefinition": "Loss of response over years as beta cell function declines.",
         "confidence": "high",
         "pages": [
-          6
+          3
         ]
       },
       {
-        "en": "alpha-glucosidase enzyme",
-        "ar": "إنزيم ألفا-غلوكوسيديز",
-        "simpleDefinition": "An intestinal enzyme that breaks down complex carbohydrates into glucose.",
+        "en": "meglitinide",
+        "ar": "ميجليتينيد",
+        "simpleDefinition": "Fast, short secretagogue dosed before each meal.",
         "confidence": "high",
         "pages": [
-          9
-        ]
-      },
-      {
-        "en": "alpha-glucosidase inhibitors",
-        "ar": "مثبطات ألفا-غلوكوسيديز",
-        "simpleDefinition": "Drugs that delay carbohydrate digestion in the intestine.",
-        "confidence": "high",
-        "pages": [
-          9
+          5
         ]
       },
       {
         "en": "AMPK",
-        "ar": "بروتين كيناز المنشط بالأدينوزين أحادي الفوسفات",
-        "simpleDefinition": "An intracellular enzyme that senses cellular energy and regulates metabolism.",
+        "ar": "إيه إم بي كاينيز",
+        "simpleDefinition": "Energy sensor activated by metformin.",
         "confidence": "high",
         "pages": [
           5
         ]
       },
       {
-        "en": "amylin",
-        "ar": "أميلين",
-        "simpleDefinition": "A pancreatic hormone co-secreted with insulin that regulates gastric emptying and satiety.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "Biguanides",
-        "ar": "بيغوانيدات",
-        "simpleDefinition": "Antidiabetic medications like metformin that reduce hepatic glucose output.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "canagliflozin",
-        "ar": "كاناغليفلوزين",
-        "simpleDefinition": "An SGLT2 inhibitor used in type 2 diabetes.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "Chlorpropamide",
-        "ar": "كلوربروباميد",
-        "simpleDefinition": "A first-generation sulfonylurea with a long half-life.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "CKD",
-        "ar": "مرض الكلى المزمن",
-        "simpleDefinition": "Chronic kidney disease.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "dapagliflozin",
-        "ar": "داباغليفلوزين",
-        "simpleDefinition": "An SGLT2 inhibitor.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "dipeptidyl peptidase-4 enzyme",
-        "ar": "إنزيم ثنائي ببتيديل ببتيداز-4",
-        "simpleDefinition": "An enzyme that breaks down incretin hormones like GLP-1.",
-        "confidence": "high",
-        "pages": [
-          9
-        ]
-      },
-      {
-        "en": "Dipeptidyl peptidase-4 inhibitors",
-        "ar": "مثبطات إنزيم ثنائي ببتيديل بيبيداز-4",
-        "simpleDefinition": "Drugs that prolong the action of incretin hormones by blocking their breakdown.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "DPP-4 inhibitor",
-        "ar": "مثبط إنزيم ثنائي ببتيديل بيبيديز-4",
-        "simpleDefinition": "A drug that prevents the breakdown of incretin hormones, increasing insulin release.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "DPP-4 inhibitors",
-        "ar": "مثبطات إنزيم ثنائي ببتيديل ببتيداز-4",
-        "simpleDefinition": "Drugs that block DPP-4 to increase active incretin levels and lower blood glucose.",
-        "confidence": "high",
-        "pages": [
-          9
-        ]
-      },
-      {
-        "en": "empagliflozin",
-        "ar": "إمباغليفلوزين",
-        "simpleDefinition": "An SGLT2 inhibitor known for cardiovascular benefits.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "exenatide",
-        "ar": "إكسيناتيد",
-        "simpleDefinition": "A synthetic GLP-1 receptor agonist used in type 2 diabetes.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "Gliclazide",
-        "ar": "غليكلازيد",
-        "simpleDefinition": "An intermediate-acting sulfonylurea.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "Glimepiride",
-        "ar": "غليميبيريد",
-        "simpleDefinition": "A long-acting second-generation sulfonylurea.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "Glipizide",
-        "ar": "غليبيزيد",
-        "simpleDefinition": "A second-generation sulfonylurea taken before meals.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "GLP-1 receptor agonists",
-        "ar": "ناهضات مستقبلات الببتيد المشابه للغلوكاجون-1",
-        "simpleDefinition": "Drugs that mimic GLP-1 to enhance glucose-dependent insulin secretion.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "Glucagon like peptide-1",
-        "ar": "الببتيد شبيه الغلوكاغون-1",
-        "simpleDefinition": "An incretin hormone that enhances glucose-dependent insulin secretion.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "glucagon-like peptide-1",
-        "ar": "الببتيد المشابه للغلوكاجون-1",
-        "simpleDefinition": "A gut hormone that stimulates insulin release and inhibits glucagon secretion.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "glucosuria",
-        "ar": "بيلة غلوكوزية",
-        "simpleDefinition": "Presence of glucose in the urine.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "gymnemia",
-        "ar": "جيمنيما",
-        "simpleDefinition": "An herbal supplement sometimes used in traditional diabetes management.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "incretin effect",
-        "ar": "تأثير الإنكريتين",
-        "simpleDefinition": "The greater insulin response to oral glucose compared to intravenous glucose due to gut hormones.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "Insulin glargine",
-        "ar": "إنسولين جلايجين",
-        "simpleDefinition": "A long-acting, peakless basal insulin analog.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "Insulin secretagogues",
-        "ar": "محفزات إفراز الأنسولين",
-        "simpleDefinition": "Substances that promote the release of insulin from the pancreas.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "KATP channels",
-        "ar": "قنوات البوتاسيوم الحساسة للأنسولين/ATP",
-        "simpleDefinition": "Potassium channels closed by ATP and sulfonylureas to trigger depolarization.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "Lactic acidosis",
-        "ar": "حماض لبني",
-        "simpleDefinition": "A dangerous buildup of lactic acid in the body.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "liraglutide",
-        "ar": "ليراغلوتايد",
-        "simpleDefinition": "A long-acting GLP-1 receptor agonist.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "macular edema",
-        "ar": "وذمة البقعة الصفراء",
-        "simpleDefinition": "Fluid accumulation in the macula of the retina causing vision impairment.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "Meglitinides",
-        "ar": "ميغليتينيدات",
-        "simpleDefinition": "Short-acting insulin secretagogues structurally distinct from sulfonylureas.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "Metformin",
-        "ar": "ميتفورمين",
-        "simpleDefinition": "First-line biguanide drug for type 2 diabetes.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "miglitol",
-        "ar": "ميغليتول",
-        "simpleDefinition": "An alpha-glucosidase inhibitor for glycemic control.",
-        "confidence": "high",
-        "pages": [
-          9
-        ]
-      },
-      {
-        "en": "Nateglinide",
-        "ar": "ناتيغلينيد",
-        "simpleDefinition": "A meglitinide analog used for preprandial glycemic control.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "OCT-1",
-        "ar": "ناقل الكاتيون العضوي 1",
-        "simpleDefinition": "Transporter facilitating metformin entry into liver and muscle cells.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "OCT-2",
-        "ar": "ناقل الكاتيون العضوي 2",
-        "simpleDefinition": "Transporter mediating metformin renal elimination.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "peroxisome proliferation activated receptor gamma",
-        "ar": "مستقبل بروكسيسوم المنشط بالمكاثرة غاما",
-        "simpleDefinition": "A nuclear receptor that regulates genes involved in lipid and glucose homeostasis.",
+        "en": "lactic acidosis",
+        "ar": "اللاكتيك أسيد",
+        "simpleDefinition": "Rare metformin toxicity with poor tissue perfusion and renal failure.",
         "confidence": "high",
         "pages": [
           6
         ]
       },
       {
-        "en": "polycystic ovary syndrome",
-        "ar": "متلازمة تكيس المبايض",
-        "simpleDefinition": "An endocrine disorder causing irregular periods, high androgens, and ovarian cysts.",
+        "en": "PPAR gamma",
+        "ar": "بي بي إيه آر جاما",
+        "simpleDefinition": "Nuclear receptor target of thiazolidinediones.",
         "confidence": "high",
         "pages": [
           6
         ]
       },
       {
-        "en": "PPARgamma activators",
-        "ar": "منشطات مستقبلات الإبرا γ",
-        "simpleDefinition": "Drugs that bind to nuclear receptors to improve insulin sensitivity and glucose metabolism.",
+        "en": "GLP-1",
+        "ar": "جي إل بي وان",
+        "simpleDefinition": "Incretin that increases insulin, suppresses glucagon and slows gastric emptying.",
         "confidence": "high",
         "pages": [
-          6
+          8
         ]
       },
       {
-        "en": "pramlintide",
-        "ar": "براملينتايد",
-        "simpleDefinition": "A synthetic amylin analog used to lower postprandial glucose.",
+        "en": "SGLT2 inhibitor",
+        "ar": "مثبط إس جي إل تي تو",
+        "simpleDefinition": "Blocks proximal tubular glucose reabsorption, producing glycosuria.",
         "confidence": "high",
         "pages": [
           10
-        ]
-      },
-      {
-        "en": "Repaglinide",
-        "ar": "ريپاغلينيد",
-        "simpleDefinition": "A short-acting meglitinide secretagogue.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "saxagliptin",
-        "ar": "ساكساغليپتين",
-        "simpleDefinition": "A DPP-4 inhibitor used for type 2 diabetes management.",
-        "confidence": "high",
-        "pages": [
-          9
-        ]
-      },
-      {
-        "en": "SCr",
-        "ar": "كرياتينين الدم",
-        "simpleDefinition": "Serum creatinine level used to assess kidney function.",
-        "confidence": "high",
-        "pages": [
-          12
-        ]
-      },
-      {
-        "en": "SGLT2",
-        "ar": "ناقل الصوديوم والغلوكاجون المشترك 2",
-        "simpleDefinition": "A transporter protein responsible for reabsorbing glucose in the renal proximal tubules.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "SGLT2 inhibitors",
-        "ar": "مثبطات ناقل الصوديوم والغلوكوز 2",
-        "simpleDefinition": "Drugs that block glucose reabsorption in the kidney, increasing urinary glucose excretion.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "sitagliptin",
-        "ar": "سيتاغليپتين",
-        "simpleDefinition": "An oral DPP-4 inhibitor.",
-        "confidence": "high",
-        "pages": [
-          9
-        ]
-      },
-      {
-        "en": "Sulfonylurea",
-        "ar": "سلفونيل يوريا",
-        "simpleDefinition": "A class of drugs that stimulate insulin secretion from pancreatic beta cells.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "Sulfonylureas",
-        "ar": "السلفونيل يوريا",
-        "simpleDefinition": "Oral drugs that stimulate insulin secretion from pancreatic beta cells.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "SUR",
-        "ar": "مستقبلات السلفونيل يوريا",
-        "simpleDefinition": "Receptors on pancreatic beta cells targeted by sulfonylureas.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "T2DM",
-        "ar": "السكري من النوع الثاني",
-        "simpleDefinition": "Type 2 diabetes mellitus.",
-        "confidence": "high",
-        "pages": [
-          12
-        ]
-      },
-      {
-        "en": "Thiazolidinedione",
-        "ar": "ثيازيدينديون",
-        "simpleDefinition": "A drug class that increases insulin sensitivity in muscle and adipose tissue.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "Thiazolidinediones",
-        "ar": "ثيازوليدينديونات",
-        "simpleDefinition": "Insulin sensitizers that bind to PPAR-gamma receptors.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "vildagliptin",
-        "ar": "فيلداغليپتين",
-        "simpleDefinition": "A DPP-4 inhibitor that reduces HbA1c levels.",
-        "confidence": "high",
-        "pages": [
-          9
         ]
       }
     ],
     "flashcards": [
       {
-        "front": "What is the primary cellular mechanism of sulfonylureas on pancreatic beta cells?",
-        "back": "They bind to SUR, close KATP channels, cause membrane depolarization, open voltage-gated calcium channels, and trigger insulin exocytosis.",
-        "page": 1
+        "front": "How do sulfonylureas release insulin?",
+        "back": "They bind SUR1, close the K-ATP channel, depolarise the cell and let calcium in.",
+        "page": 2
       },
       {
-        "front": "How does food intake affect the absorption of sulfonylureas?",
-        "back": "Food and hyperglycemia can reduce the absorption of sulfonylureas.",
+        "front": "Why does a sulfonylurea fail after years?",
+        "back": "Secondary failure from progression of beta cell failure, not from the drug.",
         "page": 3
       },
       {
-        "front": "What plasma protein binding percentage do sulfonylureas typically exhibit?",
-        "back": "They are highly bound (90-99%).",
-        "page": 3
-      },
-      {
-        "front": "Why can sulfonylureas be administered once daily despite having a short half-life of 3-5 hours?",
-        "back": "Because their biological clinical effect lasts for 12-24 hours.",
-        "page": 3
-      },
-      {
-        "front": "What are the two major adverse effects commonly associated with sulfonylureas?",
-        "back": "Hypoglycemia and weight gain.",
+        "front": "Why is glipizide given thirty minutes before food?",
+        "back": "Food delays its absorption, so the peak would otherwise come after the meal.",
         "page": 4
       },
       {
-        "front": "Why should glipizide be administered 30 minutes before meals?",
-        "back": "Because food delays its rapid intestinal absorption.",
-        "page": 4
-      },
-      {
-        "front": "What is the primary cellular target and mechanism of action of metformin?",
-        "back": "It activates AMPK, which downregulates hepatic gluconeogenesis and lipogenesis while increasing peripheral glucose uptake.",
+        "front": "What does metformin do at the molecular level?",
+        "back": "Activates AMPK, reducing hepatic gluconeogenesis and increasing glucose uptake.",
         "page": 5
       },
       {
-        "front": "Does metformin cause hypoglycemia when used as monotherapy?",
-        "back": "No, it has a minimal effect on normal blood glucose and does not provoke insulin secretion.",
-        "page": 5
-      },
-      {
-        "front": "Which organic cation transporters mediate metformin distribution and renal elimination?",
-        "back": "OCT-1 transports it to target tissues like liver and muscle, while OCT-2 handles renal elimination.",
-        "page": 5
-      },
-      {
-        "front": "What nuclear receptor is activated by thiazolidinediones (glitazines)?",
-        "back": "Peroxisome proliferation activated receptor gamma (PPARgamma).",
+        "front": "When is metformin contraindicated?",
+        "back": "Type 1 diabetes, hepatic or renal insufficiency, alcoholism.",
         "page": 6
       },
       {
-        "front": "Besides type 2 diabetes, what non-diabetic condition is treated with thiazolidinediones?",
-        "back": "Polycystic ovary syndrome (PCOS) to improve ovulation and reduce circulating androgens.",
+        "front": "What is the target of a thiazolidinedione?",
+        "back": "The nuclear receptor PPAR gamma.",
         "page": 6
       },
       {
-        "front": "What is the typical timeline for thiazolidinediones to achieve their maximal glycemic effect?",
-        "back": "1 to 3 months.",
-        "page": 7
-      },
-      {
-        "front": "Why does oral glucose provoke a significantly higher insulin response than intravenous glucose?",
-        "back": "Due to the incretin effect mediated by gut hormones like GLP-1 and GIP.",
+        "front": "What is the incretin effect?",
+        "back": "Oral glucose produces a 3-4 fold larger insulin response than intravenous glucose.",
         "page": 8
       },
       {
-        "front": "What enzymes break down incretin hormones like GLP-1, and which drug class inhibits them?",
-        "back": "Dipeptidyl peptidase-4 (DPP-4) enzyme breaks them down; DPP-4 inhibitors block this degradation.",
+        "front": "Why is a DPP-4 inhibitor gentler than a GLP-1 agonist?",
+        "back": "It prolongs endogenous GLP-1 instead of injecting an agonist, so no nausea and little hypoglycaemia alone.",
         "page": 9
       },
       {
-        "front": "What is the primary site and mechanism of action of alpha-glucosidase inhibitors?",
-        "back": "They inhibit alpha-glucosidase enzymes on the intestinal brush border to slow carbohydrate absorption.",
-        "page": 9
-      },
-      {
-        "front": "Do alpha-glucosidase inhibitors cause hypoglycemia when used alone?",
-        "back": "No, because they do not stimulate insulin secretion.",
-        "page": 9
-      },
-      {
-        "front": "How do SGLT2 inhibitors lower blood glucose levels?",
-        "back": "They block sodium-glucose co-transporter 2 in the renal proximal tubules, causing glucosuria.",
+        "front": "What limits SGLT2 inhibitors?",
+        "back": "Efficacy falls with kidney function; contraindicated below eGFR 45; genital and urinary infections.",
         "page": 10
       },
       {
-        "front": "What is pramlintide and what are its primary physiological actions?",
-        "back": "It is a synthetic amylin analog that delays gastric emptying, reduces glucagon release, and promotes satiety/weight loss.",
+        "front": "What does pramlintide do?",
+        "back": "Synthetic amylin: slows gastric emptying, lowers glucagon, increases satiety, causes weight loss.",
         "page": 10
-      },
-      {
-        "front": "Why is metformin strictly contraindicated in patients with advanced chronic kidney disease (CKD)?",
-        "back": "To prevent the fatal accumulation of lactic acidosis due to impaired renal elimination.",
-        "page": 11
-      },
-      {
-        "front": "Why are thiazolidinediones contraindicated in patients with heart failure?",
-        "back": "Because they cause fluid retention, edema, and plasma volume expansion that worsen heart failure.",
-        "page": 11
       }
     ],
     "mcqs": [
       {
-        "question": "A patient with type 2 diabetes is prescribed a medication that directly binds to SUR on pancreatic beta cells, closing potassium channels and triggering calcium-dependent insulin exocytosis. Which drug belongs to this class?",
+        "question": "Which class is paired most appropriately with its primary mechanism of action?",
         "options": [
-          "Metformin",
-          "Glimepiride",
-          "Pioglitazone",
-          "Acarbose"
-        ],
-        "correctIndex": 1,
-        "explanation": "Glimepiride is a second-generation sulfonylurea that binds to sulfonylurea receptors (SUR) to stimulate insulin secretion. Metformin is a biguanide, pioglitazone is a TZD, and acarbose is an alpha-glucosidase inhibitor.",
-        "page": 1
-      },
-      {
-        "question": "A 55-year-old male with type 2 diabetes takes glipizide. To ensure optimal absorption and prevent delayed peak concentrations caused by food, when should he be advised to take this medication?",
-        "options": [
-          "Immediately with the first bite of a meal",
-          "30 minutes before meals",
-          "2 hours after a meal",
-          "Right before going to bed"
-        ],
-        "correctIndex": 1,
-        "explanation": "Glipizide is rapidly absorbed from the intestine, but its absorption is delayed by food. Therefore, it must be taken 30 minutes before meals.",
-        "page": 4
-      },
-      {
-        "question": "Which of the following antidiabetic medications works primarily by activating AMPK in the liver, leading to reduced gluconeogenesis without causing hypoglycemia?",
-        "options": [
-          "Repaglinide",
-          "Gliclazide",
-          "Metformin",
-          "Sitagliptin"
+          "Biguanides: closure of the beta cell potassium channel",
+          "Alpha glucosidase inhibitors: increased insulin secretion",
+          "Sulfonylureas: increased insulin secretion",
+          "Thiazolidinediones: inhibition of intestinal carbohydrate absorption"
         ],
         "correctIndex": 2,
-        "explanation": "Metformin is a biguanide that activates AMPK, decreasing hepatic glucose output and gluconeogenesis without provoking insulin release, hence lacking hypoglycemia risk.",
-        "page": 5
-      },
-      {
-        "question": "A 42-year-old woman with polycystic ovary syndrome and insulin resistance is evaluated. Which drug class would improve her insulin sensitivity and assist with ovulation by acting on nuclear PPARgamma receptors?",
-        "options": [
-          "Thiazolidinediones",
-          "Meglitinides",
-          "SGLT2 inhibitors",
-          "DPP-4 inhibitors"
-        ],
-        "correctIndex": 0,
-        "explanation": "Thiazolidinediones bind to PPARgamma receptors, enhancing insulin sensitivity in muscle, liver, and adipose tissue, and are used to treat PCOS-associated infertility.",
-        "page": 6
-      },
-      {
-        "question": "A type 2 diabetic patient is started on a medication that inhibits the intestinal brush border alpha-glucosidase enzyme. Which adverse effect is most characteristic of this drug class?",
-        "options": [
-          "Severe hypoglycemia",
-          "Flatulence and diarrhea",
-          "Lactic acidosis",
-          "Upper respiratory tract infections"
-        ],
-        "correctIndex": 1,
-        "explanation": "Alpha-glucosidase inhibitors delay carbohydrate breakdown, leading to unabsorbed carbohydrates reaching the colon where fermentation causes flatulence and diarrhea.",
-        "page": 9
-      },
-      {
-        "question": "Which physiological phenomenon explains why oral glucose ingestion provokes a significantly greater insulin secretory response than an equivalent intravenous glucose load?",
-        "options": [
-          "Hepatic first-pass clearance",
-          "The incretin effect via GLP-1 and GIP",
-          "Renal tubular glucose reabsorption",
-          "Sympathetic nervous system activation"
-        ],
-        "correctIndex": 1,
-        "explanation": "The incretin effect describes the release of gut hormones like GLP-1 and GIP in response to oral glucose, which significantly amplify insulin release.",
-        "page": 8
-      },
-      {
-        "question": "A patient is prescribed sitagliptin for type 2 diabetes. What is the primary molecular target and downstream consequence of this drug?",
-        "options": [
-          "Inhibition of SGLT2 to promote glucosuria",
-          "Activation of AMPK to reduce hepatic glucose output",
-          "Inhibition of DPP-4 enzyme to elevate active GLP-1 levels",
-          "Activation of SUR to stimulate rapid insulin exocytosis"
-        ],
-        "correctIndex": 2,
-        "explanation": "Sitagliptin is a DPP-4 inhibitor; by blocking DPP-4, it prevents the inactivation of GLP-1, thereby raising active incretin levels to enhance insulin and suppress glucagon.",
-        "page": 9
-      },
-      {
-        "question": "A 60-year-old man with type 2 diabetes and chronic kidney disease stage 3b (eGFR < 45 mL/min/1.73m2) is evaluated. Which class of glucose-lowering medications would pose a severe risk of volume depletion, hypotension, and reduced efficacy in this setting?",
-        "options": [
-          "SGLT2 inhibitors",
-          "Meglitinides",
-          "DPP-4 inhibitors",
-          "Alpha-glucosidase inhibitors"
-        ],
-        "correctIndex": 0,
-        "explanation": "SGLT2 inhibitors cause osmotic diuresis leading to volume depletion and hypotension, and their glucose-lowering efficacy drops significantly in renal impairment.",
+        "explanation": "Sulfonylureas close the K-ATP channel and increase insulin secretion. Biguanides act on hepatic glucose output through AMPK, alpha glucosidase inhibitors slow intestinal absorption, and thiazolidinediones act on PPAR gamma.",
         "page": 10
       },
       {
-        "question": "During a review of a patient's diabetic regimen, which medication combination or adverse effect pairing is accurate based on the lecture?",
+        "question": "Which drug works by closing the beta cell K-ATP channel?",
         "options": [
-          "Metformin combined with any insulin always causes severe nephrotoxicity",
-          "Liraglutide is associated with an increased risk of pancreatitis",
-          "Thiazolidinediones decrease body weight and reduce edema",
-          "Acarbose causes frequent episodes of fasting hypoglycemia"
+          "Metformin",
+          "Acarbose",
+          "Repaglinide",
+          "Pioglitazone"
         ],
-        "correctIndex": 1,
-        "explanation": "Liraglutide (a GLP-1 receptor agonist) is associated with an increased risk of pancreatitis. TZDs cause weight gain and edema, and acarbose does not cause hypoglycemia when used alone.",
-        "page": 8
+        "correctIndex": 2,
+        "explanation": "Repaglinide is a meglitinide; like the sulfonylureas it closes the channel and releases insulin.",
+        "page": 5
       },
       {
-        "question": "A 65-year-old woman with type 2 diabetes and compensated heart failure is being managed on oral agents. Which drug class is strictly contraindicated because it can exacerbate her heart failure through fluid retention and plasma volume expansion?",
+        "question": "A 64-year-old woman with heart failure needs better control. Which is the poorest choice?",
         "options": [
-          "Biguanides",
-          "Thiazolidinediones",
-          "DPP-4 inhibitors",
-          "GLP-1 receptor agonists"
+          "Metformin",
+          "Sitagliptin",
+          "Pioglitazone",
+          "Insulin"
         ],
-        "correctIndex": 1,
-        "explanation": "Thiazolidinediones cause sodium and water retention, expanding plasma volume and exacerbating or precipitating heart failure.",
+        "correctIndex": 2,
+        "explanation": "Thiazolidinediones cause fluid retention and worsen heart failure.",
         "page": 7
+      },
+      {
+        "question": "Which statement about metformin is correct?",
+        "options": [
+          "It stimulates insulin secretion",
+          "It is highly protein bound",
+          "It is excreted unchanged by the kidney",
+          "It commonly causes hypoglycaemia alone"
+        ],
+        "correctIndex": 2,
+        "explanation": "Metformin is not protein bound and is eliminated unchanged in urine, which is why renal function governs its safety.",
+        "page": 5
       }
     ],
     "clinicalCase": {
-      "stem": "A 59-year-old Asian American woman with a 3-year history of type 2 diabetes mellitus presents for routine evaluation. Her HbA1c is 8.1%, fasting blood glucose is 320 mg/dL, and serum creatinine (SCr) is 1.9 mg/dL (indicating significant renal impairment). Her current home medications include Glimepiride 2 mg once daily, Metformin 1000 mg twice daily, Exenatide 10 mcg twice daily, Sitagliptin 50 mg daily, Alendronate 70 mg/week, Simvastatin 20 mg once daily, Paroxetine 20 mg once daily, and Aspirin 81 mg once daily.",
+      "stem": "A 58-year-old man with type 2 diabetes on metformin 1 g twice daily and glimepiride 4 mg daily has an HbA1c of 8.9%. He has gained 5 kg, has two episodes of sweating and confusion before lunch each week, and his eGFR is 62.",
       "questions": [
         {
-          "question": "Which of her current medications must be immediately discontinued given her laboratory findings?",
-          "answer": "Metformin—due to her elevated serum creatinine (1.9 mg/dL) and renal impairment, which places her at a severe risk for lactic acidosis."
+          "question": "Which drug is most likely responsible for the pre-lunch episodes?",
+          "answer": "Glimepiride: a long acting secretagogue releasing insulin regardless of the glucose level, with the peak falling before lunch."
         },
         {
-          "question": "What is the primary mechanism of action of Metformin on cellular energy metabolism?",
-          "answer": "It activates AMPK (AMP-activated protein kinase), leading to the downregulation of hepatic gluconeogenesis and lipogenesis, increased fatty acid oxidation, and enhanced peripheral glucose uptake."
+          "question": "What would you change first, and what must be checked before adding anything?",
+          "answer": "Reduce or stop the glimepiride and review meal timing; check renal function and B12 before intensifying therapy."
         },
         {
-          "question": "Why is the combination of Sitagliptin and Exenatide pharmacologically redundant or clinically discouraged?",
-          "answer": "Both target the incretin pathway (Exenatide is a GLP-1 receptor agonist and Sitagliptin inhibits DPP-4 to raise endogenous GLP-1), providing little additional therapeutic benefit while increasing costs and side effects."
+          "question": "What would you add to improve control without more hypoglycaemia or weight gain?",
+          "answer": "A GLP-1 agonist or a DPP-4 inhibitor or an SGLT2 inhibitor, all of which add glucose lowering with little hypoglycaemia, and the GLP-1 agonist or SGLT2 inhibitor also reduces weight."
         }
       ],
       "pages": [
-        11,
-        12
+        5,
+        6,
+        8,
+        10
       ],
       "label": "AI-generated practice case"
     }
@@ -1520,100 +1874,115 @@
         "page": 1,
         "status": "explained",
         "sectionTitles": [
-          "Oral Hypoglycemic Drugs Classification and Sulfonylureas Mechanism"
+          "Six Families of Oral Antidiabetic Drugs",
+          "Sulfonylureas: Closing the Beta Cell Channel"
         ]
       },
       {
         "page": 2,
         "status": "explained",
         "sectionTitles": [
-          "Sulfonylureas Cellular Pathway and Pharmacokinetics"
+          "Sulfonylureas: Closing the Beta Cell Channel"
         ]
       },
       {
         "page": 3,
         "status": "explained",
         "sectionTitles": [
-          "Sulfonylureas Cellular Pathway and Pharmacokinetics"
+          "Sulfonylureas: Kinetics, Uses and Secondary Failure"
         ]
       },
       {
         "page": 4,
         "status": "explained",
         "sectionTitles": [
-          "Sulfonylureas Adverse Effects, Drug Interactions, and Specific Agents"
+          "Sulfonylureas: Adverse Effects and Interactions",
+          "Choosing Among the Sulfonylureas"
         ]
       },
       {
         "page": 5,
         "status": "explained",
         "sectionTitles": [
-          "Non-Sulfonylureas (Meglitinides) and Biguanides (Metformin)"
+          "Meglitinides: Secretagogues Built for the Meal",
+          "Metformin: The Liver, AMPK and Insulin Sensitivity"
         ]
       },
       {
         "page": 6,
         "status": "explained",
         "sectionTitles": [
-          "PPARgamma Activators (Thiazolidinediones)"
+          "Metformin: Gut Effects, Lactic Acidosis and Contraindications",
+          "Thiazolidinediones: PPAR Gamma and Gene Expression"
         ]
       },
       {
         "page": 7,
         "status": "explained",
         "sectionTitles": [
-          "Thiazolidinediones Therapeutic Uses and Adverse Reactions"
+          "Thiazolidinediones: PPAR Gamma and Gene Expression",
+          "Thiazolidinediones: Fluid, Heart Failure and Bone"
         ]
       },
       {
         "page": 8,
         "status": "explained",
         "sectionTitles": [
-          "Glucagon-Like Peptide-1 (GLP-1) Agonists and DPP-4 Overview"
+          "The Incretin Effect and the GLP-1 Agonists"
         ]
       },
       {
         "page": 9,
         "status": "explained",
         "sectionTitles": [
-          "Dipeptidyl Peptidase-4 (DPP-4) Inhibitors and Alpha-Glucosidase Inhibitors"
+          "The Incretin Effect and the GLP-1 Agonists",
+          "DPP-4 Inhibitors: Protecting the Body Own GLP-1",
+          "Alpha Glucosidase Inhibitors, SGLT2 Inhibitors and Pramlintide"
         ]
       },
       {
         "page": 10,
         "status": "explained",
         "sectionTitles": [
-          "SGLT2 Inhibitors, Pramlintide, and Complementary Medicine"
+          "Alpha Glucosidase Inhibitors, SGLT2 Inhibitors and Pramlintide"
         ]
       },
       {
         "page": 11,
         "status": "explained",
         "sectionTitles": [
-          "Clinical Case Review Questions Part Five"
+          "Working Through the Slide Questions"
         ]
       },
       {
         "page": 12,
         "status": "explained",
         "sectionTitles": [
-          "Clinical Case Review Questions Part Six"
+          "Working Through the Slide Questions"
         ]
       }
     ],
     "explained": 12,
-    "warned": 0,
+    "warned": 1,
     "missing": 0,
     "clampedPages": 0,
     "figureCheck": {
-      "checked": 5,
-      "missingLabels": [
-        5,
-        6,
-        9,
-        10,
-        11
-      ]
+      "checked": 3,
+      "missingLabels": []
+    },
+    "arabicGloss": {
+      "turns": 165,
+      "glossedTurns": 138,
+      "inBand": true
+    },
+    "arabicShare": 0.828,
+    "arabicMeasure": {
+      "arabicWords": 3041,
+      "englishWords": 631,
+      "arabicSharePercent": 82.8,
+      "spokenWords": 3672,
+      "estimatedMinutes": 24.5,
+      "method": "token count: Arabic-script words against Latin-script words"
     }
   }
 }
