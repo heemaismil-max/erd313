@@ -79,5 +79,85 @@ def p8():
             seen[q['n']]=1
     report(8,'question numbers unique per lecture',f)
 AREAS={1:p1,2:p2,3:p3,4:p4,5:p5,6:p6,7:p7,8:p8}
-want=[int(a) for a in sys.argv[1:] if a.isdigit()] or sorted(AREAS)
-for n in want: AREAS[n]()
+
+# --- passes 9, 10, 14, 16, 19 (added during the night) -----------------------
+def _norm(t):
+    t = str(t or '').lower()
+    t = re.sub(r'^\s*\d+[.):\-]?\s*', '', t)
+    return re.sub(r'[^a-z0-9\u0600-\u06ff]+', ' ', t).strip()
+
+def p9():
+    groups = {}
+    for s, q in QS:
+        groups.setdefault(_norm(q.get('prompt')), []).append((s, q))
+    dup = {k: v for k, v in groups.items() if k and len(v) > 1}
+    unlabelled = [(v[0][0] + ':' + v[0][1]['n'], len(v)) for k, v in dup.items()
+                  if not any(x[1].get('dupOf') for x in v)]
+    report(9, 'duplicates and their labels', unlabelled[:41],
+           '%d clusters over %d items; %d clusters carry no dupOf link' % (
+               len(dup), sum(len(v) for v in dup.values()), len(unlabelled)))
+
+def p10():
+    f = []
+    for s, q in QS:
+        if not q.get('own'):
+            continue
+        blob = ' '.join((q.get('details') or []) + [q.get('correction') or ''])
+        if not re.search(r'solved|AI|site|site\'s own|from the handout|handout', blob, re.I):
+            f.append('%s:%s own answer with no note saying the site wrote it' % (s, q['n']))
+    report(10, 'provenance labels', f, '%d own answers' % sum(1 for s, q in QS if q.get('own')))
+
+def p14():
+    idx = json.load(open(os.path.join(DATA, 'index.csv'), encoding='utf-8'))
+    f = []
+    for stem, o in files.items():
+        # the index counts the questions a student can actually meet: incomplete items are out
+        # the index counts what a student can meet: no incomplete items, and no lecture-notice cards
+        gradable = [q for q in o['questions'] if not q.get('incomplete') and not q.get('meta')]
+        if idx['lectures'].get(stem, {}).get('n') != len(gradable):
+            f.append('%s: index says %r, file has %d gradable' % (stem, idx['lectures'].get(stem, {}).get('n'), len(gradable)))
+    tot = idx['counts']['entries']
+    if tot != len(QS):
+        f.append('index total %d, files hold %d' % (tot, len(QS)))
+    report(14, 'displayed numbers vs files', f, '%d entries, %d unique' % (tot, idx['counts']['unique']))
+
+def p16():
+    f = []
+    html = open('index.html', encoding='utf-8').read()
+    sw = open('sw.js', encoding='utf-8').read()
+    hv = set(re.findall(r'\?v=(\d+)', html))
+    sv = re.search(r"erd313-v(\d+)", sw)
+    if not sv:
+        f.append('no version in the worker cache name')
+    elif hv != {sv.group(1)}:
+        f.append('index.html asks for v%s, the worker caches v%s' % (sorted(hv), sv.group(1)))
+    if 'no-store' not in sw:
+        f.append('the data rule is not stale-while-revalidate')
+    report(16, 'service worker and versioning', f, 'page v%s, worker v%s' % (sorted(hv), sv.group(1) if sv else '?'))
+
+def p19():
+    f = []
+    blob = ''.join(open(x, encoding='utf-8').read() for x in glob.glob('*.js'))
+    if re.search(r'service_role|serviceRole|SUPABASE_SERVICE', blob):
+        f.append('a service-role key appears in the bundle')
+    for m in set(re.findall(r'eyJ[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{10,}', blob)):
+        role = 'anon'
+        try:
+            import base64
+            payload = m.split('.')[1]
+            payload += '=' * (-len(payload) % 4)
+            role = json.loads(base64.urlsafe_b64decode(payload)).get('role', '?')
+        except Exception:
+            pass
+        if role != 'anon':
+            f.append('a JWT with role %r is in the bundle' % role)
+    priv = open('PrivacyPage-37H4Z7EJ.js', encoding='utf-8').read()
+    if 'If you sign in with Google' in priv:
+        f.append('the privacy page still describes a Google sign-in')
+    report(19, 'accounts, secrets, privacy page', f, 'one public anon key expected')
+AREAS.update({9: p9, 10: p10, 14: p14, 16: p16, 19: p19})
+
+if __name__ == '__main__':
+    want = [int(a) for a in sys.argv[1:] if a.isdigit()] or sorted(AREAS)
+    for n in want:
+        AREAS[n]()
