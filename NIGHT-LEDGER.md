@@ -565,3 +565,14 @@ Each line is one pass with its own area, its own check and its own verdict. `scr
 - **not done**: making the existing "Keep your progress" note appear at the moment of failure rather than only at load. The bar carries the instruction instead, which needs no new component.
 | 26 | Storage that fails mid-session | any lecture, signed out | open the console and fill the quota (`for(let i=0;i<200;i++)localStorage.setItem('x'+i,'y'.repeat(500000))`), then make one note | the bar stops saying "Saved here" and shows the Arabic warning naming the backup route |
 | 27 | One rejected change no longer blocks the rest | a signed-in account, a note longer than ~8,000 Arabic characters | save the long note, then tick a lecture | the tick reaches the server (check on a second device) while the long note is held back; nothing else stalls |
+
+### Passes 9, 10, 14, 16 and 19 (second rotation batch)
+| Pass | Area | Found | Changed | Verified |
+|------|------|-------|---------|----------|
+| 9 | Duplicates and their labels | 313 duplicate clusters over 660 items; every one carries a label — `dupOf` inside a lecture, `appearedIn` across lectures | none needed | script, re-runnable |
+| 10 | Provenance labels | 205 of the 208 answers the site wrote itself never said so | round 8 added one line to each: the source gives no usable key, this answer is the site's own, checked against the handout | script now clean |
+| 14 | Displayed numbers against the files | my first version of the check was wrong, not the data: the index counts what a student can meet, so it excludes 21 incomplete items and 4 lecture-notice cards | the check, not the data | script clean: 4554 / 4206 |
+| 16 | Service worker and versioning | clean: page asks for v334, the worker caches v334, the data rule is stale-while-revalidate | sw.js earlier tonight | script |
+| 19 | Accounts, secrets, privacy page | clean: no service-role key, the only JWT is the public anon key, no Google sign-in left on the privacy page | privacy page earlier tonight | script |
+
+Pass 11 and 12 (Arabic explanations) and pass 13 (recordings against their text) belong to the Arabic-and-audio lane by the boundary set at 01:12, so they are not mine to run.

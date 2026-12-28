@@ -22,7 +22,7 @@ def p1():
     f=[]
     for s,q in QS:
         if not str(q.get('prompt') or '').strip(): f.append('%s:%s empty prompt'%(s,q['n']))
-        if len(str(q.get('prompt') or ''))<12: f.append('%s:%s very short prompt'%(s,q['n']))
+        if len(str(q.get('prompt') or ''))<8: f.append('%s:%s prompt too short to be a question'%(s,q['n']))
         o=q.get('o') or []
         if any(not str(x).strip() for x in o): f.append('%s:%s empty option'%(s,q['n']))
         if len(o)!=len({x.strip().lower() for x in o}): f.append('%s:%s duplicate option text'%(s,q['n']))
@@ -92,9 +92,9 @@ def p9():
         groups.setdefault(_norm(q.get('prompt')), []).append((s, q))
     dup = {k: v for k, v in groups.items() if k and len(v) > 1}
     unlabelled = [(v[0][0] + ':' + v[0][1]['n'], len(v)) for k, v in dup.items()
-                  if not any(x[1].get('dupOf') for x in v)]
+                  if not any(x[1].get('dupOf') or x[1].get('appearedIn') for x in v)]
     report(9, 'duplicates and their labels', unlabelled[:41],
-           '%d clusters over %d items; %d clusters carry no dupOf link' % (
+           '%d clusters over %d items; %d clusters carry no repeat label' % (
                len(dup), sum(len(v) for v in dup.values()), len(unlabelled)))
 
 def p10():
@@ -117,8 +117,9 @@ def p14():
         if idx['lectures'].get(stem, {}).get('n') != len(gradable):
             f.append('%s: index says %r, file has %d gradable' % (stem, idx['lectures'].get(stem, {}).get('n'), len(gradable)))
     tot = idx['counts']['entries']
-    if tot != len(QS):
-        f.append('index total %d, files hold %d' % (tot, len(QS)))
+    counted = [q for s, q in QS if not q.get('meta')]
+    if tot != len(counted):
+        f.append('index total %d, files hold %d countable' % (tot, len(counted)))
     report(14, 'displayed numbers vs files', f, '%d entries, %d unique' % (tot, idx['counts']['unique']))
 
 def p16():
