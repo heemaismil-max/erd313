@@ -43,6 +43,8 @@ def main(argv):
     seen_numbers = {}
     mcq = written = 0
     unkeyed = []
+    meta = []
+    incomplete = []
     for stem in sorted(bank):
         obj = bank[stem]
         qs = obj.get("questions")
@@ -54,6 +56,11 @@ def main(argv):
             warnings.append(f"{stem}: no slideTexts for its own lecture")
         for q in qs:
             where = f"{stem}:{q.get('n')}"
+            if q.get("meta"):
+                meta.append(where)
+                continue
+            if q.get("incomplete"):
+                incomplete.append(where)
             n = q.get("n")
             if not isinstance(n, str) or not n.strip():
                 errors.append(f"{where}: question number is not a string")
@@ -111,7 +118,7 @@ def main(argv):
     for key in ("total", "lectures", "sets", "bySrc", "byPaper", "counts"):
         if index_file.get(key) != index_now.get(key):
             errors.append(f"index.csv: {key} does not match the lecture files")
-    if index_file.get("total") != len(seen_numbers):
+    if index_file.get("total") != len(seen_numbers) - len(meta):
         errors.append(f"index.csv: total {index_file.get('total')} but the files hold {len(seen_numbers)}")
     if sum(index_now["sets"].values()) != index_now["total"]:
         errors.append("index: sets do not add up to the total")
@@ -151,6 +158,8 @@ def main(argv):
               f"{totals['writtenWithoutArabic']} written do not")
         print(f"  sets                {len(index_now['sets'])} labels, {index_now['total']} questions")
         print(f"  byPaper labels      {len(index_now['byPaper'])}")
+        print(f"  lecture notices     {len(meta)} kept out of the bank and out of every total")
+        print(f"  incomplete items    {len(incomplete)} visible in their lecture, kept out of every pool")
         for where in unkeyed:
             print(f"  unkeyed on purpose  {where} — {UNKEYED[where]}")
         for w in warnings:

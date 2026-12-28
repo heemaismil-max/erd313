@@ -46,10 +46,18 @@ def load():
     return bank
 
 
-def questions(bank):
-    """Every question in the bank as (lecture id, question)."""
+def questions(bank, include_meta=False):
+    """Every question in the bank as (lecture id, question).
+
+    Questions flagged "meta" are lecture notices that ended up in the paper
+    ("Which material is the required one for lecture 38?"). They stay in the
+    file so nothing is lost, but they are not questions: every count and every
+    pool leaves them out.
+    """
     for stem in bank:
         for q in bank[stem].get("questions") or []:
+            if q.get("meta") and not include_meta:
+                continue
             yield stem, q
 
 
@@ -97,7 +105,7 @@ def build_index(bank):
     by_paper = {}
     total = 0
     for stem in sorted(bank):
-        qs = bank[stem].get("questions") or []
+        qs = [q for q in (bank[stem].get("questions") or []) if not q.get("meta")]
         slides = bank[stem].get("slideTexts") or {}
         lectures[stem] = {"n": len(qs), "slides": len(slides.get(stem) or [])}
         total += len(qs)
@@ -151,7 +159,7 @@ def coverage(bank):
     missing_explanation = {}
     missing_arabic = {}
     for stem in sorted(bank):
-        qs = bank[stem].get("questions") or []
+        qs = [q for q in (bank[stem].get("questions") or []) if not q.get("meta")]
         row = {"n": len(qs), "mcq": 0, "written": 0, "noExplanation": 0, "noArabic": 0}
         for q in qs:
             mcq = bool(q.get("o"))
