@@ -1,5 +1,5 @@
 import { b as Nav } from "./chunk-WACCGVJN.js";
-import { a as LECTURES, p as QUESTIONS } from "./chunk-M2LNCUF7.js";
+import { a as LECTURES, p as QUESTIONS } from "./chunk-3HXJ6VQA.js";
 import "./chunk-FTMXYBW2.js";
 import { a as Page, c as Section } from "./chunk-P6RPZQG3.js";
 import { b as interop, c as reactModule, d as jsxModule } from "./chunk-4XIOJDVN.js";

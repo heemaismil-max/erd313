@@ -164,10 +164,11 @@ def main(argv):
         print(f"  Arabic              {totals['withArabic']} have it, "
               f"{totals['mcqWithoutArabic']} multiple choice and "
               f"{totals['writtenWithoutArabic']} written do not")
-        print(f"  sets                {len(index_now['sets'])} labels, {index_now['total']} questions")
+        gradable = index_now["total"] - index_now["counts"]["incomplete"]
+        print(f"  sets                {len(index_now['sets'])} labels holding {gradable} gradable questions")
         print(f"  byPaper labels      {len(index_now['byPaper'])}")
         print(f"  lecture notices     {len(meta)} kept out of the bank and out of every total")
-        print(f"  incomplete items    {len(incomplete)} visible in their lecture, kept out of every pool")
+        print(f"  incomplete items    {len(incomplete)} kept out of every pool and every set, still in the total")
         for where in unkeyed:
             print(f"  unkeyed on purpose  {where} — {UNKEYED[where]}")
         for w in warnings:
