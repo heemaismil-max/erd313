@@ -10,7 +10,7 @@
     "sha256": "5117d0339a46434301c4f34c0f75e0121b6a3da6f0c2dff454e3e23ae17e0d2d",
     "mode": "mastery",
     "format": "dialogue",
-    "language": "en",
+    "language": "ar+en",
     "doctor": "Dr. Maggie Abdallah",
     "number": 59,
     "narrationLanguages": [
@@ -699,12 +699,6 @@
         },
         {
           "speaker": "teacher",
-          "text": "Terms: cataract, cochlear defect, patent ductus arteriosus, pulmonary artery stenosis, microcephaly, IgM.",
-          "page": 6,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
           "text": "Terms: cataract, cochlear defect, patent ductus arteriosus, microcephaly, MMR.",
           "page": 6,
           "lang": "en"
@@ -733,11 +727,11 @@
         "durationSeconds": 133.5,
         "bytes": 534573
       },
-      "arabicShare": 0.822,
+      "arabicShare": 0.856,
       "arabicMeasure": {
-        "spokenWords": 303,
-        "arabicSharePercent": 82.2,
-        "estimatedSeconds": 126.2,
+        "spokenWords": 291,
+        "arabicSharePercent": 85.6,
+        "estimatedSeconds": 121.2,
         "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
       }
     },
@@ -1709,16 +1703,16 @@
       "missingLabels": []
     },
     "arabicGloss": {
-      "turns": 146,
+      "turns": 145,
       "glossedTurns": 119,
       "inBand": true
     },
-    "arabicShare": 0.836,
+    "arabicShare": 0.839,
     "arabicMeasure": {
       "arabicWords": 2688,
-      "englishWords": 527,
-      "arabicSharePercent": 83.6,
-      "spokenWords": 3215,
+      "englishWords": 515,
+      "arabicSharePercent": 83.9,
+      "spokenWords": 3203,
       "estimatedMinutes": 21.4,
       "method": "token count: Arabic-script words against Latin-script words"
     }

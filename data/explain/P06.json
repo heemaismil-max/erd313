@@ -10,7 +10,7 @@
     "sha256": "62e5688fa7162be6dc902f5fd17c1437c75e4ce8d6b57f272b06c04fb5c9c3f1",
     "mode": "mastery",
     "format": "dialogue",
-    "language": "en",
+    "language": "ar+en",
     "doctor": "Prof. Adel A. Gomaa",
     "number": 32,
     "narrationLanguages": [
@@ -730,7 +730,7 @@
         },
         {
           "speaker": "teacher",
-          "text": "والرسم في صفحة سبعة بيقارن شكل المنحنيات: ال rapid analogues بتغطي أربع لست ساعات، وال regular ست لعشر، وال NPH اتناشر لعشرين، وال ultralente تمنتاشر لأربعة وعشرين، وال glargine عشرين لستة وعشرين.",
+          "text": "والرسم في صفحة سبعة بيقارن شكل المنحنيات: ال rapid analogues بتغطي أربع لست ساعات، وال regular ست لعشر، وال NPH اتناشر لعشرين، وال ultralente تمنتاشر لأربعة وعشرين، وال glargine عشرين لستة وعشرين. وخد بالك إن الجدول في صفحة ستة كتب glargine عشرين لأربعة وعشرين ساعة، والرسم هنا بيقول عشرين لستة وعشرين. الاتنين في نفس المحاضرة والفرق في آخر المدة، فلو السؤال قال من الجدول جاوب عشرين لأربعة وعشرين، ولو قال من الرسم جاوب عشرين لستة وعشرين.",
           "page": 7,
           "lang": "ar"
         },
@@ -785,14 +785,14 @@
       ],
       "audio": {
         "file": "P06-s07.mp3",
-        "durationSeconds": 146.6,
-        "bytes": 586701
+        "durationSeconds": 173.4,
+        "bytes": 694029
       },
       "arabicShare": 1.0,
       "arabicMeasure": {
-        "spokenWords": 345,
+        "spokenWords": 389,
         "arabicSharePercent": 100.0,
-        "estimatedSeconds": 143.8,
+        "estimatedSeconds": 162.1,
         "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
       }
     },
@@ -956,20 +956,8 @@
   ],
   "warnings": [
     {
-      "page": 2,
-      "issue": "Slide spelling error: 'glucose-6-phhosphate' for glucose-6-phosphate. The narration says the correct form, glucose six phosphate, and does not repeat the misspelling."
-    },
-    {
       "page": 3,
       "issue": "The slides contradict each other on glucagon: the figure on page 2 lists it among insulin stimulants, while the text on page 3 says it inhibits insulin. Physiologically it stimulates insulin release. The narration names page 3 as the odd one out and tells the student to answer from the page 2 figure, and it notes that arginine and somatostatin are the true exceptions to the reciprocity rule."
-    },
-    {
-      "page": 4,
-      "issue": "Slide spelling error: 'somatostatine' for somatostatin, in the sentence on the two exceptions to the reciprocal rule. The narration says somatostatin."
-    },
-    {
-      "page": 6,
-      "issue": "Two slide spelling errors in the kinetics table: 'Aspartat' for aspart, and 'Actrapi' for Actrapid. The narration says aspart and calls regular insulin by its class name rather than the brand."
     },
     {
       "page": 7,
@@ -1258,13 +1246,13 @@
       "glossedTurns": 85,
       "inBand": true
     },
-    "arabicShare": 0.845,
+    "arabicShare": 0.847,
     "arabicMeasure": {
-      "arabicWords": 2422,
-      "englishWords": 445,
-      "arabicSharePercent": 84.5,
-      "spokenWords": 2867,
-      "estimatedMinutes": 19.1,
+      "arabicWords": 2465,
+      "englishWords": 446,
+      "arabicSharePercent": 84.7,
+      "spokenWords": 2911,
+      "estimatedMinutes": 19.4,
       "method": "token count: Arabic-script words against Latin-script words"
     }
   }

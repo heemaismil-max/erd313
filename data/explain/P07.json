@@ -10,7 +10,7 @@
     "sha256": "5146668b113c8a69c01f3d2b7d6853cedee8994cd903255473b699135a64c029",
     "mode": "mastery",
     "format": "dialogue",
-    "language": "en",
+    "language": "ar+en",
     "doctor": "Prof. Adel A. Gomaa",
     "number": 33,
     "narrationLanguages": [
@@ -1490,7 +1490,7 @@
         },
         {
           "speaker": "teacher",
-          "text": "جوزات غلط. ال biguanide مش بيقفل القناة، ده بيشتغل على الكبد. وال alpha glucosidase inhibitor مش بيزود إفراز ال insulin، ده بيقلل امتصاص الكاربوهيدرات. وال thiazolidinedione مش بيمنع الامتصاص، ده بيشتغل على PPAR gamma.",
+          "text": "جوزات غلط، وكل واحدة فيهم حاطة الدوا مع شغل دوا تاني. ال A، ال DPP-4 inhibitor، مكتوب إنه بيثبط تكسير الكاربوهيدرات المعقدة، وده مش شغله: هو بيثبط الإنزيم اللي بيكسر ال incretins، ال GLP-1 وال GIP، فبيخليهم يفضلوا فترة أطول في الجسم. اللي بيقسّم الكاربوهيدرات ويمنع امتصاصها هو ال acarbose، فالاختيار ده بيبدّل الشغل. وال B، ال glinide، مكتوب إنه بيزود حساسية ال insulin، وده برضه مش شغله: ال glinides بيقفلوا نفس قناة البوتاسيوم الحساسة لل ATP في خلية beta زي ال sulfonylureas، فبيزودوا الإفراز، وزيادة الحساسية شغل ال glitazones. وال D، ال thiazolidinedione، مكتوب إنه بيقلل تصنيع الجلوكوز في الكبد، وده شغل ال metformin مش شغلهم: هم PPAR gamma agonists وبيزودوا حساسية ال insulin. فباقي ال C، ال sulfonylurea مع زيادة إفراز ال insulin، وهي اللي بتقفل قناة البوتاسيوم في خلية beta وبتزود الإفراز، فالجوزة دي هي الصح.",
           "page": 11,
           "lang": "ar"
         },
@@ -1502,13 +1502,25 @@
         },
         {
           "speaker": "teacher",
-          "text": "أيوه، والإجابة هي ال metformin. لأن الدوا بيتخرج عن طريق الكلى زي ما هو، ولو الفلترة واطية بيتراكم وخطر ال lactic acidosis بيزيد. ولاحظ إن السؤال بيسأل عن وظيفة عضو، مش عن اسم دوا.",
+          "text": "أيوه، والإجابة هي ال metformin. لأن الدوا بيتخرج عن طريق الكلى زي ما هو، ولو الفلترة واطية بيتراكم وخطر ال lactic acidosis بيزيد.",
           "page": 11,
           "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "Third question: woman of sixty four, heart failure, poor choice.",
+          "text": "والسؤال التالت في صفحة حداشر مش سؤال عن دوا واحد بعينه، ده سؤال مطابقة: كل اختيار فيه دوا ومعاه أثر جانبي، وانت تختار الجوزة الصح. والاستنتاج هنا إن الإجابة هي D، ال liraglutide مع ال pancreatitis. وده الصح لأن ال GLP-1 receptor agonists زي ال liraglutide معروف عنهم إنهم بيزودوا خطر التهاب البنكرياس، فالأثر ده بيخص الدوا نفسه. والتلاتة التانيين مقلوبين: ال canagliflozin متحطوط مع ال lactic acidosis، وده أثر ال metformin مش أثر ال SGLT2 inhibitor. وال metformin متحطوط مع ال urinary infection، وده أثر ال SGLT2 inhibitors لأنهم بيطلعوا الجلوكوز في البول فالعدوى بتبقى في المسالك البولية. وال nateglinide متحطوط مع ال heart failure، وده أثر ال glitazones يعني ال thiazolidinediones لأنهم بيعملوا احتباس سوائل. فالقاعدة اللي تحل بيها أي سؤال زي ده: الأثر لازم يكون بتاع نفس الدوا، ولو الأثر بتاع دوا تاني يبقى الاختيار غلط.",
+          "page": 11,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "والحالة اللي في صفحة حداشر: ست عندها اتنين وتلاتين سنة، حامل في الأسبوع التامن والعشرين، والسكر عندها عالي بشكل واضح. والاختيارات glyburide و insulin glargine و NPH insulin و liraglutide و metformin. واللي أنا مرجّحه إن الإجابة هي ال insulin، مش أي دوا فموي، والشريحة نفسها ما بتحسمش الاختيار، فده استنتاجي أنا. والسبب إن الحمل هو الحالة اللي فيها ال oral agents بتتساب: ال metformin بيعدي المشيمة، وال liraglutide ما لوش بيانات أمان في الحمل، فمفيش سبب تختار دوا فموي وانت عندك insulin ما بيعديش المشيمة. وبين الاتنين اللي في الاختيارات، الاختيار هو ال NPH insulin، يعني الاختيار C، لأنه ال basal insulin اللي عنده أطول تاريخ أمان في الحمل والدراسات عليه أكتر، أما ال glargine فالبيانات بتاعته في الحمل لسه محدودة، فمش هو الاختيار الأول في سؤال زي ده. وفي حالة زي دي، مع سكر عالي بشكل واضح، ال insulin هو الخط الأول مش الدوا الفموي. والقاعدة اللي تاخدها: في الحمل ال insulin هو اللي بيتحكم في السكر، وال oral agents بتتأجل لما بعد الولادة.",
+          "page": 11,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "Question four: woman of sixty four, heart failure, poor choice.",
           "page": 12,
           "lang": "en"
         },
@@ -1519,14 +1531,26 @@
           "lang": "ar"
         },
         {
-          "speaker": "student",
-          "text": "فالطريقة في التلاتة واحدة؟",
+          "speaker": "teacher",
+          "text": "والسؤال الخامس عن ال insulin glargine، وأي جملة فيه صح. والاستنتاج هنا إن الإجابة هي B، إنه peakless insulin، لأنها الجملة الوحيدة اللي كلها صح: ال glargine هو ال basal insulin اللي ملهوش قمة، ومدة مفعوله الطويلة جاية من إنه بيتحقن في صورة حمضية، ولما يخش الأنسجة تحت الجلد عند ال pH الطبيعي بيعمل microprecipitates، وبعد كده بيتحلل ويتحرر منه ال insulin بالتدريج. أما C، اللي بتقول إن المدة الطويلة بسبب الانفصال البطيء عن الألبومين، فدي بتوصف ال detemir مش ال glargine، وعلشان كده هي الفخ في السؤال. و A غلط لأنه basal مش postprandial، و D غلط لأنه بيتستخدم عادي مع ال lispro وال glulisine في نظام ال basal bolus، و E بتقول إنه ممكن يتاخد intravenous في الطوارئ، وده غلط: ال glargine subcutaneous بس وما ينفعش يتاخد intravenous خالص، وال insulin اللي بيتاخد intravenous في الطوارئ هو ال short acting أو ال regular، مش ال glargine.",
           "page": 12,
           "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "وطريقة الحل في التلات أسئلة واحدة. ابدأ بالميكانيزم، وبعدها اسأل إيه العضو اللي الدوا بيعتمد عليه أو بيأذيه، وبعدها اختار. الخطوتين دول بيحلوا أغلب الأسئلة.",
+          "text": "والحالة كمّلت في صفحة اتناشر بسؤال تاني: أنهي دوا من أدويتها لازم يتوقف، وليه. واللي أنا مرجّحه إن الإجابة هي B، ال metformin، والسبب هو وظايف الكلى، والشريحة ما بتحسمش الاختيار، فده استنتاجي أنا. والقاعدة اللي خدناها في المحاضرة: ال metformin بيتخرج عن طريق الكلى زي ما هو، فلو الفلترة واطية بيتراكم وخطر ال lactic acidosis بيزيد. وأي حاجة تنزل الفلترة زي تسمم الحمل أو الجفاف بتخلي وقف ال metformin أول خطوة، مش تستنى نتيجة الكرياتينين. فالسؤال بيسأل عن العضو اللي بيحدد القرار، والكلى هنا هي السبب في وقف الدوا.",
+          "page": 12,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "فالطريقة في الخمسة واحدة؟",
+          "page": 12,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "وطريقة الحل في الخمس أسئلة واحدة. ابدأ بالميكانيزم، وبعدها اسأل إيه العضو اللي الدوا بيعتمد عليه أو بيأذيه، وبعدها اختار. الخطوتين دول بيحلوا أغلب الأسئلة.",
           "page": 12,
           "lang": "ar"
         },
@@ -1569,14 +1593,14 @@
       ],
       "audio": {
         "file": "P07-s14.mp3",
-        "durationSeconds": 134.3,
-        "bytes": 537549
+        "durationSeconds": 394.9,
+        "bytes": 1580109
       },
-      "arabicShare": 0.923,
+      "arabicShare": 0.975,
       "arabicMeasure": {
-        "spokenWords": 300,
-        "arabicSharePercent": 92.3,
-        "estimatedSeconds": 125.0,
+        "spokenWords": 937,
+        "arabicSharePercent": 97.5,
+        "estimatedSeconds": 390.4,
         "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
       }
     }
@@ -1661,7 +1685,7 @@
     },
     {
       "page": 11,
-      "issue": "Slides 11 and 12 are self-test questions with no answer key printed. The closing section works the reasoning out in the narration and says so aloud; the answers are the narration's, not the professor's."
+      "issue": "Slides 11 and 12 are self-test questions with no answer key printed. The closing section works the reasoning out in the narration and says so aloud; the answers are the narration’s, not the professor’s."
     }
   ],
   "synthesis": {
@@ -1971,17 +1995,17 @@
       "missingLabels": []
     },
     "arabicGloss": {
-      "turns": 165,
-      "glossedTurns": 138,
+      "turns": 169,
+      "glossedTurns": 142,
       "inBand": true
     },
-    "arabicShare": 0.828,
+    "arabicShare": 0.83,
     "arabicMeasure": {
-      "arabicWords": 3041,
-      "englishWords": 631,
-      "arabicSharePercent": 82.8,
-      "spokenWords": 3672,
-      "estimatedMinutes": 24.5,
+      "arabicWords": 3575,
+      "englishWords": 734,
+      "arabicSharePercent": 83.0,
+      "spokenWords": 4309,
+      "estimatedMinutes": 28.7,
       "method": "token count: Arabic-script words against Latin-script words"
     }
   }

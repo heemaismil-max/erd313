@@ -1,0 +1,1158 @@
+{
+  "schemaVersion": "2.0",
+  "lecture": {
+    "id": "L16",
+    "title": "Thyroiditis and follicular adenoma",
+    "subject": "Pathology",
+    "sourceFile": "4 slide images from assets/L16",
+    "sourceKind": "images",
+    "pages": 4,
+    "sha256": "6e1701d5959d7f2e339984a08cd793bc6abaef68620937c524fcbabfe3b1d146",
+    "mode": "mastery",
+    "format": "dialogue",
+    "language": "ar+en",
+    "doctor": "Prof. Moemen Mostafa Hafez",
+    "number": 16
+  },
+  "generated": {
+    "provider": "instinct",
+    "model": "narrator-lane-D",
+    "promptVersions": {
+      "explain": "arabic-teaching.v2",
+      "synthesize": "synthesize.v1"
+    },
+    "finishedAt": "2026-12-28T02:03:52Z",
+    "requests": 0,
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "thoughtTokens": 0
+    }
+  },
+  "narration": {
+    "shape": "arabic-teaching-v2",
+    "arabicShare": 0.78,
+    "band": [
+      0.7,
+      0.85
+    ],
+    "measure": "token level: Arabic tokens / (Arabic + English tokens) over all spoken turns; English is terminology inside Arabic sentences",
+    "spokenWords": 1818,
+    "arabicWords": 1418,
+    "englishWords": 400,
+    "estSecondsTotal": 757.3,
+    "turnCount": 65,
+    "sectionShares": [
+      0.8288,
+      0.7588,
+      0.776,
+      0.7805,
+      0.7418
+    ]
+  },
+  "warnings": [
+    {
+      "page": 1,
+      "issue": "Slide text spells the antibody list 'interferone'; spoken as interferon."
+    },
+    {
+      "page": 2,
+      "issue": "Slide 2 prints 'hyperthrodism'; the correct form hyperthyroidism is the one used in this file."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Objectives and the thyroglossal duct cyst",
+      "pages": [
+        1
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "en",
+          "text": "المحاضرة ستاشر، ال thyroiditis وال follicular adenoma. الأهداف تلاتة بس، وخلينا نمسكهم من الأول: ال thyroglossal duct cyst، وال Hashimoto thyroiditis بالتفصيل، والأورام الحميدة في ال thyroid، يعني ال follicular adenoma.",
+          "page": 1,
+          "arabicWords": 20,
+          "englishWords": 11,
+          "estSeconds": 12.7
+        },
+        {
+          "speaker": "student",
+          "lang": "en",
+          "text": "ال thyroglossal duct cyst ده مشكلة في ال thyroid نفسها؟",
+          "page": 1,
+          "arabicWords": 6,
+          "englishWords": 4,
+          "estSeconds": 4.1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "لأ، هو مش مرض في ال gland. ال thyroid بتتكون في الجنين من نقطة اسمها ال foramen caecum عند قاعدة ال tongue، وبعدين تنزل في ال neck في طريق اسمه ال thyroglossal duct لحد ما تستقر قدام ال trachea. المفروض ال duct دي تقفل وتختفي خالص، فلو فضل منها جزء، ال secretions بتتجمع جواه ويعمل cyst.",
+          "page": 1,
+          "arabicWords": 44,
+          "englishWords": 12,
+          "estSeconds": 23.3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وده أشهر congenital anomaly في ال thyroid. المريض بيجي بكتلة cystic في نص ال neck، وسنه صغير، والحاجتين دول لوحدهم بيخلوك تشك من أول لحظة.",
+          "page": 1,
+          "arabicWords": 20,
+          "englishWords": 5,
+          "estSeconds": 10.4
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وبطانته بتبقى إيه؟",
+          "page": 1,
+          "arabicWords": 3,
+          "englishWords": 0,
+          "estSeconds": 1.3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "بطانته mixed: squamous epithelium أو respiratory epithelium، وجوه ال wall بتلاقي thyroid acini. الحتة دي هي اللي بتأكد التشخيص، لأنها بتقول لك إن الكيس ده أصله من نسيج ال thyroid مش من أي حاجة تانية.",
+          "page": 1,
+          "arabicWords": 26,
+          "englishWords": 9,
+          "estSeconds": 14.5
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "ولو اتلوث بكتيريا؟",
+          "page": 1,
+          "arabicWords": 3,
+          "englishWords": 0,
+          "estSeconds": 1.3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "لو دخلته عدوى بيلتهب ويبقى مؤلم، وده اللي يفرقه عن معظم تورمات ال neck التانية اللي مش بتوجع. وكمان بيتحرك مع ال swallowing، لأن ال duct مربوط بال hyoid، فالحركة دي علامة بتساعدك في العيان.",
+          "page": 1,
+          "arabicWords": 31,
+          "englishWords": 4,
+          "estSeconds": 14.7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والعلاج excision لل cyst مع الجزء الأوسط من ال hyoid. السبب إن ال duct بتمر جوه العضم، فلو سبت الجزء ده بيرجع تاني بعد شهور.",
+          "page": 1,
+          "arabicWords": 21,
+          "englishWords": 4,
+          "estSeconds": 10.5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وخلينا نفهم ليه الكيس بيطلع في النص بالظبط. ال thyroid وهي بتنزل من ال tongue بتعدي في الخط النصي لل neck، فبقايا ال duct بتبقى في النص، مش على الجنب. وده اللي يفرقه عن ال branchial cyst اللي بيطلع على جنب ال neck قدام ال sternocleidomastoid. فلو السؤال قال midline، فكر في thyroglossal، ولو قال lateral، فكر في branchial.",
+          "page": 1,
+          "arabicWords": 47,
+          "englishWords": 12,
+          "estSeconds": 24.6
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "والكيس ده بيكبر مع الوقت؟",
+          "page": 1,
+          "arabicWords": 5,
+          "englishWords": 0,
+          "estSeconds": 2.1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "أيوه، لأنه بيتجمع فيه إفراز الخلايا المبطنة له، فبيكبر بالتدريج، وممكن يبقى كبير لدرجة إنه يبان كتلة واضحة وقت الكلام أو البلع. وفيه نسبة منه بتتلوث وتعمل abscess، وساعتها بيبقى أحمر وسخن ومؤلم، ولازم يتصرف كالتهاب قبل ما تفكر في الجراحة.",
+          "page": 1,
+          "arabicWords": 40,
+          "englishWords": 1,
+          "estSeconds": 17.4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والحاجة اللي بتلخبط الطلبة إن السؤال بيسأل عن أشهر congenital anomaly في ال thyroid، والإجابة هي ال cyst، لكن فيه عيوب خلقية تانية زي ال ectopic thyroid و ال thyroglossal duct بقايا من غير كيس. فاقرا السؤال كويس: أشهر anomaly، ولا أشهر كتلة كيسية في النص، ولا حاجة بتتحرك مع البلع.",
+          "page": 1,
+          "arabicWords": 42,
+          "englishWords": 9,
+          "estSeconds": 21.3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وفيه فكرة تشبه الحكاية دي وتساعدك تفتكرها: تخيل ال thyroid نزلت في نفق من ال tongue لل neck، والنفق المفروض يتقفل وراها. لو فضل جزء منه مفتوح، الإفرازات بتتجمع في الجزء ده وتعمل كيس. ولو الجزء ده لازق في العضم اللي النفق بيعدي منه، وهو ال hyoid، لازم تشيل الجزء ده من العضم، وإلا النفق بيرجع يعمل كيس تاني.",
+          "page": 1,
+          "arabicWords": 55,
+          "englishWords": 4,
+          "estSeconds": 24.9
+        }
+      ],
+      "keyPoints": [
+        "Thyroglossal duct cyst is the commonest congenital anomaly of the thyroid.",
+        "It is a midline cystic neck mass in a young patient, lined by squamous or respiratory epithelium with thyroid acini in the wall.",
+        "It may become infected and painful, and it moves with swallowing because of its attachment to the hyoid.",
+        "The three objectives of the lecture are the cyst, Hashimoto thyroiditis, and the follicular adenoma."
+      ],
+      "questions": [
+        {
+          "question": "What is the commonest congenital anomaly of the thyroid?",
+          "answer": "The thyroglossal duct cyst",
+          "page": 1
+        },
+        {
+          "question": "What lines the wall of a thyroglossal duct cyst?",
+          "answer": "Squamous or respiratory epithelium, with thyroid acini in the wall",
+          "page": 1
+        },
+        {
+          "question": "Why does the cyst move with swallowing?",
+          "answer": "Because the tract is attached to the hyoid bone",
+          "page": 1
+        }
+      ],
+      "audio": {
+        "file": "L16-s01.mp3",
+        "durationSeconds": 174.7,
+        "bytes": 699213
+      },
+      "arabicShare": 0.8288,
+      "estSeconds": 183.3
+    },
+    {
+      "title": "Hashimoto thyroiditis: who gets it and why",
+      "pages": [
+        1
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ال Hashimoto thyroiditis، واسمه التاني ال chronic lymphocytic thyroiditis. ده أشهر سبب لل hypothyroidism في البلاد اللي فيها iodine كفاية، فلو ال TSH طلع عالي عند مريض عندنا، أول حاجة تفكر فيها هي دي، مش iodine deficiency.",
+          "page": 1,
+          "arabicWords": 27,
+          "englishWords": 10,
+          "estSeconds": 15.3
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "ولو مش نقص iodine، إيه اللي بيدمر ال gland؟",
+          "page": 1,
+          "arabicWords": 7,
+          "englishWords": 2,
+          "estSeconds": 3.7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "en",
+          "text": "هجوم مناعي من الجسم على نفسه. ال immune system بيعتبر خلايا ال thyroid حاجة غريبة، فبيطلع antibodies ضدها، زي anti TSH receptor antibodies و anti thyroglobulin antibodies.",
+          "page": 1,
+          "arabicWords": 16,
+          "englishWords": 11,
+          "estSeconds": 11.0
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والنتيجة إن ال epithelial cells بتتدمر بالتدريج، ومكانها بيتملي lymphocytes و fibrosis. يعني ال gland بتفضل في مكانها وبنفس الشكل، لكن شغلها بيقل سنة ورا سنة لحد ما تقف.",
+          "page": 1,
+          "arabicWords": 24,
+          "englishWords": 5,
+          "estSeconds": 12.1
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وإيه طرق موت الخلية بالظبط؟",
+          "page": 1,
+          "arabicWords": 5,
+          "englishWords": 0,
+          "estSeconds": 2.1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "تلات طرق، والامتحان بيحبها. الأول إن ال antibody بترتبط على سطح ال epithelial cell وتعطلها. التاني خلايا ال CD8 cytotoxic T cells بتموت الخلية مباشرة. والتالت ال cytokines زي ال interferon بتقتلها بالبطء.",
+          "page": 1,
+          "arabicWords": 24,
+          "englishWords": 9,
+          "estSeconds": 13.7
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "ومين بيجيله؟",
+          "page": 1,
+          "arabicWords": 2,
+          "englishWords": 0,
+          "estSeconds": 0.9
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "سن خمسة وأربعين لخمسة وستين، والستات أكتر بكتير، النسبة عشرة لواحد. وفيه genetic basis، فلو فيه حالة في العيلة أو مرض autoimmune تاني، الشك بيزيد. والخط اللي السلايد عايزك تقوله بصوت عالي هو progressive destruction لل epithelial cells، واللي بيحل محلها lymphocytes و fibrosis.",
+          "page": 1,
+          "arabicWords": 35,
+          "englishWords": 9,
+          "estSeconds": 18.4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وسؤال مهم: ليه ال immune system بيهاجم ال gland أصلاً؟ لأن الجسم فقد ال tolerance للأنتيجينات بتاعتها، والأنتيجينات دي طبيعية ومش غريبة، لكن جهاز المناعة بقى بيقراها كأنها خطر. وفيه genetic predisposition، وفيه عوامل بيئية بتساعد، وده اللي يفسر إن المرض بيظهر في عائلات، وبيصاحب أمراض autoimmune تانية زي pernicious anemia و Addison's disease.",
+          "page": 1,
+          "arabicWords": 43,
+          "englishWords": 11,
+          "estSeconds": 22.5
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وال antibodies دي بنقيسها إزاي؟",
+          "page": 1,
+          "arabicWords": 4,
+          "englishWords": 1,
+          "estSeconds": 2.1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "أشهرها anti thyroglobulin و anti thyroid peroxidase، والتانية دي هي الأكثر حساسية في Hashimoto. والمهم إن وجودها مش معناه إن المريض hypothyroid دلوقتي، لأنها بتسبق القصور بسنين، فممكن تلاقيها عالية وال TSH طبيعي. وده اللي يخلي المتابعة بال TSH أهم من متابعة ال antibodies.",
+          "page": 1,
+          "arabicWords": 34,
+          "englishWords": 10,
+          "estSeconds": 18.3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والفرق بين Hashimoto و Graves في الامتحان بيتسأل كتير، والتمييز سهل لو مسكت الاتجاه: في Hashimoto ال gland بتتدمر فبينقص الهرمون في الآخر، وفي Graves ال antibodies بتحفز ال receptor فالهرمون بيزيد بشكل دايم. فلو السؤال قال transient hyperthyroidism بعدها hypothyroidism، يبقى Hashimoto. ولو قال hyperthyroidism مستمر مع exophthalmos، يبقى Graves.",
+          "page": 1,
+          "arabicWords": 37,
+          "englishWords": 14,
+          "estSeconds": 21.1
+        }
+      ],
+      "keyPoints": [
+        "Hashimoto thyroiditis is the commonest cause of hypothyroidism where iodine intake is sufficient.",
+        "Peak age 45 to 65, with a female to male ratio of about 10 to 1.",
+        "It is autoimmune, with a suggested genetic basis.",
+        "Epithelial cell death happens by anti-thyroid antibodies binding the cell surface, CD8+ cytotoxic T cells, and cytokine mediated death such as interferon.",
+        "The overriding feature is progressive destruction of thyroid epithelial cells, replaced by lymphocytes and fibrosis."
+      ],
+      "questions": [
+        {
+          "question": "What is the commonest cause of hypothyroidism in iodine sufficient areas?",
+          "answer": "Chronic lymphocytic (Hashimoto) thyroiditis",
+          "page": 1
+        },
+        {
+          "question": "What is the female to male ratio in Hashimoto thyroiditis?",
+          "answer": "About 1 to 10, women far more affected",
+          "page": 1
+        },
+        {
+          "question": "Name the three mechanisms of epithelial cell death in Hashimoto thyroiditis.",
+          "answer": "Anti-thyroid antibody binding, CD8+ cytotoxic T cell killing, and cytokine mediated death such as interferon",
+          "page": 1
+        }
+      ],
+      "audio": {
+        "file": "L16-s02.mp3",
+        "durationSeconds": 165.3,
+        "bytes": 661581
+      },
+      "arabicShare": 0.7588,
+      "estSeconds": 141.3
+    },
+    {
+      "title": "Hashimoto: gross and microscopic pathology, and the clinical course",
+      "pages": [
+        2
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "السلايد التاني فيه ال pathology وبعدها ال clinical course، وهنا بيقع معظم الدرجات، لأن الصورة بتتغير مع الوقت.",
+          "page": 2,
+          "arabicWords": 15,
+          "englishWords": 3,
+          "estSeconds": 7.5
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "ال gland شكلها بيبقى إيه بالعين المجردة؟",
+          "page": 2,
+          "arabicWords": 6,
+          "englishWords": 1,
+          "estSeconds": 2.9
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "متضخمة بشكل diffuse، يعني ال gland كلها كبيرة مش جزء منها، وغالبًا مش متماثل، ناحية أكبر من ناحية. وصلبة، ولونها greyish white، والسبب إن الالتهاب وال fibrosis ماليين ال gland.",
+          "page": 2,
+          "arabicWords": 24,
+          "englishWords": 6,
+          "estSeconds": 12.5
+        },
+        {
+          "speaker": "student",
+          "lang": "en",
+          "text": "وتحت ال microscope؟",
+          "page": 2,
+          "arabicWords": 2,
+          "englishWords": 1,
+          "estSeconds": 1.2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "en",
+          "text": "تلات حاجات بالترتيب. الأول infiltrate كتير من ال lymphocytes وال plasma cells، وفيه lymphoid follicles فيها germinal centres، ومعاها destruction لل follicles. التاني إن ال follicles اللي فضلت بتبقى خلاياها Hurthle cells، ودي خلايا كبيرة، ال cytoplasm بتاعها abundant و eosinophilic و granular.",
+          "page": 2,
+          "arabicWords": 26,
+          "englishWords": 17,
+          "estSeconds": 17.6
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "ال Hurthle cells دي خلايا جديدة دخلت ال gland؟",
+          "page": 2,
+          "arabicWords": 6,
+          "englishWords": 3,
+          "estSeconds": 3.7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "لأ، هي نفس ال epithelial cell اللي فضلت بعد الهجوم، لكن الالتهاب كبرها وخلى ال cytoplasm بتاعها غزير وحبيبي ومصبوغ بالأحمر بشدة. وعشان كده وجودها في عينة thyroid معناه Hashimoto غالبًا، ودي علامة بتفرقه عن الالتهابات التانية.",
+          "page": 2,
+          "arabicWords": 32,
+          "englishWords": 5,
+          "estSeconds": 15.5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "التالت fibrosis، وكميته بتختلف من حالة لحالة، وده اللي بيفسر إن ال gland بتفضل صلبة.",
+          "page": 2,
+          "arabicWords": 13,
+          "englishWords": 2,
+          "estSeconds": 6.3
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "والمريض بيشتكي من إيه؟",
+          "page": 2,
+          "arabicWords": 4,
+          "englishWords": 0,
+          "estSeconds": 1.7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "painless enlargement، يعني ال gland كبيرة من غير وجع، ودي أول حاجة. وفي الأول ممكن يكون euthyroid أو عنده transient hyperthyroidism، لأن ال hormone المتخزن بيتسرب في الدم بعد ما ال follicles اتكسرت.",
+          "page": 2,
+          "arabicWords": 25,
+          "englishWords": 8,
+          "estSeconds": 13.7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وبعد ما المخزون يخلص وال gland مش بتلحق، بيبقى فيه hypothyroidism. وفيه association مهم بيتسأل: زيادة incidence لل lymphoma في ال thyroid.",
+          "page": 2,
+          "arabicWords": 16,
+          "englishWords": 6,
+          "estSeconds": 9.1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وليه ال gland بتبقى صلبة ورمادية؟ لأن ال lymphocytes وال fibrosis حلوا محل ال follicles، وال fibrosis هو اللي بيدي الصلابة. فحين تلاقي gland صلبة ومتضخمة من غير وجع عند ست في وسط العمر، فكر في Hashimoto قبل أي حاجة تانية.",
+          "page": 2,
+          "arabicWords": 34,
+          "englishWords": 7,
+          "estSeconds": 17.2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وال germinal centres دي مش علامة سرطان، هي علامة نشاط مناعي. الخلايا الليمفاوية بتتجمع وتعمل follicles كاملة بمراكزها، وده اللي يخلي العينة شكلها زي lymph node. وعشان كده لازم تفرق بين ال lymphoid infiltrate وبين lymphoma: الأولى منتشرة في ال gland ومعاها follicles متبقية وخلايا Hurthle، والتانية كتلة monoclonal بتغزو ال gland.",
+          "page": 2,
+          "arabicWords": 39,
+          "englishWords": 13,
+          "estSeconds": 21.6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ونقطة الامتحان اللي بتضيع من الناس: ال hyperthyroidism هنا transient، لأنه ناتج عن تسريب هرمون متخزن، مش عن زيادة تصنيع. فلو السؤال بيقول patient كان hyperthyroid ثم بقى hypothyroid، الإجابة Hashimoto مع ال transient phase، ومش Graves. وال trap التاني إن ال gland في Hashimoto بتضمر في المراحل المتأخرة، فالضخامة ممكن تختفي وتبقى صغيرة وصلبة، وده بيخلي التشخيص بالتحليل مش بالحجم.",
+          "page": 2,
+          "arabicWords": 49,
+          "englishWords": 12,
+          "estSeconds": 25.5
+        }
+      ],
+      "keyPoints": [
+        "Grossly the gland is diffusely and often asymmetrically enlarged, firm, and greyish white.",
+        "Microscopically there is marked lymphoplasmacytic infiltration with germinal centres and follicle destruction.",
+        "Residual follicles are lined by Hurthle cells with abundant eosinophilic granular cytoplasm.",
+        "Fibrosis varies in degree.",
+        "Clinically: painless enlargement, early transient hyperthyroidism or euthyroidism, later hypothyroidism, and an increased incidence of lymphoma."
+      ],
+      "questions": [
+        {
+          "question": "What cells line the residual follicles in Hashimoto thyroiditis?",
+          "answer": "Hurthle cells, with abundant eosinophilic granular cytoplasm",
+          "page": 2
+        },
+        {
+          "question": "Why can a patient with Hashimoto thyroiditis be hyperthyroid early in the disease?",
+          "answer": "Inflammation damages follicles and stored hormone leaks into the blood",
+          "page": 2
+        },
+        {
+          "question": "Which malignancy is associated with Hashimoto thyroiditis?",
+          "answer": "Thyroid lymphoma",
+          "page": 2
+        }
+      ],
+      "audio": {
+        "file": "L16-s03.mp3",
+        "durationSeconds": 169.9,
+        "bytes": 680109
+      },
+      "arabicShare": 0.776,
+      "estSeconds": 156.1
+    },
+    {
+      "title": "Subacute granulomatous thyroiditis and Riedel thyroiditis",
+      "pages": [
+        3
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "السلايد التالت فيه thyroiditis تانية، والفرق بينها كلمة واحدة: الوجع.",
+          "page": 3,
+          "arabicWords": 9,
+          "englishWords": 1,
+          "estSeconds": 4.2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "en",
+          "text": "ال subacute granulomatous thyroiditis، أو de Quervain thyroiditis. السبب مش معروف بالظبط، لكن viral infection هو المتهم، والغالب إنه جه بعد upper respiratory infection بأسبوعين أو تلاتة.",
+          "page": 3,
+          "arabicWords": 16,
+          "englishWords": 11,
+          "estSeconds": 11.0
+        },
+        {
+          "speaker": "student",
+          "lang": "mixed",
+          "text": "وشكله تحت ال microscope؟",
+          "page": 3,
+          "arabicWords": 3,
+          "englishWords": 1,
+          "estSeconds": 1.7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "en",
+          "text": "ال affection فيها patchy، مش diffuse زي Hashimoto، وفيه granulomas من chronic inflammatory cells و giant cells. والمريض بيجي ب painful enlargement و fever، فالوجع والحرارة هما اللي يوجهوك.",
+          "page": 3,
+          "arabicWords": 16,
+          "englishWords": 13,
+          "estSeconds": 11.8
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "والزيادة المؤقتة في ال hormone دي جاية منين؟",
+          "page": 3,
+          "arabicWords": 7,
+          "englishWords": 1,
+          "estSeconds": 3.4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الالتهاب بيكسر ال follicles، فال hormone اللي كان متخزن وجاهز بيتصب في الدم مرة واحدة، فبيحصل transient hyperthyroidism. وبعدها ال gland بتتعب وبيبقى hypothyroidism. يعني نفس الالتهاب بيعمل المرحلتين ورا بعض، والسبب هنا تدمير ميكانيكي مش antibodies.",
+          "page": 3,
+          "arabicWords": 30,
+          "englishWords": 7,
+          "estSeconds": 15.5
+        },
+        {
+          "speaker": "student",
+          "lang": "en",
+          "text": "وال Riedel؟",
+          "page": 3,
+          "arabicWords": 1,
+          "englishWords": 1,
+          "estSeconds": 0.8
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "عكس كل حاجة. نادر، وال thyroid tissue بيتبدل بنسيج dense fibrosis بيمتد لل structures اللي حواليه في ال neck. ال gland painless، rock hard، ومش بتتحرك، وده اللي بيخلي شكله زي ال malignancy.",
+          "page": 3,
+          "arabicWords": 22,
+          "englishWords": 11,
+          "estSeconds": 13.6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وبيدي hypothyroidism و pressure symptoms، وسهل يتلخبط مع cancer عشان الخشونة والثبات. واللي بيحسم هو ال histopathology، مش العيان.",
+          "page": 3,
+          "arabicWords": 14,
+          "englishWords": 5,
+          "estSeconds": 7.9
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والألم في de Quervain ليه سبب واضح: الالتهاب بيمس ال capsule بتاعة ال gland، وال capsule فيها أعصاب، فأي تمدد فيها بيدي وجع، والوجع بيتنقل للأذن أو للفك. وده اللي يفسر إن المريض بييجي بوجع في ال neck وأحياناً حرارة، عكس Hashimoto اللي painless تماماً.",
+          "page": 3,
+          "arabicWords": 37,
+          "englishWords": 8,
+          "estSeconds": 18.8
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وليه بعد الالتهاب بيبقى فيه hypothyroidism؟",
+          "page": 3,
+          "arabicWords": 5,
+          "englishWords": 1,
+          "estSeconds": 2.5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "لأن الالتهاب بيدمر جزء من ال follicles، وال gland بتقدر تعوض في الأول، لكن لو التدمير كان واسع بتبقى كمية النسيج السليم مش كفاية، فالقصور بيبقى دائم في نسبة من الحالات. عشان كده لازم تتابع ال TSH بعد ما الالتهاب يهدا، مش بس تعالج الوجع.",
+          "page": 3,
+          "arabicWords": 42,
+          "englishWords": 3,
+          "estSeconds": 19.0
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وال Riedel بالرغم من إنه نادر، إلا إنه مهم عملياً، لأن ال gland بتبقى rock hard ومثبتة، والفرق بينها وبين ال carcinoma مش ممكن بالعيان. وعشان كده الجراحة هنا مش للعلاج بس، هي للتشخيص كمان، لأن لازم تستبعد ال malignancy. وفيه نسبة من حالات Riedel بتبقى مصحوبة ب fibrosis في أماكن تانية زي ال retroperitoneum، وده بيخليها حالة جهازية مش حالة غدة بس.",
+          "page": 3,
+          "arabicWords": 54,
+          "englishWords": 9,
+          "estSeconds": 26.4
+        }
+      ],
+      "keyPoints": [
+        "Subacute granulomatous (de Quervain) thyroiditis: probably viral, often after an upper respiratory infection.",
+        "It is painful, with fever, patchy granulomas, giant cells and chronic inflammatory cells.",
+        "It causes transient hyperthyroidism from spilled preformed hormone, then hypothyroidism.",
+        "Riedel thyroiditis is rare, with dense fibrosis extending beyond the gland, a painless rock hard fixed gland, hypothyroidism and pressure symptoms.",
+        "Riedel may be mistaken for malignancy."
+      ],
+      "questions": [
+        {
+          "question": "Which thyroiditis is painful and follows an upper respiratory infection?",
+          "answer": "Subacute granulomatous (de Quervain) thyroiditis",
+          "page": 3
+        },
+        {
+          "question": "What is seen microscopically in de Quervain thyroiditis?",
+          "answer": "Patchy affection with granuloma formation, chronic inflammatory cells and giant cells",
+          "page": 3
+        },
+        {
+          "question": "What makes Riedel thyroiditis easy to confuse with cancer?",
+          "answer": "A painless, rock hard, fixed gland with fibrosis extending into surrounding structures",
+          "page": 3
+        }
+      ],
+      "audio": {
+        "file": "L16-s04.mp3",
+        "durationSeconds": 151.1,
+        "bytes": 604941
+      },
+      "arabicShare": 0.7805,
+      "estSeconds": 136.6
+    },
+    {
+      "title": "Thyroid neoplasms and the follicular adenoma",
+      "pages": [
+        3,
+        4
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "آخر هدف: تصنيف أورام ال thyroid. التصنيف بسيط: benign وده ال follicular adenoma، و malignant وده ال thyroid carcinoma، والمحاضرة الجاية لل carcinomas واحدة واحدة.",
+          "page": 3,
+          "arabicWords": 17,
+          "englishWords": 8,
+          "estSeconds": 10.3
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وال adenoma ده بيحصل لمين وشكله إيه؟",
+          "page": 3,
+          "arabicWords": 6,
+          "englishWords": 1,
+          "estSeconds": 2.9
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "أكتر في ال females. كتلة واحدة، round أو oval، firm، وحواليها capsule كاملة، ونادرًا بتعدي تلاتة سنتيمتر. وأهم صفة إنه solitary nodule، يعني مفيش nodules تانية في ال gland، ودي اللي بتفرقه عن ال gland المتضخمة وعن ال gland اللي فيها أكتر من عقدة.",
+          "page": 3,
+          "arabicWords": 33,
+          "englishWords": 11,
+          "estSeconds": 18.3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وممكن يكون functional ويفرز hormone، وساعتها بنسميه toxic adenoma، والمريض بيجي ب hyperthyroidism. لكن ده الاستثناء، لأن معظمهم silent وبيتلقى بالصدفة.",
+          "page": 3,
+          "arabicWords": 15,
+          "englishWords": 6,
+          "estSeconds": 8.7
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وتحت ال microscope إيه اللي يثبت إنه حميد؟",
+          "page": 3,
+          "arabicWords": 7,
+          "englishWords": 1,
+          "estSeconds": 3.4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "تلاتة: nodule واحد، و capsule كاملة حواليه، و compressed normal thyroid tissue حواليه. والأنواع: follicles صغيرة أو متوسطة أو كبيرة فيها colloid، أو Hurthle cell type اللي أغلب خلاياه كبيرة و cytoplasm حبيبي ووردي.",
+          "page": 3,
+          "arabicWords": 22,
+          "englishWords": 12,
+          "estSeconds": 14.0
+        },
+        {
+          "speaker": "teacher",
+          "lang": "en",
+          "text": "وفيه secondary changes: cyst formation و hemorrhage. والمضاعفات: pressure symptoms لو كبر، و hyperthyroidism لو بقى toxic.",
+          "page": 4,
+          "arabicWords": 8,
+          "englishWords": 9,
+          "estSeconds": 6.9
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وأهم حاجة إنك تفرقه عن ال follicular carcinoma، والفرق مش بالشكل. الفرق إن ال carcinoma فيها capsular invasion أو vascular invasion، عشان كده ال capsule وال invasion هما اللي بنبص عليهم في العينة، وده الجسر للمحاضرة الجاية.",
+          "page": 4,
+          "arabicWords": 28,
+          "englishWords": 9,
+          "estSeconds": 15.4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وخلينا نربط المحاضرة كلها بخيط واحد. الغدة الدرقية ممكن تتأثر بالتهاب، والالتهاب أنواعه بتفرق بالوجع وبال histology: Hashimoto مناعي ومزمن و painless، de Quervain فيروسي ومؤلم و transient، Riedel ليفي ونادر وصلب. وبعد الالتهاب بييجي دور الأورام، والحميد منها هو ال adenoma، والخبيث هو ال carcinoma.",
+          "page": 4,
+          "arabicWords": 37,
+          "englishWords": 9,
+          "estSeconds": 19.2
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "فإيه اللي يخليني أشك في nodule إنه مش مجرد adenoma؟",
+          "page": 4,
+          "arabicWords": 8,
+          "englishWords": 2,
+          "estSeconds": 4.2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الحجم الكبير والسريع في النمو، والصلابة، والالتصاق بالأنسجة اللي حواليه، وأي lymph node متضخم في ال neck، وتاريخ irradiation في الطفولة. كل ده يخليك تتحرك ناحية ال carcinoma. وال adenoma في الغالب صغير، متحرك، وسطحه ناعم، ومفيش معاه lymph nodes.",
+          "page": 4,
+          "arabicWords": 32,
+          "englishWords": 8,
+          "estSeconds": 16.7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وفيه نقطة تانية مهمة للفهم: ال adenoma بيفرز هرمون لما يبقى toxic، وساعتها الأعراض بتبقى أعراض hyperthyroidism مع كتلة محسوسة، وال scan بيبين hot nodule والنسيج حواليه خامل. وده يفسر ليه ال toxic adenoma بيتميز عن ال Graves: هنا المشكلة في nodule واحد، وهناك في ال gland كلها.",
+          "page": 4,
+          "arabicWords": 37,
+          "englishWords": 11,
+          "estSeconds": 20.0
+        }
+      ],
+      "keyPoints": [
+        "Thyroid neoplasms are classified into benign (follicular adenoma) and malignant (thyroid carcinoma).",
+        "Follicular adenoma is more common in females, a round or oval firm encapsulated solitary nodule, rarely over 3 cm.",
+        "Microscopy: single nodule, complete capsule, surrounded by compressed normal thyroid tissue.",
+        "Types: follicles small, well formed or large with colloid, and the Hurthle cell type.",
+        "Secondary changes include cyst formation and haemorrhage.",
+        "Complications: pressure symptoms and hyperthyroidism from a toxic adenoma."
+      ],
+      "questions": [
+        {
+          "question": "What three microscopic features define a follicular adenoma?",
+          "answer": "A single nodule, a complete capsule, and surrounding compressed normal thyroid tissue",
+          "page": 4
+        },
+        {
+          "question": "What is a toxic adenoma?",
+          "answer": "A functional follicular adenoma that secretes hormone and causes hyperthyroidism",
+          "page": 4
+        },
+        {
+          "question": "What separates a follicular adenoma from a follicular carcinoma?",
+          "answer": "Capsular and vascular invasion, which are present in carcinoma",
+          "page": 4
+        }
+      ],
+      "audio": {
+        "file": "L16-s05.mp3",
+        "durationSeconds": 160.8,
+        "bytes": 643629
+      },
+      "arabicShare": 0.7418,
+      "estSeconds": 139.8
+    }
+  ],
+  "terms": [
+    {
+      "en": "thyroglossal duct cyst",
+      "ar": "كيس القناة الدرقية اللسانية",
+      "simpleDefinition": "A midline cystic neck mass left from the track the thyroid took on its way down from the tongue base.",
+      "confidence": "high",
+      "page": 1
+    },
+    {
+      "en": "Hurthle cells",
+      "ar": "خلايا هيرتل",
+      "simpleDefinition": "Large residual follicle cells with abundant eosinophilic granular cytoplasm.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "germinal centres",
+      "ar": "مراكز جرثومية",
+      "simpleDefinition": "Pale centres inside lymphoid follicles where B cells multiply.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "lymphoplasmacytic infiltrate",
+      "ar": "ارتشاح ليمفاوي بلازمي",
+      "simpleDefinition": "A dense collection of lymphocytes and plasma cells in the tissue.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "euthyroid",
+      "ar": "طبيعي الغدة الدرقية",
+      "simpleDefinition": "Normal thyroid hormone levels.",
+      "confidence": "high",
+      "page": 2
+    },
+    {
+      "en": "de Quervain thyroiditis",
+      "ar": "التهاب الغدة الدرقية لدي كيرفان",
+      "simpleDefinition": "Subacute granulomatous thyroiditis, painful, probably viral.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "Riedel thyroiditis",
+      "ar": "التهاب الغدة الدرقية الليفي",
+      "simpleDefinition": "Rare dense fibrosis of the thyroid extending into the neck.",
+      "confidence": "high",
+      "page": 3
+    },
+    {
+      "en": "follicular adenoma",
+      "ar": "الورم الغدي الجريبي",
+      "simpleDefinition": "Benign encapsulated solitary thyroid nodule of follicle cells.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "toxic adenoma",
+      "ar": "الورم الغدي السام",
+      "simpleDefinition": "A functioning adenoma that secretes thyroid hormone and causes hyperthyroidism.",
+      "confidence": "high",
+      "page": 4
+    },
+    {
+      "en": "capsular invasion",
+      "ar": "غزو المحفظة",
+      "simpleDefinition": "Tumour cells breaking through the capsule, which marks a carcinoma.",
+      "confidence": "high",
+      "page": 4
+    }
+  ],
+  "synthesis": {
+    "overview": "This lecture covers the thyroglossal duct cyst, the three thyroiditides that matter (Hashimoto, subacute granulomatous and Riedel), and the benign tumour of the thyroid, the follicular adenoma.",
+    "mindMap": "- Thyroiditis and follicular adenoma\n - Thyroglossal duct cyst\n - Midline cystic neck mass, young patient\n - Squamous or respiratory lining plus thyroid acini\n - Infected and painful, moves with swallowing\n - Hashimoto thyroiditis\n - Commonest cause of hypothyroidism with sufficient iodine\n - Age 45-65, F:M 10:1, genetic basis\n - Antibody, CD8 and cytokine mediated destruction\n - Lymphoid follicles with germinal centres, Hurthle cells, fibrosis\n - Early transient hyperthyroidism, late hypothyroidism, lymphoma risk\n - Subacute granulomatous thyroiditis\n - Viral, after upper respiratory infection\n - Painful, fever, granulomas with giant cells\n - Transient hyperthyroidism then hypothyroidism\n - Riedel thyroiditis\n - Rare, dense fibrosis into the neck\n - Painless rock hard fixed gland, pressure symptoms\n - Thyroid neoplasms\n - Benign: follicular adenoma\n - Female, solitary, encapsulated, under 3 cm\n - Follicular or Hurthle cell type\n - Pressure symptoms, toxic adenoma\n - Malignant: carcinoma (lecture 17)",
+    "glossary": [
+      {
+        "en": "thyroglossal duct cyst",
+        "ar": "كيس القناة الدرقية اللسانية",
+        "simpleDefinition": "A midline cystic neck mass left from the track the thyroid took on its way down from the tongue base.",
+        "confidence": "high",
+        "pages": [
+          1
+        ]
+      },
+      {
+        "en": "Hurthle cells",
+        "ar": "خلايا هيرتل",
+        "simpleDefinition": "Large residual follicle cells with abundant eosinophilic granular cytoplasm.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "germinal centres",
+        "ar": "مراكز جرثومية",
+        "simpleDefinition": "Pale centres inside lymphoid follicles where B cells multiply.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "lymphoplasmacytic infiltrate",
+        "ar": "ارتشاح ليمفاوي بلازمي",
+        "simpleDefinition": "A dense collection of lymphocytes and plasma cells in the tissue.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "euthyroid",
+        "ar": "طبيعي الغدة الدرقية",
+        "simpleDefinition": "Normal thyroid hormone levels.",
+        "confidence": "high",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "en": "de Quervain thyroiditis",
+        "ar": "التهاب الغدة الدرقية لدي كيرفان",
+        "simpleDefinition": "Subacute granulomatous thyroiditis, painful, probably viral.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "Riedel thyroiditis",
+        "ar": "التهاب الغدة الدرقية الليفي",
+        "simpleDefinition": "Rare dense fibrosis of the thyroid extending into the neck.",
+        "confidence": "high",
+        "pages": [
+          3
+        ]
+      },
+      {
+        "en": "follicular adenoma",
+        "ar": "الورم الغدي الجريبي",
+        "simpleDefinition": "Benign encapsulated solitary thyroid nodule of follicle cells.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "toxic adenoma",
+        "ar": "الورم الغدي السام",
+        "simpleDefinition": "A functioning adenoma that secretes thyroid hormone and causes hyperthyroidism.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "en": "capsular invasion",
+        "ar": "غزو المحفظة",
+        "simpleDefinition": "Tumour cells breaking through the capsule, which marks a carcinoma.",
+        "confidence": "high",
+        "pages": [
+          4
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "Commonest congenital anomaly of the thyroid",
+        "back": "Thyroglossal duct cyst",
+        "page": 1
+      },
+      {
+        "front": "Commonest cause of hypothyroidism where iodine is sufficient",
+        "back": "Hashimoto thyroiditis",
+        "page": 1
+      },
+      {
+        "front": "Cell that lines residual follicles in Hashimoto",
+        "back": "Hurthle cell",
+        "page": 2
+      },
+      {
+        "front": "Painful thyroiditis after a viral upper respiratory infection",
+        "back": "Subacute granulomatous (de Quervain) thyroiditis",
+        "page": 3
+      },
+      {
+        "front": "Painless, rock hard, fixed thyroid with fibrosis into the neck",
+        "back": "Riedel thyroiditis",
+        "page": 3
+      },
+      {
+        "front": "Benign thyroid neoplasm, solitary and encapsulated",
+        "back": "Follicular adenoma",
+        "page": 4
+      }
+    ],
+    "mcqs": [
+      {
+        "question": "A 52 year old woman has a painless, firm, asymmetrically enlarged thyroid and a high TSH. Biopsy shows lymphoid follicles with germinal centres and follicle cells with abundant pink granular cytoplasm. What are those cells called?",
+        "options": [
+          "Hurthle cells",
+          "C cells",
+          "Follicular epithelial cells of normal type",
+          "Giant cells"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hurthle cells are residual follicle cells with abundant eosinophilic granular cytoplasm, characteristic of Hashimoto thyroiditis.",
+        "page": 2
+      },
+      {
+        "question": "A young man has a midline cystic neck swelling that moves when he swallows, and it became painful and hot last week. Which structure must be removed with the cyst?",
+        "options": [
+          "The whole thyroid lobe",
+          "The middle part of the hyoid bone",
+          "The isthmus",
+          "A parathyroid gland"
+        ],
+        "correctIndex": 1,
+        "explanation": "The tract is attached to the hyoid, so the middle part of the hyoid is removed with the cyst to prevent recurrence.",
+        "page": 1
+      },
+      {
+        "question": "A thyroid nodule is excised. It is solitary, surrounded by a complete capsule, and the surrounding gland is compressed. No capsular or vascular invasion is seen. What is the diagnosis?",
+        "options": [
+          "Follicular carcinoma",
+          "Papillary carcinoma",
+          "Follicular adenoma",
+          "Hashimoto thyroiditis"
+        ],
+        "correctIndex": 2,
+        "explanation": "A solitary encapsulated nodule without invasion, surrounded by compressed normal thyroid, is a follicular adenoma.",
+        "page": 4
+      }
+    ],
+    "clinicalCase": {
+      "stem": "A 48 year old woman attends with a painless swelling of the front of the neck that she noticed six months ago. She feels tired and cold and has gained weight. The gland is diffusely and slightly asymmetrically enlarged, firm and greyish white on examination. TSH is high and free T4 is low. Anti-thyroglobulin antibodies are strongly positive.",
+      "questions": [
+        {
+          "question": "What is the most likely diagnosis?",
+          "answer": "Chronic lymphocytic (Hashimoto) thyroiditis"
+        },
+        {
+          "question": "What would you expect on a fine needle aspirate or biopsy?",
+          "answer": "Marked lymphoplasmacytic infiltrate with germinal centres, residual follicles lined by Hurthle cells, and fibrosis"
+        },
+        {
+          "question": "Why was she not hyperthyroid at presentation?",
+          "answer": "The transient hyperthyroid phase happens early, when stored hormone leaks; by six months the store is depleted and she is hypothyroid"
+        }
+      ],
+      "pages": [
+        1,
+        2
+      ],
+      "label": "AI-generated practice case"
+    }
+  },
+  "coverage": {
+    "pages": [
+      {
+        "page": 1,
+        "status": "explained",
+        "sectionTitles": [
+          "Objectives and the thyroglossal duct cyst",
+          "Hashimoto thyroiditis: who gets it and why"
+        ]
+      },
+      {
+        "page": 2,
+        "status": "explained",
+        "sectionTitles": [
+          "Hashimoto: gross and microscopic pathology, and the clinical course"
+        ]
+      },
+      {
+        "page": 3,
+        "status": "explained",
+        "sectionTitles": [
+          "Subacute granulomatous thyroiditis and Riedel thyroiditis",
+          "Thyroid neoplasms and the follicular adenoma"
+        ]
+      },
+      {
+        "page": 4,
+        "status": "explained",
+        "sectionTitles": [
+          "Thyroid neoplasms and the follicular adenoma"
+        ]
+      }
+    ],
+    "explained": 4,
+    "warned": 0,
+    "missing": 0,
+    "clampedPages": 0,
+    "figureCheck": {
+      "checked": 2,
+      "missingLabels": []
+    },
+    "arabicGloss": {
+      "turns": 65,
+      "glossedTurns": 55,
+      "inBand": true
+    }
+  }
+}
