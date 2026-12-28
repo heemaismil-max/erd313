@@ -126,7 +126,12 @@
         }
       ],
       "arabicShare": 0.7627,
-      "estSeconds": 122.9
+      "estSeconds": 122.9,
+      "audio": {
+        "file": "L01-s01.mp3",
+        "durationSeconds": 135.9,
+        "bytes": 1087725
+      }
     },
     {
       "title": "Anatomy of the pituitary gland: parts and relations",
@@ -219,7 +224,12 @@
         }
       ],
       "arabicShare": 0.7293,
-      "estSeconds": 95.4
+      "estSeconds": 95.4,
+      "audio": {
+        "file": "L01-s02.mp3",
+        "durationSeconds": 104.8,
+        "bytes": 839085
+      }
     },
     {
       "title": "Pituitary clinical notes, blood supply and dual control",
@@ -307,7 +317,12 @@
         }
       ],
       "arabicShare": 0.7052,
-      "estSeconds": 111.7
+      "estSeconds": 111.7,
+      "audio": {
+        "file": "L01-s03.mp3",
+        "durationSeconds": 129.7,
+        "bytes": 1038381
+      }
     },
     {
       "title": "Development of the pituitary gland",
@@ -380,7 +395,12 @@
         }
       ],
       "arabicShare": 0.7267,
-      "estSeconds": 71.7
+      "estSeconds": 71.7,
+      "audio": {
+        "file": "L01-s04.mp3",
+        "durationSeconds": 76.1,
+        "bytes": 609069
+      }
     },
     {
       "title": "Congenital anomalies and references",
@@ -458,7 +478,12 @@
         }
       ],
       "arabicShare": 0.75,
-      "estSeconds": 65.0
+      "estSeconds": 65.0,
+      "audio": {
+        "file": "L01-s05.mp3",
+        "durationSeconds": 71.9,
+        "bytes": 575469
+      }
     }
   ],
   "terms": [
@@ -827,7 +852,7 @@
       }
     ],
     "explained": 5,
-    "warned": 0,
+    "warned": 1,
     "missing": 0,
     "clampedPages": 0,
     "figureCheck": {

@@ -135,7 +135,11 @@
           "page": 2
         }
       ],
-      "audio": null,
+      "audio": {
+        "file": "M59-s01.mp3",
+        "durationSeconds": 145.2,
+        "bytes": 581229
+      },
       "arabicShare": 0.815,
       "arabicMeasure": {
         "spokenWords": 303,
@@ -360,7 +364,11 @@
           "page": 4
         }
       ],
-      "audio": null,
+      "audio": {
+        "file": "M59-s03.mp3",
+        "durationSeconds": 124.3,
+        "bytes": 497709
+      },
       "arabicShare": 0.829,
       "arabicMeasure": {
         "spokenWords": 275,

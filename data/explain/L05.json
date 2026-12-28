@@ -101,7 +101,12 @@
         }
       ],
       "arabicShare": 0.8112,
-      "estSeconds": 59.6
+      "estSeconds": 59.6,
+      "audio": {
+        "file": "L05-s01.mp3",
+        "durationSeconds": 67.7,
+        "bytes": 541869
+      }
     },
     {
       "title": "The six anterior pituitary hormones",
@@ -179,7 +184,12 @@
         }
       ],
       "arabicShare": 0.7484,
-      "estSeconds": 64.6
+      "estSeconds": 64.6,
+      "audio": {
+        "file": "L05-s02.mp3",
+        "durationSeconds": 73.7,
+        "bytes": 589869
+      }
     },
     {
       "title": "Figure one and the two hypothalamic connections",
@@ -240,7 +250,12 @@
         }
       ],
       "arabicShare": 0.7524,
-      "estSeconds": 43.8
+      "estSeconds": 43.8,
+      "audio": {
+        "file": "L05-s03.mp3",
+        "durationSeconds": 57.0,
+        "bytes": 456429
+      }
     },
     {
       "title": "The portal circulation and the releasing hormones",
@@ -299,7 +314,12 @@
         }
       ],
       "arabicShare": 0.6776,
-      "estSeconds": 63.3
+      "estSeconds": 63.3,
+      "audio": {
+        "file": "L05-s04.mp3",
+        "durationSeconds": 66.2,
+        "bytes": 530541
+      }
     },
     {
       "title": "Releasing and inhibitory hormones",
@@ -376,7 +396,12 @@
         }
       ],
       "arabicShare": 0.6557,
-      "estSeconds": 50.8
+      "estSeconds": 50.8,
+      "audio": {
+        "file": "L05-s05.mp3",
+        "durationSeconds": 66.2,
+        "bytes": 530349
+      }
     },
     {
       "title": "Feedback control and the growth hormone itself",
@@ -439,7 +464,12 @@
         }
       ],
       "arabicShare": 0.7273,
-      "estSeconds": 55.0
+      "estSeconds": 55.0,
+      "audio": {
+        "file": "L05-s06.mp3",
+        "durationSeconds": 61.2,
+        "bytes": 490221
+      }
     },
     {
       "title": "Growth hormone and bone, soft tissue and metabolism",
@@ -512,7 +542,12 @@
         }
       ],
       "arabicShare": 0.8489,
-      "estSeconds": 57.9
+      "estSeconds": 57.9,
+      "audio": {
+        "file": "L05-s07.mp3",
+        "durationSeconds": 68.5,
+        "bytes": 548781
+      }
     },
     {
       "title": "Carbohydrate, fat, electrolytes and the mechanism of action",
@@ -596,7 +631,12 @@
         }
       ],
       "arabicShare": 0.7538,
-      "estSeconds": 81.2
+      "estSeconds": 81.2,
+      "audio": {
+        "file": "L05-s08.mp3",
+        "durationSeconds": 83.8,
+        "bytes": 671085
+      }
     },
     {
       "title": "Regulation of growth hormone secretion",
@@ -648,7 +688,12 @@
         }
       ],
       "arabicShare": 0.7931,
-      "estSeconds": 48.3
+      "estSeconds": 48.3,
+      "audio": {
+        "file": "L05-s09.mp3",
+        "durationSeconds": 53.9,
+        "bytes": 432045
+      }
     },
     {
       "title": "Stimuli and the start of the pathophysiology",
@@ -717,7 +762,12 @@
         }
       ],
       "arabicShare": 0.7361,
-      "estSeconds": 60.0
+      "estSeconds": 60.0,
+      "audio": {
+        "file": "L05-s10.mp3",
+        "durationSeconds": 73.1,
+        "bytes": 585261
+      }
     },
     {
       "title": "Dwarfism, infantilism and panhypopituitarism",
@@ -781,7 +831,12 @@
         }
       ],
       "arabicShare": 0.7206,
-      "estSeconds": 56.7
+      "estSeconds": 56.7,
+      "audio": {
+        "file": "L05-s11.mp3",
+        "durationSeconds": 69.8,
+        "bytes": 559149
+      }
     },
     {
       "title": "Frohlich syndrome and the start of hypersecretion",
@@ -832,7 +887,12 @@
         }
       ],
       "arabicShare": 0.8667,
-      "estSeconds": 31.2
+      "estSeconds": 31.2,
+      "audio": {
+        "file": "L05-s12.mp3",
+        "durationSeconds": 38.2,
+        "bytes": 305901
+      }
     },
     {
       "title": "Gigantism and acromegaly",
@@ -900,7 +960,12 @@
         }
       ],
       "arabicShare": 0.8462,
-      "estSeconds": 54.2
+      "estSeconds": 54.2,
+      "audio": {
+        "file": "L05-s13.mp3",
+        "durationSeconds": 68.9,
+        "bytes": 552045
+      }
     },
     {
       "title": "The three clinical pictures side by side",
@@ -952,7 +1017,12 @@
         }
       ],
       "arabicShare": 0.9146,
-      "estSeconds": 34.2
+      "estSeconds": 34.2,
+      "audio": {
+        "file": "L05-s14.mp3",
+        "durationSeconds": 41.1,
+        "bytes": 329709
+      }
     }
   ],
   "terms": [
@@ -1470,7 +1540,7 @@
       }
     ],
     "explained": 14,
-    "warned": 0,
+    "warned": 1,
     "missing": 0,
     "clampedPages": 0,
     "figureCheck": {

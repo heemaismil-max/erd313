@@ -310,7 +310,12 @@
           "answer": "The median and posterior lobes",
           "page": 1
         }
-      ]
+      ],
+      "audio": {
+        "file": "R48-s01.mp3",
+        "durationSeconds": 71.2,
+        "bytes": 569901
+      }
     },
     {
       "title": "Adenocarcinoma of the prostate: incidence and precursors",
@@ -379,7 +384,12 @@
           "answer": "Lung carcinoma",
           "page": 2
         }
-      ]
+      ],
+      "audio": {
+        "file": "R48-s02.mp3",
+        "durationSeconds": 59.9,
+        "bytes": 479469
+      }
     },
     {
       "title": "Markers, gross and microscopic features, and Gleason grading",
@@ -455,7 +465,12 @@
           "answer": "Solid sheets of cells or focal tumour necrosis",
           "page": 2
         }
-      ]
+      ],
+      "audio": {
+        "file": "R48-s03.mp3",
+        "durationSeconds": 119.6,
+        "bytes": 957741
+      }
     },
     {
       "title": "Grading groups, diagnosis, prognosis and spread",
@@ -525,7 +540,12 @@
           "answer": "Grade and stage",
           "page": 4
         }
-      ]
+      ],
+      "audio": {
+        "file": "R48-s04.mp3",
+        "durationSeconds": 73.6,
+        "bytes": 589101
+      }
     },
     {
       "title": "Staging of prostatic carcinoma",
@@ -571,7 +591,12 @@
           "answer": "Capsular infiltration or invasion of the seminal vesicles",
           "page": 4
         }
-      ]
+      ],
+      "audio": {
+        "file": "R48-s05.mp3",
+        "durationSeconds": 42.2,
+        "bytes": 338349
+      }
     },
     {
       "title": "Testicular tumours: classification by behaviour and origin",
@@ -654,7 +679,12 @@
           "answer": "The undescended testis and the small scarred testis of infertile men",
           "page": 5
         }
-      ]
+      ],
+      "audio": {
+        "file": "R48-s06.mp3",
+        "durationSeconds": 104.5,
+        "bytes": 836781
+      }
     },
     {
       "title": "Benign testicular tumours",
@@ -711,7 +741,12 @@
           "answer": "Oestrogen",
           "page": 7
         }
-      ]
+      ],
+      "audio": {
+        "file": "R48-s07.mp3",
+        "durationSeconds": 44.2,
+        "bytes": 353901
+      }
     },
     {
       "title": "Seminoma",
@@ -788,7 +823,12 @@
           "answer": "It occurs in old age, has giant cells, no lymphocytes, and an excellent prognosis",
           "page": 8
         }
-      ]
+      ],
+      "audio": {
+        "file": "R48-s08.mp3",
+        "durationSeconds": 84.3,
+        "bytes": 675309
+      }
     },
     {
       "title": "Teratoma",
@@ -858,7 +898,12 @@
           "answer": "About 5 percent",
           "page": 9
         }
-      ]
+      ],
+      "audio": {
+        "file": "R48-s09.mp3",
+        "durationSeconds": 102.6,
+        "bytes": 821229
+      }
     },
     {
       "title": "Yolk sac tumour, embryonal carcinoma and choriocarcinoma",
@@ -920,7 +965,12 @@
           "answer": "Yolk sac tumour",
           "page": 10
         }
-      ]
+      ],
+      "audio": {
+        "file": "R48-s10.mp3",
+        "durationSeconds": 70.1,
+        "bytes": 561645
+      }
     },
     {
       "title": "Hydrocoele and haematocele",
@@ -989,7 +1039,12 @@
           "answer": "An infected haematocele",
           "page": 11
         }
-      ]
+      ],
+      "audio": {
+        "file": "R48-s11.mp3",
+        "durationSeconds": 69.7,
+        "bytes": 558381
+      }
     },
     {
       "title": "Varicocele",
@@ -1058,7 +1113,12 @@
           "answer": "A left renal tumour or other intra-abdominal mass",
           "page": 12
         }
-      ]
+      ],
+      "audio": {
+        "file": "R48-s12.mp3",
+        "durationSeconds": 55.7,
+        "bytes": 445869
+      }
     },
     {
       "title": "Causes of male infertility",
@@ -1134,7 +1194,12 @@
           "answer": "Yes, spermatogenesis is present but the pathway is obstructed",
           "page": 13
         }
-      ]
+      ],
+      "audio": {
+        "file": "R48-s13.mp3",
+        "durationSeconds": 86.0,
+        "bytes": 688749
+      }
     },
     {
       "title": "Investigating the infertile man, and closing",
@@ -1186,7 +1251,12 @@
           "answer": "Semen analysis",
           "page": 14
         }
-      ]
+      ],
+      "audio": {
+        "file": "R48-s14.mp3",
+        "durationSeconds": 51.3,
+        "bytes": 410925
+      }
     }
   ],
   "coverage": {
@@ -1297,7 +1367,7 @@
       }
     ],
     "explained": 14,
-    "warned": 0,
+    "warned": 7,
     "missing": 0,
     "clampedPages": 0,
     "figureCheck": {

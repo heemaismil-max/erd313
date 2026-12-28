@@ -115,7 +115,11 @@
      "page": 1
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R35-s01.mp3",
+    "durationSeconds": 93.4,
+    "bytes": 747885
+   },
    "arabicShare": 0.879,
    "arabicMeasure": {
     "arabicWords": 181,
@@ -221,7 +225,11 @@
      "page": 2
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R35-s02.mp3",
+    "durationSeconds": 96.9,
+    "bytes": 776109
+   },
    "arabicShare": 0.731,
    "arabicMeasure": {
     "arabicWords": 166,
@@ -333,7 +341,11 @@
      "page": 3
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R35-s03.mp3",
+    "durationSeconds": 109.3,
+    "bytes": 875181
+   },
    "arabicShare": 0.772,
    "arabicMeasure": {
     "arabicWords": 193,
@@ -439,7 +451,11 @@
      "page": 4
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R35-s04.mp3",
+    "durationSeconds": 108.4,
+    "bytes": 867885
+   },
    "arabicShare": 0.826,
    "arabicMeasure": {
     "arabicWords": 204,
@@ -558,7 +574,11 @@
      "page": 5
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R35-s05.mp3",
+    "durationSeconds": 138.2,
+    "bytes": 1106349
+   },
    "arabicShare": 0.799,
    "arabicMeasure": {
     "arabicWords": 215,
@@ -659,7 +679,11 @@
      "page": 6
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R35-s06.mp3",
+    "durationSeconds": 109.8,
+    "bytes": 879405
+   },
    "arabicShare": 0.757,
    "arabicMeasure": {
     "arabicWords": 178,
@@ -771,7 +795,11 @@
      "page": 7
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R35-s07.mp3",
+    "durationSeconds": 108.3,
+    "bytes": 867309
+   },
    "arabicShare": 0.844,
    "arabicMeasure": {
     "arabicWords": 206,
@@ -871,7 +899,11 @@
      "page": 8
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R35-s08.mp3",
+    "durationSeconds": 117.1,
+    "bytes": 937581
+   },
    "arabicShare": 0.798,
    "arabicMeasure": {
     "arabicWords": 186,
@@ -977,7 +1009,11 @@
      "page": 9
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R35-s09.mp3",
+    "durationSeconds": 104.6,
+    "bytes": 837741
+   },
    "arabicShare": 0.792,
    "arabicMeasure": {
     "arabicWords": 171,
@@ -1071,7 +1107,11 @@
      "page": 10
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R35-s10.mp3",
+    "durationSeconds": 98.4,
+    "bytes": 787629
+   },
    "arabicShare": 0.773,
    "arabicMeasure": {
     "arabicWords": 163,
@@ -1159,7 +1199,11 @@
      "page": 11
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R35-s11.mp3",
+    "durationSeconds": 83.0,
+    "bytes": 664941
+   },
    "arabicShare": 0.829,
    "arabicMeasure": {
     "arabicWords": 160,
@@ -1229,7 +1273,11 @@
      "page": 12
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R35-s12.mp3",
+    "durationSeconds": 51.6,
+    "bytes": 413421
+   },
    "arabicShare": 0.795,
    "arabicMeasure": {
     "arabicWords": 89,
@@ -1352,7 +1400,11 @@
      "page": 13
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R35-s13.mp3",
+    "durationSeconds": 153.4,
+    "bytes": 1228269
+   },
    "arabicShare": 0.707,
    "arabicMeasure": {
     "arabicWords": 229,

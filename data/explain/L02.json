@@ -723,7 +723,11 @@
           "page": 8
         }
       ],
-      "audio": null
+      "audio": {
+        "file": "L02-s08.mp3",
+        "durationSeconds": 51.9,
+        "bytes": 416109
+      }
     },
     {
       "title": "Diffuse Neuroendocrine System (DNES) Cells",
@@ -890,7 +894,11 @@
           "page": 11
         }
       ],
-      "audio": null
+      "audio": {
+        "file": "L02-s10.mp3",
+        "durationSeconds": 142.1,
+        "bytes": 1137069
+      }
     }
   ],
   "terms": [

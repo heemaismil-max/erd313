@@ -322,7 +322,11 @@
      "page": 1
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "R52-s01.mp3",
+     "durationSeconds": 59.8,
+     "bytes": 478701
+   },
    "keyPoints": [
     "The uterine cycle is the monthly change in the endometrium driven by cyclic oestrogen and progesterone from the ovaries.",
     "Normal duration is twenty eight days, give or take seven, counted from the first day of menstruation.",
@@ -422,7 +426,11 @@
      "page": 2
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "R52-s02.mp3",
+     "durationSeconds": 80.2,
+     "bytes": 642285
+   },
    "keyPoints": [
     "Menstruation lasts three to five days, with a normal range of one to eight days.",
     "Cause: the corpus luteum degenerates, oestrogen and progesterone fall, and the endometrium loses its hormonal support.",
@@ -523,7 +531,11 @@
      "page": 3
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "R52-s03.mp3",
+     "durationSeconds": 92.3,
+     "bytes": 739245
+   },
    "keyPoints": [
     "Normal menstrual loss averages fifty to one hundred and fifty millilitres.",
     "Clots are dissolved by fibrinolysin before they pass; profuse flow overwhelms it, so clots appear.",
@@ -641,7 +653,11 @@
      "page": 4
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "R52-s04.mp3",
+     "durationSeconds": 118.8,
+     "bytes": 951021
+   },
    "keyPoints": [
     "Secretory phase: day fourteen to twenty eight, dominated by progesterone with oestrogen, both from the corpus luteum.",
     "Glands become coiled and tortuous and full of secretion; vessels are highly tortuous; lipid and glycogen increase in the stroma; thickness five to eight millimetres.",
@@ -735,7 +751,11 @@
      "page": 5
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "R52-s05.mp3",
+     "durationSeconds": 84.1,
+     "bytes": 673581
+   },
    "keyPoints": [
     "The three oestrogens are estradiol, estrone and estriol; estradiol is the most potent.",
     "In the non-pregnant woman they come from the theca interna and granulosa cells of the growing follicle, the corpus luteum and small amounts from the adrenal cortex; in pregnancy the placenta.",
@@ -836,7 +856,11 @@
      "page": 6
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "R52-s06.mp3",
+     "durationSeconds": 88.1,
+     "bytes": 705069
+   },
    "keyPoints": [
     "On the uterus oestrogen proliferates the endometrium; on the myometrium it raises blood flow, muscle mass, contractile proteins, excitability and oxytocin sensitivity.",
     "Cervix: thin alkaline mucus. Tubes: motility and cilia. Vagina: cuboidal to stratified squamous, more resistant.",
@@ -943,7 +967,11 @@
      "page": 7
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "R52-s07.mp3",
+     "durationSeconds": 86.5,
+     "bytes": 692589
+   },
    "keyPoints": [
     "Oestrogen inhibits osteoclasts and closes the epiphyses early, which is why girls stop growing sooner.",
     "Protein anabolic, redistributes fat to subcutaneous tissue, breast, buttocks and thighs, lowers plasma cholesterol and inhibits atherosclerosis before the menopause.",
@@ -1051,7 +1079,11 @@
      "page": 8
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "R52-s08.mp3",
+     "durationSeconds": 89.6,
+     "bytes": 717741
+   },
    "keyPoints": [
     "Progesterone on the cervix: less, thick viscous cellular mucus. Tubes: more mucus to nourish the fertilised ovum. Vagina: thick mucus, epithelial proliferation, leucocyte infiltration. Breast: lobules and alveoli.",
     "Thermogenic effect of half a degree Celsius in the luteal phase.",
@@ -1158,7 +1190,11 @@
      "page": 9
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "R52-s09.mp3",
+     "durationSeconds": 106.6,
+     "bytes": 853101
+   },
    "keyPoints": [
     "FSH also drives oestrogen production, induces LH receptors on the dominant follicle, and stimulates inhibin synthesis.",
     "LH completes maturation of the Graafian follicle, its surge causes ovulation, and it forms the corpus luteum.",
@@ -1253,7 +1289,11 @@
      "page": 10
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "R52-s10.mp3",
+     "durationSeconds": 86.3,
+     "bytes": 690669
+   },
    "keyPoints": [
     "Puberty is the onset of adult sexual life, driven by a gradual pulsatile rise in gonadotropins that starts around year eight and peaks between eleven and sixteen, average thirteen.",
     "Variations: genetic, nutritional, body composition and geography.",
@@ -1359,7 +1399,11 @@
      "page": 11
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "R52-s11.mp3",
+     "durationSeconds": 93.2,
+     "bytes": 745965
+   },
    "keyPoints": [
     "Oocytes are depleted by atresia and ovarian responsiveness to FSH and LH falls, so cycles become anovular and irregular before they stop.",
     "Oestrogen and progesterone fall; FSH and LH rise from loss of negative feedback, but there is no LH surge because there is no preovulatory oestrogen peak.",
@@ -1461,7 +1505,7 @@
    }
   ],
   "explained": 11,
-  "warned": 0,
+  "warned": 3,
   "missing": 0,
   "clampedPages": 0,
   "figureCheck": {

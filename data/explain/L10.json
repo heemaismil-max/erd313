@@ -36,7 +36,11 @@
         1
       ],
       "blocks": [],
-      "audio": null,
+      "audio": {
+        "file": "L10-s01.mp3",
+        "durationSeconds": 151.7,
+        "bytes": 1214445
+      },
       "turns": [
         {
           "speaker": "teacher",
@@ -145,7 +149,11 @@
         2
       ],
       "blocks": [],
-      "audio": null,
+      "audio": {
+        "file": "L10-s02.mp3",
+        "durationSeconds": 110.9,
+        "bytes": 887661
+      },
       "turns": [
         {
           "speaker": "teacher",
@@ -238,7 +246,11 @@
         3
       ],
       "blocks": [],
-      "audio": null,
+      "audio": {
+        "file": "L10-s03.mp3",
+        "durationSeconds": 195.4,
+        "bytes": 1563885
+      },
       "turns": [
         {
           "speaker": "teacher",
@@ -367,7 +379,11 @@
         4
       ],
       "blocks": [],
-      "audio": null,
+      "audio": {
+        "file": "L10-s04.mp3",
+        "durationSeconds": 148.7,
+        "bytes": 1189869
+      },
       "turns": [
         {
           "speaker": "teacher",
@@ -476,7 +492,11 @@
         5
       ],
       "blocks": [],
-      "audio": null,
+      "audio": {
+        "file": "L10-s05.mp3",
+        "durationSeconds": 106.3,
+        "bytes": 851181
+      },
       "turns": [
         {
           "speaker": "teacher",

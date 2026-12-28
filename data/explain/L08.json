@@ -111,7 +111,11 @@
      "page": 1
     }
    ],
-   "audio": null
+   "audio": {
+     "file": "L08-s01.mp3",
+     "durationSeconds": 96.4,
+     "bytes": 771885
+   }
   },
   {
    "title": "Nephrogenic diabetes insipidus and SIADH",
@@ -194,7 +198,11 @@
      "page": 2
     }
    ],
-   "audio": null
+   "audio": {
+     "file": "L08-s02.mp3",
+     "durationSeconds": 118.7,
+     "bytes": 950061
+   }
   },
   {
    "title": "Craniopharyngioma: origin, age distribution and the adamantinomatous type",
@@ -272,7 +280,11 @@
      "page": 3
     }
    ],
-   "audio": null
+   "audio": {
+     "file": "L08-s03.mp3",
+     "durationSeconds": 84.6,
+     "bytes": 677421
+   }
   },
   {
    "title": "Microscopy of the adamantinomatous type and the papillary type",
@@ -350,7 +362,11 @@
      "page": 4
     }
    ],
-   "audio": null
+   "audio": {
+     "file": "L08-s04.mp3",
+     "durationSeconds": 67.7,
+     "bytes": 541869
+   }
   },
   {
    "title": "Clinical effects of craniopharyngioma",
@@ -428,7 +444,11 @@
      "page": 5
     }
    ],
-   "audio": null
+   "audio": {
+     "file": "L08-s05.mp3",
+     "durationSeconds": 77.9,
+     "bytes": 623469
+   }
   }
  ],
  "terms": [

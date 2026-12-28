@@ -323,7 +323,11 @@
      "page": 1
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "P02-s01.mp3",
+     "durationSeconds": 66.9,
+     "bytes": 536109
+   },
    "keyPoints": [
     "The thyroid sits in the neck in front of the trachea, below the larynx, as two lobes joined by an isthmus.",
     "The four parathyroid glands lie on the posterior surface of the thyroid and serve calcium, not metabolism.",
@@ -429,7 +433,11 @@
      "page": 2
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "P02-s02.mp3",
+     "durationSeconds": 172.8,
+     "bytes": 1383021
+   },
    "keyPoints": [
     "Hyperthyroid symptoms with high T3 and T4, low TSH, a negative uptake scan and no tenderness: the hormone is coming from outside the gland.",
     "The thyroid secretes T4 and T3; parafollicular C cells secrete calcitonin, which lowers serum calcium with little importance in humans.",
@@ -524,7 +532,11 @@
      "page": 3
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "P02-s03.mp3",
+     "durationSeconds": 92.8,
+     "bytes": 743085
+   },
    "keyPoints": [
     "Hypothalamic TRH drives pituitary TSH, TSH drives thyroid T3 and T4, and the hormones feed back negatively on both.",
     "The goal of treatment is to decrease hormone synthesis or release.",
@@ -654,7 +666,11 @@
      "page": 4
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "P02-s04.mp3",
+     "durationSeconds": 168.6,
+     "bytes": 1349805
+   },
    "keyPoints": [
     "Thioamides concentrate in the thyroid, block the oxidative steps of iodination and the coupling of iodotyrosines; PTU also blocks conversion of T4 to T3 in the periphery.",
     "They do not affect stored thyroglobulin, so the clinical effect is delayed until the stores are depleted.",
@@ -750,7 +766,11 @@
      "page": 5
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "P02-s05.mp3",
+     "durationSeconds": 105.6,
+     "bytes": 845805
+   },
    "keyPoints": [
     "T4 leaves thyroxine binding globulin in plasma, enters the cell and is deiodinated to T3, which enters the nucleus and binds receptors that promote protein synthesis.",
     "Five drug classes: ionic inhibitors, thioamides, iodides, radioactive iodine, and beta-adrenoceptor blockers.",
@@ -843,7 +863,11 @@
      "page": 6
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "P02-s06.mp3",
+     "durationSeconds": 76.5,
+     "bytes": 612525
+   },
    "keyPoints": [
     "Thiocyanate and perchlorate compete with iodine for the transporter and block the first step.",
     "Thioamides block the peroxidase step; iodides block iodination and also block proteolysis of stored hormone.",
@@ -948,7 +972,11 @@
      "page": 7
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "P02-s07.mp3",
+     "durationSeconds": 103.1,
+     "bytes": 825069
+   },
    "keyPoints": [
     "Propylthiouracil, methimazole and carbimazole share a sulphur containing nucleus; carbimazole is a prodrug converted to methimazole.",
     "All inhibit peroxidase catalysed iodination and the coupling of iodotyrosines; PTU also blocks conversion of T4 to T3.",
@@ -1054,7 +1082,11 @@
      "page": 8
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "P02-s08.mp3",
+     "durationSeconds": 102.0,
+     "bytes": 816429
+   },
    "keyPoints": [
     "Uses of thioamides: mild hyperthyroidism, when radioiodine is not permitted, preparation for surgery, and thyroid crisis with PTU.",
     "Adverse effects: thyroid hyperplasia on long use, pruritic rash as the commonest, agranulocytosis as the most serious, and fever, nausea and gastrointestinal upset.",
@@ -1143,7 +1175,11 @@
      "page": 9
     }
    ],
-   "audio": null,
+   "audio": {
+     "file": "P02-s09.mp3",
+     "durationSeconds": 79.0,
+     "bytes": 632301
+   },
    "keyPoints": [
     "The product is an outer cylinder with an amber dropper bottle inside; the amber glass protects iodine from light.",
     "The dropper gives the dose in drops, which is more accurate than a spoon.",
@@ -1231,7 +1267,7 @@
    }
   ],
   "explained": 9,
-  "warned": 0,
+  "warned": 3,
   "missing": 0,
   "clampedPages": 0,
   "figureCheck": {

@@ -36,7 +36,11 @@
         1
       ],
       "blocks": [],
-      "audio": null,
+      "audio": {
+        "file": "L06-s01.mp3",
+        "durationSeconds": 77.3,
+        "bytes": 618669
+      },
       "turns": [
         {
           "speaker": "teacher",
@@ -109,7 +113,11 @@
         2
       ],
       "blocks": [],
-      "audio": null,
+      "audio": {
+        "file": "L06-s02.mp3",
+        "durationSeconds": 135.2,
+        "bytes": 1082541
+      },
       "turns": [
         {
           "speaker": "teacher",
@@ -213,7 +221,11 @@
         3
       ],
       "blocks": [],
-      "audio": null,
+      "audio": {
+        "file": "L06-s03.mp3",
+        "durationSeconds": 119.6,
+        "bytes": 957741
+      },
       "turns": [
         {
           "speaker": "teacher",
@@ -295,7 +307,11 @@
         4
       ],
       "blocks": [],
-      "audio": null,
+      "audio": {
+        "file": "L06-s04.mp3",
+        "durationSeconds": 120.1,
+        "bytes": 961581
+      },
       "turns": [
         {
           "speaker": "teacher",
@@ -387,7 +403,11 @@
         5
       ],
       "blocks": [],
-      "audio": null,
+      "audio": {
+        "file": "L06-s05.mp3",
+        "durationSeconds": 107.2,
+        "bytes": 857901
+      },
       "turns": [
         {
           "speaker": "teacher",
@@ -487,7 +507,11 @@
         6
       ],
       "blocks": [],
-      "audio": null,
+      "audio": {
+        "file": "L06-s06.mp3",
+        "durationSeconds": 86.7,
+        "bytes": 694125
+      },
       "turns": [
         {
           "speaker": "teacher",

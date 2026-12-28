@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0",
+  "schemaVersion": "2.0",
   "lecture": {
     "id": "R43",
     "title": "Anatomy of the pelvis",
@@ -160,7 +160,11 @@
           "page": 1
         }
       ],
-      "audio": null
+      "audio": {
+        "file": "R43-s01.mp3",
+        "durationSeconds": 133.9,
+        "bytes": 1071789
+      }
     },
     {
       "title": "Pelvic Outlet, Cavity, Orientation, Joints, and Sex Differences",
@@ -278,7 +282,11 @@
           "page": 2
         }
       ],
-      "audio": null
+      "audio": {
+        "file": "R43-s02.mp3",
+        "durationSeconds": 116.6,
+        "bytes": 933549
+      }
     },
     {
       "title": "Morphological Types of the Bonny Pelvis",
@@ -382,7 +390,11 @@
           "page": 3
         }
       ],
-      "audio": null
+      "audio": {
+        "file": "R43-s03.mp3",
+        "durationSeconds": 70.1,
+        "bytes": 561645
+      }
     },
     {
       "title": "Osteology of the Hip Bone: Lateral Surface",
@@ -493,7 +505,11 @@
           "page": 4
         }
       ],
-      "audio": null
+      "audio": {
+        "file": "R43-s04.mp3",
+        "durationSeconds": 94.5,
+        "bytes": 756525
+      }
     },
     {
       "title": "Osteology of the Hip Bone: Internal (Medial) Surface",
@@ -599,7 +615,11 @@
           "page": 5
         }
       ],
-      "audio": null
+      "audio": {
+        "file": "R43-s05.mp3",
+        "durationSeconds": 85.2,
+        "bytes": 682605
+      }
     },
     {
       "title": "Osteology of the Bony Pelvis, Sacrum, and Coccyx",
@@ -714,7 +734,11 @@
           "page": 6
         }
       ],
-      "audio": null
+      "audio": {
+        "file": "R43-s06.mp3",
+        "durationSeconds": 87.1,
+        "bytes": 697581
+      }
     },
     {
       "title": "The Pelvic Floor and Levator Ani Muscle",
@@ -835,7 +859,11 @@
           "page": 7
         }
       ],
-      "audio": null
+      "audio": {
+        "file": "R43-s07.mp3",
+        "durationSeconds": 118.3,
+        "bytes": 947181
+      }
     },
     {
       "title": "Pelvic Fascia and Pelvic Nerves",
@@ -945,7 +973,11 @@
           "page": 8
         }
       ],
-      "audio": null
+      "audio": {
+        "file": "R43-s08.mp3",
+        "durationSeconds": 76.6,
+        "bytes": 613485
+      }
     },
     {
       "title": "The Sacral Plexus and Its Branches",
@@ -1060,7 +1092,11 @@
           "page": 9
         }
       ],
-      "audio": null
+      "audio": {
+        "file": "R43-s09.mp3",
+        "durationSeconds": 113.1,
+        "bytes": 905709
+      }
     },
     {
       "title": "The Pelvic Vasculature",
@@ -1158,7 +1194,11 @@
           "page": 10
         }
       ],
-      "audio": null
+      "audio": {
+        "file": "R43-s10.mp3",
+        "durationSeconds": 98.4,
+        "bytes": 787821
+      }
     },
     {
       "title": "Pelvic Veins and Figure 9",
@@ -1286,7 +1326,11 @@
           "page": 11
         }
       ],
-      "audio": null
+      "audio": {
+        "file": "R43-s11.mp3",
+        "durationSeconds": 64.3,
+        "bytes": 514989
+      }
     },
     {
       "title": "Pelvic Lymphatic Drainage and References",
@@ -1384,7 +1428,11 @@
           "page": 12
         }
       ],
-      "audio": null
+      "audio": {
+        "file": "R43-s12.mp3",
+        "durationSeconds": 55.7,
+        "bytes": 446445
+      }
     }
   ],
   "terms": [
@@ -2310,7 +2358,7 @@
       }
     ],
     "explained": 12,
-    "warned": 0,
+    "warned": 4,
     "missing": 0,
     "clampedPages": 0,
     "figureCheck": {

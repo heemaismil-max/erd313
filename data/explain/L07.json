@@ -132,7 +132,11 @@
           "page": 1
         }
       ],
-      "audio": null,
+      "audio": {
+        "file": "L07-s01.mp3",
+        "durationSeconds": 62.7,
+        "bytes": 502509
+      },
       "blocks": []
     },
     {
@@ -207,7 +211,11 @@
           "page": 2
         }
       ],
-      "audio": null,
+      "audio": {
+        "file": "L07-s02.mp3",
+        "durationSeconds": 68.0,
+        "bytes": 544365
+      },
       "blocks": []
     },
     {
@@ -294,7 +302,11 @@
           "page": 3
         }
       ],
-      "audio": null,
+      "audio": {
+        "file": "L07-s03.mp3",
+        "durationSeconds": 62.6,
+        "bytes": 501741
+      },
       "blocks": []
     },
     {
@@ -393,7 +405,11 @@
           "page": 4
         }
       ],
-      "audio": null,
+      "audio": {
+        "file": "L07-s04.mp3",
+        "durationSeconds": 67.6,
+        "bytes": 541869
+      },
       "blocks": []
     },
     {
@@ -492,7 +508,11 @@
           "page": 5
         }
       ],
-      "audio": null,
+      "audio": {
+        "file": "L07-s05.mp3",
+        "durationSeconds": 76.9,
+        "bytes": 615789
+      },
       "blocks": []
     }
   ],
@@ -1356,7 +1376,7 @@
       }
     ],
     "explained": 5,
-    "warned": 0,
+    "warned": 1,
     "missing": 0,
     "clampedPages": 0,
     "figureCheck": {

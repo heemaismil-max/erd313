@@ -138,7 +138,11 @@
      "page": 1
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R45-s01.mp3",
+    "durationSeconds": 139.4,
+    "bytes": 1116141
+   },
    "arabicShare": 0.747,
    "arabicMeasure": {
     "spokenWords": 273,
@@ -262,7 +266,11 @@
      "page": 2
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R45-s02.mp3",
+    "durationSeconds": 139.4,
+    "bytes": 1115949
+   },
    "arabicShare": 0.85,
    "arabicMeasure": {
     "spokenWords": 280,
@@ -392,7 +400,11 @@
      "page": 3
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R45-s03.mp3",
+    "durationSeconds": 144.6,
+    "bytes": 1157421
+   },
    "arabicShare": 0.815,
    "arabicMeasure": {
     "spokenWords": 276,
@@ -510,7 +522,11 @@
      "page": 4
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R45-s04.mp3",
+    "durationSeconds": 123.6,
+    "bytes": 989421
+   },
    "arabicShare": 0.795,
    "arabicMeasure": {
     "spokenWords": 263,
@@ -617,7 +633,11 @@
      "page": 5
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R45-s05.mp3",
+    "durationSeconds": 111.6,
+    "bytes": 893805
+   },
    "arabicShare": 0.742,
    "arabicMeasure": {
     "spokenWords": 252,
@@ -735,7 +755,11 @@
      "page": 6
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R45-s06.mp3",
+    "durationSeconds": 113.6,
+    "bytes": 909165
+   },
    "arabicShare": 0.85,
    "arabicMeasure": {
     "spokenWords": 247,
@@ -848,7 +872,11 @@
      "page": 7
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R45-s07.mp3",
+    "durationSeconds": 101.3,
+    "bytes": 810861
+   },
    "arabicShare": 0.738,
    "arabicMeasure": {
     "spokenWords": 229,
@@ -973,7 +1001,11 @@
      "page": 8
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R45-s08.mp3",
+    "durationSeconds": 117.5,
+    "bytes": 940845
+   },
    "arabicShare": 0.879,
    "arabicMeasure": {
     "spokenWords": 256,
@@ -1080,7 +1112,11 @@
      "page": 9
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R45-s09.mp3",
+    "durationSeconds": 119.9,
+    "bytes": 959661
+   },
    "arabicShare": 0.763,
    "arabicMeasure": {
     "spokenWords": 236,
@@ -1198,7 +1234,11 @@
      "page": 10
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R45-s10.mp3",
+    "durationSeconds": 125.6,
+    "bytes": 1005165
+   },
    "arabicShare": 0.793,
    "arabicMeasure": {
     "spokenWords": 256,
@@ -1305,7 +1345,11 @@
      "page": 11
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R45-s11.mp3",
+    "durationSeconds": 109.9,
+    "bytes": 879981
+   },
    "arabicShare": 0.735,
    "arabicMeasure": {
     "spokenWords": 245,
@@ -1418,7 +1462,11 @@
      "page": 12
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R45-s12.mp3",
+    "durationSeconds": 99.3,
+    "bytes": 794925
+   },
    "arabicShare": 0.856,
    "arabicMeasure": {
     "spokenWords": 236,
