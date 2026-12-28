@@ -131,6 +131,7 @@ def build_index(bank):
     paper_order = order(paper_counts)
     numbers = counts(bank)
     mcq = sum(1 for _, q in questions(bank) if q.get("o"))
+    unmarkable = sum(1 for _, q in questions(bank) if (q.get("o") or []) and (q.get("c", -1) < 0 or q.get("incomplete")))
     return {
         "lectures": {k: lectures[k] for k in sorted(lectures)},
         "sets": {k: sets[k] for k in set_order},
@@ -143,6 +144,7 @@ def build_index(bank):
             "repeats": numbers["repeats"],
             "mcq": mcq,
             "written": numbers["entries"] - mcq,
+            "unmarkable": unmarkable,
         },
     }
 

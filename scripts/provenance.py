@@ -36,8 +36,10 @@ def annotate(bank):
                 if lab and lab not in own and lab not in appeared:
                     appeared.append(lab)
         if appeared:
-            if canonical.get("appearedIn") != appeared:
-                canonical["appearedIn"] = appeared
+            current = canonical.get("appearedIn") or []
+            merged = appeared + [x for x in current if x not in appeared]
+            if canonical.get("appearedIn") != merged:
+                canonical["appearedIn"] = merged
                 changed.add(canonical_lec)
                 annotated += 1
         for _lec, q in others:
@@ -45,6 +47,32 @@ def annotate(bank):
             if str(canonical.get("n")) not in links:
                 links.append(str(canonical.get("n")))
                 q["dupOf"] = links
+                changed.add(stem)
+                annotated += 1
+    # Bank-wide repeats: a copy in another lecture is named with its lecture code,
+    # so a student who meets the second copy can see where the first one lives.
+    global_groups = dm.groups(bank)
+    for (_scope, _key), members in global_groups.items():
+        if len({stem for stem, _q in members}) < 2:
+            continue
+        for stem, q in members:
+            extra = []
+            for other_stem, other in members:
+                if other is q:
+                    continue
+                labels = label_of(other)
+                label = labels[0] if labels else ""
+                entry = f"{other_stem} \xB7 {label}" if label else other_stem
+                if other_stem == stem:
+                    continue
+                if entry not in extra:
+                    extra.append(entry)
+            if not extra:
+                continue
+            current = q.get("appearedIn") or []
+            merged = current + [e for e in extra if e not in current]
+            if merged != current:
+                q["appearedIn"] = merged
                 changed.add(stem)
                 annotated += 1
     return changed, annotated, len(same_lecture)
