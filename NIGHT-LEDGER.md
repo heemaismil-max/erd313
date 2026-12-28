@@ -486,3 +486,35 @@ These arrived after the passes above and are untouched. They are listed so nothi
 ## 9. Where the work is
 
 Branch `main` in the working copy at `/workspace/erd313`, two commits on top of the clone (`bbcef21`, `4eaf36d`). **Not pushed, not deployed, no publishing key used.** `git status` is clean, so everything described here is in those two commits.
+
+## 10. Browser verification checklist
+
+Run this against the live site after he approves a deploy. Every line is one change from this ledger, with the URL, the action and the thing that must appear. Nothing in section 2.4 to 2.7 counts as fixed until its line here passes. Base URL: `https://heemaismil-max.github.io/erd313`.
+
+| # | Change | URL | Do this | Pass looks like |
+|---|--------|-----|---------|-----------------|
+| 1 | True/False grades on `c` | `#/l/L07?q=1014` | open fresh, tap **True** | the pick turns green/correct and the explanation reads "Most are benign adenomas…"; no red "False — That statement is false" |
+| 2 | True/False, the other way | `#/l/L07?q=1014` | reload, tap **False** | the pick is marked wrong, not silently accepted |
+| 3 | True/False, a False-answer item | `#/l/L04?q=995` | tap **False** | marked correct; tap **True** on a reload → marked wrong |
+| 4 | Arabic runs right-to-left | any lecture → **الشرح** tab | scroll to any Arabic paragraph | the paragraph is flush right with a straight right edge and a ragged left edge; English terms inside it sit inline without breaking the line |
+| 5 | Arabic turns | same tab | look at the teacher/student turn list | each turn is right-aligned, not left |
+| 6 | Dark-mode contrast: the offline message | any lecture → الشرح, dark theme, then turn the phone's data off and reload | wait for the state line | the "offline/missing/loading" line is clearly readable on the dark background, not an empty box |
+| 7 | Dark-mode contrast: the rest | same, dark theme | check the warning box, the retry button, the slide page chips, the tags, "أظهر الإجابة", the play buttons | all legible; nothing at roughly 2.5:1 |
+| 8 | Headline counts | home | load the home page | "70 lectures · 4554 questions (4206 unique · 21 incomplete)" and "3384 multiple choice + 1170 written" — never "undefined" |
+| 9 | Paper page completeness | `#/paper/Mid 2021` | search the page for questions 1400, 1413, 1422, 1445, 1458, 1466 | all six present and answerable |
+| 10 | Paper page duplicates | `#/paper/Mid 2021`, `#/paper/Summer 2021` | scroll the whole paper | no question appears twice; the card count is the paper's own count |
+| 11 | Letter-referencing options held in order | `#/l/L04?q=1216` and `#/l/L28?q=1350` | open each | options are in stored order, "All of the above"/"Both b and d" last, and the keyed answer grades correct |
+| 12 | Ordinary questions still shuffle | any plain MCQ, e.g. `#/l/L01?q=809` | reload twice | option order changes between sessions and the answer still grades correct |
+| 13 | Privacy page | `#/privacy` | read the sections | no "If you sign in with Google" section; "Exactly what is stored with your progress" is present and lists certificates, plan dates, mistake counts, drawings and the device label |
+| 14 | Sign-out label | `#/account` | read the second sign-out button | "Sign out (the account keeps it; a copy stays on this phone until you wipe it)" |
+| 15 | 3D model, "show big" | `#/l/L01` → 3D model | tap **Show Thyroid gland big** | the gland renders; the panel is not black |
+| 16 | 3D model, back to all | same | tap **Show everything** | the camera returns to the whole model, not a two-organ close-up |
+| 17 | Certificate date | `#/certs` | issue a certificate between midnight and 02:00 Cairo | the date is that local day, not the previous one |
+| 18 | Custom exam route | home | tap **Custom exam** | the exam builder opens; not the last finished exam's review |
+| 19 | Study plan table | home → study plan | look at the table on a phone | readable at arm's length; the "A day max" number is respected; tapping a subject chip adds it rather than removing it |
+| 20 | Tap targets | the controls listed by the phone lane (day chips, subject buttons, the keep-signed-in checkbox, "Or use a code instead", Arabic slide chips, أظهر الإجابة, شغّل تسجيل القسم, اسمع الشرح بالسلايدات, Suggest an explanation, Leave the exam, update bar buttons) | measure each | every one is at least 44×44 |
+| 21 | Question-level spaced review | set one question's review date to yesterday (progress → the question), then home | load home | the TODAY area lists it instead of "Nothing is due for review today" |
+| 22 | Mistake bank clears | answer a question wrong, then answer the same question right | re-answer | it leaves the mistake list and "Drill N mistakes" no longer counts it |
+| 23 | Search finds slides on a fresh open | open a new tab, go straight to search, search "pharmacokinetics" | search | slide matches come back without visiting a lecture first |
+| 24 | Stale build | deploy, then load the site with the old worker still installed | load | the header is correct without pressing Update |
+| 25 | Offline use | airplane mode, reopen a lecture already visited | open الشرح | it loads from cache and the offline line is readable (see 6) |
