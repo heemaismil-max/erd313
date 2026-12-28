@@ -157,6 +157,41 @@ def p19():
         f.append('the privacy page still describes a Google sign-in')
     report(19, 'accounts, secrets, privacy page', f, 'one public anon key expected')
 AREAS.update({9: p9, 10: p10, 14: p14, 16: p16, 19: p19})
+def p11():
+    f = []
+    ar = [(s, q) for s, q in QS if (q.get('ar') or '').strip()]
+    for s, q in ar:
+        t = q['ar']
+        if re.search(r'\ufffd|\u00e2\u20ac', t): f.append('%s:%s mojibake in Arabic' % (s, q['n']))
+        if not re.search(r'[\u0600-\u06ff]', t): f.append('%s:%s Arabic field has no Arabic' % (s, q['n']))
+        if '  ' in t: f.append('%s:%s double space in Arabic' % (s, q['n']))
+        # western digits are right inside medical notation (46,XY, pH 7.5, 21-hydroxylase);
+        # only a pure-Arabic line carrying them is a typography question
+        # a percentage and a numbered chemical name are notation, not typography
+        bare = re.sub(r'\d+\s*%', '', re.sub(r'\d+-[\u0600-\u06ff]', '', t))
+        if re.search(r'[0-9]', bare) and not re.search(r'[A-Za-z]', bare):
+            f.append('%s:%s western digits in a pure-Arabic line' % (s, q['n']))
+    report(11, 'Arabic line hygiene', f, '%d Arabic lines' % len(ar))
+
+def p13():
+    f = []
+    sections = 0
+    audio_dir = os.path.join(DATA, 'explain', 'audio')
+    for path in glob.glob(os.path.join(DATA, 'explain', '*.json')):
+        d = json.load(open(path, encoding='utf-8'))
+        for sec in d.get('sections') or []:
+            sections += 1
+            a = sec.get('audio') or {}
+            if not isinstance(a, dict) or not a.get('file'):
+                f.append('%s: a section with no recording' % os.path.basename(path)); continue
+            fp = os.path.join(audio_dir, a['file'])
+            if not os.path.exists(fp):
+                f.append('%s: declared but missing' % a['file']); continue
+            if a.get('bytes') and abs(os.path.getsize(fp) - a['bytes']) > 1:
+                f.append('%s: declared %s B, file %d B' % (a['file'], a['bytes'], os.path.getsize(fp)))
+    report(13, 'recordings against their sections', f, '%d sections' % sections)
+AREAS.update({11: p11, 13: p13})
+
 
 if __name__ == '__main__':
     want = [int(a) for a in sys.argv[1:] if a.isdigit()] or sorted(AREAS)
