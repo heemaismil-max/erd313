@@ -61,6 +61,8 @@ def main(argv):
                 continue
             if q.get("incomplete"):
                 incomplete.append(where)
+                if (q.get("o") or []) and q.get("c") != -1:
+                    errors.append(f"{where}: incomplete item still carries a key")
             n = q.get("n")
             if not isinstance(n, str) or not n.strip():
                 errors.append(f"{where}: question number is not a string")
@@ -89,6 +91,8 @@ def main(argv):
                 elif key == -1:
                     if where in UNKEYED:
                         unkeyed.append(where)
+                    elif q.get("incomplete"):
+                        pass  # a broken item is kept unkeyed on purpose, see above
                     else:
                         errors.append(f"{where}: multiple choice with no key (c = -1)")
                 elif not 0 <= key < len(options):
@@ -118,7 +122,7 @@ def main(argv):
     for key in ("total", "lectures", "sets", "bySrc", "byPaper", "counts"):
         if index_file.get(key) != index_now.get(key):
             errors.append(f"index.csv: {key} does not match the lecture files")
-    if index_file.get("total") != len(seen_numbers) - len(meta):
+    if index_file.get("total") != len(seen_numbers):
         errors.append(f"index.csv: total {index_file.get('total')} but the files hold {len(seen_numbers)}")
     if sum(index_now["sets"].values()) != index_now["total"]:
         errors.append("index: sets do not add up to the total")

@@ -28,6 +28,7 @@ def main(argv):
         "generated": "from data/*.csv by scripts/build_index.py",
         "counts": counts,
         "totals": cov["totals"],
+        "excluded": cov["excluded"],
         "perLecture": cov["perLecture"],
         "missingExplanation": cov["missingExplanation"],
         "missingArabic": cov["missingArabic"],

@@ -158,6 +158,12 @@ def coverage(bank):
     }
     missing_explanation = {}
     missing_arabic = {}
+    excluded = {"meta": 0, "incomplete": 0}
+    for stem, q in questions(bank, include_meta=True):
+        if q.get("meta"):
+            excluded["meta"] += 1
+        elif q.get("incomplete"):
+            excluded["incomplete"] += 1
     for stem in sorted(bank):
         qs = [q for q in (bank[stem].get("questions") or []) if not q.get("meta")]
         row = {"n": len(qs), "mcq": 0, "written": 0, "noExplanation": 0, "noArabic": 0}
@@ -180,7 +186,7 @@ def coverage(bank):
                 missing_arabic.setdefault(stem, []).append(str(q.get("n")))
                 totals["mcqWithoutArabic" if mcq else "writtenWithoutArabic"] += 1
         per_lecture[stem] = row
-    return {"totals": totals, "perLecture": per_lecture,
+    return {"totals": totals, "excluded": excluded, "perLecture": per_lecture,
             "missingExplanation": missing_explanation, "missingArabic": missing_arabic}
 
 
