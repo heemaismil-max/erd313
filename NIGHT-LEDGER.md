@@ -518,3 +518,27 @@ Run this against the live site after he approves a deploy. Every line is one cha
 | 23 | Search finds slides on a fresh open | open a new tab, go straight to search, search "pharmacokinetics" | search | slide matches come back without visiting a lecture first |
 | 24 | Stale build | deploy, then load the site with the old worker still installed | load | the header is correct without pressing Update |
 | 25 | Offline use | airplane mode, reopen a lecture already visited | open الشرح | it loads from cache and the offline line is readable (see 6) |
+
+## 11. Rotation passes actually run
+
+Each line is one pass with its own area, its own check and its own verdict. `scripts/night_pass.py` runs them; it is re-runnable.
+
+| Pass | Area | Found | Changed | Verified |
+|------|------|-------|---------|----------|
+| 1 | Question bank structure across all 70 files | 7 prompts under 12 characters | none — all seven are legitimate short stems ("The seminal vesicle secretion:", "Administration of estrogens in women will:") | script, re-runnable |
+| 2 | Import damage and encoding | clean: no mojibake, no "undefined"/"NaN" in any text, every item's `p` matches its file | none | script |
+| 3 | Answer-key shape | clean after rounds 1–6: 0 gradable items with a key outside its options, 0 written items carrying a key | rounds 1–6 | script |
+| 4 | Duplicate links resolve | clean: 246 `dupOf` links, every one points at an item that exists | none | script |
+| 5 | Figure files exist | clean: every `img` under `data/qimg/` resolves | none | script |
+| 6 | Service worker precache list | clean: all 36 `CORE` paths exist on disk | `sw.js` data rule (section 2.8) | script + `node --check` |
+| 7 | Written-path field values | clean: every `t` is one of the ten the app knows | round 4 added 7 | script |
+| 8 | Question numbers unique per lecture | clean | none | script |
+
+### 2.8 sw.js — a data-only deploy now reaches a returning student
+- before: `if (hit && (versioned(url) || url.pathname.includes('/data/'))) return hit;` — the question data was pure cache-first, and its cache only clears when a new worker installs. Pushing data without a version bump left a returning student on the old questions indefinitely; five such commits are already in the history.
+- after: versioned assets stay pure cache; `/data/` is stale-while-revalidate — the cached copy answers immediately and a `cache: 'no-store'` fetch replaces it in the background, so the next open has the new file. Offline still falls back to the cache.
+- verified: `node --check`; the change is inside the existing handler and leaves the navigate and audio branches untouched. **Not verified in a browser** — checklist lines 24 and 25.
+- still open: the build-time check that fails when data changes without a version bump. The worker change makes it less urgent, not unnecessary.
+
+### Content totals after all rounds
+77 content changes across 27 lecture files (51 + 10 + 12 + 18 + 7, minus moves), 9 code changes, 2 check-script corrections.
