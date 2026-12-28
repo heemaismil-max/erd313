@@ -61,7 +61,12 @@ else:
             opts = q.get("o") or []
             if opts:
                 c = q.get("c")
-                if not isinstance(c, int) or c < 0 or c >= len(opts):
+                # c = -1 with options is a real state: the question is printed but no printed
+                # option is right (or the source gives no usable key). The card shows it unmarked
+                # and the student marks it themselves. It is allowed only when the question carries
+                # a correction that says why; any other key outside the options is broken.
+                unkeyed_on_purpose = c == -1 and str(q.get("correction") or "").strip()
+                if not unkeyed_on_purpose and (not isinstance(c, int) or c < 0 or c >= len(opts)):
                     errors.append(f"{p.stem} #{qid}: invalid correct index c={c} for {len(opts)} opts")
                 if any(not str(x).strip() for x in opts):
                     errors.append(f"{p.stem} #{qid}: empty option text")
