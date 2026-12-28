@@ -245,8 +245,7 @@
     {
       "title": "Graves Disease",
       "pages": [
-        3,
-        4
+        3
       ],
       "turns": [
         {
@@ -263,7 +262,7 @@
         },
         {
           "speaker": "teacher",
-          "text": "المريض بيجيله أعراض هايبرثايروديزم كاملة بسبب زيادة الحرق ومعدل الايض في الجسم كله وزيادة ال sympathetic activity: tachycardia ، وعصبية nervousness واضحة جداً، وتعرق excessive sweating شديد، وعدم تحمل الحرارة heat intolerance ، وعلامات tremors في الإيد، مع diarrhea ونقص وزن ملحوظ في وجود شهية كويسة جداً، والغلطة الشائعة إن الطالب بيفتكر إن نقص الوزن معاه فقدان شهية.",
+          "text": "المريض بيجيله أعراض hyperthyroidism كاملة بسبب زيادة الحرق ومعدل الايض في الجسم كله وزيادة ال sympathetic activity: tachycardia ، وعصبية nervousness واضحة جداً، وتعرق excessive sweating شديد، وعدم تحمل الحرارة heat intolerance ، وعلامات tremors في الإيد، مع diarrhea ونقص وزن ملحوظ في وجود شهية كويسة جداً، والغلطة الشائعة إن الطالب بيفتكر إن نقص الوزن معاه فقدان شهية.",
           "page": 3,
           "lang": "ar"
         },
@@ -386,7 +385,7 @@
       "turns": [
         {
           "speaker": "teacher",
-          "text": "نروح دلوقتي لموضوع ال hypothyroidism. ده عكس الهايبيرثايروديزم تماماً، نقص في إفراز الهرمونات بيقلل ال basal metabolic rate ، وبيعمل cretinism في الأطفال و myxedema في الكبار، وامتحانياً بيحبوا يقارنوا بينهم، والغلطة الشهيرة إننا نتلخبط في ال edema نوعها إيه.",
+          "text": "نروح دلوقتي لموضوع ال hypothyroidism. ده عكس ال hyperthyroidism تماماً، نقص في إفراز الهرمونات بيقلل ال basal metabolic rate ، وبيعمل cretinism في الأطفال و myxedema في الكبار، وامتحانياً بيحبوا يقارنوا بينهم، والغلطة الشهيرة إننا نتلخبط في ال edema نوعها إيه.",
           "page": 4,
           "lang": "ar"
         },
@@ -1177,19 +1176,23 @@
   "warnings": [
     {
       "page": 2,
-      "issue": "The slide spells the heading \"Hyperfuction\"; the correct term is hyperfunction, which is what the narration says."
+      "issue": "The slide spells the heading \"Hyperfuction\"; the correct term is hyperfunction."
     },
     {
       "page": 2,
-      "issue": "The slide says \"spilling of performed hormones\"; it means preformed hormones. The term is not spoken in the narration."
+      "issue": "The slide says \"spilling of performed hormones\"; it means preformed hormones."
     },
     {
       "page": 3,
-      "issue": "The slide lists \"Tachycardia and palpation\"; it means palpitations, which is what the narration says."
+      "issue": "The slide lists \"Tachycardia and palpation\"; it means palpitations."
     },
     {
       "page": 4,
-      "issue": "The slide says \"The stoma shows increased vascularity\"; it means stroma. The term is not spoken in the narration."
+      "issue": "The slide says \"The stoma shows increased vascularity\"; it means stroma."
+    },
+    {
+      "page": 3,
+      "issue": "The figure caption on slide three prints 'exophthalmous' for exophthalmos."
     }
   ],
   "synthesis": {
@@ -1562,7 +1565,6 @@
         "page": 4,
         "status": "explained",
         "sectionTitles": [
-          "Graves Disease",
           "Hypothyroidism, Cretinism, and Myxedema"
         ]
       },

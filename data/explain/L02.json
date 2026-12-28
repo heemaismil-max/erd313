@@ -665,7 +665,7 @@
       "turns": [
         {
           "speaker": "teacher",
-          "text": "الصفحة دي تكرار مركّز لل pineal، وهي قصيرة لأن السلايد قصيرة. وفايدتها إنها بتجمع التلات معلومات اللي بتتسأل في سؤال واحد.",
+          "text": "الصفحة دي بتجمع التلات معلومات اللي بتتسأل عن ال pineal في سؤال واحد.",
           "page": 8,
           "lang": "ar"
         },
@@ -701,7 +701,7 @@
         },
         {
           "speaker": "teacher",
-          "text": "بس كده. السلايد قصيرة، والموضوع خلص، ومحاولة تطويلها هتكون حشو. واللي عايز تحمله معاك إنها غدة صغيرة بإيقاع، وعلامتها المميزة في الشريحة هي ال brain sand.",
+          "text": "واللي عايز تحمله معاك إنها غدة صغيرة بإيقاع، وعلامتها المميزة في الشريحة هي ال brain sand.",
           "page": 8,
           "lang": "ar"
         }
@@ -723,11 +723,7 @@
           "page": 8
         }
       ],
-      "audio": {
-        "file": "L02-s08.mp3",
-        "durationSeconds": 57.3,
-        "bytes": 229773
-      }
+      "audio": null
     },
     {
       "title": "Diffuse Neuroendocrine System (DNES) Cells",
@@ -813,19 +809,37 @@
       "turns": [
         {
           "speaker": "teacher",
-          "text": "آخر صفحة، أسئلة مراجعة. وهي قصيرة، وأحسن استخدام ليها إنها تكون تلخيص للمحاضرة في تلات حقائق.",
-          "page": 11,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "الحقائق التلاتة؟",
+          "text": "آخر صفحة، أسئلة مراجعة، وفيها تلات أسئلة اختيار من متعدد، وخلينا نحلهم بالترتيب.",
           "page": 11,
           "lang": "ar"
         },
         {
           "speaker": "teacher",
-          "text": "الأولى: ال pituicytes خلايا دعم عصبية في ال pars nervosa. والتانية: ال somatotrophs حوالي نص ال chromophils في ال pars distalis. والتالتة: ال somatotrophs وال lactotrophs هما ال acidophils. تلاتة، وكل واحدة بترجع لفكرة اتكلمنا عنها.",
+          "text": "السؤال الأول: Pituicytes are found in: a- Pars tuberalis. b- Pars distalis. c- Pars nervosa. d- Pars intermedia. الإجابة الصحيحة c، ال pars nervosa، والسبب إن ال pituicytes خلايا دعم عصبية موجودة في ال pars nervosa بس، ومش موجودة في ال pars distalis ولا ال pars tuberalis ولا ال pars intermedia.",
+          "page": 11,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "والسؤال التاني؟",
+          "page": 11,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "السؤال التاني: الفراغ في أول الجملة، والاختيارات بتقول: a- Thyrotrophs. b- Somatotrophs. c- Corticotrophs. d- Lactotrophs. والفراغ معناه الخلايا اللي بيكوّنوا حوالي نص ال chromophils في ال pars distalis. الإجابة b، ال somatotrophs، والسبب إن ال somatotrophs حوالي نص ال chromophils في ال pars distalis، وال thyrotrophs وال corticotrophs من ال basophils، وال lactotrophs أقل من كده بكتير.",
+          "page": 11,
+          "lang": "ar"
+        },
+        {
+          "speaker": "student",
+          "text": "والتالت؟",
+          "page": 11,
+          "lang": "ar"
+        },
+        {
+          "speaker": "teacher",
+          "text": "السؤال التالت: الفراغ هنا معناه الخلايا اللي هي ال acidophils في ال pars distalis، والاختيارات: a- Thyrotrophs & lactotrophs. b- Thyrotrophs & gonadotrophs. c- Somatotrophs & corticotrophs. d- Somatotrophs & lactotrophs. الإجابة d، ال somatotrophs وال lactotrophs، لأن الاتنين دول اللي حبيباتهم بتتصبغ بالأصباغ الحامضية، وال thyrotrophs وال gonadotrophs من ال basophils، وال corticotrophs كمان basophil.",
           "page": 11,
           "lang": "ar"
         },
@@ -876,11 +890,7 @@
           "page": 11
         }
       ],
-      "audio": {
-        "file": "L02-s10.mp3",
-        "durationSeconds": 72.1,
-        "bytes": 288813
-      }
+      "audio": null
     }
   ],
   "terms": [
@@ -1389,7 +1399,7 @@
       "missingLabels": []
     },
     "arabicGloss": {
-      "turns": 84,
+      "turns": 87,
       "glossedTurns": 0,
       "inBand": false
     }

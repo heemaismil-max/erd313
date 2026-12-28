@@ -1,1929 +1,1994 @@
 {
-  "schemaVersion": "1.0",
-  "lecture": {
-    "id": "R59",
-    "title": "Diseases of the female genital tract: inflammation and tumours of the vulva, vagina and cervix",
-    "subject": "Pathology",
-    "sourceFile": "15 slide images from slides/R59",
-    "sourceKind": "images",
-    "pages": 15,
-    "sha256": "c1abb88b897b933e7b89371d84ce7e128917b39eeafe447d993837d4aa03ffc1",
-    "mode": "mastery",
-    "language": "en"
+ "schemaVersion": "2.0",
+ "lecture": {
+  "id": "R59",
+  "title": "Diseases of the female genital tract: inflammation and tumours of the vulva, vagina and cervix",
+  "subject": "Pathology",
+  "sourceFile": "15 slide images from assets/R59",
+  "sourceKind": "images",
+  "pages": 15,
+  "sha256": "c1abb88b897b933e7b89371d84ce7e128917b39eeafe447d993837d4aa03ffc1",
+  "mode": "mastery",
+  "format": "dialogue",
+  "language": "en-ar",
+  "doctor": "Not named on the slides",
+  "number": 61
+ },
+ "generated": {
+  "provider": "instinct",
+  "model": "bilingual-writer",
+  "promptVersions": {
+   "explain": "explain.v13.md",
+   "synthesize": "synthesize.v1.md"
   },
-  "generated": {
-    "provider": "gemini",
-    "model": "gemini-3.5-flash-lite",
-    "promptVersions": {
-      "explain": "explain.v6.md",
-      "synthesize": "synthesize.v1.md"
-    },
-    "finishedAt": "2026-12-27T08:46:43.591Z",
-    "requests": 4,
-    "usage": {
-      "inputTokens": 10801,
-      "outputTokens": 7554,
-      "thoughtTokens": 0
-    }
-  },
-  "sections": [
-    {
-      "title": "Inflammatory Lesions of the Female Genital Tract: Vulvo-vaginitis",
-      "pages": [
-        1
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Inflammatory conditions of the female genital tract often affect both the vulva and vagina concurrently due to their close anatomical proximity ([[vulvo-vaginitis]]). [[Incidence]] is notably high in young girls and postmenopausal women, primarily because these demographic groups experience reduced estrogen secretion. Vulvo-vaginitis is divided into non-sexually transmitted diseases and sexually transmitted diseases."
-        },
-        {
-          "type": "table",
-          "markdown": "| Category | Specific Conditions / Pathogens |\n|---|---|\n| **(A) Non-sexually transmitted diseases** | 1) Candida albicas<br>2) Atrophic vaginitis |\n| **(B) Sexually transmitted diseases** | 1) Bacteria: Gonorrhe & Syphilis<br>2) Protozoal: Trichomonas vaginitis<br>3) Virus: Herpes simplex & HPV |"
-        },
-        {
-          "type": "mechanism",
-          "markdown": "In **atrophic vaginitis**, estrogen deprivation during the postmenopausal period leads to the atrophy of the squamous epithelium of the vagina. This results in a loss of glycogen and an increase in local [[pH]]. Concurrently, the normal [[lactobacilli]] flora—which ordinarily inhibits other potential pathogens—is reduced. The thinned epithelium offers reduced resistance to an altered flora (including [[streptococci]], [[staphylococci]], and [[E. coli]]), and minor trauma can facilitate the transition from simple atrophy to full atrophic vaginitis."
-        }
-      ],
-      "keyPoints": [
-        "Vulvo-vaginitis involves inflammation of both vulva and vagina due to anatomical proximity.",
-        "Common in young girls and postmenopausal women due to decreased estrogen.",
-        "Non-STDs include Candida albicas and atrophic vaginitis.",
-        "Atrophic vaginitis involves squamous epithelium atrophy, glycogen loss, increased pH, and altered flora (streptococci, staphylococci, E. coli).",
-        "STDs include bacteria (Gonorrhe & Syphilis), protozoa (Trichomonas vaginitis), and viruses (Herpes simplex & HPV)."
-      ],
-      "questions": [
-        {
-          "question": "Why is vulvo-vaginitis common in postmenopausal women?",
-          "answer": "Due to decreased estrogen secretion leading to vaginal squamous epithelium atrophy, loss of glycogen, increased pH, reduction of lactobacilli, and susceptibility to secondary bacterial infection.",
-          "page": 1
-        }
-      ]
-    },
-    {
-      "title": "Cervicitis and Pathological Features of Chronic Cervicitis",
-      "pages": [
-        2
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "[[Cervicitis]] refers to inflammation of the cervix, predominantly involving the endocervix. It is classified into acute and chronic types. Acute cervicitis is caused by pathogens such as [[Gonorrhea]], [[Trichomonal]], [[E. coli]], [[Staph.]], and [[Strept.]. Chronic cervicitis is subdivided into chronic non-specific cervicitis (occurring on top of acute cervicitis) and chronic specific cervicitis ([[T.B.]], [[Bilharzial]], and [[Syphilis]])."
-        },
-        {
-          "type": "table",
-          "markdown": "| Pathological Feature | Description / Characteristics |\n|---|---|\n| **1-Leucorrhea (Fig.1)** | Discharge of excess whitish or yellowish fluid (muco-purulent) from the vagina or cervix. |\n| **2-Cervical polyp (Fig.2)** | Solitary or multiple, small, sessile or pedunculated lesions. Microscopically shows a central vascular and oedematous connective tissue core containing many [[nabothian cyst]] and chronic inflammatory cells. |\n| **3-Nabothian cyst (Fig.3)** | Caused by the blockage of some cervical gland openings, leading to secretion retention and formation of multiple small cystic swellings. |\n| **4-Cervical erosion (ectropion) (Fig.4)** | Columnar epithelial cells lining the endocervix migrate and sit on the desquamated ectocervix. Appears red because columnar epithelium is thinner than squamous epithelium, making underlying blood vessels more apparent. |"
-        }
-      ],
-      "keyPoints": [
-        "Cervicitis is inflammation of the cervix, mainly the endocervix.",
-        "Acute cervicitis causes include Gonorrhea, Trichomonal, E. coli, Staph., and Strept.",
-        "Chronic cervicitis includes non-specific (following acute) and specific (T.B., Bilharzial, Syphilis).",
-        "Pathological features include Leucorrhea, cervical polyps, Nabothian cysts, and cervical erosion (ectropion)."
-      ],
-      "questions": [
-        {
-          "question": "What causes the red appearance in cervical erosion (ectropion)?",
-          "answer": "The migration of thinner columnar epithelial cells onto the ectocervix, making underlying blood vessels more apparent.",
-          "page": 2
-        }
-      ]
-    },
-    {
-      "title": "Diagram and Pathologic Lesions of Cervical Erosion and Chronic Cervicitis",
-      "pages": [
-        3
-      ],
-      "blocks": [
-        {
-          "type": "diagram",
-          "markdown": "graph TD\n    A[Normal Cervix] -->|Columnar epithelium migration| B[Cervical Ectropion]\n    subgraph Normal Cervix\n        C[Uterus] --> D[Columnar epithelium]\n        D --> E[Squamous epithelium]\n        E --> F[External Cervical Os]\n        F --> G[Vagina]\n    end\n    subgraph Cervical Ectropion\n        H[Uterus] --> I[Columnar Epithelium Migrating Through Os]\n        I --> J[External Cervical Os]\n        J --> K[Vagina]\n    end"
-        },
-        {
-          "type": "explanation",
-          "markdown": "Slide 3 presents schematic diagrams and clinical/histological photographs illustrating cervical erosion (ectropion) and the pathological lesions of chronic cervicitis. The upper panel contrasts a normal cervix with cervical ectropion, showing the displacement of the squamocolumnar junction and migration of columnar epithelium through the external cervical os. The lower panel includes numbered insets: (1) gross presentation of cervicitis with purulent discharge, (2) various forms of cervical polyps, (3) histologic view of Nabothian cysts and cervical glands in stroma, and (4) speculum view of cervical erosion."
-        }
-      ],
-      "keyPoints": [
-        "Illustrates the mechanism of cervical ectropion via epithelial migration through the os.",
-        "Shows gross and histological correlates of chronic cervicitis lesions including polyps, Nabothian cysts, and leucorrhea."
-      ],
-      "questions": [
-        {
-          "question": "What histological structures are visible within the stroma of a cervical polyp as shown in the slide?",
-          "answer": "Nabothian cysts, central vascular and oedematous connective tissue core, and chronic inflammatory cells.",
-          "page": 3
-        }
-      ]
-    },
-    {
-      "title": "Endometritis and Puerperal Sepsis",
-      "pages": [
-        4
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "[[Endometritis]] is the inflammation of the endometrium. It is categorized into acute suppurative endometritis (caused by [[Gonorrhea]] and [[puerperal sepsis]]) and chronic endometritis (where [[plasma cells within the endometrial stroma]] are the key diagnostic feature). Chronic endometritis is further divided into chronic non-specific endometritis (associated with an [[I.U.D]]) and chronic specific endometritis ([[T.B.]] and [[Bilharzial|Bilh.]])."
-        },
-        {
-          "type": "mechanism",
-          "markdown": "[[Puerperal sepsis]] is a severe form of acute suppurative endometritis occurring in a subinvoluted uterus after labor or abortion during the puerperium (within 42 days postpartum). Predisposing factors include raw surfaces, blood clots, and retained dead placental tissues. Causative organisms are aerobic and anaerobic bacteria, such as [[Group B streptococci]], [[staphylococci]], and [[anaerobic clostridium]]. Sources of transmission can be endogenous or exogenous."
-        },
-        {
-          "type": "table",
-          "markdown": "| Pathological Aspect | Manifestations in Puerperal Sepsis |\n|---|---|\n| **Gross Features** | • Bulky (subinvoluted), soft uterus<br>• Congested and ulcerated endometrium<br>• Uterine cavity containing septic necrotic tissues and purulent exudate<br>• Cut surface of myometrium showing septic thrombophlebitis of its veins |"
-        }
-      ],
-      "keyPoints": [
-        "Endometritis is inflammation of the endometrium; chronic form is marked by plasma cells in the stroma.",
-        "Puerperal sepsis is acute suppurative endometritis within 42 days postpartum in a subinvoluted uterus.",
-        "Predisposing factors include raw surfaces, blood clots, and retained placental tissue.",
-        "Organisms include Group B streptococci, staphylococci, and anaerobic clostridium.",
-        "Gross features show bulky soft uterus, congested/ulcerated endometrium, necrotic tissues, and septic thrombophlebitis."
-      ],
-      "questions": [
-        {
-          "question": "What is the key microscopic feature for diagnosing chronic endometritis?",
-          "answer": "Presence of plasma cells within the endometrial stroma.",
-          "page": 4
-        }
-      ]
-    },
-    {
-      "title": "Histopathology and Complications of Puerperal Sepsis",
-      "pages": [
-        5
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Histopathologically, septic endometritis shows infiltration of endometrial glands and stroma by acute inflammatory cells, polymorphs, and pus cells. Septic myometritis involves the infiltration of the myometrium by acute inflammatory cells."
-        },
-        {
-          "type": "table",
-          "markdown": "| Complication of Puerperal Sepsis | Clinical / Anatomical Description |\n|---|---|\n| **1-Acute salpingitis** | Inflammation of the fallopian tubes. |\n| **2-Parametritis** | Cellulitis of the areolar tissue around the cervix in the broad ligament. |\n| **3-Acute suppurative peritonitis** | Purulent inflammation of the peritoneal cavity. |\n| **4-Acute toxemia** | Systemic toxic state due to circulating toxins. |\n| **5-Septicaemia** | Presence and multiplication of bacteria in the blood. |\n| **6-Systemic pyaemia** | Disseminated pyogenic infection leading to widespread abscesses. |"
-        }
-      ],
-      "keyPoints": [
-        "Histopathology demonstrates acute inflammatory cells, polymorphs, and pus cells in glands, stroma, and myometrium.",
-        "Complications include acute salpingitis, parametritis, acute suppurative peritonitis, acute toxemia, septicaemia, and systemic pyaemia."
-      ],
-      "questions": [
-        {
-          "question": "What is parametritis in the context of puerperal sepsis complications?",
-          "answer": "Cellulitis of the areolar tissue around the cervix in the broad ligament.",
-          "page": 5
-        }
-      ]
-    },
-    {
-      "title": "Gonorrhea and its Pathologic Lesions and Complications",
-      "pages": [
-        6
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Gonorrhea is defined as an acute suppurative inflammation of the genital tract that is sexually transmitted and caused by the bacterium [[Neisseria gonorrhoea]]. The pathologic lesions of gonorrhea involve extension to nearby structures such as the [[Bartholin gland]] leading to [[bartholin's abscess]], gonorrheal endocervicitis, gonorrheal endometritis, bilateral gonorrheal [[salpingitis]] presenting as a [[tubo-ovarian abscess]], and pelvic abscess. The complications of gonorrhea are numerous: 1) They may develop scarring of the fallopian tubes, which can prevent future pregnancy causing [[infertility]]. 2) [[Pelvic inflammatory disease (PID)]]. 3) During pregnancy, gonorrhoea can cause [[miscarriage]] and premature labour. 4) Gonorrhea infection may pass to a newborn infant during delivery, resulting in [[gonorrheal conjunctivitis]] also known as [[ophthalmia neonatorum]]. 5) When gonorrhea infection spreads to the bloodstream, it may lead to [[arthritis]], [[endocarditis]], or [[meningitis]], which are rare but serious conditions."
-        }
-      ],
-      "keyPoints": [
-        "Gonorrhea is an acute suppurative sexually transmitted inflammation caused by Neisseria gonorrhoea.",
-        "Pathologic lesions include Bartholin's abscess, endocervicitis, endometritis, tubo-ovarian abscess, and pelvic abscess.",
-        "Complications include infertility from tubal scarring, pelvic inflammatory disease, miscarriage, ophthalmia neonatorum, and systemic spread causing arthritis, endocarditis, or meningitis."
-      ],
-      "questions": [
-        {
-          "question": "What is the causative agent of gonorrhea?",
-          "answer": "The bacterium Neisseria gonorrhoea.",
-          "page": 6
-        },
-        {
-          "question": "What is ophthalmia neonatorum?",
-          "answer": "Gonorrheal conjunctivitis passed from an infected mother to a newborn infant during delivery.",
-          "page": 6
-        }
-      ]
-    },
-    {
-      "title": "Salpingitis: Types and Complications of Chronic Salpingitis",
-      "pages": [
-        7
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Salpingitis refers to the inflammation of the [[fallopian tube]]. It is categorized into two main types: 1) Acute salpingitis, which includes [[gonorrheal salpingitis]] and [[puerperal sepsis]]. 2) Chronic salpingitis, which is further divided into chronic non-specific salpingitis and chronic specific salpingitis caused by [[T.B]] (Tuberculosis) or [[Bilh.]] (Bilharziasis). The complications of chronic salpingitis progress along distinct pathways involving plical adhesions or fimbrial and peritoneal adhesions."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD;\n    A[\"Salpingitis\"] --> B[\"Chronic inflammation\"];\n    B --> C[\"Plical adhesions\"];\n    B --> D[\"Fimbrial and peritoneal adhesions\"];\n    C --> E[\"Partial obstruction\"];\n    C --> F[\"Complete obstruction\"];\n    E --> G[\"Possible ectopic pregnancy\"];\n    F --> H[\"Infertility\"];\n    D --> I[\"Pyosalpinx\"];\n    D --> J[\"Salpingo-oophoritis\"];\n    I --> K[\"Peritonitis\"];\n    I --> L[\"Inflammation subsides\"];\n    L --> M[\"Calcification of pus\"];\n    L --> N[\"Hydrosalpinx\"];"
-        },
-        {
-          "type": "table",
-          "markdown": "| Adhesion Type | Intermediate Step | Final Outcome / Sequelae |\n|---|---|---|\n| Plical adhesions | Partial obstruction | Possible ectopic pregnancy |\n| Plical adhesions | Complete obstruction | Infertility |\n| Fimbrial and peritoneal adhesions | Pyosalpinx -> Peritonitis | Spread of infection |\n| Fimbrial and peritoneal adhesions | Pyosalpinx -> Inflammation subsides | Calcification of pus or Hydrosalpinx |\n| Fimbrial and peritoneal adhesions | Salpingo-oophoritis | Ovarian and tubal involvement |"
-        }
-      ],
-      "keyPoints": [
-        "Salpingitis is inflammation of the fallopian tube, split into acute and chronic types.",
-        "Chronic salpingitis can be non-specific or specific (T.B. and Bilharziasis).",
-        "Chronic salpingitis leads to plical or fimbrial/peritoneal adhesions causing ectopic pregnancy, infertility, pyosalpinx, peritonitis, hydrosalpinx, or calcification of pus."
-      ],
-      "questions": [
-        {
-          "question": "What are the specific infectious causes of chronic salpingitis listed in the lecture?",
-          "answer": "T.B. (Tuberculosis) and Bilh. (Bilharziasis).",
-          "page": 7
-        },
-        {
-          "question": "What are the complications resulting from complete plical obstruction in chronic salpingitis?",
-          "answer": "Infertility.",
-          "page": 7
-        }
-      ]
-    },
-    {
-      "title": "Tumors of the Vulva: Benign Tumors and Condyloma Acuminatum",
-      "pages": [
-        8
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Tumors of the female genital tract begin with tumors of the vulva. Benign tumors of the vulva are classified into epithelial benign tumors ([[squamous cell papilloma]] and adenoma of [[sweat gland]]), mesenchymal benign tumors ([[lipoma]], [[haemangioma]], and [[fibroma & fibromyoma]]), and tumor-like lesions such as [[condyloma acuminatum]]. Condyloma acuminatum is not a precancerous lesion. [[HPV]] strains 6 and 11 are common in typical condyloma without dysplasia, while coinfection with strains 16 and 18 are more common in the dysplastic forms. Gross features show flat, warty, papillary or cauliflower-like lesions usually on the vulva, vagina, and cervix. Microscopic description reveals numerous papillary and polypoid fronds with prominent [[parakeratosis]] and [[koilocytosis]], defined as [[raisinoid cells within a clear halo]] occurring in the outer third of covering epithelium."
-        },
-        {
-          "type": "table",
-          "markdown": "| Tumor Category | Specific Entities |\n|---|---|\n| Epithelial benign tumor | Squamous cell papilloma, Adenoma of sweat gland |\n| Mesenchymal benign tumor | Lipoma, Haemangioma, Fibroma & Fibromyoma |\n| Tumor-like lesion | Condyloma acuminatum |\n| HPV Strains in Condyloma | Strains 6 & 11 (typical, no dysplasia); Strains 16 & 18 (dysplastic) |"
-        }
-      ],
-      "keyPoints": [
-        "Vulvar benign tumors include epithelial and mesenchymal types, plus tumor-like lesions.",
-        "Condyloma acuminatum is not precancerous; associated with HPV 6/11 (typical) and 16/18 (dysplastic).",
-        "Microscopy of condyloma acuminatum demonstrates papillary fronds, parakeratosis, and koilocytosis."
-      ],
-      "questions": [
-        {
-          "question": "Which HPV strains are typically associated with condyloma acuminatum without dysplasia?",
-          "answer": "HPV strains 6 and 11.",
-          "page": 8
-        },
-        {
-          "question": "What are koilocytosis cells?",
-          "answer": "Raisinoid cells within a clear halo that occur in the outer third of the covering epithelium.",
-          "page": 8
-        }
-      ]
-    },
-    {
-      "title": "Malignant Tumors of the Vulva and Sarcoma Botryoides",
-      "pages": [
-        9
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Malignant tumors of the vulva comprise epithelial malignant tumors ([[squamous cell carcinoma]], [[basal cell carcinoma]], and [[Paget disease (extramammary) of vulva]]) and mesenchymal malignant tumors ([[fibrosarcoma]], [[leiomyosarcoma]], and [[sarcoma botryoides]] which is a type of [[rhabdomyosarcoma]]). Sarcoma botryoides, also known as embryonal rhabdomyosarcoma, is rare, mostly occurs in infants and children younger than the age of 5 years, produces soft polypoid masses with a grape-like appearance, and may occur in other sites such as the urinary bladder and bile ducts."
-        }
-      ],
-      "keyPoints": [
-        "Malignant vulvar tumors include epithelial (squamous cell, basal cell, extramammary Paget disease) and mesenchymal malignancies.",
-        "Sarcoma botryoides is an embryonal rhabdomyosarcoma seen mainly in children under 5.",
-        "Sarcoma botryoides produces soft, grape-like polypoid masses and can affect the urinary bladder and bile ducts."
-      ],
-      "questions": [
-        {
-          "question": "What is sarcoma botryoides?",
-          "answer": "A type of rhabdomyosarcoma (embryonal rhabdomyosarcoma).",
-          "page": 9
-        },
-        {
-          "question": "In what age group does sarcoma botryoides predominantly occur?",
-          "answer": "Infants and children younger than the age of 5 years.",
-          "page": 9
-        }
-      ]
-    },
-    {
-      "title": "Microscopy of Sarcoma Botryoides and Tumors of the Vagina",
-      "pages": [
-        10
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "The microscopy of embryonal rhabdomyosarcoma ([[sarcoma botryoides]]) demonstrates cells that are small and round, while some are tennis racket shaped, possessing a [[cambium layer]] at the periphery underneath the surface and around blood vessels, deeper [[fibromyxomatous stroma]] (myxoid stroma), and potential inflammatory cell infiltrations. Grossly, it presents as polypoid masses with a grape-like appearance. Following this, the lecture introduces tumors of the vagina, which are categorized into benign tumors of the vagina divided into benign epithelial tumors ([[vaginal adenosis]] and [[squamous cell papilloma]]) and benign mesenchymal tumors ([[lipoma]], [[fibroma]], [[leiomyoma]], and [[haemangioma]])."
-        },
-        {
-          "type": "table",
-          "markdown": "| Category of Vaginal Tumors | Specific Types |\n|---|---|\n| Benign epithelial T. | Vaginal adenosis, Squamous cell papilloma |\n| Benign mesenchymal T. | Lipoma, Fibroma, Leiomyoma, Haemangioma |"
-        }
-      ],
-      "keyPoints": [
-        "Microscopy of sarcoma botryoides shows small round/tennis racket-shaped cells, a peripheral cambium layer, and a myxoid stroma.",
-        "Vaginal tumors include benign epithelial and benign mesenchymal neoplasms.",
-        "Benign epithelial vaginal tumors include vaginal adenosis and squamous cell papilloma."
-      ],
-      "questions": [
-        {
-          "question": "What distinctive cellular layer is found under the surface and around blood vessels in sarcoma botryoides?",
-          "answer": "Cambium layer.",
-          "page": 10
-        },
-        {
-          "question": "What are the components of benign epithelial tumors of the vagina?",
-          "answer": "Vaginal adenosis and squamous cell papilloma.",
-          "page": 10
-        }
-      ]
-    },
-    {
-      "title": "Vaginal Adenosis and Malignant Tumors of the Vagina",
-      "pages": [
-        11
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Vaginal adenosis is defined as the presence of benign [[glands]] within the vaginal [[mucosa]] or [[submucosa]]. Historically, [[Diethylstilbestrol (DES)]] was prescribed as a treatment for threatened abortion. Nearly all daughters exposed to DES in utero during the first 8 weeks of gestation developed vaginal adenosis. Furthermore, roughly 1% of daughters with this prenatal exposure developed [[clear cell carcinoma]]. The photomicrograph demonstrates benign glands within the vaginal mucosa and submucosa. Malignant tumors of the vagina include epithelial malignant tumors, specifically [[squamous cell carcinoma]] and clear cell carcinoma. Clear cell carcinoma is classically associated with DES exposure. Histopathologically, clear cell carcinoma is characterized by cells with clear cytoplasm, a [[hobnail pattern]], moderate-to-severe [[nuclear pleomorphism]], and usually a tubular or cystic morphology."
-        },
-        {
-          "type": "table",
-          "markdown": "| Tumor Type | Subtypes / Features |\n|---|---|\n| Epithelial Malignant Tumors | 1. Squamous cell carcinoma<br>2. Clear cell carcinoma (associated with [[Diethylstilbestrol (DES)]] exposure)<br>• Histopathology: Clear cytoplasm, hobnail pattern, moderate-to-severe nuclear pleomorphism, tubular/cystic morphology |\n| Mesenchymal Malignant Tumors | 1. [[Sarcoma botryoides]]<br>2. Leiomyoma |"
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD\n    A[Vaginal Tumors] --> B[Epithelial Malignant Tumors]\n    A --> C[Mesenchymal Malignant Tumors]\n    B --> B1[Squamous Cell Carcinoma]\n    B --> B2[Clear Cell Carcinoma]\n    C --> C1[Sarcoma Botryoides]\n    C --> C2[Leiomyoma]\n    B2 -.->|Classically Associated with| D[Diethylstilbestrol DES Exposure]"
-        },
-        {
-          "type": "extra",
-          "markdown": "Diethylstilbestrol (DES) is a synthetic nonsteroidal estrogen that was given to pregnant women to prevent miscarriages before it was found to cause clear cell adenocarcinoma of the vagina and cervix in female offspring exposed in utero."
-        }
-      ],
-      "keyPoints": [
-        "Vaginal adenosis consists of benign glands in the vaginal mucosa or submucosa resulting from in utero DES exposure during the first 8 weeks of gestation.",
-        "Roughly 1% of DES-exposed daughters develop clear cell carcinoma.",
-        "Clear cell carcinoma histopathology features clear cytoplasm, hobnail pattern, nuclear pleomorphism, and tubular or cystic morphology.",
-        "Mesenchymal malignant tumors of the vagina include sarcoma botryoides and leiomyoma."
-      ],
-      "questions": [
-        {
-          "question": "What is the primary histological feature of vaginal adenosis?",
-          "answer": "Benign glands within the vaginal mucosa or submucosa.",
-          "page": 11
-        },
-        {
-          "question": "What prenatal exposure is classically linked to clear cell carcinoma of the vagina?",
-          "answer": "Diethylstilbestrol (DES) exposure during the first 8 weeks of gestation.",
-          "page": 11
-        }
-      ]
-    },
-    {
-      "title": "Tumors of the Cervix and Cervical Carcinoma Etiology",
-      "pages": [
-        12
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Tumors of the cervix are divided into benign and malignant categories. Benign tumors comprise epithelial lesions such as [[squamous cell papilloma]] and mesenchymal lesions such as [[leiomyoma]] (accounting for 5%). Malignant tumors include epithelial cancers like [[squamous cell carcinoma (Sq.C.C)]] in the [[ectocervix]] and [[adenocarcinoma]] in the [[endocervix]], as well as mesenchymal cancers such as [[leiomyosarcoma]] and [[sarcoma botryoides]]. Cervical carcinoma typically presents between 40 and 60 years of age and is more common in [[multipara]] women. Its etiology involves early marriage and early pregnancy, chronic [[cervicitis]], repeated trauma of childbirth, irritation by smegma from uncircumcised penises, and carcinogenic viral infections including [[Herpes simplex type 2]] and [[Human papillomavirus (HPV) Type 16 & 18]]."
-        },
-        {
-          "type": "table",
-          "markdown": "| Tumor Classification | Subcategories & Locations |\n|---|---|\n| Benign Tumors of Cervix | • Epithelial: Squamous cell papilloma<br>• Mesenchymal: Leiomyoma (5%) |\n| Malignant Tumors of Cervix | • Epithelial: Squamous cell carcinoma (ectocervix), Adenocarcinoma (endocervix)<br>• Mesenchymal: Leiomyosarcoma, Sarcoma botryoides |"
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD\n    A[Cervical Tumors] --> B[Benign Tumors]\n    A --> C[Malignant Tumors]\n    B --> B1[Epithelial: Squamous cell papilloma]\n    B --> B2[Mesenchymal: Leiomyoma 5%]\n    C --> C1[Epithelial Malignant]\n    C --> C2[Mesenchymal Malignant]\n    C1 --> C1a[Sq.C.C in Ectocervix]\n    C1 --> C1b[Adenocarcinoma in Endocervix]\n    C2 --> C2a[Leiomyosarcoma]\n    C2 --> C2b[Sarcoma botryoides]"
-        }
-      ],
-      "keyPoints": [
-        "Cervical benign tumors include squamous cell papilloma and leiomyoma (5%).",
-        "Malignant cervical tumors feature squamous cell carcinoma in the ectocervix and adenocarcinoma in the endocervix.",
-        "Cervical carcinoma incidence peaks between 40-60 years and is common in multiparous women.",
-        "Etiological factors include early marriage/pregnancy, chronic cervicitis, childbirth trauma, smegma irritation, and viral infections (HSV-2, HPV 16 & 18)."
-      ],
-      "questions": [
-        {
-          "question": "Where does squamous cell carcinoma of the cervix typically arise?",
-          "answer": "In the ectocervix.",
-          "page": 12
-        },
-        {
-          "question": "Which specific high-risk viral types are listed as etiological agents for cervical carcinoma?",
-          "answer": "Human papillomavirus (HPV) Type 16 and 18, along with Herpes simplex type 2.",
-          "page": 12
-        }
-      ]
-    },
-    {
-      "title": "Gross Pathology, Histopathology, and Cervical Intraepithelial Neoplasia (CIN)",
-      "pages": [
-        13
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Grossly, early cervical lesions appear as small hard nodules that may ulcerate or small ulcers with everted edges and indurated bases. Advanced lesions present as exophytic [[polypoid fungating mass]]es or endophytic nodular or barrel-shaped masses. Histopathologically, [[squamous cell carcinoma (Sq.C.C)]] (accounting for 95% of ectocervical cases) progresses through [[preinvasive (CIN)]], [[microinvasive]], and invasive stages. Adenocarcinoma makes up 5% of endocervical cases. [[Cervical intraepithelial neoplasia (CIN)]] is characterized by focal thickening and induration of the cervical mucosa where the epithelium shows [[atypia]] while the [[basement membrane]] remains intact. Atypical cells exhibit changes in nuclear-cytoplasmic ratio, increased nuclear size, loss of polarity, increased [[mitotic figures]], and [[hyperchromasia]]. CIN is graded into CIN I (involving less than 1/3 of epithelial thickness), CIN II (involving 1/3 to 2/3), and CIN III (involving full thickness)."
-        },
-        {
-          "type": "table",
-          "markdown": "| CIN Grade | Epithelial Thickness Involvement |\n|---|---|\n| CIN I (Mild dysplasia) | Less than 1/3 |\n| CIN II (Moderate dysplasia) | 1/3 to 2/3 |\n| CIN III (Severe dysplasia) | Full thickness |"
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD\n    A[Cervical Carcinoma Gross Lesions] --> B[Early Lesions]\n    A --> C[Advanced Lesions]\n    B --> B1[Small hard nodule / ulcerate]\n    B --> B2[Small ulcer with everted edge & indurated base]\n    C --> C1[Exophytic: polypoid fungating mass]\n    C --> C2[Endophytic: nodular or barrel-shaped]\n    D[CIN Progression] --> D1[CIN I: <1/3 thickness]\n    D --> D2[CIN II: 1/3 to 2/3 thickness]\n    D --> D3[CIN III: Full thickness]"
-        }
-      ],
-      "keyPoints": [
-        "Gross lesions can be early (small nodules/ulcers) or advanced (exophytic polypoid masses or endophytic barrel-shaped masses).",
-        "Squamous cell carcinoma comprises 95% of ectocervical lesions and advances from preinvasive CIN and microinvasive to invasive carcinoma.",
-        "CIN features intact basement membrane with epithelial atypia including hyperchromasia and loss of polarity.",
-        "CIN is graded from I to III based on the fraction of epithelial thickness involved."
-      ],
-      "questions": [
-        {
-          "question": "What is the key defining feature distinguishing CIN from invasive cervical carcinoma?",
-          "answer": "The basement membrane remains intact in CIN, whereas it is breached in invasive carcinoma.",
-          "page": 13
-        },
-        {
-          "question": "What percentage of epithelial thickness is involved in CIN II?",
-          "answer": "1/3 to 2/3 of the thickness of the epithelium.",
-          "page": 13
-        }
-      ]
-    },
-    {
-      "title": "Microscopic Images of CIN, Microinvasive, and Invasive Squamous Cell Carcinoma",
-      "pages": [
-        14
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "The histological panels illustrate the spectrum of [[Cervical intraepithelial neoplasia (CIN)]], comparing normal epithelium with CIN 1, CIN 2, and CIN 3, showing progressive architectural disruption and nuclear atypia within the epithelium. Micro-invasive squamous cell carcinoma displays small tumor nests breaching the basement membrane into the underlying stroma, indicated by arrows. Invasive squamous cell carcinoma demonstrates extensive tumor invasion from the [[exocervix]] through the [[stroma]], accompanied by a pronounced [[desmoplastic response]] from the host connective tissue."
-        },
-        {
-          "type": "table",
-          "markdown": "| Figure / Panel | Structural Features Displayed |\n|---|---|\n| Normal | Orderly stratification from basal layer to superficial layer |\n| CIN 1 | Mild dysplasia restricted to lower third of epithelium |\n| CIN 2 | Moderate dysplasia extending to two-thirds of epithelium |\n| CIN 3 | Severe dysplasia involving full thickness of epithelium |\n| Micro-invasive Sq.C.C | Early stromal invasion by atypical squamous cell nests (arrow) |\n| Invasive Sq.C.C | Extensive invasion of exocervix and stroma with desmoplastic response |"
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD\n    A[Histological Progression] --> B[Normal Epithelium]\n    B --> C[CIN 1]\n    C --> D[CIN 2]\n    D --> E[CIN 3]\n    E --> F[Micro-invasive Sq.C.C]\n    F --> G[Invasive Sq.C.C with Desmoplastic Response]"
-        }
-      ],
-      "keyPoints": [
-        "CIN 1 through 3 show progressive loss of maturation and increasing nuclear atypia across epithelial layers.",
-        "Micro-invasive squamous cell carcinoma exhibits localized breach of the basement membrane into the stroma.",
-        "Invasive squamous cell carcinoma shows broad infiltration of the stroma accompanied by a desmoplastic response."
-      ],
-      "questions": [
-        {
-          "question": "What host tissue reaction is highlighted in the stroma surrounding invasive squamous cell carcinoma?",
-          "answer": "Desmoplastic response.",
-          "page": 14
-        }
-      ]
-    },
-    {
-      "title": "Cervical Adenocarcinoma and Complications of Cervical Carcinoma",
-      "pages": [
-        15
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Cervical adenocarcinoma appears histologically as complex, branching glandular formations lined by atypical malignant epithelial cells replacing normal endocervical architecture. Complications of cervical carcinoma are severe and life-threatening: 1. [[Uraemia]] due to [[ureteric obstruction]] accompanied by [[hydroureter]], [[hydronephrosis]], and [[pyonephrosis]]; 2. [[Pyometra]] due to endocervical obstruction; 3. [[Vesico-cervical fistula]] due to direct bladder invasion; 4. [[Recto-cervical fistula]] due to rectal invasion (rare); 5. [[Haemorrhage]]; and 6. [[Cachexia]]. Reference material for this section is drawn from First Aid for The Basic Sciences Organ Systems 3rd ed. (2017) pp. 711-715, 721, 722."
-        },
-        {
-          "type": "table",
-          "markdown": "| Complication Number | Clinical Complication | Underlying Mechanism |\n|---|---|---|\n| 1 | Uraemia | Ureteric obstruction leading to hydroureter, hydronephrosis, and pyonephrosis |\n| 2 | Pyometra | Endocervical obstruction trapping purulent exudate |\n| 3 | Vesico-cervical fistula | Direct tumor invasion into the bladder |\n| 4 | Recto-cervical fistula | Tumor invasion into the rectum (rare) |\n| 5 | Haemorrhage | Vascular erosion by advancing tumor |\n| 6 | Cachexia | Systemic malignancy-associated metabolic wasting |"
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD\n    A[Complications of Cervical Carcinoma] --> B[Uraemia via Ureteric Obstruction]\n    B --> B1[Hydroureter]\n    B --> B2[Hydronephrosis]\n    B --> B3[Pyonephrosis]\n    A --> C[Pyometra via Endocervical Obstruction]\n    A --> D[Fistula Formation]\n    D --> D1[Vesico-cervical fistula - bladder invasion]\n    D --> D2[Recto-cervical fistula - rectal invasion]\n    A --> E[Haemorrhage]\n    A --> F[Cachexia]"
-        }
-      ],
-      "keyPoints": [
-        "Cervical adenocarcinoma demonstrates complex malignant glandular proliferation.",
-        "Renal complications include uraemia, hydroureter, hydronephrosis, and pyonephrosis secondary to ureteric obstruction.",
-        "Local invasion can produce vesico-cervical or recto-cervical fistulae and pyometra from outflow obstruction.",
-        "Systemic complications include haemorrhage and cachexia."
-      ],
-      "questions": [
-        {
-          "question": "What sequence of renal pathology leads to uraemia in advanced cervical carcinoma?",
-          "answer": "Ureteric obstruction leading to hydroureter, hydronephrosis, and pyonephrosis, resulting in uraemia.",
-          "page": 15
-        },
-        {
-          "question": "What causes pyometra in cervical carcinoma?",
-          "answer": "Endocervical obstruction trapping secretions and infection within the uterine cavity.",
-          "page": 15
-        }
-      ]
-    }
-  ],
-  "terms": [
-    {
-      "en": "adenocarcinoma",
-      "ar": "سرطان الغدد",
-      "simpleDefinition": "Malignant tumor originating from glandular epithelium.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "atypia",
-      "ar": "شذوذ خلايا",
-      "simpleDefinition": "Structural abnormality in cells indicating potential malignancy.",
-      "confidence": "high",
-      "page": 13
-    },
-    {
-      "en": "Bartholin gland",
-      "ar": "غدة بارثولين",
-      "simpleDefinition": "A vestibular gland near the vaginal opening that can become infected and form an abscess.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "basement membrane",
-      "ar": "الغشاء القاعدي",
-      "simpleDefinition": "Extracellular matrix layer supporting epithelium and separating it from stroma.",
-      "confidence": "high",
-      "page": 13
-    },
-    {
-      "en": "Cachexia",
-      "ar": "هزال",
-      "simpleDefinition": "General physical wasting and malnutrition associated with severe chronic disease.",
-      "confidence": "high",
-      "page": 15
-    },
-    {
-      "en": "Cambium layer",
-      "ar": "طبقة كامبيوم",
-      "simpleDefinition": "A dense layer of tumor cells concentrated beneath the surface epithelium and surrounding blood vessels.",
-      "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "Cervical intraepithelial neoplasia (CIN)",
-      "ar": "التنسج الورمي داخل ظهارة عنق الرحم",
-      "simpleDefinition": "Precancerous dysplasia of the cervical epithelial lining graded I to III.",
-      "confidence": "high",
-      "page": 13
-    },
-    {
-      "en": "Cervicitis",
-      "ar": "التهاب عنق الرحم",
-      "simpleDefinition": "Inflammation of the cervix.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "clear cell carcinoma",
-      "ar": "سرطان الخلايا الواضحة",
-      "simpleDefinition": "A malignant tumor characterized by clear cytoplasm and hobnail cells.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "Condyloma acuminatum",
-      "ar": "الورم اللقمي المؤنف",
-      "simpleDefinition": "A wart-like lesion caused by HPV infection, often affecting the vulva, vagina, and cervix.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "desmoplastic response",
-      "ar": "استجابة تولد النسيج الليفي",
-      "simpleDefinition": "Fibrous connective tissue proliferation surrounding an invading carcinoma.",
-      "confidence": "high",
-      "page": 14
-    },
-    {
-      "en": "Diethylstilbestrol (DES)",
-      "ar": "داي إيثيل ستيلبيسترول",
-      "simpleDefinition": "A synthetic estrogen linked to vaginal adenosis and clear cell carcinoma in exposed offspring.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "E. coli",
-      "ar": "إشريكية كولونية",
-      "simpleDefinition": "A type of bacteria commonly found in the gut and lower genitourinary tract.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "ectocervix",
-      "ar": "العمق الخارجي لعنق الرحم",
-      "simpleDefinition": "The portion of the cervix projecting into the vagina.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "endocervix",
-      "ar": "العمق الداخلي لعنق الرحم",
-      "simpleDefinition": "The mucous membrane lining the canal of the cervix.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "Endometritis",
-      "ar": "التهاب بطانة الرحم",
-      "simpleDefinition": "Inflammation of the inner lining of the uterus.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "exocervix",
-      "ar": "عنق الرحم الخارجي",
-      "simpleDefinition": "The external vaginal portion of the uterine cervix.",
-      "confidence": "high",
-      "page": 14
-    },
-    {
-      "en": "glands",
-      "ar": "غدد",
-      "simpleDefinition": "Secretory epithelial structures found abnormally in vaginal adenosis.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "Group B streptococci",
-      "ar": "مكورات عقدية من المجموعة ب",
-      "simpleDefinition": "A type of bacterium that can cause severe infection in postpartum women and newborns.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "Haemorrhage",
-      "ar": "نزيف",
-      "simpleDefinition": "Severe loss of blood resulting from vascular damage.",
-      "confidence": "high",
-      "page": 15
-    },
-    {
-      "en": "Herpes simplex type 2",
-      "ar": "فيروس الهربس البسيط النوع الثاني",
-      "simpleDefinition": "A viral infection associated with genital lesions and implicated in cervical carcinogenesis.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "hobnail pattern",
-      "ar": "نمط مسمَّر / خلايا ذات بروزات",
-      "simpleDefinition": "An arrangement of cells where nuclei bulge into the lumen resembling a hobnail.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "Human papillomavirus (HPV) Type 16 & 18",
-      "ar": "فيروس الورم الحليمي البشري نوع 16 و 18",
-      "simpleDefinition": "High-risk oncogenic viral types strongly associated with cervical dysplasia and carcinoma.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "hydronephrosis",
-      "ar": "استسقاء الكلية",
-      "simpleDefinition": "Swelling of a kidney due to a build-up of urine.",
-      "confidence": "high",
-      "page": 15
-    },
-    {
-      "en": "hydroureter",
-      "ar": "استسقاء الحالب",
-      "simpleDefinition": "Dilation of the ureter due to obstruction.",
-      "confidence": "high",
-      "page": 15
-    },
-    {
-      "en": "hyperchromasia",
-      "ar": "فرط التلون",
-      "simpleDefinition": "Dark staining of cell nuclei due to increased DNA content.",
-      "confidence": "high",
-      "page": 13
-    },
-    {
-      "en": "Koilocytosis",
-      "ar": "خلايا فجوية",
-      "simpleDefinition": "Squamous epithelial cells showing nuclear atypia and a clear perinuclear halo, characteristic of HPV infection.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "lactobacilli",
-      "ar": "عصيات لبنية",
-      "simpleDefinition": "Normal protective bacteria found in the vagina that maintain acidic pH.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "leiomyoma",
-      "ar": "ورم عائلي عضلي أملس",
-      "simpleDefinition": "A benign tumor of smooth muscle tissue.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "leiomyosarcoma",
-      "ar": "سرطان العضلات الملساء",
-      "simpleDefinition": "Malignant tumor of smooth muscle origin.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "microinvasive",
-      "ar": "غزوي دقيق",
-      "simpleDefinition": "Early microscopic invasion past the basement membrane into the stroma.",
-      "confidence": "high",
-      "page": 13
-    },
-    {
-      "en": "mitotic figures",
-      "ar": "أشكال الانقسام المتساوي",
-      "simpleDefinition": "Visible cellular structures undergoing division indicating active proliferation.",
-      "confidence": "high",
-      "page": 13
-    },
-    {
-      "en": "mucosa",
-      "ar": "غشاء مخاطي",
-      "simpleDefinition": "The moist epithelial lining of internal organs and cavities.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "multipara",
-      "ar": "متعددة الولادات",
-      "simpleDefinition": "A woman who has given birth two or more times.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "nabothian cyst",
-      "ar": "كيسة نابوت",
-      "simpleDefinition": "A mucus-filled cyst on the surface of the cervix caused by blocked gland ducts.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "Neisseria gonorrhoea",
-      "ar": "Neisseria gonorrhoea",
-      "simpleDefinition": "The bacterium responsible for causing gonorrhea.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "nuclear pleomorphism",
-      "ar": "تعدد الشكل الننوي",
-      "simpleDefinition": "Variation in size and shape of cell nuclei, a hallmark of malignancy.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "Paget disease (extramammary) of vulva",
-      "ar": "مرض باجيت خارج الثدي في الفرج",
-      "simpleDefinition": "An intraepithelial adenocarcinoma of the vulva.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "Parakeratosis",
-      "ar": "تقرن مصحوب ببقاء النوى",
-      "simpleDefinition": "Retention of nuclei in stratum corneum cells of the epithelium.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "pH",
-      "ar": "الأس الهيدروجيني",
-      "simpleDefinition": "A measure of acidity or alkalinity in a solution.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "plasma cells within the endometrial stroma",
-      "ar": "خلايا بلازما في لحمة بطانة الرحم",
-      "simpleDefinition": "Histological hallmark indicating chronic inflammation of the endometrium.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "polypoid fungating mass",
-      "ar": "كتلة بوليبية فطرية الشكل",
-      "simpleDefinition": "An exophytic tumor mass growing outward with a fungating appearance.",
-      "confidence": "high",
-      "page": 13
-    },
-    {
-      "en": "preinvasive (CIN)",
-      "ar": "ما قبل الغزو (التصنف الورمي داخل الظهارة)",
-      "simpleDefinition": "Neoplastic changes confined within the epithelial layer before basement membrane invasion.",
-      "confidence": "high",
-      "page": 13
-    },
-    {
-      "en": "Puerperal sepsis",
-      "ar": "إنتان النفاس",
-      "simpleDefinition": "Severe uterine infection following childbirth or abortion.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "Pyometra",
-      "ar": "تقيح الرحم",
-      "simpleDefinition": "Accumulation of pus within the uterine cavity.",
-      "confidence": "high",
-      "page": 15
-    },
-    {
-      "en": "pyonephrosis",
-      "ar": "تقيح الكلية",
-      "simpleDefinition": "Accumulation of pus in a dilated obstructed kidney pelvis.",
-      "confidence": "high",
-      "page": 15
-    },
-    {
-      "en": "Recto-cervical fistula",
-      "ar": "ناسور مستقيمي عنقي",
-      "simpleDefinition": "Abnormal passage connecting the rectum and cervix.",
-      "confidence": "high",
-      "page": 15
-    },
-    {
-      "en": "Salpingitis",
-      "ar": "التهاب قناة فالوب",
-      "simpleDefinition": "Inflammation of the fallopian tube.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "Sarcoma botryoides",
-      "ar": "ساركوما عنقودية",
-      "simpleDefinition": "A variant of embryonal rhabdomyosarcoma presenting as grape-like masses.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "squamous cell carcinoma",
-      "ar": "سرطان الخلايا الحرشفية",
-      "simpleDefinition": "Maligant tumor arising from squamous epithelial cells.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "squamous cell carcinoma (Sq.C.C)",
-      "ar": "سرطان الخلايا الحرشفية",
-      "simpleDefinition": "Malignant neoplasm of squamous epithelium.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "squamous cell papilloma",
-      "ar": "ورم حليمي خلايا حرشفية",
-      "simpleDefinition": "A benign epithelial tumor of squamous cells.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "staphylococci",
-      "ar": "بكتيريا عنقودية",
-      "simpleDefinition": "A genus of Gram-positive bacteria that form cluster-like shapes.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "streptococci",
-      "ar": "بكتيريا عقدية",
-      "simpleDefinition": "A genus of spherical Gram-positive bacteria.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "stroma",
-      "ar": "السدى / النسيج الداعم",
-      "simpleDefinition": "The supportive connective tissue framework of an organ or tumor.",
-      "confidence": "high",
-      "page": 14
-    },
-    {
-      "en": "submucosa",
-      "ar": "ما تحت الغشاء المخاطي",
-      "simpleDefinition": "The layer of connective tissue lying beneath the mucosa.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "Uraemia",
-      "ar": "تسمم بولي",
-      "simpleDefinition": "A buildup of nitrogenous waste products in the blood due to kidney failure.",
-      "confidence": "high",
-      "page": 15
-    },
-    {
-      "en": "ureteric obstruction",
-      "ar": "انسداد الحالب",
-      "simpleDefinition": "Blockage preventing normal urine flow from kidney to bladder.",
-      "confidence": "high",
-      "page": 15
-    },
-    {
-      "en": "Vaginal adenosis",
-      "ar": "تضاعف الغدد المهبلية",
-      "simpleDefinition": "The presence of glandular epithelium within the vagina.",
-      "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "Vesico-cervical fistula",
-      "ar": "ناسور مثاني عنقي",
-      "simpleDefinition": "Abnormal passage connecting the urinary bladder and cervix.",
-      "confidence": "high",
-      "page": 15
-    },
-    {
-      "en": "vulvo-vaginitis",
-      "ar": "التهاب الفرج والمهبل",
-      "simpleDefinition": "Simultaneous inflammation of the vulva and vagina.",
-      "confidence": "high",
-      "page": 1
-    }
-  ],
-  "warnings": [
-    {
-      "page": 1,
-      "issue": "Typo in source material: 'Candida albicas' instead of 'Candida albicans'."
-    },
-    {
-      "page": 1,
-      "issue": "Typo in source material: 'Atrophicvaginitis' (missing space)."
-    },
-    {
-      "page": 1,
-      "issue": "Typo in source material: 'Gonorrhe' instead of 'Gonorrhea'."
-    },
-    {
-      "page": 1,
-      "issue": "Typo in source material: 'Viruse' instead of 'Viruses'."
-    },
-    {
-      "page": 2,
-      "issue": "Typo in source material: 'endocervic' instead of 'endocervix'."
-    },
-    {
-      "page": 2,
-      "issue": "Typo in source material: 'Trichomonal' used as a noun for infection."
-    },
-    {
-      "page": 2,
-      "issue": "Typo in source material: 'Pathoulogical' spelled as 'Pathoalogical' / 'Pathological'."
-    },
-    {
-      "page": 4,
-      "issue": "Typo in source material: 'suppurative' misspelled as 'supperative'."
-    },
-    {
-      "page": 4,
-      "issue": "Typo in source material: 'Bilh.' abbreviation used for Bilharzial."
-    },
-    {
-      "page": 8,
-      "issue": "The slide spells 'Bengin tumors of the vulva', containing a typographic error ('Bengin' instead of 'Benign')."
-    }
-  ],
-  "synthesis": {
-    "overview": "This lecture covers inflammatory conditions and neoplasms affecting the female genital tract, specifically the vulva, vagina, and cervix. It details vulvo-vaginitis, cervicitis, endometritis, and salpingitis, alongside their microbial causes and clinical complications. Furthermore, it classifies benign and malignant tumors in these regions, emphasizing pathological features, HPV associations, cervical intraepithelial neoplasia (CIN) grading, and key historical exposures like Diethylstilbestrol (DES).",
-    "mindMap": "- Diseases of the female genital tract\n  - Inflammatory Lesions\n    - Vulvo-vaginitis\n      - Non-STD (Candida albicans, Atrophic vaginitis)\n      - STD (Gonorrhea, Syphilis, Trichomonas, Herpes simplex, HPV)\n    - Cervicitis\n      - Acute and chronic (non-specific and specific like TB, Bilharzial, Syphilis)\n      - Pathological features (Leucorrhea, Polyps, Nabothian cyst, Erosion/Ectropion)\n    - Endometritis\n      - Acute suppurative and Puerperal Sepsis\n      - Chronic (plasma cells in stroma, non-specific via IUD, specific)\n    - Salpingitis\n      - Acute and chronic\n      - Complications (Plical adhesions, Pyosalpinx, Hydrosalpinx, Ectopic pregnancy, Infertility)\n  - Tumours\n    - Vulva\n      - Benign (Epithelial, Mesenchymal, Condyloma acuminatum)\n      - Malignant (Squamous cell carcinoma, Basal cell carcinoma, Paget disease, Sarcoma botryoides)\n    - Vagina\n      - Benign (Vaginal adenosis, Epithelial and Mesenchymal)\n      - Malignant (Squamous cell carcinoma, Clear cell carcinoma via DES, Sarcoma botryoides)\n    - Cervix\n      - Benign (Squamous cell papilloma, Leiomyoma)\n      - Malignant (Squamous cell carcinoma in ectocervix, Adenocarcinoma in endocervix)\n      - Cervical Intraepithelial Neoplasia (CIN I-III)\n      - Complications (Uraemia, Pyometra, Fistulae, Haemorrhage, Cachexia)",
-    "glossary": [
-      {
-        "en": "adenocarcinoma",
-        "ar": "سرطان الغدد",
-        "simpleDefinition": "Malignant tumor originating from glandular epithelium.",
-        "confidence": "high",
-        "pages": [
-          12
-        ]
-      },
-      {
-        "en": "atypia",
-        "ar": "شذوذ خلايا",
-        "simpleDefinition": "Structural abnormality in cells indicating potential malignancy.",
-        "confidence": "high",
-        "pages": [
-          13
-        ]
-      },
-      {
-        "en": "Bartholin gland",
-        "ar": "غدة بارثولين",
-        "simpleDefinition": "A vestibular gland near the vaginal opening that can become infected and form an abscess.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "basement membrane",
-        "ar": "الغشاء القاعدي",
-        "simpleDefinition": "Extracellular matrix layer supporting epithelium and separating it from stroma.",
-        "confidence": "high",
-        "pages": [
-          13
-        ]
-      },
-      {
-        "en": "Cachexia",
-        "ar": "هزال",
-        "simpleDefinition": "General physical wasting and malnutrition associated with severe chronic disease.",
-        "confidence": "high",
-        "pages": [
-          15
-        ]
-      },
-      {
-        "en": "Cambium layer",
-        "ar": "طبقة كامبيوم",
-        "simpleDefinition": "A dense layer of tumor cells concentrated beneath the surface epithelium and surrounding blood vessels.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "Cervical intraepithelial neoplasia (CIN)",
-        "ar": "التنسج الورمي داخل ظهارة عنق الرحم",
-        "simpleDefinition": "Precancerous dysplasia of the cervical epithelial lining graded I to III.",
-        "confidence": "high",
-        "pages": [
-          13
-        ]
-      },
-      {
-        "en": "Cervicitis",
-        "ar": "التهاب عنق الرحم",
-        "simpleDefinition": "Inflammation of the cervix.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "clear cell carcinoma",
-        "ar": "سرطان الخلايا الواضحة",
-        "simpleDefinition": "A malignant tumor characterized by clear cytoplasm and hobnail cells.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "Condyloma acuminatum",
-        "ar": "الورم اللقمي المؤنف",
-        "simpleDefinition": "A wart-like lesion caused by HPV infection, often affecting the vulva, vagina, and cervix.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "desmoplastic response",
-        "ar": "استجابة تولد النسيج الليفي",
-        "simpleDefinition": "Fibrous connective tissue proliferation surrounding an invading carcinoma.",
-        "confidence": "high",
-        "pages": [
-          14
-        ]
-      },
-      {
-        "en": "Diethylstilbestrol (DES)",
-        "ar": "داي إيثيل ستيلبيسترول",
-        "simpleDefinition": "A synthetic estrogen linked to vaginal adenosis and clear cell carcinoma in exposed offspring.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "E. coli",
-        "ar": "إشريكية كولونية",
-        "simpleDefinition": "A type of bacteria commonly found in the gut and lower genitourinary tract.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "ectocervix",
-        "ar": "العمق الخارجي لعنق الرحم",
-        "simpleDefinition": "The portion of the cervix projecting into the vagina.",
-        "confidence": "high",
-        "pages": [
-          12
-        ]
-      },
-      {
-        "en": "endocervix",
-        "ar": "العمق الداخلي لعنق الرحم",
-        "simpleDefinition": "The mucous membrane lining the canal of the cervix.",
-        "confidence": "high",
-        "pages": [
-          12
-        ]
-      },
-      {
-        "en": "Endometritis",
-        "ar": "التهاب بطانة الرحم",
-        "simpleDefinition": "Inflammation of the inner lining of the uterus.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "exocervix",
-        "ar": "عنق الرحم الخارجي",
-        "simpleDefinition": "The external vaginal portion of the uterine cervix.",
-        "confidence": "high",
-        "pages": [
-          14
-        ]
-      },
-      {
-        "en": "glands",
-        "ar": "غدد",
-        "simpleDefinition": "Secretory epithelial structures found abnormally in vaginal adenosis.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "Group B streptococci",
-        "ar": "مكورات عقدية من المجموعة ب",
-        "simpleDefinition": "A type of bacterium that can cause severe infection in postpartum women and newborns.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "Haemorrhage",
-        "ar": "نزيف",
-        "simpleDefinition": "Severe loss of blood resulting from vascular damage.",
-        "confidence": "high",
-        "pages": [
-          15
-        ]
-      },
-      {
-        "en": "Herpes simplex type 2",
-        "ar": "فيروس الهربس البسيط النوع الثاني",
-        "simpleDefinition": "A viral infection associated with genital lesions and implicated in cervical carcinogenesis.",
-        "confidence": "high",
-        "pages": [
-          12
-        ]
-      },
-      {
-        "en": "hobnail pattern",
-        "ar": "نمط مسمَّر / خلايا ذات بروزات",
-        "simpleDefinition": "An arrangement of cells where nuclei bulge into the lumen resembling a hobnail.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "Human papillomavirus (HPV) Type 16 & 18",
-        "ar": "فيروس الورم الحليمي البشري نوع 16 و 18",
-        "simpleDefinition": "High-risk oncogenic viral types strongly associated with cervical dysplasia and carcinoma.",
-        "confidence": "high",
-        "pages": [
-          12
-        ]
-      },
-      {
-        "en": "hydronephrosis",
-        "ar": "استسقاء الكلية",
-        "simpleDefinition": "Swelling of a kidney due to a build-up of urine.",
-        "confidence": "high",
-        "pages": [
-          15
-        ]
-      },
-      {
-        "en": "hydroureter",
-        "ar": "استسقاء الحالب",
-        "simpleDefinition": "Dilation of the ureter due to obstruction.",
-        "confidence": "high",
-        "pages": [
-          15
-        ]
-      },
-      {
-        "en": "hyperchromasia",
-        "ar": "فرط التلون",
-        "simpleDefinition": "Dark staining of cell nuclei due to increased DNA content.",
-        "confidence": "high",
-        "pages": [
-          13
-        ]
-      },
-      {
-        "en": "Koilocytosis",
-        "ar": "خلايا فجوية",
-        "simpleDefinition": "Squamous epithelial cells showing nuclear atypia and a clear perinuclear halo, characteristic of HPV infection.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "lactobacilli",
-        "ar": "عصيات لبنية",
-        "simpleDefinition": "Normal protective bacteria found in the vagina that maintain acidic pH.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "leiomyoma",
-        "ar": "ورم عائلي عضلي أملس",
-        "simpleDefinition": "A benign tumor of smooth muscle tissue.",
-        "confidence": "high",
-        "pages": [
-          12
-        ]
-      },
-      {
-        "en": "leiomyosarcoma",
-        "ar": "سرطان العضلات الملساء",
-        "simpleDefinition": "Malignant tumor of smooth muscle origin.",
-        "confidence": "high",
-        "pages": [
-          12
-        ]
-      },
-      {
-        "en": "microinvasive",
-        "ar": "غزوي دقيق",
-        "simpleDefinition": "Early microscopic invasion past the basement membrane into the stroma.",
-        "confidence": "high",
-        "pages": [
-          13
-        ]
-      },
-      {
-        "en": "mitotic figures",
-        "ar": "أشكال الانقسام المتساوي",
-        "simpleDefinition": "Visible cellular structures undergoing division indicating active proliferation.",
-        "confidence": "high",
-        "pages": [
-          13
-        ]
-      },
-      {
-        "en": "mucosa",
-        "ar": "غشاء مخاطي",
-        "simpleDefinition": "The moist epithelial lining of internal organs and cavities.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "multipara",
-        "ar": "متعددة الولادات",
-        "simpleDefinition": "A woman who has given birth two or more times.",
-        "confidence": "high",
-        "pages": [
-          12
-        ]
-      },
-      {
-        "en": "nabothian cyst",
-        "ar": "كيسة نابوت",
-        "simpleDefinition": "A mucus-filled cyst on the surface of the cervix caused by blocked gland ducts.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "Neisseria gonorrhoea",
-        "ar": "Neisseria gonorrhoea",
-        "simpleDefinition": "The bacterium responsible for causing gonorrhea.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "nuclear pleomorphism",
-        "ar": "تعدد الشكل الننوي",
-        "simpleDefinition": "Variation in size and shape of cell nuclei, a hallmark of malignancy.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "Paget disease (extramammary) of vulva",
-        "ar": "مرض باجيت خارج الثدي في الفرج",
-        "simpleDefinition": "An intraepithelial adenocarcinoma of the vulva.",
-        "confidence": "high",
-        "pages": [
-          9
-        ]
-      },
-      {
-        "en": "Parakeratosis",
-        "ar": "تقرن مصحوب ببقاء النوى",
-        "simpleDefinition": "Retention of nuclei in stratum corneum cells of the epithelium.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "pH",
-        "ar": "الأس الهيدروجيني",
-        "simpleDefinition": "A measure of acidity or alkalinity in a solution.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "plasma cells within the endometrial stroma",
-        "ar": "خلايا بلازما في لحمة بطانة الرحم",
-        "simpleDefinition": "Histological hallmark indicating chronic inflammation of the endometrium.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "polypoid fungating mass",
-        "ar": "كتلة بوليبية فطرية الشكل",
-        "simpleDefinition": "An exophytic tumor mass growing outward with a fungating appearance.",
-        "confidence": "high",
-        "pages": [
-          13
-        ]
-      },
-      {
-        "en": "preinvasive (CIN)",
-        "ar": "ما قبل الغزو (التصنف الورمي داخل الظهارة)",
-        "simpleDefinition": "Neoplastic changes confined within the epithelial layer before basement membrane invasion.",
-        "confidence": "high",
-        "pages": [
-          13
-        ]
-      },
-      {
-        "en": "Puerperal sepsis",
-        "ar": "إنتان النفاس",
-        "simpleDefinition": "Severe uterine infection following childbirth or abortion.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "Pyometra",
-        "ar": "تقيح الرحم",
-        "simpleDefinition": "Accumulation of pus within the uterine cavity.",
-        "confidence": "high",
-        "pages": [
-          15
-        ]
-      },
-      {
-        "en": "pyonephrosis",
-        "ar": "تقيح الكلية",
-        "simpleDefinition": "Accumulation of pus in a dilated obstructed kidney pelvis.",
-        "confidence": "high",
-        "pages": [
-          15
-        ]
-      },
-      {
-        "en": "Recto-cervical fistula",
-        "ar": "ناسور مستقيمي عنقي",
-        "simpleDefinition": "Abnormal passage connecting the rectum and cervix.",
-        "confidence": "high",
-        "pages": [
-          15
-        ]
-      },
-      {
-        "en": "Salpingitis",
-        "ar": "التهاب قناة فالوب",
-        "simpleDefinition": "Inflammation of the fallopian tube.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "Sarcoma botryoides",
-        "ar": "ساركوما عنقودية",
-        "simpleDefinition": "A variant of embryonal rhabdomyosarcoma presenting as grape-like masses.",
-        "confidence": "high",
-        "pages": [
-          9
-        ]
-      },
-      {
-        "en": "squamous cell carcinoma",
-        "ar": "سرطان الخلايا الحرشفية",
-        "simpleDefinition": "Maligant tumor arising from squamous epithelial cells.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "squamous cell carcinoma (Sq.C.C)",
-        "ar": "سرطان الخلايا الحرشفية",
-        "simpleDefinition": "Malignant neoplasm of squamous epithelium.",
-        "confidence": "high",
-        "pages": [
-          12
-        ]
-      },
-      {
-        "en": "squamous cell papilloma",
-        "ar": "ورم حليمي خلايا حرشفية",
-        "simpleDefinition": "A benign epithelial tumor of squamous cells.",
-        "confidence": "high",
-        "pages": [
-          12
-        ]
-      },
-      {
-        "en": "staphylococci",
-        "ar": "بكتيريا عنقودية",
-        "simpleDefinition": "A genus of Gram-positive bacteria that form cluster-like shapes.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "streptococci",
-        "ar": "بكتيريا عقدية",
-        "simpleDefinition": "A genus of spherical Gram-positive bacteria.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "stroma",
-        "ar": "السدى / النسيج الداعم",
-        "simpleDefinition": "The supportive connective tissue framework of an organ or tumor.",
-        "confidence": "high",
-        "pages": [
-          14
-        ]
-      },
-      {
-        "en": "submucosa",
-        "ar": "ما تحت الغشاء المخاطي",
-        "simpleDefinition": "The layer of connective tissue lying beneath the mucosa.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "Uraemia",
-        "ar": "تسمم بولي",
-        "simpleDefinition": "A buildup of nitrogenous waste products in the blood due to kidney failure.",
-        "confidence": "high",
-        "pages": [
-          15
-        ]
-      },
-      {
-        "en": "ureteric obstruction",
-        "ar": "انسداد الحالب",
-        "simpleDefinition": "Blockage preventing normal urine flow from kidney to bladder.",
-        "confidence": "high",
-        "pages": [
-          15
-        ]
-      },
-      {
-        "en": "Vaginal adenosis",
-        "ar": "تضاعف الغدد المهبلية",
-        "simpleDefinition": "The presence of glandular epithelium within the vagina.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "Vesico-cervical fistula",
-        "ar": "ناسور مثاني عنقي",
-        "simpleDefinition": "Abnormal passage connecting the urinary bladder and cervix.",
-        "confidence": "high",
-        "pages": [
-          15
-        ]
-      },
-      {
-        "en": "vulvo-vaginitis",
-        "ar": "التهاب الفرج والمهبل",
-        "simpleDefinition": "Simultaneous inflammation of the vulva and vagina.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      }
-    ],
-    "flashcards": [
-      {
-        "front": "Why is vulvo-vaginitis incidence high in young girls and postmenopausal women?",
-        "back": "Because both demographic groups experience reduced estrogen secretion.",
-        "page": 1
-      },
-      {
-        "front": "What pathological changes characterize atrophic vaginitis?",
-        "back": "Estrogen deprivation leads to vaginal squamous epithelium atrophy, loss of glycogen, increased pH, and reduced lactobacilli flora.",
-        "page": 1
-      },
-      {
-        "front": "What is the key microscopic diagnostic feature of chronic endometritis?",
-        "back": "The presence of plasma cells within the endometrial stroma.",
-        "page": 4
-      },
-      {
-        "front": "What defines puerperal sepsis?",
-        "back": "A severe form of acute suppurative endometritis occurring in a subinvoluted uterus within 42 days postpartum after labor or abortion.",
-        "page": 4
-      },
-      {
-        "front": "What organism causes gonorrhea?",
-        "back": "Neisseria gonorrhoea.",
-        "page": 6
-      },
-      {
-        "front": "What is ophthalmia neonatorum?",
-        "back": "Gonorrheal conjunctivitis transmitted from an infected mother to a newborn infant during delivery.",
-        "page": 6
-      },
-      {
-        "front": "What are the outcomes of plical adhesions caused by chronic salpingitis?",
-        "back": "Partial obstruction can lead to ectopic pregnancy, while complete obstruction leads to infertility.",
-        "page": 7
-      },
-      {
-        "front": "Which HPV strains are typically associated with condyloma acuminatum without dysplasia?",
-        "back": "HPV strains 6 and 11.",
-        "page": 8
-      },
-      {
-        "front": "What is koilocytosis?",
-        "back": "Raisinoid cells within a clear halo occurring in the outer third of the covering epithelium.",
-        "page": 8
-      },
-      {
-        "front": "What is sarcoma botryoides?",
-        "back": "An embryonal rhabdomyosarcoma presenting as soft polypoid grape-like masses, mostly in infants and children under 5.",
-        "page": 9
-      },
-      {
-        "front": "What is vaginal adenosis?",
-        "back": "The presence of benign glands within the vaginal mucosa or submucosa.",
-        "page": 11
-      },
-      {
-        "front": "What prenatal medication exposure is classically linked to clear cell carcinoma of the vagina?",
-        "back": "Diethylstilbestrol (DES) exposure during the first 8 weeks of gestation.",
-        "page": 11
-      },
-      {
-        "front": "Where does squamous cell carcinoma of the cervix typically arise?",
-        "back": "In the ectocervix.",
-        "page": 12
-      },
-      {
-        "front": "What percentage of epithelial thickness is involved in CIN III?",
-        "back": "Full thickness involvement.",
-        "page": 13
-      },
-      {
-        "front": "What distinguishes CIN from invasive squamous cell carcinoma histopathologically?",
-        "back": "The basement membrane remains intact in CIN, whereas it is breached in invasive carcinoma.",
-        "page": 13
-      },
-      {
-        "front": "What host connective tissue reaction is seen around invading squamous cell carcinoma of the cervix?",
-        "back": "A desmoplastic response.",
-        "page": 14
-      },
-      {
-        "front": "What causes pyometra in advanced cervical carcinoma?",
-        "back": "Endocervical obstruction trapping purulent exudate within the uterine cavity.",
-        "page": 15
-      },
-      {
-        "front": "What sequence of events leads to uraemia in cervical carcinoma complications?",
-        "back": "Ureteric obstruction leading to hydroureter, hydronephrosis, and pyonephrosis.",
-        "page": 15
-      },
-      {
-        "front": "What is cervical erosion (ectropion)?",
-        "back": "Columnar epithelial cells lining the endocervix migrate and sit on the desquamated ectocervix, making underlying blood vessels more apparent.",
-        "page": 2
-      },
-      {
-        "front": "What are Nabothian cysts?",
-        "back": "Multiple small cystic swellings formed by the blockage of cervical gland openings leading to secretion retention.",
-        "page": 2
-      }
-    ],
-    "mcqs": [
-      {
-        "question": "A postmenopausal patient presents with vaginal soreness, altered flora lacking lactobacilli, and an increased local pH. Which underlying pathogenic mechanism initiated this condition?",
-        "options": [
-          "Hyperestrogenism driving squamous hyperplasia",
-          "Estrogen deprivation causing squamous epithelium atrophy and glycogen loss",
-          "Direct viral transformation of the basal layer by high-risk HPV",
-          "Prolonged exposure to synthetic nonsteroidal estrogens"
-        ],
-        "correctIndex": 1,
-        "explanation": "Atrophic vaginitis is triggered by postmenopausal estrogen deprivation, which causes atrophy of the vaginal squamous epithelium, loss of glycogen, an increased pH, and a reduction in protective lactobacilli.",
-        "page": 1
-      },
-      {
-        "question": "During a routine pelvic examination, a clinician observes a red, velvety area around the external cervical os where columnar epithelium has replaced the normal squamous lining. What explains the red color?",
-        "options": [
-          "Extensive subepithelial hemorrhage from vascular erosion",
-          "A dense desmoplastic inflammatory host response",
-          "Columnar epithelium is thinner than squamous epithelium, making underlying blood vessels more apparent",
-          "Accumulation of mucopurulent discharge from Nabothian gland rupture"
-        ],
-        "correctIndex": 2,
-        "explanation": "Cervical erosion (ectropion) appears red because the migrating columnar epithelial cells are thinner than the original squamous cells, allowing the underlying blood vessels to show through clearly.",
-        "page": 2
-      },
-      {
-        "question": "A biopsy of the endometrium from a patient with a long-standing intrauterine device (IUD) shows chronic non-specific inflammation. Which histological finding is the diagnostic hallmark for chronic endometritis?",
-        "options": [
-          "Polymorphonuclear neutrophils within the glandular lumen",
-          "Plasma cells within the endometrial stroma",
-          "Koilocytes with raisinoid nuclei and a clear halo",
-          "A peripheral cambium layer beneath the surface epithelium"
-        ],
-        "correctIndex": 1,
-        "explanation": "The key diagnostic feature for chronic endometritis is the presence of plasma cells within the endometrial stroma.",
-        "page": 4
-      },
-      {
-        "question": "A 3-year-old child presents with a soft, polypoid, grape-like mass protruding from the vagina. Biopsy reveals small round and tennis racket-shaped cells with a cambium layer beneath the epithelium. What is the diagnosis?",
-        "options": [
-          "Squamous cell papilloma",
-          "Clear cell carcinoma",
-          "Sarcoma botryoides",
-          "Vaginal adenosis"
-        ],
-        "correctIndex": 2,
-        "explanation": "Sarcoma botryoides (embryonal rhabdomyosarcoma) typically presents in infants and children under 5 as grape-like polypoid masses with a distinct cambium layer and myxoid stroma.",
-        "page": 9
-      },
-      {
-        "question": "A young female whose mother took a synthetic nonsteroidal estrogen during early pregnancy presents with benign glands in the vaginal mucosa and submucosa, and is at risk for clear cell carcinoma. What was the medication?",
-        "options": [
-          "Human Papilloma Virus Vaccine",
-          "Diethylstilbestrol (DES)",
-          "Progesterone antagonist",
-          "Broad-spectrum antibiotic"
-        ],
-        "correctIndex": 1,
-        "explanation": "Diethylstilbestrol (DES) was prescribed to prevent miscarriages and caused vaginal adenosis and clear cell carcinoma in female offspring exposed in utero.",
-        "page": 11
-      },
-      {
-        "question": "A 52-year-old multiparous woman is diagnosed with an exophytic polypoid mass on the ectocervix. Histological examination reveals malignant squamous cells infiltrating the stroma accompanied by a pronounced desmoplastic response. What percentage of ectocervical malignancies does this represent?",
-        "options": [
-          "5%",
-          "50%",
-          "75%",
-          "95%"
-        ],
-        "correctIndex": 3,
-        "explanation": "Squamous cell carcinoma accounts for 95% of ectocervical cases, whereas adenocarcinoma makes up 5% of endocervical cases.",
-        "page": 13
-      },
-      {
-        "question": "A cervical biopsy shows atypical epithelial cells displaying hyperchromasia, loss of polarity, and increased mitotic figures spanning the lower two-thirds of the epithelial thickness, with the basement membrane remaining completely intact. How is this graded?",
-        "options": [
-          "CIN I",
-          "CIN II",
-          "CIN III",
-          "Micro-invasive squamous cell carcinoma"
-        ],
-        "correctIndex": 1,
-        "explanation": "CIN II (moderate dysplasia) involves between 1/3 and 2/3 of the epithelial thickness while the basement membrane remains intact.",
-        "page": 13
-      },
-      {
-        "question": "A patient with advanced cervical carcinoma develops bilateral hydroureter, hydronephrosis, and subsequently uraemia. What is the primary cause of this renal complication?",
-        "options": [
-          "Direct invasion of the renal cortex by metastatic emboli",
-          "Ureteric obstruction caused by tumor expansion",
-          "Endocervical obstruction trapping purulent exudate",
-          "Vesico-cervical fistula formation"
-        ],
-        "correctIndex": 1,
-        "explanation": "Uraemia in cervical carcinoma results from ureteric obstruction leading to hydroureter, hydronephrosis, and pyonephrosis.",
-        "page": 15
-      },
-      {
-        "question": "A patient presents with bilateral gonorrheal salpingitis progressing to chronic inflammation. Complete obstruction from plical adhesions develops within the fallopian tubes. What is the direct long-term reproductive consequence?",
-        "options": [
-          "Ectopic pregnancy",
-          "Infertility",
-          "Pyosalpinx",
-          "Hydrosalpinx"
-        ],
-        "correctIndex": 1,
-        "explanation": "Complete obstruction from plical adhesions leads to infertility, whereas partial obstruction can lead to an ectopic pregnancy.",
-        "page": 7
-      },
-      {
-        "question": "A vulvar lesion is biopsied and demonstrates numerous papillary fronds with parakeratosis and koilocytosis (raisinoid cells within a clear halo). Which HPV strains are most typically associated with this presentation if it lacks dysplasia?",
-        "options": [
-          "Strains 16 and 18",
-          "Strains 31 and 33",
-          "Strains 6 and 11",
-          "Strains 45 and 52"
-        ],
-        "correctIndex": 2,
-        "explanation": "HPV strains 6 and 11 are common in typical condyloma acuminatum without dysplasia, while strains 16 and 18 are linked to dysplastic forms.",
-        "page": 8
-      }
-    ],
-    "clinicalCase": {
-      "stem": "A 38-year-old multiparous woman presents with persistent lower abdominal pain, abnormal vaginal discharge (leucorrhea), and post-coital spotting. A speculum examination reveals an exophytic polypoid fungating mass on the ectocervix, along with a firm, indurated cervical base. A biopsy is performed, showing malignant squamous cell nests breaching the basement membrane and invading the underlying stroma with a prominent desmoplastic host response. Further imaging studies reveal bilateral ureteric dilation with fluid accumulation in the renal pelvis.",
-      "questions": [
-        {
-          "question": "What is the primary histological and anatomical diagnosis for the cervical mass?",
-          "answer": "Invasive squamous cell carcinoma of the ectocervix."
-        },
-        {
-          "question": "What specific preinvasive lesion typically precedes this invasive carcinoma, and what feature distinguishes it from invasive cancer?",
-          "answer": "Cervical intraepithelial neoplasia (CIN); it is distinguished by an intact basement membrane where atypical epithelial changes are confined without stromal invasion."
-        },
-        {
-          "question": "Explain the imaging findings of bilateral ureteric dilation and state the severe systemic renal complication they can cause if left untreated.",
-          "answer": "The dilation represents hydroureter and hydronephrosis caused by ureteric obstruction from the advancing tumor, which can ultimately lead to uraemia."
-        }
-      ],
-      "pages": [
-        12,
-        13,
-        14,
-        15
-      ],
-      "label": "AI-generated practice case"
-    }
-  },
-  "coverage": {
-    "pages": [
-      {
-        "page": 1,
-        "status": "explained",
-        "sectionTitles": [
-          "Inflammatory Lesions of the Female Genital Tract: Vulvo-vaginitis"
-        ]
-      },
-      {
-        "page": 2,
-        "status": "explained",
-        "sectionTitles": [
-          "Cervicitis and Pathological Features of Chronic Cervicitis"
-        ]
-      },
-      {
-        "page": 3,
-        "status": "explained",
-        "sectionTitles": [
-          "Diagram and Pathologic Lesions of Cervical Erosion and Chronic Cervicitis"
-        ]
-      },
-      {
-        "page": 4,
-        "status": "explained",
-        "sectionTitles": [
-          "Endometritis and Puerperal Sepsis"
-        ]
-      },
-      {
-        "page": 5,
-        "status": "explained",
-        "sectionTitles": [
-          "Histopathology and Complications of Puerperal Sepsis"
-        ]
-      },
-      {
-        "page": 6,
-        "status": "explained",
-        "sectionTitles": [
-          "Gonorrhea and its Pathologic Lesions and Complications"
-        ]
-      },
-      {
-        "page": 7,
-        "status": "explained",
-        "sectionTitles": [
-          "Salpingitis: Types and Complications of Chronic Salpingitis"
-        ]
-      },
-      {
-        "page": 8,
-        "status": "explained",
-        "sectionTitles": [
-          "Tumors of the Vulva: Benign Tumors and Condyloma Acuminatum"
-        ]
-      },
-      {
-        "page": 9,
-        "status": "explained",
-        "sectionTitles": [
-          "Malignant Tumors of the Vulva and Sarcoma Botryoides"
-        ]
-      },
-      {
-        "page": 10,
-        "status": "explained",
-        "sectionTitles": [
-          "Microscopy of Sarcoma Botryoides and Tumors of the Vagina"
-        ]
-      },
-      {
-        "page": 11,
-        "status": "explained",
-        "sectionTitles": [
-          "Vaginal Adenosis and Malignant Tumors of the Vagina"
-        ]
-      },
-      {
-        "page": 12,
-        "status": "explained",
-        "sectionTitles": [
-          "Tumors of the Cervix and Cervical Carcinoma Etiology"
-        ]
-      },
-      {
-        "page": 13,
-        "status": "explained",
-        "sectionTitles": [
-          "Gross Pathology, Histopathology, and Cervical Intraepithelial Neoplasia (CIN)"
-        ]
-      },
-      {
-        "page": 14,
-        "status": "explained",
-        "sectionTitles": [
-          "Microscopic Images of CIN, Microinvasive, and Invasive Squamous Cell Carcinoma"
-        ]
-      },
-      {
-        "page": 15,
-        "status": "explained",
-        "sectionTitles": [
-          "Cervical Adenocarcinoma and Complications of Cervical Carcinoma"
-        ]
-      }
-    ],
-    "explained": 15,
-    "warned": 0,
-    "missing": 0,
-    "clampedPages": 0,
-    "figureCheck": {
-      "checked": 6,
-      "missingLabels": [
-        1,
-        2,
-        4,
-        8,
-        11,
-        13
-      ]
-    }
+  "finishedAt": "2026-12-28T11:45:00.000Z",
+  "requests": 0,
+  "usage": {
+   "inputTokens": 0,
+   "outputTokens": 0,
+   "thoughtTokens": 0
   }
+ },
+ "terms": [
+  {
+   "en": "vulvo-vaginitis",
+   "ar": "التهاب الفرج والمهبل",
+   "simpleDefinition": "Inflammation of the vulva and vagina together, because the two are anatomically continuous.",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "atrophic vaginitis",
+   "ar": "التهاب المهبل الضموري",
+   "simpleDefinition": "Inflammation of a thinned, oestrogen-deprived vaginal epithelium with loss of glycogen and fewer lactobacilli.",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "cervicitis",
+   "ar": "التهاب عنق الرحم",
+   "simpleDefinition": "Inflammation of the cervix, mainly the endocervical canal.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "nabothian cyst",
+   "ar": "كيس نابوثيان",
+   "simpleDefinition": "Small cystic swelling from blockage of a cervical gland opening with retention of secretion.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "cervical erosion",
+   "ar": "تآكل عنق الرحم",
+   "simpleDefinition": "Columnar epithelium of the canal sitting on the ectocervix, appearing red because it is thin.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "endometritis",
+   "ar": "التهاب بطانة الرحم",
+   "simpleDefinition": "Inflammation of the endometrium, acute suppurative or chronic with plasma cells in the stroma.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "puerperal sepsis",
+   "ar": "حمى النفاس",
+   "simpleDefinition": "Severe acute suppurative endometritis of a subinvoluted uterus within forty two days of delivery or abortion.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "parametritis",
+   "ar": "التهاب النسيج حول الرحم",
+   "simpleDefinition": "Cellulitis of the areolar tissue around the cervix within the broad ligament.",
+   "confidence": "high",
+   "page": 5
+  },
+  {
+   "en": "pyosalpinx",
+   "ar": "قيح الأنبوبة",
+   "simpleDefinition": "A fallopian tube distended with pus after the fimbrial end is sealed by adhesions.",
+   "confidence": "high",
+   "page": 7
+  },
+  {
+   "en": "hydrosalpinx",
+   "ar": "انتفاخ الأنبوبة المائي",
+   "simpleDefinition": "A sealed fallopian tube distended with fluid after inflammation subsides.",
+   "confidence": "high",
+   "page": 7
+  },
+  {
+   "en": "condyloma acuminatum",
+   "ar": "الورم اللقمي المؤنف",
+   "simpleDefinition": "HPV-driven wart-like lesion of vulva, vagina and cervix, not precancerous.",
+   "confidence": "high",
+   "page": 8
+  },
+  {
+   "en": "koilocytosis",
+   "ar": "تغيرات كويلوسايتية",
+   "simpleDefinition": "Raisin-like cells inside a clear halo in the outer third of the epithelium, the marker of HPV infection.",
+   "confidence": "high",
+   "page": 8
+  },
+  {
+   "en": "sarcoma botryoides",
+   "ar": "الساركوما العنقودية",
+   "simpleDefinition": "Embryonal rhabdomyosarcoma forming soft grape-like polypoid masses, mostly in children under five.",
+   "confidence": "high",
+   "page": 9
+  },
+  {
+   "en": "cambium layer",
+   "ar": "طبقة الكامبيوم",
+   "simpleDefinition": "A dense band of tumour cells under the surface epithelium and around blood vessels in sarcoma botryoides.",
+   "confidence": "high",
+   "page": 10
+  },
+  {
+   "en": "diethylstilbestrol",
+   "ar": "داي إيثيل ستيلبيسترول",
+   "simpleDefinition": "A synthetic oestrogen given for threatened abortion that caused vaginal adenosis and clear cell carcinoma in exposed daughters.",
+   "confidence": "high",
+   "page": 11
+  },
+  {
+   "en": "cervical intraepithelial neoplasia",
+   "ar": "التنسج الورمي داخل ظهارة عنق الرحم",
+   "simpleDefinition": "Atypical epithelium of the cervix with an intact basement membrane, graded from one to three by thickness involved.",
+   "confidence": "high",
+   "page": 13
+  },
+  {
+   "en": "desmoplastic response",
+   "ar": "الاستجابة الليفية الضامة",
+   "simpleDefinition": "Fibrous tissue laid down by the host around an invading carcinoma, felt as hardness.",
+   "confidence": "high",
+   "page": 14
+  }
+ ],
+ "warnings": [
+  {
+   "page": 1,
+   "issue": "The slide prints 'Candidia albicas'; Candida albicans is meant."
+  },
+  {
+   "page": 1,
+   "issue": "The slide prints 'Atrophicvaginitis' as one word; atrophic vaginitis is meant."
+  },
+  {
+   "page": 1,
+   "issue": "The slide prints 'Gonorrhe'; gonorrhoea is meant."
+  },
+  {
+   "page": 1,
+   "issue": "The slide prints 'Viruse'; viruses is meant."
+  },
+  {
+   "page": 2,
+   "issue": "The slide prints 'E.col' without the final i; E. coli is meant."
+  },
+  {
+   "page": 6,
+   "issue": "The slide prints 'bartholin abscess' with the possessive s missing; Bartholin's abscess is meant."
+  },
+  {
+   "page": 7,
+   "issue": "The flowchart box prints 'Salpingo-oophoriti', cut short; salpingo-oophoritis is meant."
+  },
+  {
+   "page": 8,
+   "issue": "The slide prints 'Bengin tumors of the vulva'; benign is meant."
+  },
+  {
+   "page": 12,
+   "issue": "The slide prints 'Sarcoma betyoids'; sarcoma botryoides is meant."
+  }
+ ],
+ "synthesis": {
+  "overview": "الالتهابات في الفرج والمهبل وعنق الرحم وبطانة الرحم والأنابيب، ومعاها حمى النفاس ومضاعفاتها، وبعدين أورام الفرج والمهبل وعنق الرحم، وتنتهي المحاضرة بسرطان العنق من التنسج الورمي للغزو ومضاعفاته.",
+  "mindMap": "- الالتهابات\n  - التهاب الفرج والمهبل: غير جنسي، وجنسي\n  - التهاب العنق: حاد، ومزمن غير نوعي، ومزمن نوعي\n  - بطانة الرحم: حاد قيحي، ومزمن بخلايا plasma\n  - حمى النفاس: مضاعفات موضعية وعامة\n  - الأنابيب: التصاقات، قيح، انتفاخ مائي\n- أورام الفرج\n  - حميدة: ظهارية، ونسيج ضام، وورم لقمي\n  - خبيثة: حرشفية، وقاعدية، وباجيت، وساركوما عنقودية\n- أورام المهبل\n  - حميدة: adenosis، وحليمية\n  - خبيثة: حرشفية، وخلايا واضحة\n- أورام العنق\n  - حميدة: حليمية، وليوميوما\n  - خبيثة: حرشفية، وغدية\n  - التنسج الورمي: تلات درجات\n  - المضاعفات: كلوية، ورحمية، وناسور، ونزيف، وهزال",
+  "glossary": [
+   {
+    "en": "vulvo-vaginitis",
+    "ar": "التهاب الفرج والمهبل",
+    "simpleDefinition": "Inflammation of vulva and vagina together.",
+    "confidence": "high",
+    "pages": [
+     1
+    ]
+   },
+   {
+    "en": "cervicitis",
+    "ar": "التهاب عنق الرحم",
+    "simpleDefinition": "Inflammation of the cervix, mainly the endocervix.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "puerperal sepsis",
+    "ar": "حمى النفاس",
+    "simpleDefinition": "Severe acute suppurative endometritis of a subinvoluted uterus in the puerperium.",
+    "confidence": "high",
+    "pages": [
+     4,
+     5
+    ]
+   },
+   {
+    "en": "condyloma acuminatum",
+    "ar": "الورم اللقمي المؤنف",
+    "simpleDefinition": "HPV wart-like lesion, not precancerous.",
+    "confidence": "high",
+    "pages": [
+     8
+    ]
+   },
+   {
+    "en": "sarcoma botryoides",
+    "ar": "الساركوما العنقودية",
+    "simpleDefinition": "Embryonal rhabdomyosarcoma with grape-like masses in young children.",
+    "confidence": "high",
+    "pages": [
+     9,
+     10
+    ]
+   },
+   {
+    "en": "cervical intraepithelial neoplasia",
+    "ar": "التنسج الورمي داخل ظهارة عنق الرحم",
+    "simpleDefinition": "Atypical cervical epithelium with intact basement membrane, graded one to three.",
+    "confidence": "high",
+    "pages": [
+     13,
+     14
+    ]
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "ليه التهاب الفرج والمهبل بييجي في البنات الصغيرة وبعد سن اليأس؟",
+    "back": "لأن إفراز الإستروجين قليل، والظهارة بتبقى رقيقة ومقاومتها ضعيفة.",
+    "page": 1
+   },
+   {
+    "front": "إيه العلامة المميزة لالتهاب بطانة الرحم المزمن؟",
+    "back": "خلايا plasma في سدى بطانة الرحم.",
+    "page": 4
+   },
+   {
+    "front": "إيه معنى parametritis؟",
+    "back": "التهاب النسيج الرخو حوالين العنق جوه الرباط العريض.",
+    "page": 5
+   },
+   {
+    "front": "إيه اللي بيعمل حمل خارج الرحم في التهاب الأنابيب المزمن؟",
+    "back": "التصاقات الثنايا اللي بتعمل انسداد جزئي.",
+    "page": 7
+   },
+   {
+    "front": "condyloma acuminatum بيعتبر مقدمة للسرطان؟",
+    "back": "لأ، هو آفة شبيهة بالورم ومش precancerous.",
+    "page": 8
+   },
+   {
+    "front": "إيه اللي بيفرّق CIN عن السرطان الغازي؟",
+    "back": "الغشاء القاعدي سليم في CIN ومتخرق في السرطان الغازي.",
+    "page": 13
+   },
+   {
+    "front": "إزاي سرطان العنق بيوصل لـ uremia؟",
+    "back": "بيسد الحالبين، فيحصل تمدد الحالب وتمدد حوض الكلية وصديد، وبعدها فشل كلوي.",
+    "page": 15
+   }
+  ],
+  "mcqs": [
+   {
+    "question": "ست عندها خمسة وخمسين سنة، بعد سن اليأس، جاية بإفراز مهبلي وحرقان، والفحص بيبين ظهارة مهبلية رقيقة محمرة. إيه السبب الأقرب؟",
+    "options": [
+     "التهاب مهبل ضموري",
+     "ورم لقمي مؤنف",
+     "تآكل عنقي",
+     "سرطان خلايا واضحة"
+    ],
+    "correctIndex": 0,
+    "explanation": "نقص الإستروجين ضمّر الظهارة الحرشفية، والجليكوجين قل، والـ pH ارتفع، وبكتيريا lactobacilli قلت، فحصل التهاب ضموري.",
+    "page": 1,
+    "answer": "التهاب مهبل ضموري"
+   },
+   {
+    "question": "مريضة بعد الولادة بأسبوعين، عندها حمى ورحم كبير ناعم وإفراز صديدي. إيه التشخيص الأقرب؟",
+    "options": [
+     "التهاب بطانة الرحم المزمن",
+     "حمى النفاس",
+     "تآكل عنقي",
+     "التهاب مهبل ضموري"
+    ],
+    "correctIndex": 1,
+    "explanation": "الرحم لسه مرجعش لحجمه، ومعاه حمى وإفراز صديدي في النفاس، وده حمى النفاس، ولو سبتها بتتضاعف لالتهاب أنابيب وبريتون وتسمم دم.",
+    "page": 4,
+    "answer": "حمى النفاس"
+   },
+   {
+    "question": "طفل عنده تلات سنين، عنده كتلة ناعمة في الفرج شكلها زي العنب، والميكروسكوب بيبين خلايا صغيرة مستديرة وطبقة كثيفة تحت السطح. إيه التشخيص؟",
+    "options": [
+     "condyloma acuminatum",
+     "sarcoma botryoides",
+     "lipoma",
+     "squamous cell papilloma"
+    ],
+    "correctIndex": 1,
+    "explanation": "الكتلة العنقودية في طفل صغير مع طبقة الكامبيوم تحت السطح هي صورة الساركوما العنقودية، وهي ورم عضلي مخطط جنيني.",
+    "page": 9,
+    "answer": "sarcoma botryoides"
+   },
+   {
+    "question": "في فحص عنق الرحم، المقطع بيبين خلايا شاذة في السُمك كله، والغشاء القاعدي سليم. إيه الدرجة؟",
+    "options": [
+     "CIN I",
+     "CIN II",
+     "CIN III",
+     "سرطان غازي"
+    ],
+    "correctIndex": 2,
+    "explanation": "الشذوذ في السُمك كله مع غشاء قاعدي سليم معناه CIN III، ولو الغشاء اتخرق بيبقى سرطان غازي.",
+    "page": 13,
+    "answer": "CIN III"
+   }
+  ],
+  "clinicalCase": {
+   "stem": "ست عندها ثمانية وأربعين سنة، جاية بنزيف مهبلي غير منتظم وإفراز صديدي كريه، والفحص بيبين قرحة في عنق الرحم بحافة مقلوبة وقاعدة متصلبة. الأشعة بتشوف تمدد في الحالب وحوض الكلية.",
+   "questions": [
+    {
+     "question": "إيه التشخيص الأقرب؟",
+     "answer": "سرطان الخلايا الحرشفية في عنق الرحم مع انسداد الحالب."
+    },
+    {
+     "question": "ليه القرحة حافتها مقلوبة وقاعدتها متصلبة؟",
+     "answer": "لأن الورم بينمو ويتمركز في القاعدة ويعمل رد فعل ليفي، والظهارة حوالين الحافة بتتقشر."
+    },
+    {
+     "question": "إيه معنى تمدد الحالب وتمدد حوض الكلية في الحالة دي؟",
+     "answer": "الورم بيسد الحالب، والبول بيترجع على الكلية، وده الطريق لـ uremia لو ماتعالجش."
+    }
+   ],
+   "pages": [
+    13,
+    15
+   ],
+   "label": "حالة تدريبية مولدة"
+  }
+ },
+ "sections": [
+  {
+   "title": "التهاب الفرج والمهبل وأنواعه",
+   "pages": [
+    1
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "النهارده هنتكلم عن أمراض الجهاز التناسلي الأنثوي، وهنبدأ بالالتهابات، وبعدها أورام الفرج والمهبل وعنق الرحم.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وإحنا محتاجين نعرف إيه بالظبط؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "المطلوب منك أربع حاجات: تعرف أنواع الالتهابات اللي بتيجي في الفرج والمهبل وعنق الرحم وبطانة الرحم والأنابيب، وتصنّف أورام الفرج والمهبل وعنق الرحم، وتوصف الشكل العياني والشكل تحت المجهر لسرطان الخلايا الحرشفية في عنق الرحم، وتعرف آثاره.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه الالتهاب بييجي في الفرج والمهبل مع بعض؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن الفرج والمهبل متلاصقين تشريحيًا، فالالتهاب في واحد فيهم غالبًا بيعدّي للتاني، وعشان كده الاسم بيجمع الاتنين في كلمة واحدة.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ومين أكتر ناس بتجيلهم؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "البنات الصغيرة والستات بعد سن اليأس، والسبب في الحالتين إن إفراز الإستروجين قليل، والإستروجين هو اللي بيحافظ على ظهارة المهبل.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والأنواع بتتقسم قسمين: أمراض مش بتنتقل بالجماع، وأمراض بتنتقل بالجماع. اللي مش جنسية نوعين: عدوى Candida albicans، والتهاب المهبل الضموري.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "واللي بتنتقل بالجماع تلات مجموعات: بكتيريا زي gonorrhea و syphilis، وطفيليات زي trichomonas vaginitis، وفيروسات زي herpes simplex و HPV.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "طيب إزاي الضمور لوحده يبقى التهاب؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في atrophic vaginitis نقص الإستروجين بيضمّر الظهارة الحرشفية في المهبل، والجليكوجين بيقل، وده بيرفع الـ pH، وبكتيريا lactobacilli اللي بتحمي المهبل من البكتيريا التانية بتقل، فالمجال بيفضى للميكروبات.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والظهارة الرقيقة مقاومتها ضعيفة، فأي جرح بسيط بيحوّل الضمور البسيط لالتهاب كامل، والبكتيريا اللي بتظهر وقتها streptococci و staphylococci و E. coli.",
+     "page": 1
+    }
+   ],
+   "keyPoints": [
+    "The lecture covers inflammatory conditions of the vulva, vagina, cervix, endometrium and tubes, then tumours of the vulva, vagina and cervix.",
+    "Vulvo-vaginitis is common in young girls and postmenopausal women because both have low oestrogen.",
+    "Non-sexually transmitted causes are Candida albicans and atrophic vaginitis; sexually transmitted causes are gonorrhoea and syphilis, trichomonas and herpes simplex with HPV.",
+    "Atrophic vaginitis: squamous atrophy, loss of glycogen, raised pH, fewer lactobacilli, secondary bacterial infection after minor trauma."
+   ],
+   "questions": [
+    {
+     "question": "ليه الالتهاب في الفرج والمهبل بييجي مع بعض؟",
+     "answer": "لأنهم متلاصقين تشريحيًا فالالتهاب في واحد منهم بيعدّي للتاني.",
+     "page": 1
+    },
+    {
+     "question": "إيه اللي بيحوّل الضمور البسيط لالتهاب ضموري كامل؟",
+     "answer": "إن الظهارة بقت رقيقة ومقاومتها ضعيفة، فأي جرح بسيط بيفتح الباب للبكتيريا.",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "title": "التهاب عنق الرحم وعلاماته المرضية",
+   "pages": [
+    2
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "cervicitis يعني التهاب عنق الرحم، وأكتر مكان بيتأثر فيه هو endocervix، يعني القناة الداخلية بتاعته.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبيتقسم إزاي؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "نوعين: حاد ومزمن. الحاد سببه gonorrhea و trichomonas و E. coli و staphylococci و streptococci.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والمزمن بتيجي من إيه؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "المزمن نوعين: غير نوعي، وده بيقعد فوق التهاب حاد قديم، ونوعي، وده في T.B. و bilharziasis و syphilis.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وإيه اللي بيتشاف في العنق في الحالة المزمنة؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أربع علامات: leucorrhea، وده إفراز زيادة أبيض أو أصفر مخاطي صديدي من المهبل أو العنق، وسليلة عنق الرحم، وكيس nabothian، وتآكل العنق اللي اسمه ectropion.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "السليلة ممكن تكون واحدة أو كتير، صغيرة، قاعدتها عريضة أو ليها عنق رفيع، وجواها نواة نسيج ضام وعائي متورم، وفيها كيسات nabothian وخلايا التهاب مزمن.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والكيس بيتكوّن لما فتحة غدة من غدد العنق تتقفل، والإفراز يتحبس جواها، فبيتكوّن انتفاخ كيسي صغير، وممكن يبقى كتير في نفس العنق.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والتآكل ده يبقى سرطان؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأ، مش سرطان. الخلايا العمودية اللي بتبطن القناة بتنزل وتقعد على ectocervix اللي اتقشر، والمنطقة بتبان حمرا لأن الظهارة العمودية أرق من الحرشفية، فالأوعية اللي تحتها بتبان، وده اللي بيديها اللون الأحمر.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه بنفرّق بين الحاد والمزمن في الفحص؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن الحاد إفراز صديدي وألم، والمزمن تغيّرات في الشكل: سليلة أو كيس أو تآكل، والطالب لازم يعرف إن الشكل ده مش ورم، وإنما ناتج التهاب طويل.",
+     "page": 2
+    }
+   ],
+   "keyPoints": [
+    "Cervicitis is inflammation of the cervix, mainly the endocervix, and is acute or chronic.",
+    "Acute causes: gonorrhoea, trichomonas, E. coli, staphylococci and streptococci.",
+    "Chronic is non-specific on top of acute, or specific from tuberculosis, bilharziasis and syphilis.",
+    "The four pathological features are leucorrhoea, cervical polyp, nabothian cyst and cervical erosion (ectropion).",
+    "Ectropion is red because columnar epithelium is thinner than squamous, so vessels show through."
+   ],
+   "questions": [
+    {
+     "question": "إيه سبب اللون الأحمر في التآكل العنقي؟",
+     "answer": "إن الظهارة العمودية أرق من الحرشفية، فالأوعية اللي تحتها بتبان.",
+     "page": 2
+    },
+    {
+     "question": "إيه اللي بيعمل كيس nabothian؟",
+     "answer": "إن فتحة غدة من غدد العنق تتقفل والإفراز يتحبس، فيتكوّن انتفاخ كيسي صغير.",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "title": "التآكل العنقي وأشكاله المرضية",
+   "pages": [
+    3
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "التآكل العنقي بيتكوّن بحركة بسيطة: الحد بين الظهارتين بيتزحزح لبره، والخلايا العمودية اللي جوه القناة بتعدّي على السطح الخارجي.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وإيه اللي بيخلي الحد يتحرك؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في الطبيعي الظهارة العمودية جوه القناة والحرشفية على السطح، والحد بينهم عند الفتحة الخارجية للعنق، وده اللي اسمه squamocolumnar junction، وبيتحرك مع السن والهرمونات والحمل.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ولما الخلايا العمودية تقعد على السطح بيحصل إيه؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "المنطقة بتبان حمرا، لأن الظهارة العمودية أرق من الحرشفية، فالأوعية اللي تحتها بتبان من غير حاجز، والمنظر ده هو cervical ectropion.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ودي مش قرحة حقيقية ولا سرطان، ودي أهم نقطة، لأن كتير بيتخض من اللون الأحمر ويظن إنه ورم.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وباقي أشكال التهاب العنق المزمن شكلها إيه؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بتشوف إفراز صديدي واضح من فتحة العنق، وسليلات صغيرة نازلة من الغشاء، وقاعدة السليلة ممكن تكون عريضة وممكن ليها عنق رفيع.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفي المقطع النسيجي بتلاقي غدد عنق الرحم جوه النسيج الضام، وحوالين الغدد كيسات nabothian، ومعاهم خلايا التهاب مزمن.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ولو بصّينا بالمنظار؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بتشوف منطقة حمرا حوالين الفتحة، حوافها واضحة، وده الشكل اللي بيسموه تآكل، ومعاه الإفراز اللي بتسأل عليه المريضة.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والفكرة اللي تربط كل الأشكال دي إنها نتيجة التهاب مزمن وحركة الظهارة، مش أورام، والعلاج بيتعامل مع الالتهاب مش مع الشكل.",
+     "page": 3
+    }
+   ],
+   "keyPoints": [
+    "The squamocolumnar junction moves outwards in cervical ectropion, so columnar epithelium sits on the ectocervix.",
+    "The area looks red because columnar epithelium is thinner than squamous, so the vessels show through.",
+    "Chronic cervicitis appears as purulent discharge, cervical polyps, nabothian cysts and erosion seen through a speculum.",
+    "All these forms are inflammatory and epithelial, not tumours."
+   ],
+   "questions": [
+    {
+     "question": "إيه اللي بيحصل للحد بين الظهارتين في التآكل؟",
+     "answer": "الحد بيتحرك لبره، والخلايا العمودية بتعدّي من الفتحة وتقعد على السطح الخارجي.",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "title": "التهاب بطانة الرحم وحمى النفاس",
+   "pages": [
+    4
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "endometritis يعني التهاب بطانة الرحم، وليه نوعين: حاد قيحي ومزمن.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "الحاد سببه إيه؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الحاد القيحي بييجي من gonorrhea، أو من puerperal sepsis، يعني حمى النفاس.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والمزمن علامته المميزة خلايا plasma في سدى بطانة الرحم، والخلايا دي هي اللي بتخليك تقول إن الالتهاب مزمن فعلًا.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والمزمن بيتقسم إزاي؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "نوعين: غير نوعي وبييجي مع I.U.D، ونوعي في T.B. و bilharziasis.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وحمى النفاس دي إيه بالظبط؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "puerperal sepsis شكل شديد من التهاب بطانة الرحم القيحي، وبيحصل في رحم لسه مرجعش لحجمه الطبيعي بعد الولادة أو الإجهاض، في أول اتنين وأربعين يوم من النفاس.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وعشان كده العوامل المهيّأة سطح خام ودم متجلط وبقايا مشيمة ميتة، ودي كلها أرضية جاهزة للبكتيريا.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والميكروب هوائي ولاهوائي، واللاهوائي هو الأخطر، والأمثلة Group B streptococci و staphylococci و anaerobic clostridium، ومصدر العدوى إما من نفس المرأة أو من حد برّه.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والشكل العياني للرحم؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الرحم كبير وناعم لأنه لسه مرجعش، وبطانته محتقنة ومتقرحة، والتجويف فيه أنسجة نخرية وصديد، وعلى مقطع العضلة بتشوف التهاب وريد خثاري.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه الرحم اللي مرجعش ده مهم؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأنه بيسيب مساحة واسعة وأوعية مفتوحة وبقايا نسيج، وده اللي بيخلي العدوى تنتشر بسرعة وتتحول لتسمم دم لو مامسكناهاش.",
+     "page": 4
+    }
+   ],
+   "keyPoints": [
+    "Endometritis is acute suppurative from gonorrhoea or puerperal sepsis, or chronic with plasma cells in the stroma.",
+    "Chronic non-specific follows an I.U.D; chronic specific is tuberculosis or bilharziasis.",
+    "Puerperal sepsis is severe acute suppurative endometritis of a subinvoluted uterus within 42 days of delivery or abortion.",
+    "Predisposing factors: raw surface, blood clots, retained dead placental tissue. Organisms are aerobic and anaerobic, including Group B streptococci, staphylococci and anaerobic clostridium.",
+    "Grossly the uterus is bulky and soft with a congested ulcerated endometrium, necrotic tissue and septic thrombophlebitis."
+   ],
+   "questions": [
+    {
+     "question": "إيه العلامة المميزة لالتهاب بطانة الرحم المزمن؟",
+     "answer": "وجود خلايا plasma في سدى بطانة الرحم.",
+     "page": 4
+    },
+    {
+     "question": "إيه العوامل المهيّأة لحمى النفاس؟",
+     "answer": "سطح خام ودم متجلط وبقايا مشيمة ميتة في رحم لسه مرجعش لحجمه.",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "title": "النسيج المرضي لحمى النفاس ومضاعفاتها",
+   "pages": [
+    5
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "تحت المجهر، septic endometritis يعني خلايا التهاب حاد وخلايا صديدية جوه الغدد والنسيج الضام.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "septic myometritis يعني نفس الخلايا الحادة بقت جوه عضلة الرحم نفسها، وده معناه إن العدوى خرجت من البطانة.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وإيه اللي بيتشاف جوه الغدة نفسها؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "جوه غدة بطانة الرحم بتلاقي خلايا التهاب حاد وخلايا صديدية، وفي النسيج الضام حوالين الغدة بتلاقي خلايا حادة ومزمنة مع بعض، ووجود الاتنين معناه إن الالتهاب مستمر مش عابر.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وحمى النفاس بتعمل مضاعفات إيه؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ستة: acute salpingitis في الأنابيب، و parametritis وهي التهاب النسيج الرخو حوالين العنق جوه الرباط العريض، و acute suppurative peritonitis في الغشاء البريتوني.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبعدهم acute toxaemia من السموم اللي بتدور في الدم، و septicaemia يعني بكتيريا بتتكاثر في الدم، و systemic pyaemia يعني صديد منتشر بخراريج في أماكن كتير.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والترتيب ده بيخدم إيه؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بيوصف طريق الانتشار: التهاب موضعي في الرحم، بعدين للأنابيب والرباط، بعدين للبريتون، وبعدين سموم وبكتيريا في الدم، والمرحلة الأخيرة هي اللي بتقتل المريضة.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وإزاي نمسكها بدري؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بالحمى والإفراز الصديدي والرحم الكبير الناعم، وبأي علامة على انتشار زي ألم في الحوض أو علامات تسمم، لأن كل مرحلة بتعدّي اللي بعدها بسرعة.",
+     "page": 5
+    }
+   ],
+   "keyPoints": [
+    "Septic endometritis shows acute inflammatory cells, polymorphs and pus cells in glands and stroma; septic myometritis shows the same cells in the myometrium.",
+    "Complications: acute salpingitis, parametritis, acute suppurative peritonitis, acute toxaemia, septicaemia and systemic pyaemia.",
+    "Parametritis is cellulitis of the areolar tissue around the cervix in the broad ligament."
+   ],
+   "questions": [
+    {
+     "question": "إيه معنى parametritis؟",
+     "answer": "التهاب النسيج الرخو حوالين عنق الرحم جوه الرباط العريض.",
+     "page": 5
+    },
+    {
+     "question": "إيه الفرق بين septicaemia و systemic pyaemia؟",
+     "answer": "في septicaemia البكتيريا بتتكاثر في الدم، وفي systemic pyaemia الصديد بينتشر بخراريج في أماكن كتير.",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "title": "الالتهاب السيلاني وإصاباته ومضاعفاته",
+   "pages": [
+    6
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "gonorrhea التهاب قيحي حاد في الجهاز التناسلي، بينتقل بالجماع، وميكروبه بكتيريا اسمها Neisseria gonorrhoeae.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبيضرب فين؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بيبدأ في العنق والمهبل، وبعدين بيمتد للأماكن اللي حواليه، وده اللي بيعمل الإصابات اللي بنشوفها.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أول امتداد ليه غدة Bartholin، فبتتورم وتتقيح وتتكوّن خرّاج، وتاني إصابة التهاب بطانة قناة العنق، وتالت التهاب بطانة الرحم.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ورابع إصابة التهاب الأنابيب في الناحيتين، وممكن يوصل لتكوين خرّاج في الأنبوبة والمبيض مع بعض، وخامس إصابة خرّاج في الحوض.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والمضاعفات على المدى الطويل؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أول مضاعفة التليف في الأنابيب، وده بيسد الطريق على الحمل وبيسبب عقم، وتاني مضاعفة مرض الالتهاب الحوضي، وثالث مضاعفة الإجهاض والولادة المبكرة لو حصلت العدوى أثناء الحمل.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ورابع مضاعفة إن العدوى بتنتقل للطفل وقت الولادة، فبيجيله التهاب ملتحمة قيحي، وده اللي بنسميه ophthalmia neonatorum.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ولو خرجت الدم؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "خامس مضاعفة إن العدوى تنتشر في الدم، وساعتها ممكن التهاب مفاصل أو التهاب شغاف القلب أو التهاب سحايا، ودي حالات نادرة بس خطيرة.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه التهاب الملتحمة في المولود مهم؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأنه بييجي في أول أيام العمر ولو ماتعالجش بيأذي القرنية، وعشان كده أي إفراز صديدي في عين مولود بيتعامل بجدية.",
+     "page": 6
+    }
+   ],
+   "keyPoints": [
+    "Gonorrhoea is acute suppurative sexually transmitted inflammation caused by Neisseria gonorrhoeae.",
+    "Lesions: Bartholin abscess, gonorrhoeal endocervicitis, endometritis, bilateral salpingitis with tubo-ovarian abscess, and pelvic abscess.",
+    "Complications: tubal scarring and infertility, pelvic inflammatory disease, miscarriage and premature labour, ophthalmia neonatorum, and blood spread causing arthritis, endocarditis or meningitis."
+   ],
+   "questions": [
+    {
+     "question": "ميكروب gonorrhea اسمه إيه؟",
+     "answer": "بكتيريا Neisseria gonorrhoeae.",
+     "page": 6
+    },
+    {
+     "question": "إيه هو ophthalmia neonatorum؟",
+     "answer": "التهاب ملتحمة قيحي بييجي للمولود من الأم المصابة وقت الولادة.",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "title": "التهاب الأنابيب ومضاعفات الالتهاب المزمن",
+   "pages": [
+    7
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "salpingitis يعني التهاب الأنبوبة، وليه نوعين: حاد ومزمن.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "الحاد بييجي من إيه؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الحاد نوعين: التهاب أنابيب سيلاني، والتهاب أنابيب نفاسي مع حمى النفاس.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والمزمن كمان نوعين: غير نوعي، ونوعي في T.B. و bilharziasis.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والمزمن بيعمل مضاعفات إزاي؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الالتهاب المزمن بيعمل التصاقات في نوعين من الأماكن: التصاقات في ثنايا الأنبوبة، والتصاقات في الطرف المشعّر وفي الغشاء البريتوني.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "التصاقات الثنايا بتسد الأنبوبة إما جزئيًا وإما كليًا. الجزئي بيسيب ممر ضيق، والبيضة الملقحة ممكن تتعلق فيه، فيحصل حمل خارج الرحم.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والانسداد الكامل معناه الأنبوبة اتقفلت، فالحيوان المنوي والبيضة مش هيلتقوا، والنتيجة عقم.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والتصاقات الطرف المشعّر؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "دي بتقفل الطرف المشعّر، فالإفراز يتحبس جوه الأنبوبة ويتحول لصديد، وده pyosalpinx، وممكن يوصل لالتهاب بريتوني.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ولو الالتهاب هدي، الصديد اللي اتحبس بيتكلّس، أو الأنبوبة تتمدد وتتحول لانتفاخ مائي، وده hydrosalpinx.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وفي حالة تانية في نفس المسار؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، لو الالتهاب امتد للمبيض مع الأنبوبة بقى salpingo-oophoritis، يعني الاتنين مصابين، وده بيسيب أثر على المبيض نفسه.",
+     "page": 7
+    }
+   ],
+   "keyPoints": [
+    "Salpingitis is acute (gonorrhoeal or puerperal) or chronic (non-specific, or specific from tuberculosis and bilharziasis).",
+    "Chronic salpingitis causes plical adhesions or fimbrial and peritoneal adhesions.",
+    "Plical adhesions give partial obstruction with ectopic pregnancy, or complete obstruction with infertility.",
+    "Fimbrial adhesions lead to pyosalpinx, then peritonitis, calcification of pus or hydrosalpinx; ovarian spread gives salpingo-oophoritis."
+   ],
+   "questions": [
+    {
+     "question": "إيه اللي بيعمل حمل خارج الرحم في التهاب الأنابيب المزمن؟",
+     "answer": "التصاقات الثنايا اللي بتعمل انسداد جزئي، فالبيضة الملقحة بتتعلق في الممر الضيق.",
+     "page": 7
+    },
+    {
+     "question": "إيه هو hydrosalpinx؟",
+     "answer": "أنبوبة اتقفل طرفها المشعّر فاتحبس الإفراز جواها، والالتهاب هدي، فاتمددت وبقت انتفاخ مائي.",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "title": "أورام الفرج الحميدة والورم اللقمي",
+   "pages": [
+    8
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بعد الالتهابات بننتقل لأورام الجهاز التناسلي الأنثوي، ونبدأ بأورام الفرج.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أورام الفرج الحميدة تلات مجموعات: حميدة ظهارية، وحميدة من النسيج الضام، وآفة شبيهة بالورم.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "الظهارية فيها إيه؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "نوعين: squamous cell papilloma، و adenoma of sweat gland، يعني ورم غدي من الغدة العرقية.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والنسيج الضام فيها lipoma و haemangioma و fibroma مع fibromyoma، والشبيهة بالورم هي condyloma acuminatum.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وده ورم؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأ، آفة شبيهة بالورم، ومش precancerous، يعني مش مقدمة لسرطان، ودي نقطة بيتلخبط فيها الطلبة.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والمسبب فيها HPV. الأنواع ستة وحداشر هي الشائعة في الحالة العادية اللي مافيهاش dysplasia، لكن لو فيه عدوى مشتركة مع ستاشر وتمانتاشر بتبقى الأشكال اللي فيها dysplasia أكتر.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وشكله العياني؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "مسطح أو ثؤلولي أو حليمي أو زي القرنبيط، وبييجي في الفرج والمهبل وعنق الرحم.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وتحت المجهر: زوائد حليمية وسليلة كتير، و parakeratosis واضح، و koilocytosis، يعني خلايا زي الزبيبة حوالينها هالة فاضية، وبتقعد في التلت الخارجي من الظهارة الغطائية.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والفرق بينه وبين الثؤلول العادي؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاتنين HPV، لكن condyloma acuminatum بيصيب الأغشية المخاطية والجلد الرطب حوالين الأعضاء التناسلية، وشكله زي القرنبيط، والفحص المجهري بيأكد الـ koilocytosis.",
+     "page": 8
+    }
+   ],
+   "keyPoints": [
+    "Benign vulvar tumours are epithelial (squamous cell papilloma, adenoma of sweat gland), mesenchymal (lipoma, haemangioma, fibroma and fibromyoma) or tumour-like (condyloma acuminatum).",
+    "Condyloma acuminatum is not precancerous. HPV 6 and 11 are common without dysplasia; 16 and 18 are commoner in dysplastic forms.",
+    "Grossly flat, warty, papillary or cauliflower-like on vulva, vagina and cervix.",
+    "Microscopy: papillary and polypoid fronds, prominent parakeratosis and koilocytosis in the outer third of the epithelium."
+   ],
+   "questions": [
+    {
+     "question": "condyloma acuminatum بيعتبر مقدمة للسرطان؟",
+     "answer": "لأ، هو آفة شبيهة بالورم ومش precancerous.",
+     "page": 8
+    },
+    {
+     "question": "إيه هو koilocytosis؟",
+     "answer": "خلايا زي الزبيبة حوالينها هالة فاضية، وبتقعد في التلت الخارجي من الظهارة الغطائية.",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "title": "أورام الفرج الخبيثة والورم العضلي الجنيني",
+   "pages": [
+    9
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الأورام الخبيثة في الفرج مجموعتين: ظهارية وخبيثة من النسيج الضام.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "الظهارية فيها إيه؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "squamous cell carcinoma، و basal cell carcinoma، ومرض Paget اللي برّه الضرع، وده بييجي في الفرج.",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والمجموعة التانية fibrosarcoma و leiomyosarcoma و sarcoma botryoides، وده نوع من rhabdomyosarcoma، يعني ورم عضلي مخطط.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "sarcoma botryoides ده بييجي في مين؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "نادر، وأغلبه في الرضّع والأطفال أقل من خمس سنين، وده اللي بيميّزه عن باقي أورام الفرج اللي بتيجي في الكبار.",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبيعمل كتل ناعمة سليلية شكلها زي العنب، عشان كده اسمه، وده اللي بيدي الكتلة شكلها المميز.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبييجي في الفرج بس؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأ، ممكن يجي في أماكن تانية زي المثانة والقنوات المرارية، وده اللي بيخلي الطبيب يفكر فيه برّه منطقة الجهاز التناسلي كمان.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه بنفرّق بينه وبين الورم الحميد؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن شكل العنب في طفل صغير معناه ورم خبيث جنيني، ولو اتعامل كأنه لحمية بسيطة هيتأخر العلاج، والفرق بيتأكد بالمجهر.",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والفكرة اللي تربط الموضوع إن أورام الفرج الخبيثة بتتقسم بحسب الأصل: ظهارة أو نسيج ضام، وكل مجموعة ليها أعمارها وسلوكها.",
+     "page": 9
+    }
+   ],
+   "keyPoints": [
+    "Malignant vulvar tumours are epithelial (squamous cell, basal cell, extramammary Paget disease) or mesenchymal (fibrosarcoma, leiomyosarcoma, sarcoma botryoides).",
+    "Sarcoma botryoides is an embryonal rhabdomyosarcoma, rare, mostly under five years, soft grape-like polypoid masses.",
+    "It may also arise in the urinary bladder and bile ducts."
+   ],
+   "questions": [
+    {
+     "question": "sarcoma botryoides أصله إيه؟",
+     "answer": "ورم عضلي مخطط جنيني، يعني embryonal rhabdomyosarcoma.",
+     "page": 9
+    },
+    {
+     "question": "إمتى بييجي sarcoma botryoides؟",
+     "answer": "في الرضّع والأطفال أقل من خمس سنين، وأغلبه في هذه السن.",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "title": "شكل الورم العنقودي تحت المجهر وأورام المهبل الحميدة",
+   "pages": [
+    10
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الورم العضلي المخطط الجنيني تحت المجهر بيدي صورة مميزة: خلايا صغيرة مستديرة، وبعضها شكله زي مضرب التنس.",
+     "page": 10
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ومضرب التنس ده معناه إيه؟",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "يعني خلية ليها جسم طويل ونهاية عريضة، والشكل ده من علامات التمايز العضلي المخطط اللي بيدلك على نوع الورم.",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وتحت السطح وحوالين الأوعية الدموية بتشوف طبقة كثيفة من الخلايا الورمية، ودي اللي اسمها cambium layer، وهي علامة مهمة في التشخيص.",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفي العمق النسيج الضام ليفي مخاطي، وده اللي بيدي الكتلة شكلها الهلامي، وممكن يكون فيه خلايا التهاب.",
+     "page": 10
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والشكل العياني؟",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "كتل سليلية ناعمة شكلها زي العنب، وده اللي بيدي الورم اسمه.",
+     "page": 10
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبعد كده بننتقل لأورام المهبل؟",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، وأورام المهبل الحميدة نوعين: حميدة ظهارية، وحميدة من النسيج الضام.",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الظهارية فيها vaginal adenosis و squamous cell papilloma، والنسيج الضام فيها lipoma و fibroma و leiomyoma و haemangioma.",
+     "page": 10
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "adenosis دي أصلها إيه؟",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "دي غدد حميدة بتقعد في غشاء المهبل، ومش ورم حقيقي، وليها قصة مهمة هنتكلم عنها بعد شوية، لأنها مرتبطة بدوا اسمه diethylstilbestrol.",
+     "page": 10
+    }
+   ],
+   "keyPoints": [
+    "Sarcoma botryoides microscopy: small round cells, some tennis-racket shaped, a cambium layer at the periphery and around vessels, deeper fibromyxomatous stroma, possible inflammatory infiltration.",
+    "Grossly polypoid grape-like masses.",
+    "Benign vaginal tumours are epithelial (vaginal adenosis, squamous cell papilloma) or mesenchymal (lipoma, fibroma, leiomyoma, haemangioma)."
+   ],
+   "questions": [
+    {
+     "question": "إيه هي cambium layer؟",
+     "answer": "طبقة كثيفة من الخلايا الورمية تحت السطح وحوالين الأوعية الدموية في الورم العنقودي.",
+     "page": 10
+    },
+    {
+     "question": "إيه أورام المهبل الحميدة الظهارية؟",
+     "answer": "vaginal adenosis و squamous cell papilloma.",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "title": "التهاب الغدد المهبلية وأورام المهبل الخبيثة",
+   "pages": [
+    11
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "vaginal adenosis يعني وجود غدد حميدة في غشاء المهبل أو تحت الغشاء، ودي حاجة المفروض مش موجودة في الطبيعي.",
+     "page": 11
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبتيجي من إيه؟",
+     "page": 11
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "من دوا اسمه diethylstilbestrol، وكان بيتدي للستات كعلاج للتهديد بالإجهاض، وكان دوا شائع قبل ما تظهر آثاره.",
+     "page": 11
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وتقريبًا كل البنات اللي اتعرضوا له وهو جوه الرحم في أول تمان أسابيع من الحمل، ظهرت عندهم vaginal adenosis.",
+     "page": 11
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وحوالي واحد في المية من البنات دول ظهرت عندهم clear cell carcinoma، وده اللي خلّى الدوا يتوقف.",
+     "page": 11
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبتشوفها إزاي تحت المجهر؟",
+     "page": 11
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بتلاقي غدد حميدة قاعدة جوه غشاء المهبل وتحت الغشاء، ودي اللي بتميّز الحالة عن الورم.",
+     "page": 11
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والأورام الخبيثة في المهبل نوعين: ظهارية ونسيج ضام. الظهارية فيها squamous cell carcinoma و clear cell carcinoma، والتانية فيها sarcoma botryoides و leiomyoma.",
+     "page": 11
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "clear cell carcinoma ده شكله إيه؟",
+     "page": 11
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "مرتبط كلاسيكيًا بالتعرض لـ diethylstilbestrol، وتحت المجهر خلايا بسيتوبلازم فاضي، وترتيب الخلايا زي مسمار الباب، وعدم انتظام في النواة من متوسط لشديد، والشكل إما أنبوبي أو كيسي.",
+     "page": 11
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه بنربط الدوا بالورم؟",
+     "page": 11
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأنه إستروجين صناعي، والظهارة اللي بتتعرّض له وهي بتتكوّن بتاخد نمط غدي غلط، والنمط ده بيفضل خطر مدى الحياة.",
+     "page": 11
+    }
+   ],
+   "keyPoints": [
+    "Vaginal adenosis is benign glands in the vaginal mucosa or submucosa, from in utero diethylstilbestrol exposure in the first eight weeks of gestation.",
+    "Roughly one percent of exposed daughters developed clear cell carcinoma.",
+    "Malignant vaginal tumours are epithelial (squamous cell, clear cell) or mesenchymal (sarcoma botryoides, leiomyoma).",
+    "Clear cell carcinoma shows clear cytoplasm, hobnail pattern, moderate to severe nuclear pleomorphism and tubular or cystic morphology."
+   ],
+   "questions": [
+    {
+     "question": "إيه هو vaginal adenosis؟",
+     "answer": "وجود غدد حميدة في غشاء المهبل أو تحت الغشاء.",
+     "page": 11
+    },
+    {
+     "question": "إيه اللي بيربط clear cell carcinoma بالـ diethylstilbestrol؟",
+     "answer": "التعرض للدوا جوه الرحم في أول تمان أسابيع من الحمل، والورم مرتبط بيه كلاسيكيًا.",
+     "page": 11
+    }
+   ]
+  },
+  {
+   "title": "أورام عنق الرحم وأسباب سرطان العنق",
+   "pages": [
+    12
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أورام عنق الرحم نوعين: حميدة وخبيثة، والحميدة نوعين كمان: ظهارية ونسيج ضام.",
+     "page": 12
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الظهارية الحميدة squamous cell papilloma، والنسيج الضام الحميد leiomyoma، وبيشكّل خمسة في المية من أورام العنق.",
+     "page": 12
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والخبيثة؟",
+     "page": 12
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الظهارية الخبيثة نوعين: squamous cell carcinoma في ectocervix، و adenocarcinoma في endocervix. والنسيج الضام الخبيث فيه leiomyosarcoma و sarcoma botryoides.",
+     "page": 12
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والسرطان في عنق الرحم بييجي في السن من أربعين لستين سنة، وأكتر في الستات اللي ولدوا كتير.",
+     "page": 12
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وأسبابه إيه؟",
+     "page": 12
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "جواز بدري وحمل بدري، والتهاب عنق مزمن، والصدمات المتكررة من الولادة، والتهيّج بالـ smegma في الرجال غير المختونين.",
+     "page": 12
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفيه كمان الفيروسات المسرطنة: herpes simplex من النوع التاني، و human papillomavirus من النوع الستاشر والنوع التمانتاشر.",
+     "page": 12
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه الجواز والحمل البدري بيرفعوا الخطر؟",
+     "page": 12
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن عنق الرحم في السن دي بيبقى فيه منطقة تحول نشطة، والخلايا بتتغير بسرعة، فأي إصابة متكررة على منطقة شغالة بترفع احتمال الخطأ في الانقسام.",
+     "page": 12
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والفكرة اللي تربط الموضوع إن السرطان ده ليه صورة نمطية: سن معين، وولادات كتير، والتهاب مزمن، وفيروس، فالتوعية بتستهدف الحاجات دي.",
+     "page": 12
+    }
+   ],
+   "keyPoints": [
+    "Benign cervical tumours are epithelial (squamous cell papilloma) or mesenchymal (leiomyoma, about five percent).",
+    "Malignant epithelial tumours are squamous cell carcinoma in the ectocervix and adenocarcinoma in the endocervix; mesenchymal are leiomyosarcoma and sarcoma botryoides.",
+    "Cervical carcinoma peaks at forty to sixty years and is commoner in multipara.",
+    "Aetiology: early marriage and pregnancy, chronic cervicitis, repeated birth trauma, smegma irritation and oncogenic viruses (herpes simplex type 2, HPV 16 and 18)."
+   ],
+   "questions": [
+    {
+     "question": "فين بييجي squamous cell carcinoma في العنق؟",
+     "answer": "في ectocervix، وال adenocarcinoma في endocervix.",
+     "page": 12
+    },
+    {
+     "question": "إيه الفيروسات المرتبطة بسرطان عنق الرحم؟",
+     "answer": "herpes simplex type 2، و human papillomavirus type 16 و 18.",
+     "page": 12
+    }
+   ]
+  },
+  {
+   "title": "الشكل العياني والتنسج الورمي داخل الظهارة",
+   "pages": [
+    13
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الشكل العياني للسرطان في العنق بيتقسم مبكر ومتقدم.",
+     "page": 13
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في المبكر بتشوف عقيدة صغيرة صلبة ممكن تتقرح، أو قرحة صغيرة حافتها مقلوبة وقاعدتها متصلبة.",
+     "page": 13
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والمتقدم؟",
+     "page": 13
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "نوعين: خارجي النمو، وده كتلة سليلية بارزة زي القرنبيط، وداخلي النمو، وده عقيدة أو شكل برميلي جوه العنق.",
+     "page": 13
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وتحت المجهر، squamous cell carcinoma بياخد خمسة وتسعين في المية في ectocervix، وبيعدي بتلات مراحل: preinvasive اللي هو CIN، وبعدين microinvasive، وبعدين invasive.",
+     "page": 13
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والـ adenocarcinoma بياخد خمسة في المية في endocervix، وده اللي بيفسّر ليه بنشوف الحرشفية أكتر بكتير.",
+     "page": 13
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "CIN يعني إيه بالظبط؟",
+     "page": 13
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "cervical intraepithelial neoplasia يعني تسمّك وتصلّب في بقعة من غشاء العنق، والخلايا فيها atypia، لكن الغشاء القاعدي سليم.",
+     "page": 13
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والخلايا الشاذة بيتغير فيها نسبة النواة للسيتوبلازم، والنواة بتكبر، والترتيب بيضيع، وعدد الانقسامات بيزيد، والنواة بتصبغ غامق.",
+     "page": 13
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبيتقسم إزاي؟",
+     "page": 13
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "تلات درجات: CIN I بياخد أقل من تلت سُمك الظهارة، و CIN II من تلت لتلتين، و CIN III بياخد السُمك كله، والدرجة بتتحدد بعدد الطبقات اللي فيها خلايا شاذة.",
+     "page": 13
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والغشاء القاعدي ليه مهم؟",
+     "page": 13
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأنه طالما سليم فالورم لسه في مكانه ومش قادر ينتشر، وأول ما يتخرق بتدخل على المرحلة اللي بعدها.",
+     "page": 13
+    }
+   ],
+   "keyPoints": [
+    "Early gross lesions are a small hard nodule that may ulcerate or a small ulcer with everted edge and indurated base; advanced are exophytic fungating or endophytic nodular barrel-shaped masses.",
+    "Squamous cell carcinoma is ninety five percent in the ectocervix and progresses through CIN, microinvasive and invasive; adenocarcinoma is five percent in the endocervix.",
+    "CIN is epithelial atypia with an intact basement membrane; atypical cells show altered nuclear cytoplasmic ratio, larger nuclei, loss of polarity, more mitoses and hyperchromasia.",
+    "CIN I is under one third of the thickness, CIN II one third to two thirds, CIN III full thickness."
+   ],
+   "questions": [
+    {
+     "question": "إيه اللي بيفرّق CIN عن السرطان الغازي؟",
+     "answer": "الغشاء القاعدي سليم في CIN ومتخرق في السرطان الغازي.",
+     "page": 13
+    },
+    {
+     "question": "CIN III بياخد قد إيه من سُمك الظهارة؟",
+     "answer": "السُمك كله، من القاعدة للسطح.",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "title": "التنسج الورمي والسرطان الدقيق الغزو والغازي",
+   "pages": [
+    14
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الظهارة في عنق الرحم بتعدي بسلسلة تغير من الطبيعي لحد السرطان الغازي، وكل درجة ليها شكلها تحت المجهر.",
+     "page": 14
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "الطبيعي شكله إيه؟",
+     "page": 14
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "طبقات مرتبة من القاعدة للسطح، والخلايا بتنضج وبتفرد سيتوبلازم كل ما طلعت لفوق، والنواة صغيرة منتظمة.",
+     "page": 14
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفي CIN I الشذوذ في التلت السفلي بس، وفي CIN II بيوصل لتلتين، وفي CIN III بيملا السُمك كله، وكل ما درجة بتزيد الترتيب بيضيع أكتر.",
+     "page": 14
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والسرطان الدقيق الغزو؟",
+     "page": 14
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بتشوف أعشاش صغيرة من الخلايا الشاذة عدّت الغشاء القاعدي ودخلت النسيج الضام اللي تحت، والعش الصغير ده هو أول خطوة في الغزو.",
+     "page": 14
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفي السرطان الغازي الكامل، الغزو بقى واسع من ectocervix لجوه النسيج الضام، ومعاه رد فعل ليفي من النسيج المضيف، وده اللي اسمه desmoplastic response.",
+     "page": 14
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والرد الفعل ده معناه إيه؟",
+     "page": 14
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "معناه إن النسيج الضام حوالين الورم بيتكاثر وبيتحول لنسيج ليفي صلب، وده اللي بيدي الإحساس بالصلابة في الفحص، وبيبان تحت المجهر كمنطقة كثيفة.",
+     "page": 14
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وإيه اللي بيخلي الفرق ده مهم في القرار؟",
+     "page": 14
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن نفس الخلايا، والفرق في مكانها بالنسبة للغشاء القاعدي هو اللي بيحدد التشخيص والعلاج، وتحت المجهر بتشوف الفرق بعينك.",
+     "page": 14
+    }
+   ],
+   "keyPoints": [
+    "The panels compare normal epithelium with CIN 1, CIN 2 and CIN 3, then microinvasive and invasive squamous cell carcinoma.",
+    "Microinvasive carcinoma shows small tumour nests breaching the basement membrane into the stroma.",
+    "Invasive carcinoma shows broad stromal invasion with a desmoplastic response."
+   ],
+   "questions": [
+    {
+     "question": "إيه اللي بيميّز السرطان الدقيق الغزو في الصورة؟",
+     "answer": "أعشاش صغيرة من خلايا شاذة عدّت الغشاء القاعدي ودخلت النسيج الضام.",
+     "page": 14
+    },
+    {
+     "question": "إيه هو desmoplastic response؟",
+     "answer": "تكاثر النسيج الليفي في النسيج الضام حوالين الورم، وده بيدي الصلابة.",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "title": "سرطان الغدد العنقي ومضاعفات سرطان العنق",
+   "pages": [
+    15
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "سرطان الغدد في عنق الرحم تحت المجهر بيتكوّن من تكوينات غدية متشعبة معقدة، والخلايا المبطنة ليها شذوذ، والنسيج الطبيعي للقناة اتبدل.",
+     "page": 15
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وده بييجي من الغدد؟",
+     "page": 15
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، من الغدد اللي في endocervix، وده اللي بيفرقه عن النوع الحرشفي اللي بيطلع من السطح.",
+     "page": 15
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والمضاعفات خطيرة وممكن تهدد الحياة، وأولها uremia من انسداد الحالب، ومعاه تمدد الحالب، وتمدد حوض الكلية، وتحول الكلية لصديد.",
+     "page": 15
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وتانيها pyometra، يعني تجمع صديد في الرحم لأن قناة العنق اتقفلت، وتالتها ناسور بين المثانة والعنق من غزو الورم للمثانة مباشرة.",
+     "page": 15
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وناسور تاني؟",
+     "page": 15
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، ناسور بين المستقيم والعنق من غزو المستقيم، وده نادر، وبعده نزيف، وآخر مضاعفة هزال شديد.",
+     "page": 15
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه uremia أكتر مضاعفة بنسمع عنها؟",
+     "page": 15
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن الحالبين بيمروا جنب العنق، فالورم بيسدهم، والكلية بتقف، وده اللي بيقتل المريضة في مرحلة متأخرة.",
+     "page": 15
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وإيه اللي بيخلي المريضة تيجي متأخرة كده؟",
+     "page": 15
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن النزيف غير المنتظم بيتفسر على إنه اضطراب دورة، والقرحة في الأول مابتوجعش، فبتتأخر لحد ما المضاعفات تظهر، وده اللي بيخلي الكشف المبكر هو الفرق الحقيقي.",
+     "page": 15
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "أجمع المحاضرة في جملة؟",
+     "page": 15
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "التهاب في الفرج والمهبل والعنق والرحم والأنابيب، وأورام حميدة وخبيثة في الفرج والمهبل والعنق، والسرطان في العنق بيمشي من CIN للغزو، ومضاعفاته على الكلى والمثانة والمستقيم.",
+     "page": 15
+    }
+   ],
+   "keyPoints": [
+    "Cervical adenocarcinoma shows complex branching malignant glands replacing the normal endocervical architecture.",
+    "Complications: uraemia from ureteric obstruction with hydroureter, hydronephrosis and pyonephrosis; pyometra; vesico-cervical fistula; recto-cervical fistula; haemorrhage; cachexia.",
+    "The reference is First Aid for the Basic Sciences Organ Systems, third edition."
+   ],
+   "questions": [
+    {
+     "question": "إزاي سرطان العنق بيوصل لـ uremia؟",
+     "answer": "بيسد الحالبين، فيحصل تمدد الحالب وتمدد حوض الكلية وصديد، وبعدها فشل كلوي.",
+     "page": 15
+    },
+    {
+     "question": "إيه اللي بيعمل pyometra؟",
+     "answer": "انسداد قناة العنق، فالصديد بيتحبس في الرحم.",
+     "page": 15
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "pages": [
+   {
+    "page": 1,
+    "status": "explained",
+    "sectionTitles": [
+     "التهاب الفرج والمهبل وأنواعه"
+    ]
+   },
+   {
+    "page": 2,
+    "status": "explained",
+    "sectionTitles": [
+     "التهاب عنق الرحم وعلاماته المرضية"
+    ]
+   },
+   {
+    "page": 3,
+    "status": "explained",
+    "sectionTitles": [
+     "التآكل العنقي وأشكاله المرضية"
+    ]
+   },
+   {
+    "page": 4,
+    "status": "explained",
+    "sectionTitles": [
+     "التهاب بطانة الرحم وحمى النفاس"
+    ]
+   },
+   {
+    "page": 5,
+    "status": "explained",
+    "sectionTitles": [
+     "النسيج المرضي لحمى النفاس ومضاعفاتها"
+    ]
+   },
+   {
+    "page": 6,
+    "status": "explained",
+    "sectionTitles": [
+     "الالتهاب السيلاني وإصاباته ومضاعفاته"
+    ]
+   },
+   {
+    "page": 7,
+    "status": "explained",
+    "sectionTitles": [
+     "التهاب الأنابيب ومضاعفات الالتهاب المزمن"
+    ]
+   },
+   {
+    "page": 8,
+    "status": "explained",
+    "sectionTitles": [
+     "أورام الفرج الحميدة والورم اللقمي"
+    ]
+   },
+   {
+    "page": 9,
+    "status": "explained",
+    "sectionTitles": [
+     "أورام الفرج الخبيثة والورم العضلي الجنيني"
+    ]
+   },
+   {
+    "page": 10,
+    "status": "explained",
+    "sectionTitles": [
+     "شكل الورم العنقودي تحت المجهر وأورام المهبل الحميدة"
+    ]
+   },
+   {
+    "page": 11,
+    "status": "explained",
+    "sectionTitles": [
+     "التهاب الغدد المهبلية وأورام المهبل الخبيثة"
+    ]
+   },
+   {
+    "page": 12,
+    "status": "explained",
+    "sectionTitles": [
+     "أورام عنق الرحم وأسباب سرطان العنق"
+    ]
+   },
+   {
+    "page": 13,
+    "status": "explained",
+    "sectionTitles": [
+     "الشكل العياني والتنسج الورمي داخل الظهارة"
+    ]
+   },
+   {
+    "page": 14,
+    "status": "explained",
+    "sectionTitles": [
+     "التنسج الورمي والسرطان الدقيق الغزو والغازي"
+    ]
+   },
+   {
+    "page": 15,
+    "status": "explained",
+    "sectionTitles": [
+     "سرطان الغدد العنقي ومضاعفات سرطان العنق"
+    ]
+   }
+  ],
+  "explained": 15,
+  "warned": 0,
+  "missing": 0,
+  "clampedPages": 0,
+  "figureCheck": {
+   "checked": 15,
+   "missingLabels": []
+  },
+  "arabicGloss": {
+   "turns": 184,
+   "glossedTurns": 184,
+   "inBand": true,
+   "measuredShare": 0,
+   "band": "70-85 percent Arabic, English terminology only",
+   "note": "measuredShare is filled by the gate run."
+  }
+ }
 }

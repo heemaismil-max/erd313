@@ -45,12 +45,6 @@
           "page": 1
         },
         {
-          "speaker": "teacher",
-          "lang": "en",
-          "text": "Terms on the slide: Trichomonas vaginalis, non viral sexually transmitted infection, definitive host human, habitat vagina and urethra in the female, prostate and seminal vesicles and urethra in the male, infective and diagnostic stage the trophozoite, and no cyst stage.",
-          "page": 1
-        },
-        {
           "speaker": "student",
           "lang": "ar",
           "text": "والفرق بينها وبين المحاضرة اللي فاتت؟",
@@ -116,11 +110,7 @@
           "page": 2
         }
       ],
-      "audio": {
-        "file": "Z66-s01.mp3",
-        "durationSeconds": 141.5,
-        "bytes": 566349
-      }
+      "audio": null
     },
     {
       "title": "العدوى وال pathogenesis والصورة الحادة",
@@ -133,18 +123,6 @@
           "speaker": "teacher",
           "lang": "ar",
           "text": "طرق العدوى على السلايد: الجماع هو الطريق الأساسي، وبعده الأدوات والكراسي الملوثة في الحمامات، والمولود الجديد وقت المرور في قناة الولادة.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "en",
-          "text": "Terms on the slide: asymptomatic carrier state, profuse purulent urethritis, non gonococcal urethritis, dysuria, pruritus, minor urethral discharge, pelvic inflammatory disease, adnexitis, pyosalpinx, endometritis, cervical erosion, low birth weight, preterm delivery, premature rupture of membranes.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "en",
-          "text": "Terms on the slide: sexual intercourse, contaminated toilet articles and seats, birth canal, squamous epithelium, low grade inflammation, persistent vaginitis, Bartholin gland, asymptomatic carriers, frothy mucopurulent leucorrhea, punctate haemorrhagic spots.",
           "page": 3
         },
         {
@@ -214,11 +192,7 @@
           "page": 3
         }
       ],
-      "audio": {
-        "file": "Z66-s02.mp3",
-        "durationSeconds": 151.6,
-        "bytes": 607053
-      }
+      "audio": null
     },
     {
       "title": "عنق الرحم الفراولة والصورة المزمنة والمضاعفات",
@@ -326,12 +300,6 @@
           "page": 5
         },
         {
-          "speaker": "teacher",
-          "lang": "en",
-          "text": "Terms on the slide: wet mount, motile trophozoites, vaginal swab culture, CPLM, Diamond TYI medium, urine examination, jerky movement, Gram and Giemsa stained smears, immunodiagnosis of exo antigens, PCR, Whiff test, potassium hydroxide, fishy odour, vinegar douches, metronidazole.",
-          "page": 5
-        },
-        {
           "speaker": "student",
           "lang": "ar",
           "text": "وليه ال wet mount مش كفاية لوحده؟",
@@ -404,11 +372,7 @@
           "page": 5
         }
       ],
-      "audio": {
-        "file": "Z66-s04.mp3",
-        "durationSeconds": 163.6,
-        "bytes": 655053
-      }
+      "audio": null
     },
     {
       "title": "ال ectoparasites: الجرب وقمل العانة",
@@ -421,12 +385,6 @@
           "speaker": "teacher",
           "lang": "ar",
           "text": "بعد الترايكوموناس السلايد بينتقل لمجموعة تانية من الطفيليات المنقولة جنسياً، بس دي مش protozoa، دي ectoparasites، يعني طفيليات بتعيش على سطح الجلد والشعر. والجدول فيه اتنين: الجرب وسببه Sarcoptes scabiei، وقمل العانة وسببه Phthirus pubis.",
-          "page": 6
-        },
-        {
-          "speaker": "teacher",
-          "lang": "en",
-          "text": "Terms on the slide: Sarcoptes scabiei, Phthirus pubis, direct contact with infected persons, clothes, bed linen, towels, animal contact, intercourse, all stages infective, fecal pellets, vesiculations, pruritus, warmth and moisture, secondary bacterial infection, involuntary scratching, eczematous dermatitis, not known to transmit disease.",
           "page": 6
         },
         {
@@ -496,11 +454,7 @@
           "page": 6
         }
       ],
-      "audio": {
-        "file": "Z66-s05.mp3",
-        "durationSeconds": 108.2,
-        "bytes": 433293
-      }
+      "audio": null
     },
     {
       "title": "تشخيص وعلاج ال ectoparasites، وبداية ال filariasis",
@@ -513,12 +467,6 @@
           "speaker": "teacher",
           "lang": "ar",
           "text": "السلايد السابع بيبدأ بتشخيص وعلاج ال ectoparasites، وبعدين يدخل على filariasis، ودي مجموعة تانية خالص لكنها بتصيب الجهاز التناسلي في الرجل أكتر من أي طفيلي في المحاضرة.",
-          "page": 7
-        },
-        {
-          "speaker": "teacher",
-          "lang": "en",
-          "text": "Terms on the slide: lymphatic filariasis, elephantiasis, Filariidae, mosquitoes, Wuchereria bancrofti, Brugia species, Onchocerca volvulus, Africa, Asia, South America, Caribbean, Pacific, embryofilaria, Culex, Anopheles, Aedes, Simulium.",
           "page": 7
         },
         {
@@ -588,11 +536,7 @@
           "page": 7
         }
       ],
-      "audio": {
-        "file": "Z66-s06.mp3",
-        "durationSeconds": 143.3,
-        "bytes": 573549
-      }
+      "audio": null
     },
     {
       "title": "ال filariasis في الجهاز التناسلي و Onchocerciasis",
@@ -749,12 +693,6 @@
           "page": 10
         },
         {
-          "speaker": "teacher",
-          "lang": "en",
-          "text": "Terms on the slide: urogenital schistosomiasis, Schistosoma haematobium, tropical and subtropical, furcocercus cercaria, epididymitis, tuberculosis, funiculitis, hemospermia, prostatitis, cervicitis, endometritis, salpingitis, granulomatous lesions, sandy patches, papilloma, polyps, ectopic pregnancy, infertility.",
-          "page": 10
-        },
-        {
           "speaker": "student",
           "lang": "ar",
           "text": "وبيوصل للجهاز التناسلي إزاي؟",
@@ -827,11 +765,7 @@
           "page": 10
         }
       ],
-      "audio": {
-        "file": "Z66-s08.mp3",
-        "durationSeconds": 146.4,
-        "bytes": 586029
-      }
+      "audio": null
     },
     {
       "title": "علاج البلهارسيا و Enterobiasis",
@@ -844,12 +778,6 @@
           "speaker": "teacher",
           "lang": "ar",
           "text": "السلايد الحادي عشر بيبدأ بعلاج البلهارسيا والوقاية: praziquantel، و health education، و snail control.",
-          "page": 11
-        },
-        {
-          "speaker": "teacher",
-          "lang": "en",
-          "text": "Terms on the slide: praziquantel, health education, snail control, Enterobius vermicularis, pinworm, school and preschool children, caecum, colon, rectum, appendix, embryonated eggs, autoinfection, perianal pruritus, excoriations, vulvovaginitis, Scotch test, NIH swab, cervicovaginal Pap smear.",
           "page": 11
         },
         {
@@ -943,11 +871,7 @@
           "page": 11
         }
       ],
-      "audio": {
-        "file": "Z66-s09.mp3",
-        "durationSeconds": 136.0,
-        "bytes": 544653
-      }
+      "audio": null
     },
     {
       "title": "ال amoebiasis التناسلي والخلاصة",
@@ -1122,7 +1046,7 @@
     },
     {
       "page": 5,
-      "issue": "Slide five gives metronidazole as two hundred fifty milligrams three times daily for seven days; the narration keeps that as the slide's regimen."
+      "issue": "Slide five prints the brand name as 'Flagy1', with the numeral one in place of the letter l."
     },
     {
       "page": 7,
@@ -1456,7 +1380,7 @@
       "missingLabels": []
     },
     "arabicGloss": {
-      "turns": 114,
+      "turns": 106,
       "glossedTurns": 98,
       "inBand": true
     }

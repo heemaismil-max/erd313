@@ -10,13 +10,15 @@
     "sha256": "8ec61dfd2eaacf9f525584c2dae94f4daf0cb8631adf5f140e2cfd6a4312f5f7",
     "mode": "mastery",
     "format": "dialogue",
-    "language": "en"
+    "language": "ar+en",
+    "doctor": "Prof. Dalia Gamal Eldin Mostafa",
+    "number": 6
   },
   "generated": {
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
     "promptVersions": {
-      "explain": "explain.v13.md",
+      "explain": "manual-arabic.v1",
       "synthesize": "synthesize.v1.md"
     },
     "finishedAt": "2026-12-27T18:58:56.180Z",
@@ -29,372 +31,532 @@
   },
   "sections": [
     {
-      "title": "Posterior Pituitary Hormones and ADH Physiology",
+      "title": "هرمونات الفص الخلفي للغدة النخامية وأهداف المحاضرة",
       "pages": [
-        1,
-        2
+        1
       ],
+      "blocks": [],
+      "audio": null,
       "turns": [
         {
           "speaker": "teacher",
-          "text": "Let us start the posterior pituitary lecture by listing the two main hormones released here, which are antidiuretic hormone [الهرمون المضاد لإدرار البول] or vasopressin, and oxytocin.",
+          "text": "محاضرة ستة، ال posterior pituitary gland، يعني ال neurohypophysis، وهي محاضرة physiology. والسلايد الأولى فيها الأهداف وهرمونات الفص الخلفي.",
           "page": 1
         },
         {
           "speaker": "student",
-          "text": "Are those hormones actually made inside the posterior pituitary itself?",
+          "text": "الأهداف إيه؟",
           "page": 1
         },
         {
           "speaker": "teacher",
-          "text": "No, they are only released there. ADH is produced in the cell bodies of the supraoptic nuclei [النواة فوق البصرية], while oxytocin is formed in the paraventricular nuclei in the hypothalamus.",
+          "text": "ستة أهداف: تعرف هرمونات ال posterior pituitary gland، وتناقش التأثيرات الفسيولوجية لل antidiuretic hormone، وتوصف تنظيم إفرازه، وتستكشف مظاهر ال pathophysiology بتاعه، وتعرف التأثيرات المهمة لل oxytocin، وتوصف تنظيم إفرازه.",
           "page": 1
         },
         {
           "speaker": "student",
-          "text": "Got it. So what does ADH do once it is released?",
+          "text": "والهرمونات اللي بتطلع من الفص الخلفي؟",
           "page": 1
         },
         {
           "speaker": "teacher",
-          "text": "At normal physiological concentrations, ADH causes facultative water reabsorption, which decreases water excretion and produces very concentrated urine.",
-          "page": 2
+          "text": "اتنين بس: ال antidiuretic hormone، ويسمى كمان vasopressin، وال oxytocin hormone.",
+          "page": 1
         },
         {
           "speaker": "student",
-          "text": "How does it manage to reabsorb all that water in the kidney?",
-          "page": 2
+          "text": "وبيتصنعوا فين؟",
+          "page": 1
         },
         {
           "speaker": "teacher",
-          "text": "It binds to V2 receptors in the late distal tubules and collecting tubules, activating adenylate cyclase to form cAMP, which opens water channels called aquaporins.",
-          "page": 2
+          "text": "دي أهم نقطة في السلايد كلها: ال ADH بيتصنع في أجسام خلايا ال supraoptic nuclei، وال oxytocin بيتكوّن في أجسام خلايا ال paraventricular nuclei، والاتنين في ال hypothalamus، مش في ال posterior pituitary gland. يعني الفص الخلفي بيخزن ويفرز، لكنه مش بيصنع ولا هرمون.",
+          "page": 1
         },
         {
           "speaker": "student",
-          "text": "Does it only affect water, or other solutes too?",
-          "page": 2
+          "text": "طب وال ADH بيعمل إيه في التركيزات العادية؟",
+          "page": 1
         },
         {
           "speaker": "teacher",
-          "text": "It also increases urea reabsorption in the medullary collecting tubules. At high concentrations, it binds V1 receptors on vascular smooth muscle to cause vasoconstriction and raise blood pressure.",
-          "page": 2
+          "text": "في التركيزات الفسيولوجية بيزود facultative water reabsorption، يعني إعادة امتصاص الماء اللي بيتحكم فيه ال ADH، فإخراج الماء في البول بيقل، والبول بيبقى مركز جداً.",
+          "page": 1
         }
       ],
       "keyPoints": [
-        "Two posterior pituitary hormones: ADH and oxytocin",
-        "ADH synthesized in supraoptic nuclei, oxytocin in paraventricular nuclei",
-        "ADH acts on V2 receptors via cAMP and aquaporins to reabsorb water",
-        "High concentrations of ADH cause vasoconstriction via V1 receptors"
+        "The posterior pituitary releases two hormones: ADH (vasopressin) and oxytocin.",
+        "ADH is synthesised in the supraoptic nuclei and oxytocin in the paraventricular nuclei of the hypothalamus, not in the posterior pituitary.",
+        "The posterior pituitary stores and releases hormones; it does not make them.",
+        "At physiological concentrations ADH increases facultative water reabsorption and produces concentrated urine."
       ],
       "questions": [
         {
-          "question": "Where are ADH and oxytocin synthesized?",
-          "answer": "ADH in supraoptic nuclei and oxytocin in paraventricular nuclei of the hypothalamus.",
+          "question": "Where are ADH and oxytocin synthesised?",
+          "answer": "ADH in the supraoptic nuclei and oxytocin in the paraventricular nuclei of the hypothalamus.",
           "page": 1
         },
         {
-          "question": "Which renal receptors mediate the water reabsorbing effect of ADH?",
-          "answer": "V2 receptors.",
-          "page": 2
+          "question": "Does the posterior pituitary gland synthesise any hormone?",
+          "answer": "No. It only stores and releases ADH and oxytocin made in the hypothalamus.",
+          "page": 1
         }
-      ],
-      "audio": {
-        "file": "L06-s01.mp3",
-        "durationSeconds": 88.7,
-        "bytes": 355341
-      }
+      ]
     },
     {
-      "title": "Control of ADH Release and Pathophysiology",
+      "title": "آلية عمل ال ADH وتنظيم إفرازه",
       "pages": [
-        3,
-        4
+        2
       ],
+      "blocks": [],
+      "audio": null,
       "turns": [
         {
           "speaker": "teacher",
-          "text": "The main stimulus for ADH release is plasma osmolarity [الاسموزية البلازمية]. Dehydration causes cellular shrinkage in hypothalamic osmoreceptors, which triggers ADH release.",
+          "text": "السلايد التانية عن آلية عمل ال ADH وتنظيم إفرازه، ودي الصفحة اللي فيها الميكانيزم بالتفصيل، فخدها خطوة خطوة.",
           "page": 2
         },
         {
           "speaker": "student",
-          "text": "What happens if blood volume drops instead of osmolarity changing?",
-          "page": 3
+          "text": "بيزود امتصاص الماء إزاي بالظبط؟",
+          "page": 2
         },
         {
           "speaker": "teacher",
-          "text": "Decreased blood volume reduces firing rates of low-pressure atrial receptors and high-pressure receptors, which removes inhibition on the hypothalamus and causes ADH release.",
-          "page": 3
+          "text": "بزيادة نفاذية ال late distal tubules وال collecting tubules في الكلية للماء، فالماء بيرجع من ال tubule للدم، والبول بيطلع مركز جداً وقليل الكمية. ده أول تأثير، وهو التأثير اللي بيشتغل في التركيزات العادية.",
+          "page": 2
         },
         {
           "speaker": "student",
-          "text": "And what happens if a patient does not have enough ADH at all?",
-          "page": 3
+          "text": "وبيرتبط بمستقبلات إيه؟",
+          "page": 2
         },
         {
           "speaker": "teacher",
-          "text": "They develop diabetes insipidus, which can be neurogenic due to low ADH release, or nephrogenic due to renal insensitivity to ADH.",
-          "page": 3
+          "text": "بمستقبلات اسمها V2 receptors. والارتباط ده بينشط إنزيم ال adenylate cyclase، فال cAMP بيتكوّن، وال cAMP بيفتح قنوات ماء اسمها aquaporins، فنفاذية ال collecting ducts للماء بتزيد، والماء بيترجع.",
+          "page": 2
         },
         {
           "speaker": "student",
-          "text": "What are the classic signs of diabetes insipidus?",
-          "page": 3
+          "text": "وبيعمل حاجة تانية غير الماء؟",
+          "page": 2
         },
         {
           "speaker": "teacher",
-          "text": "Patients present with polyuria, excreting up to fifteen liters of colorless urine daily, along with intense polydipsia, skin dryness, and dehydration.",
-          "page": 3
+          "text": "أيوه، بيزود إعادة امتصاص ال urea في ال medullary collecting tubules. وال urea مش تفصيلة، لأنها جزء من تركيز البول في النخاع الكلوي، والتركيز ده هو اللي بيسمح بإعادة امتصاص الماء.",
+          "page": 2
         },
         {
           "speaker": "student",
-          "text": "Is the opposite condition possible, like too much ADH?",
-          "page": 3
+          "text": "وفي التركيزات العالية؟",
+          "page": 2
         },
         {
           "speaker": "teacher",
-          "text": "Yes, hypersecretion leads to the syndrome of inappropriate ADH secretion, or SIADH, often caused by brain tumors or lung malignancies.",
-          "page": 4
+          "text": "في التركيزات العالية بيرتبط بمستقبل تاني اسمه V1 receptor، الموجود في ال vascular smooth muscle، فبيعمل انقباض في العضلة الملساء، والمقاومة الطرفية بتزيد، والضغط بيعلى. وعشان كده اسمه vasopressin، يعني ضاغط على الأوعية، والاسم ده جاي من التأثير التاني مش من تأثير الماء.",
+          "page": 2
         },
         {
           "speaker": "student",
-          "text": "What are the clinical findings in SIADH?",
-          "page": 4
+          "text": "وإفرازه بيتحكم فيه إيه؟",
+          "page": 2
         },
         {
           "speaker": "teacher",
-          "text": "Excess ADH causes water retention, expanded ECF volume [حجم السائل خارج الخلايا], and dilutional hyponatremia because sodium is lost in urine.",
-          "page": 4
+          "text": "أول وأهم منبه هو ال plasma osmolarity. في الظروف الفسيولوجية زيادة تركيز ال ECF هي أقوى منبه لإفراز ال ADH، ودي بتحصل بحاجتين: حقن محلول إلكتروليت مركز، أو الجفاف. والجفاف بيسحب الماء من ال osmoreceptors فبتنكمش، والانكماش ده بيبعت إشارات لل supraoptic nuclei، فال ADH بيتفرز.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "text": "والحجم بقى؟",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "تاني منبه هو حجم ال ECF. نقص حجم الدم بينبه إفراز ال ADH، والوسيط هنا مستقبلات الضغط المنخفض في ال atria ومستقبلات الضغط العالي. نقص الضغط أو الحجم بيقلل معدل إطلاق المستقبلات، فال inhibition اللي كانت بتمنع النوى ال hypothalamic بيقل، فال ADH بيزيد.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "text": "والنتيجة إن إعادة امتصاص الماء بتزيد، وحجم ال ECF بيرجع لمستواه الطبيعي. فلاحظ إن الاتنين، الأسموزية والحجم، بيصبوا في نفس الهرمون ونفس النتيجة.",
+          "page": 2
         }
       ],
       "keyPoints": [
-        "ADH release controlled by plasma osmolarity and ECF volume",
-        "Diabetes insipidus classified into neurogenic and nephrogenic forms",
-        "SIADH causes water intoxication, small concentrated urine, and hyponatremia"
+        "ADH raises water permeability of the late distal tubules and collecting tubules through V2 receptors, adenylate cyclase, cAMP and aquaporins.",
+        "ADH also increases urea reabsorption in the medullary collecting tubules.",
+        "At high concentrations ADH binds V1 receptors on vascular smooth muscle and causes vasoconstriction, hence the name vasopressin.",
+        "Plasma osmolarity is the main stimulus for ADH release; dehydration shrinks osmoreceptors and triggers release.",
+        "A fall in ECF volume releases ADH through low pressure atrial receptors and high pressure receptors."
+      ],
+      "questions": [
+        {
+          "question": "Which receptors and second messenger mediate the water retaining effect of ADH?",
+          "answer": "V2 receptors, adenylate cyclase, cAMP and aquaporin water channels.",
+          "page": 2
+        },
+        {
+          "question": "Why is ADH also called vasopressin?",
+          "answer": "Because at high concentrations it binds V1 receptors on vascular smooth muscle, causes vasoconstriction and raises blood pressure.",
+          "page": 2
+        },
+        {
+          "question": "What are the two stimuli for ADH release shown on the slide?",
+          "answer": "A rise in plasma osmolarity, and a fall in extracellular fluid volume and blood pressure.",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "title": "مرض السكري الكاذب وزيادة إفراز ال ADH",
+      "pages": [
+        3
+      ],
+      "blocks": [],
+      "audio": null,
+      "turns": [
+        {
+          "speaker": "teacher",
+          "text": "السلايد التالتة بتدخل على ال pathophysiology، يعني إيه اللي يحصل لما ال ADH يقل أو يزيد. والاسمين اللي بيتسألوا هما diabetes insipidus ونقص أو زيادة الإفراز.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "ال diabetes insipidus أسبابه إيه؟",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "له سببين. الأول neurogenic أو central، وهو الأكثر شيوعاً، وسببه نقص إفراز ال ADH من ال posterior pituitary gland. والتاني renal أو nephrogenic، وسببه إن الكلية نفسها مش بتستجيب للتأثير المضاد لإدرار البول بتاع ال ADH، فمستوى ال ADH هنا بيكون عالي، والمشكلة في المستقبل مش في الهرمون.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "والأعراض؟",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "أربعة أساسية وخامسة بتتنسى. الأولى polyuria، يعني زيادة حجم البول اليومي، من عشرة لخمستاشر لتر في اليوم، والبول عديم اللون وكثافته النوعية منخفضة جداً وقريبة من كثافة الماء. والتانية polydipsia، يعني شرب كميات كبيرة من الماء. والتالتة dehydration، يعني جفاف الجلد والأغشية المخاطية.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "والرابعة والخامسة؟",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "الرابعة زيادة ال BMR بسبب كمية السوائل الكبيرة اللي المريض بيشربها، والخامسة فقد الفيتامينات الذائبة في الماء مع البول. والنقطة اللي بتربط الأعراض: كلها نتيجة إن الماء بيتطلع بدل ما يترجع.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "والحالة العكسية، زيادة ال ADH؟",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "زيادة الإفراز اسمها syndrome of inappropriate ADH secretion، ويختصر SIADH. وأسبابه على السلايد اتنين: ورم بيفرز ال ADH وموجود في المنطقة القاعدية من المخ، وأورام خبيثة في أعضاء تانية زي الرئة بتفرز مستويات عالية من ال ADH.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "text": "فالسبب هنا مش الغدة نفسها؟",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "text": "بالظبط، ودي الفكرة. الهرمون بيزيد من مصدر بره ال pituitary gland، والغدة بتفرز بناءً على أمر مش فسيولوجي، فالإفراز بيبقى غير مناسب للجسم، ومن هنا الاسم.",
+          "page": 3
+        }
+      ],
+      "keyPoints": [
+        "Diabetes insipidus is either neurogenic, from reduced ADH release and the more common form, or nephrogenic, from renal insensitivity with high ADH.",
+        "Manifestations: polyuria with up to fifteen litres of colourless dilute urine a day, polydipsia, dehydration, a raised BMR and loss of water soluble vitamins in urine.",
+        "SIADH is excessive ADH from a brain tumour or from malignancies such as lung cancer."
       ],
       "questions": [
         {
           "question": "What is the difference between neurogenic and nephrogenic diabetes insipidus?",
-          "answer": "Neurogenic is caused by decreased ADH release, while nephrogenic is caused by renal insensitivity to ADH.",
+          "answer": "Neurogenic is a fall in ADH release; nephrogenic is renal insensitivity to ADH, with ADH levels high.",
           "page": 3
         },
         {
-          "question": "Why does hyponatremia occur in SIADH?",
-          "answer": "Due to dilution of sodium in the expanded ECF volume and renal sodium loss.",
-          "page": 4
+          "question": "Name two causes of SIADH.",
+          "answer": "A tumour in the basal region of the brain that secretes ADH, and malignancies of other organs such as the lung.",
+          "page": 3
         }
-      ],
-      "audio": {
-        "file": "L06-s02.mp3",
-        "durationSeconds": 84.4,
-        "bytes": 338061
-      }
+      ]
     },
     {
-      "title": "Control of ADH Secretion Diagram",
+      "title": "مظاهر ال SIADH ومخطط تنظيم إفراز ال ADH",
       "pages": [
         4
       ],
+      "blocks": [],
+      "audio": null,
       "turns": [
         {
           "speaker": "teacher",
-          "text": "Looking at the diagram on this slide, let us walk through the feedback loops. At the top left, dehydration [الجفاف] increases blood osmotic concentration.",
+          "text": "السلايد الرابعة فيها مظاهر ال SIADH، وفيها كمان المخطط اللي بيجمع تنظيم إفراز ال ADH كله في صورة واحدة.",
           "page": 4
         },
         {
           "speaker": "student",
-          "text": "And that triggers the osmoreceptors in the hypothalamus, right?",
+          "text": "مظاهر ال SIADH إيه؟",
           "page": 4
         },
         {
           "speaker": "teacher",
-          "text": "Exactly. Those osmoreceptors [مستقبلات الاسموزية] stimulate neurosecretory cells to make ADH, which is then released from the posterior pituitary into the blood.",
+          "text": "أول مظهر إن البول بيبقى قليل الكمية وشديد التركيز، وده عكس ال diabetes insipidus بالظبط. وتاني مظهر إن الماء بيتحفظ، فحجم ال ECF بيزيد، والحالة دي اسمها water intoxication، يعني تسمم بالماء.",
           "page": 4
         },
         {
           "speaker": "student",
-          "text": "Where does the released hormone go next in the diagram?",
+          "text": "وال hyponatremia بتجي منين؟",
           "page": 4
         },
         {
           "speaker": "teacher",
-          "text": "It travels to the kidney to reduce urine volume through water retention, which creates a negative feedback loop to lower osmolarity back down.",
+          "text": "من حاجتين مع بعض. الأولى تخفيف الصوديوم في الدم بسبب زيادة الماء، والتانية فقد الصوديوم في البول، لأن زيادة حجم ال ECF بتقلل إفراز ال aldosterone، فلما ال aldosterone يقل، الكلية بتفقد صوديوم أكتر. فالصوديوم بينزل من ناحيتين، وده اللي يفسر إن ال hyponatremia هنا شديدة.",
           "page": 4
         },
         {
           "speaker": "student",
-          "text": "And on the right side, it shows blood volume and pressure changes doing the same thing.",
+          "text": "خلينا نشوف المخطط بقى.",
           "page": 4
         },
         {
           "speaker": "teacher",
-          "text": "Spot on. Low blood volume also stimulates ADH release, leading to vasoconstriction and higher blood pressure, completing the second negative feedback loop.",
+          "text": "المخطط بيبدأ من فوق على الشمال بال dehydration، يعني الجفاف. والجفاف بيرفع تركيز ال osmotic concentration في الدم، وفي نفس الوقت بيقلل blood volume والضغط، فبيتحرك مسارين في نفس الوقت.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "والمسارين دول بيوصلوا فين؟",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "بيوصلوا لل osmoreceptors في ال hypothalamus. ودي بتنبّه ال neurosecretory cells اللي بتصنع ال ADH، فال ADH بيتفرز من ال posterior pituitary gland للدم.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "وبعد الدم؟",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "ال ADH بيروح لل kidney، فبيقلل حجم البول عن طريق حفظ الماء. وحفظ الماء ده بيرجع يقلل الأسموزية تاني، فده negative feedback بيقفل الدايرة الأولى.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "text": "والناحية اليمين في المخطط؟",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "text": "الناحية اليمين بتاعة الحجم والضغط. نقص حجم الدم بينبه إفراز ال ADH عن طريق مسار تاني، وال ADH هنا بيعمل حاجتين: حفظ للماء، وانقباض للأوعية، فالضغط بيعلى. وده negative feedback تاني بيقفل الدايرة التانية. فالمخطط بيوريك إن الهرمون واحد، والمدخلات اتنين، والمخرجات اتنين.",
           "page": 4
         }
       ],
       "keyPoints": [
-        "Osmotic concentration changes stimulate hypothalamic osmoreceptors",
-        "Decreased blood volume and pressure stimulate independent pathways for ADH release",
-        "Water retention and vasoconstriction act via negative feedback to restore homeostasis"
+        "SIADH gives small volumes of concentrated urine, water retention with expanded ECF volume, and dilutional hyponatraemia.",
+        "Hyponatraemia comes from dilution plus renal sodium loss because the expanded volume depresses aldosterone.",
+        "The diagram shows two inputs, osmotic concentration and blood volume with pressure, both ending in ADH release, water retention and vasoconstriction, each closing a negative feedback loop."
       ],
       "questions": [
         {
-          "question": "What are the dual stimuli leading to ADH release shown in the diagram?",
-          "answer": "Increased blood osmotic concentration and lowered blood volume and pressure.",
+          "question": "Why does hyponatraemia develop in SIADH?",
+          "answer": "Water retention dilutes sodium, and the expanded ECF volume reduces aldosterone so sodium is lost in urine.",
+          "page": 4
+        },
+        {
+          "question": "What are the two feedback loops in the ADH diagram?",
+          "answer": "One through osmoreceptors and water retention lowering osmolarity, and one through low volume and pressure raising ADH, causing water retention and vasoconstriction that restore pressure.",
           "page": 4
         }
-      ],
-      "audio": {
-        "file": "L06-s03.mp3",
-        "durationSeconds": 54.6,
-        "bytes": 219021
-      }
+      ]
     },
     {
-      "title": "Oxytocin Hormone and Control of Release",
+      "title": "هرمون ال oxytocin وتنظيم إفرازه",
       "pages": [
         5
       ],
+      "blocks": [],
+      "audio": null,
       "turns": [
         {
           "speaker": "teacher",
-          "text": "Now let us move to oxytocin, a neuropeptide synthesized by the paraventricular nuclei of the hypothalamus and released from the posterior pituitary.",
+          "text": "السلايد الخامسة عن ال oxytocin، وهو neuropeptide بيتصنع في ال paraventricular nuclei في ال hypothalamus، وبيتفرز من ال posterior pituitary gland للدم.",
           "page": 5
         },
         {
           "speaker": "student",
-          "text": "What does oxytocin do on the pregnant uterus?",
+          "text": "وظيفته في الرحم الحامل إيه؟",
           "page": 5
         },
         {
           "speaker": "teacher",
-          "text": "It produces rhythmic contractions of the myometrium [عضلات الرحم] to help expel the baby during labor and promotes uterine involution afterward.",
+          "text": "بيعمل انقباضات إيقاعية في ال myometrium، يعني عضلة الرحم، وده اللي بيساعد على طرد الجنين في الولادة. وبعد الولادة بيساعد على ارتداد الرحم لحجمه الطبيعي، وده اسمه uterine involution، وكمان بيمنع النزيف بعد الولادة.",
           "page": 5
         },
         {
           "speaker": "student",
-          "text": "Does it have any function outside of labor?",
+          "text": "وعشان كده بيتستخدم في الولادة؟",
           "page": 5
         },
         {
           "speaker": "teacher",
-          "text": "In the non-pregnant uterus, it aids sperm transport during coitus. In the breast, it causes myoepithelial cell contraction for milk ejection during lactation.",
+          "text": "أيوه، بيستخدم clinically أثناء الولادة لتقوية انقباضات الرحم، وبعد الولادة لتقليل النزيف وللمساعدة في رجوع الرحم. وده مثال على هرمون فسيولوجي بقى دواء.",
           "page": 5
         },
         {
           "speaker": "student",
-          "text": "What about in males?",
+          "text": "وفي الرحم غير الحامل؟",
           "page": 5
         },
         {
           "speaker": "teacher",
-          "text": "De masshab! ده مش في المحاضرة، بس... oxytocin levels peak during ejaculation to help contract smooth muscle in the vas deferens.",
+          "text": "بيعمل انقباض في الرحم وقت الجماع، وده بيساعد على الانتقال السريع لل sperm لجوه تجويف الرحم. يعني وظيفته هنا نقل، مش حمل.",
           "page": 5
         },
         {
           "speaker": "student",
-          "text": "How is the release of oxytocin controlled?",
+          "text": "وفي الثدي؟",
           "page": 5
         },
         {
           "speaker": "teacher",
-          "text": "It is controlled by unconditioned reflexes, where labor begins when the fetal head dilates the uterine cervix, sending nervous signals to release oxytocin.",
+          "text": "مهم جداً في إخراج اللبن، لأن بيعمل انقباض في ال myoepithelial cells اللي بتغطي ال alveoli وال ducts في ال mammary gland، واللبن بيتطلع. فلاحظ الفرق: ال prolactin بيصنع اللبن، وال oxytocin بيطلّعه.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "text": "وفي الرجال؟",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "في الرجال مستوى ال oxytocin بيزيد وقت القذف، وبيعمل انقباض في العضلة الملساء لل vas deferens، فال sperm بيتدفع لل urethra. وده بند رابع مهم، ومش نقطة زيادة.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "text": "وتنظيم إفرازه؟",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "text": "بيتحكم فيه reflexes غير مشروطة. أهمها الولادة: اتساع عنق الرحم برأس الجنين هو المنبه الأساسي، فبتوصل إشارات عصبية لل oxytocin، وال oxytocin بيعمل انقباض أقوى، فالضغط على عنق الرحم يزيد، فالهرمون يزيد تاني. وده positive feedback، واسمه neuroendocrine reflex.",
           "page": 5
         }
       ],
       "keyPoints": [
-        "Oxytocin synthesized in paraventricular nuclei",
-        "Functions include pregnant uterine contractions, milk ejection, and sperm transport",
-        "Controlled by unconditioned reflexes such as cervical dilation during labor"
+        "Oxytocin is made in the paraventricular nuclei and released from the posterior pituitary.",
+        "It contracts the pregnant myometrium in labour, promotes uterine involution and prevents postpartum bleeding; it is used clinically in labour and after delivery.",
+        "In the non pregnant uterus it contracts during coitus to speed sperm transport.",
+        "In the breast it contracts myoepithelial cells and ejects milk.",
+        "In males it rises at ejaculation and contracts the smooth muscle of the vas deferens.",
+        "Cervical dilatation by the fetal head is the main stimulus, acting as a neuroendocrine positive feedback reflex."
       ],
       "questions": [
         {
-          "question": "What is the primary stimulus for oxytocin release during childbirth?",
+          "question": "What is the main stimulus for oxytocin release in labour?",
           "answer": "Dilatation of the uterine cervix by the head of the fetus.",
           "page": 5
         },
         {
-          "question": "How does oxytocin assist in lactation?",
-          "answer": "By causing contraction of the myoepithelial cells lining the mammary alveoli and ducts.",
+          "question": "How does oxytocin cause milk ejection?",
+          "answer": "By contracting the myoepithelial cells that line the alveoli and ducts of the mammary gland.",
+          "page": 5
+        },
+        {
+          "question": "What does oxytocin do in males?",
+          "answer": "It rises at ejaculation and contracts the smooth muscle of the vas deferens, pushing sperm into the urethra.",
           "page": 5
         }
-      ],
-      "audio": {
-        "file": "L06-s04.mp3",
-        "durationSeconds": 57.6,
-        "bytes": 230733
-      }
+      ]
     },
     {
-      "title": "Neuroendocrine Reflex and Conditioned Reflexes",
+      "title": "منعكس المص والمنعكسات الشرطية",
       "pages": [
         6
       ],
+      "blocks": [],
+      "audio": null,
       "turns": [
         {
           "speaker": "teacher",
-          "text": "Let us move to another example of a neuroendocrine reflex [منعكس عصبي صمراوي], which is the suckling reflex. Stimulation of tactile receptors in the areola around the nipples of the lactating breast starts the pathway.",
+          "text": "السلايد الأخيرة بتكمل تنظيم إفراز ال oxytocin، وفيها نوع تاني من ال reflexes: اللي مكتسب بالتعلم، وده اللي بيتسأل عنه في الامتحان.",
           "page": 6
         },
         {
           "speaker": "student",
-          "text": "Does this happen only during actual feeding, or can it be triggered by other things too?",
+          "text": "منعكس المص بيبدأ إزاي؟",
           "page": 6
         },
         {
           "speaker": "teacher",
-          "text": "Breastfeeding initiates sensory impulses that travel to the spinal cord and then to the oxytocin-producing neurons in the hypothalamus. This leads to the release of oxytocin that produces milk ejection through a positive feedback loop.",
+          "text": "بيبدأ بتحفيز ال tactile receptors في ال areola حول حلمة الثدي في الأم المرضعة وقت الرضاعة. الإشارات الحسية بتنتقل للحبل الشوكي، وبعدها لل neurons اللي بتصنع ال oxytocin في ال hypothalamus، فالهرمون بيتفرز واللبن بيتطرد.",
           "page": 6
         },
         {
           "speaker": "student",
-          "text": "And what about conditioned reflexes? How do they fit into milk ejection?",
+          "text": "وده positive feedback كمان؟",
           "page": 6
         },
         {
           "speaker": "teacher",
-          "text": "Conditioned reflexes are acquired reflexes that develop by learning and training, and they need an intact cerebral cortex [قشرة المخ]. Because of this, milk ejection in lactating women may occur simply in response to the sight or sound of a baby.",
+          "text": "أيوه، لأن طرد اللبن بيزود الرضاعة، والرضاعة بتزود التحفيز، فالهرمون بيفضل عالي طول ما الرضاعة مستمرة.",
           "page": 6
         },
         {
           "speaker": "student",
-          "text": "So the cerebral cortex overrides the spinal pathway when the mother hears her baby crying?",
+          "text": "والمنعكسات الشرطية؟",
           "page": 6
         },
         {
           "speaker": "teacher",
-          "text": "Exactly, the higher centers send signals down to the hypothalamus based on past experience and sensory cues, triggering oxytocin release before suckling even starts.",
+          "text": "دي reflexes مكتسبة بتتكوّن بالتعلم والتدريب، ومحتاجة cerebral cortex سليم. وعشان كده ممكن إفراز اللبن يحصل في الأم بمجرد رؤية الطفل أو سماع صوته، من غير أي لمس.",
           "page": 6
         },
         {
           "speaker": "student",
-          "text": "That makes total sense. So both physical touch and learned cues end up hitting the exact same oxytocin neurons.",
+          "text": "فالقشرة بتشتغل إزاي في الحكاية دي؟",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "المراكز العليا بتبعت إشارات نازلة لل hypothalamus بناءً على الخبرة السابقة والإشارات الحسية، فبتنشط إفراز ال oxytocin قبل ما الرضاعة تبدأ أصلاً. يعني نفس ال neurons بتستقبل إشارة اللمس من الحبل الشوكي، وإشارة التعلّم من القشرة.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "text": "والخلاصة اللي تحملها: منبهات غير مشروطة زي اتساع عنق الرحم والمص، ومنبهات شرطية محتاجة قشرة المخ، والاتنين بيوصلوا لنفس الخلايا العصبية اللي بتفرز ال oxytocin.",
           "page": 6
         }
       ],
       "keyPoints": [
         "Suckling stimulates tactile receptors in the areola of the lactating breast.",
-        "Sensory impulses travel through the spinal cord to the hypothalamus to release oxytocin.",
-        "Conditioned reflexes require an intact cerebral cortex and can trigger milk ejection from the sight or sound of a baby."
+        "Sensory impulses reach the spinal cord and then the hypothalamic oxytocin neurons, and oxytocin ejects milk by positive feedback.",
+        "Conditioned reflexes are acquired by learning and need an intact cerebral cortex, so milk ejection can follow the sight or sound of the baby."
       ],
       "questions": [
         {
-          "question": "What neural structure is required for conditioned reflexes like milk ejection in response to a baby's cry?",
+          "question": "What neural structure is needed for conditioned milk ejection?",
           "answer": "An intact cerebral cortex.",
           "page": 6
         },
         {
-          "question": "What is the initial physiological trigger for the suckling reflex?",
+          "question": "What is the initial trigger of the suckling reflex?",
           "answer": "Stimulation of tactile receptors in the areola around the nipples of the lactating breast.",
           "page": 6
         }
-      ],
-      "audio": {
-        "file": "L06-s05.mp3",
-        "durationSeconds": 69.9,
-        "bytes": 280173
-      }
+      ]
     }
   ],
   "terms": [
@@ -1510,43 +1672,42 @@
         "page": 1,
         "status": "explained",
         "sectionTitles": [
-          "Posterior Pituitary Hormones and ADH Physiology"
+          "هرمونات الفص الخلفي للغدة النخامية وأهداف المحاضرة"
         ]
       },
       {
         "page": 2,
         "status": "explained",
         "sectionTitles": [
-          "Posterior Pituitary Hormones and ADH Physiology"
+          "آلية عمل ال ADH وتنظيم إفرازه"
         ]
       },
       {
         "page": 3,
         "status": "explained",
         "sectionTitles": [
-          "Control of ADH Release and Pathophysiology"
+          "مرض السكري الكاذب وزيادة إفراز ال ADH"
         ]
       },
       {
         "page": 4,
         "status": "explained",
         "sectionTitles": [
-          "Control of ADH Release and Pathophysiology",
-          "Control of ADH Secretion Diagram"
+          "مظاهر ال SIADH ومخطط تنظيم إفراز ال ADH"
         ]
       },
       {
         "page": 5,
         "status": "explained",
         "sectionTitles": [
-          "Oxytocin Hormone and Control of Release"
+          "هرمون ال oxytocin وتنظيم إفرازه"
         ]
       },
       {
         "page": 6,
         "status": "explained",
         "sectionTitles": [
-          "Neuroendocrine Reflex and Conditioned Reflexes"
+          "منعكس المص والمنعكسات الشرطية"
         ]
       }
     ],
@@ -1559,8 +1720,8 @@
       "missingLabels": []
     },
     "arabicGloss": {
-      "turns": 44,
-      "glossedTurns": 10,
+      "turns": 70,
+      "glossedTurns": 44,
       "inBand": true
     }
   }

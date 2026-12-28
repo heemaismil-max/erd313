@@ -1,1359 +1,1480 @@
 {
-  "schemaVersion": "1.0",
-  "lecture": {
-    "id": "R52",
-    "title": "Uterine cycle and ovarian hormones",
-    "subject": "Physiology",
-    "sourceFile": "11 slide images from slides/R52",
-    "sourceKind": "images",
-    "pages": 11,
-    "sha256": "16585e2d7eae1e7bae93ecf8acfb2707322b68dcf2760e83ed7fc57ebd833144",
-    "mode": "mastery",
-    "language": "en"
+ "schemaVersion": "2.0",
+ "lecture": {
+  "id": "R52",
+  "title": "Uterine cycle and ovarian hormones",
+  "subject": "Physiology",
+  "sourceFile": "11 slide images from assets/R52",
+  "sourceKind": "images",
+  "pages": 11,
+  "sha256": "16585e2d7eae1e7bae93ecf8acfb2707322b68dcf2760e83ed7fc57ebd833144",
+  "mode": "mastery",
+  "format": "dialogue",
+  "language": "ar+en",
+  "doctor": "Dr. Azza Salaheldien Abdelhaffez",
+  "number": 52
+ },
+ "generated": {
+  "provider": "instinct",
+  "model": "bilingual-writer",
+  "promptVersions": {
+   "explain": "explain.v13.md",
+   "synthesize": "synthesize.v1.md"
   },
-  "generated": {
-    "provider": "gemini",
-    "model": "gemini-3.5-flash-lite",
-    "promptVersions": {
-      "explain": "explain.v6.md",
-      "synthesize": "synthesize.v1.md"
-    },
-    "finishedAt": "2026-12-27T08:46:20.656Z",
-    "requests": 4,
-    "usage": {
-      "inputTokens": 6747,
-      "outputTokens": 5972,
-      "thoughtTokens": 0
-    }
-  },
-  "sections": [
-    {
-      "title": "Introduction to Female Reproduction and Uterine Cycle Overview",
-      "pages": [
-        1,
-        2
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "This lecture covers [[Female reproduction]], specifically focusing on the [[Uterine cycle]] and [[Ovarian hormones]] for third-year medical students, presented by Dr. Azza Salaheldien Abdelhaffez. The uterine cycle, also known as the [[Menstrual cycle]], represents the monthly [[Endometrial]] changes that occur in association with the cyclic production of estrogen and progesterone by the ovaries. Its normal duration is 28 plus or minus 7 days, measured starting from the first day of menses. The cycle begins at puberty and stops at menopause, being interrupted only by physiological conditions such as pregnancy or pathological diseases."
-        },
-        {
-          "type": "explanation",
-          "markdown": "The phases of the menstrual cycle include: 1) [[Menstruation]], which lasts for the first 3 to 5 days of the cycle (varying normally from 1 to 8 days). The cause of menstruation is the degeneration of the [[Corpus luteum]], leading to a drop in circulating levels of [[Estrogen]] and [[Progesterone]]. This hormonal withdrawal deprives the uterine lining of its hormonal support. Furthermore, the fall in ovarian hormone levels releases uterine [[Prostaglandin]], which causes [[Vasoconstriction]] of the endometrial vessels and subsequent tissue necrosis. The endometrium lining sloughs off, except for a thin basal layer from which regeneration occurs. Prostaglandin also stimulates mild rhythmic [[Uterine contractions]] that help expel blood and endometrial debris from the uterine cavity through the vagina."
-        },
-        {
-          "type": "table",
-          "markdown": "| Characteristic of Normal Menstruation | Description |\n|---|---|\n| Average blood loss | 50-150 ml |\n| Blood clotting | Rapidly dissolved within the uterine cavity by [[Fibrinolysin]] before passing out; profuse menstruation may overwhelm fibrinolysin, causing blood clots |\n| Leucocytes in flow | Large number of white blood cells present ([[Leucorrhea]]), playing an important defense role in helping the endometrium resist infection |"
-        }
-      ],
-      "keyPoints": [
-        "The uterine cycle lasts 28 +/- 7 days and is driven by estrogen and progesterone.",
-        "Menstruation lasts 3-5 days and is triggered by the withdrawal of estrogen and progesterone following corpus luteum regression.",
-        "Prostaglandin causes vasoconstriction, endometrial necrosis, and mild rhythmic uterine contractions.",
-        "Normal blood loss is 50-150 ml, with clots prevented by fibrinolysin unless bleeding is profuse.",
-        "Leucocytes are present in menstrual flow to protect against infection."
-      ],
-      "questions": [
-        {
-          "question": "What triggers the onset of menstruation?",
-          "answer": "The degeneration of the corpus luteum causes a drop in estrogen and progesterone, whose withdrawal deprives the endometrium of hormonal support and releases prostaglandins.",
-          "page": 2
-        }
-      ]
-    },
-    {
-      "title": "Proliferative and Secretory Phases of the Uterine Cycle",
-      "pages": [
-        3,
-        4
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "2) [[Proliferative phase]] (also called the [[Estrogen phase]]): This phase begins from the end of menses until [[Ovulation]], spanning approximately from the 5th to the 14th day of the cycle. It is driven by [[Estrogen]] secreted from growing [[Ovarian follicles]]. During this time, the endometrium repairs itself. The surface epithelium undergoes re-epithelialization and proliferation within 4-7 days, uterine glands elongate but do not secrete, new blood vessels form, and endometrial thickness increases greatly to reach 3-4 mm due to the proliferation of stromal cells, glands, and blood vessels."
-        },
-        {
-          "type": "explanation",
-          "markdown": "3) [[Secretory phase]] (also called the [[Progestational phase]]): This phase lasts from the 14th day to the 28th day of the cycle, leading up to the next menstrual flow. It is mainly influenced by [[Progesterone]] in addition to estrogen, both secreted in large quantities by the [[Corpus luteum]]. Endometrial changes during this phase include: uterine glands becoming coiled, tortuous, and full of secretory substances; blood vessels becoming highly tortuous; lipid and glycogen deposits increasing in the stromal cells; and total endometrial thickness reaching 5-8 mm."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD;\n    A[Follicular Phase] -->|FSH & LH Peak| B[Ovulation on Day 14];\n    B --> C[Luteal Phase];\n    C -->|Progesterone & Estrogen Secretion| D[Secretory Phase: Coiled Glands & Glycogen Accumulation];\n    D -->|Corpus Luteum Degrades| E[Menses: Destruction of Functional Zone];\n    E --> F[Proliferative Phase: Repair and Regeneration];"
-        },
-        {
-          "type": "explanation",
-          "markdown": "Figure 5 illustrates the phases of endometrial growth and menstruation alongside hormonal and follicular changes. It graphs: 1) [[Gonadotropic hormone levels]] (IU/L) showing a mid-cycle [[FSH]] and [[LH]] surge; 2) [[Follicle stages during the ovarian cycle]] showing follicle development, ovulation, corpus luteum formation, mature corpus luteum, and corpus albicans; 3) [[Ovarian hormone levels]] tracking estrogens, inhibin, and progesterone; 4) [[Endometrial changes during the uterine cycle]] displaying menses, repair and regeneration of the functional zone, and secretion by uterine glands across the [[Menses]], [[Proliferative phase]], and [[Secretory phase]]; and 5) [[Basal body temperature]] in degrees Celsius across the 28-day cycle."
-        }
-      ],
-      "keyPoints": [
-        "The proliferative phase runs from day 5 to 14 under estrogen influence, repairing the endometrium to a thickness of 3-4 mm.",
-        "The secretory phase runs from day 14 to 28 under progesterone and estrogen, creating tortuous glands, lipid/glycogen accumulation, and a thickness of 5-8 mm.",
-        "Figure 5 correlates gonadotropins, ovarian hormones, follicular development, basal body temperature, and endometrial changes over a 28-day span."
-      ],
-      "questions": [
-        {
-          "question": "What is the primary hormonal driver of the proliferative phase?",
-          "answer": "Estrogen secreted from growing ovarian follicles.",
-          "page": 3
-        },
-        {
-          "question": "What histological changes occur in the uterine glands during the secretory phase?",
-          "answer": "They become coiled, tortuous, and full of secretory substances.",
-          "page": 4
-        }
-      ]
-    },
-    {
-      "title": "Ovarian Hormones: Estrogens",
-      "pages": [
-        5
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Ovarian hormones include [[Estrogens]], which comprise [[Estradiol]], [[Estrone]], and [[Estriol]]. Among these, the most potent is [[Estradiol]]. In nonpregnant females, estrogens are secreted by the [[Theca interna]] and [[Granulosa cells]] of the growing [[Graafian follicle]], the corpus luteum, and in minute amounts by the [[Adrenal cortices]]. In pregnant females, estrogens are heavily secreted by the [[Placenta]]."
-        },
-        {
-          "type": "explanation",
-          "markdown": "During the menstrual cycle, there are two distinct peaks of estrogen secretion: a) [[Just before ovulation]], secreted from the theca interna and granulosa cells of the mature Graafian follicle; and b) [[Midluteal phase]], secreted from the corpus luteum, where the rate of secretion is lesser and longer than the preovulatory peak."
-        },
-        {
-          "type": "explanation",
-          "markdown": "The functions of estrogens are categorized into primary and secondary sex organs. I) [[Primary sex organs]]: Estrogens promote the growth of ovarian follicles by increasing the number and size of follicular cells, and they are essential for ovulation and corpus luteum formation. II) [[Secondary sex organs]]: At puberty, increased estrogen secretion causes rapid growth and enlargement of the uterus, fallopian tubes, and vagina."
-        }
-      ],
-      "keyPoints": [
-        "Estrogens include estradiol, estrone, and estriol, with estradiol being the most potent.",
-        "Secretion sites include the theca interna and granulosa cells of growing follicles, corpus luteum, adrenal cortices, and placenta during pregnancy.",
-        "There are two secretion peaks: just before ovulation and during the midluteal phase.",
-        "Estrogens promote follicular growth, support ovulation, and enlarge the uterus, fallopian tubes, and vagina at puberty."
-      ],
-      "questions": [
-        {
-          "question": "What are the three main types of estrogens, and which is the most potent?",
-          "answer": "Estradiol, estrone, and estriol; estradiol is the most potent.",
-          "page": 5
-        },
-        {
-          "question": "Name the two secretion peaks of estrogens during the menstrual cycle.",
-          "answer": "Just before ovulation and during the midluteal phase.",
-          "page": 5
-        }
-      ]
-    },
-    {
-      "title": "Estrogenic Effects on Target Organs and Systemic Physiology",
-      "pages": [
-        6
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Estrogens exert widespread effects across multiple reproductive and systemic targets. In the [[uterus]], [[estrogens]] stimulate the proliferation of the endometrial stroma, glands, and blood vessels during the proliferative phase, and act alongside [[progesterone]] during the secretory phase. In the [[myometrium]], [[estrogens]] increase blood flow, muscle mass, contractile proteins, and enhance excitability and [[oxytocin]] sensitivity. In the [[cervix]], they stimulate the secretion of thin, alkaline [[cervical mucus]]. In the [[fallopian tubes]], [[estrogens]] increase tubal motility, ciliary activity, and ciliary numbers to help propel the ovum. In the [[vagina]], they transform the epithelium from cuboidal to stratified squamous, enhancing resistance to trauma and infection. In the [[breast]], [[estrogens]] drive the growth of the stroma, duct system, and nipples, cause pigmentation of the areolas, and promote fat deposition."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Secondary sexual characteristics influenced by [[estrogens]] include a specific hair distribution (less body hair, more scalp hair), soft and smooth skin, a prepubertal high-pitched voice, and a characteristic feminine body shape (narrow shoulders, broad pelvis, diverging arms, converging thighs, and female fat distribution). On [[bone]], [[estrogens]] stimulate [[osteoblastic]] activity to increase pubertal growth rate, inhibit [[osteoclastic]] activity, and cause early closure of the [[epiphysis]]."
-        },
-        {
-          "type": "clinical",
-          "markdown": "Because [[estrogens]] cause early closure of the [[epiphyseal plate]], girls generally reach their final adult height earlier and end up slightly shorter than boys, whose epiphyses close later under the influence of [[testosterone]]-derived [[estrogens]]."
-        },
-        {
-          "type": "table",
-          "markdown": "| System / Organ | Estrogenic Effect |\n| --- | --- |\n| Endometrium | Proliferation of stroma, glands, and blood vessels |\n| Myometrium | Increased blood flow, muscle mass, contractile proteins, and oxytocin sensitivity |\n| Cervix | Secretion of thin, alkaline cervical mucus |\n| Fallopian Tubes | Increased motility and ciliary activity/number |\n| Vagina | Epithelium changed from cuboidal to stratified |\n| Breast | Stroma, duct growth, nipple development, areolar pigmentation, fat deposition |\n| Bone | Stimulates osteoblasts, inhibits osteoclasts, causes early epiphyseal closure |\n| Metabolism | Protein anabolic effect, fat deposition, lowers plasma cholesterol |\n| Electrolytes | Increased sodium and water retention |"
-        }
-      ],
-      "keyPoints": [
-        "Estrogens stimulate endometrial proliferation and myometrial growth, increasing oxytocin sensitivity.",
-        "They cause secretion of thin alkaline cervical mucus and increase fallopian tube motility and ciliary action.",
-        "They convert vaginal epithelium to stratified squamous for protection.",
-        "They drive breast duct growth, areolar pigmentation, and fat deposition.",
-        "They induce feminine secondary sexual characteristics and body habitus.",
-        "They stimulate osteoblasts, inhibit osteoclasts, and cause early epiphyseal closure in bones.",
-        "They possess a protein anabolic effect, increase subcutaneous fat, lower cholesterol, and cause sodium/water retention."
-      ],
-      "questions": [
-        {
-          "question": "What effect do estrogens have on the vaginal epithelium?",
-          "answer": "They change the epithelium from cuboidal into stratified, making it more resistant to trauma and infection.",
-          "page": 6
-        },
-        {
-          "question": "How do estrogens affect bone growth and epiphyseal plates?",
-          "answer": "They increase osteoblastic activity, inhibit osteoclastic activity, and cause early closure of the epiphysis.",
-          "page": 6
-        }
-      ]
-    },
-    {
-      "title": "Progesterone Secretion, Metabolism, and Systemic Functions",
-      "pages": [
-        7,
-        8
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "[[Progestins]] include [[progesterone]] and 17-$\\alpha$-hydroxyprogesterone, with [[progesterone]] being the most important. In non-pregnant females, it is secreted primarily by the [[corpus luteum]], with small amounts secreted by mature [[Graafian follicles]] and the [[adrenal cortex]]. During pregnancy, massive amounts are secreted by the [[placenta]]."
-        },
-        {
-          "type": "explanation",
-          "markdown": "[[Progesterone]] actions include: on the [[uterus]], promoting secretory endometrial changes, helping implantation and [[placenta]] formation, and decreasing contraction frequency/intensity and [[myometrium]] [[oxytocin]] sensitivity; on the [[cervix]], decreasing mucus secretion to make it thick, viscous, and cellular; on the [[fallopian tubes]], increasing mucus secretion for fertilized ovum nutrition; on the [[vagina]], stimulating thick mucus secretion, epithelial proliferation, and leukocyte infiltration; on the [[breast]], stimulating lobule and alveoli development; and on the [[GIT]], inhibiting intestinal motility, causing pregnancy-related constipation. Large doses of [[progesterone]] can prevent ovulation by inhibiting [[LH]] secretion."
-        },
-        {
-          "type": "clinical",
-          "markdown": "The [[thermogenic effect]] of [[progesterone]] causes a rise in basal body temperature by approximately $0.5\\ \\text{°C}$ during the luteal phase, which is a clinical marker often tracked in basal body temperature charting for fertility awareness."
-        },
-        {
-          "type": "extra",
-          "markdown": "[[Progesterone]] acts on the preoptic area of the [[hypothalamus]] to reset the body's thermostat upward after ovulation occurs, explaining the temperature shift."
-        }
-      ],
-      "keyPoints": [
-        "Progesterone is secreted mainly by the corpus luteum in non-pregnant females and the placenta during pregnancy.",
-        "It promotes secretory changes in the endometrium and inhibits myometrial contractions and oxytocin sensitivity.",
-        "It thickens cervical mucus, enhances tubal secretions, and promotes breast lobuloalveolar development.",
-        "It causes a thermogenic rise in basal body temperature of 0.5 °C during the luteal phase.",
-        "It inhibits intestinal motility (causing constipation) and high doses can prevent ovulation."
-      ],
-      "questions": [
-        {
-          "question": "What is the primary site of progesterone secretion in non-pregnant females?",
-          "answer": "The corpus luteum, with small amounts from mature Graafian follicles and adrenal cortices.",
-          "page": 7
-        },
-        {
-          "question": "What is the thermogenic effect of progesterone during the menstrual cycle?",
-          "answer": "It causes a rise in basal body temperature of 0.5 °C in the luteal phase.",
-          "page": 8
-        }
-      ]
-    },
-    {
-      "title": "Hypothalamic-Pituitary Control, Gonadotropin Functions, and Feedback Mechanisms",
-      "pages": [
-        8,
-        9
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Ovarian function is controlled by [[GnRH]] secreted into the [[portal hypophysial vessels]] in an intermittent, pulsatile manner, which is essential for normal gonadotropin release. [[FSH]] functions include [[granulosa cell]] proliferation, antral follicle development, [[estrogen]] production, induction of [[LH]] receptors on the dominant follicle, and stimulation of [[inhibin]] synthesis. [[LH]] functions include final maturation of the [[Graafian follicle]], generating the [[LH surge]] responsible for ovulation, and forming the [[corpus luteum]]."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD;\n    Hypothalamus[\"Hypothalamus (GnRH)\"] --> Pituitary[\"Pituitary Gland (LH/FSH)\"];\n    Pituitary --> Ovary[\"Ovary\"];\n    Ovary --> EstrogenProgesterone[\"Estrogen / Progesterone\"];\n    EstrogenProgesterone --> Uterus[\"Uterus\"];\n    EstrogenProgesterone -.->|Negative Feedback Over Most of Cycle| Hypothalamus;\n    EstrogenProgesterone -.->|Positive Feedback Days 12-14| Hypothalamus;"
-        },
-        {
-          "type": "explanation",
-          "markdown": "Feedback control of ovarian function operates via three main temporal mechanisms: (1) During the early follicular phase, low [[estrogen]] levels exert negative feedback on [[FSH]]. (2) At the mid-follicular phase, high blood levels of [[estrogen]] and [[inhibin]] from the [[corpus luteum]] inhibit [[FSH]] secretion via negative feedback. (3) At 36-48 hours before ovulation, high blood [[estrogen]] levels trigger a positive feedback effect that causes the [[LH surge]] and subsequent ovulation."
-        },
-        {
-          "type": "table",
-          "markdown": "| Hormone | Key Functions |\n| --- | --- |\n| FSH | Granulosa cell proliferation, antral follicle development, estrogen production, LH receptor induction, inhibin synthesis |\n| LH | Final maturation of Graafian follicle, LH surge for ovulation, formation of corpus luteum |"
-        }
-      ],
-      "keyPoints": [
-        "Hypothalamic GnRH is released in a pulsatile manner to stimulate pituitary FSH and LH.",
-        "FSH drives granulosa cell proliferation, follicular growth, estrogen synthesis, and inhibin production.",
-        "LH drives final follicular maturation, the preovulatory LH surge, and corpus luteum formation.",
-        "Early and mid-follicular estrogen/inhibin exert negative feedback on FSH.",
-        "High estrogen 36-48 hours before ovulation exerts positive feedback to trigger the LH surge."
-      ],
-      "questions": [
-        {
-          "question": "What are the primary functions of FSH in the ovary?",
-          "answer": "Granulosa cell proliferation, antral follicle development, estrogen production, induction of LH receptors on the dominant follicle, and stimulation of inhibin synthesis.",
-          "page": 8
-        },
-        {
-          "question": "What triggers the LH surge 36-48 hours before ovulation?",
-          "answer": "A positive feedback effect driven by high blood levels of estrogens.",
-          "page": 9
-        }
-      ]
-    },
-    {
-      "title": "Puberty and Menopause",
-      "pages": [
-        10
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "[[Puberty]] refers to the onset of adult sexual life, driven by a gradual pulsatile increase in gonadotropic hormone secretion from the anterior pituitary starting around age eight and culminating in puberty and menarche between ages 11 and 16 (average 13). Variations in puberty onset are influenced by genetic factors (correlation in mother-daughter menarche), nutrition (starvation delays puberty), body composition (obesity and low body fat delay menarche and inhibit ovulation), and geographic distribution (distance from the equator and lower altitudes associate with early onset)."
-        },
-        {
-          "type": "table",
-          "markdown": "| Stage of Puberty | Milestone |\n| --- | --- |\n| Stage 1 | Thelarche (breast development) |\n| Stage 2 | Pubarche (axillary and pubic hair development) |\n| Stage 3 | Menarche (first menstrual cycle) |\n| Stage 4 | Growth spurt (females, starts at 11-12 years, ends at 13.5 years) |"
-        },
-        {
-          "type": "explanation",
-          "markdown": "[[Menopause]] is defined as the cessation of menstruation occurring usually between ages 48 and 54 when no menstrual periods occur for 12 consecutive months. It represents the progressive decline and exhaustion of the female reproductive system's ovarian reserve."
-        }
-      ],
-      "keyPoints": [
-        "Puberty is triggered by a gradual pulsatile increase in pituitary gonadotropins starting around age 8.",
-        "Menarche typically occurs between ages 11 and 16 (average 13).",
-        "Pubertal timing is influenced by genetics, nutrition, body fat percentage, and geographic factors.",
-        "The stages of puberty are thelarche, pubarche, menarche, and the pubertal growth spurt.",
-        "Menopause is diagnosed after 12 consecutive months of amenorrhea between ages 48 and 54 due to ovarian reproductive decline."
-      ],
-      "questions": [
-        {
-          "question": "What constitutes Stage 1 and Stage 3 of puberty?",
-          "answer": "Stage 1 is thelarche (breast development); Stage 3 is menarche (the first menstrual cycle).",
-          "page": 10
-        },
-        {
-          "question": "How is menopause clinically defined?",
-          "answer": "Cessation of menstruation occurring usually at age 48 to 54 years when no menstrual periods occur for 12 consecutive months.",
-          "page": 10
-        }
-      ]
-    },
-    {
-      "title": "Menopause and Ovarian Steroid Loss Consequences",
-      "pages": [
-        11
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "As women age, the numbers of [[oocyte]]s in the ovaries are depleted by [[atresia]], and the responsiveness of the ovaries to [[luteinizing hormone|LH]] and [[follicle-stimulating hormone|FSH]] decreases significantly. Consequently, menstrual cycles become anovular and irregular before they cease completely, marking [[menopause]]."
-        },
-        {
-          "type": "mechanism",
-          "markdown": "During [[menopause]], circulating [[estrogen]] and [[progesterone]] concentrations fall drastically. Because of the loss of [[negative feedback]] inhibition by [[estrogen]] on the anterior pituitary and hypothalamus, circulating concentrations of [[FSH]] and [[LH]] become high. However, despite high [[LH]], no [[LH surge]] is seen because there is no preovulatory follicular [[estrogen]] peak to trigger it."
-        },
-        {
-          "type": "clinical",
-          "markdown": "The systemic loss of ovarian steroids results in several distinct clinical manifestations: 1. Vaginal dryness and uterine muscle fibrosis. 2. Loss of breast tissues. 3. Depression, night sweats, and hot flushes. 4. Increased risk of [[myocardial infarction]]. 5. Increased bone resorption resulting in [[osteoporosis]], which is caused by increased osteoclastic activity in the bones, decreased bone matrix, and decreased bone deposition of calcium and phosphate."
-        }
-      ],
-      "keyPoints": [
-        "Oocyte numbers drop via atresia and ovarian responsiveness to LH and FSH declines.",
-        "Cycles turn anovular and irregular before ceasing entirely.",
-        "Estrogen and progesterone levels fall while FSH and LH levels rise due to loss of negative feedback, with no LH surge.",
-        "Loss of ovarian steroids causes vaginal dryness, uterine fibrosis, breast tissue loss, psychological and vasomotor symptoms, and elevated myocardial infarction risk.",
-        "Osteoporosis develops due to increased osteoclastic activity, decreased bone matrix, and reduced calcium/phosphate bone deposition."
-      ],
-      "questions": [
-        {
-          "question": "Why are FSH and LH levels high in postmenopausal women despite low estrogen and progesterone?",
-          "answer": "There is a loss of negative feedback inhibition by estrogen on the hypothalamic-pituitary axis.",
-          "page": 11
-        },
-        {
-          "question": "What mechanisms drive the development of osteoporosis following the loss of ovarian steroids?",
-          "answer": "Increased osteoclastic activity in the bones, decreased bone matrix, and decreased bone deposition of calcium and phosphate.",
-          "page": 11
-        }
-      ]
-    }
-  ],
-  "terms": [
-    {
-      "en": "atresia",
-      "ar": "رتق الجريب",
-      "simpleDefinition": "Degeneration and resorption of ovarian follicles before reaching maturity.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "breast",
-      "ar": "الثدي",
-      "simpleDefinition": "Glandular and adipose tissue structure responsible for lactation.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "cervical mucus",
-      "ar": "مخاط عنق الرحم",
-      "simpleDefinition": "Secretions from the cervix that change consistency across the menstrual cycle.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "Corpus luteum",
-      "ar": "الجسم الأصفر",
-      "simpleDefinition": "A temporary endocrine structure formed in the ovary after ovulation that secretes progesterone and estrogen.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "epiphysis",
-      "ar": "المشاش (نهاية العظم الطويل)",
-      "simpleDefinition": "The rounded end of a long bone, site of epiphyseal plate closure.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "Estradiol",
-      "ar": "إستراديول",
-      "simpleDefinition": "The most potent naturally occurring estrogen.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "Estrogens",
-      "ar": "الإستروجينات",
-      "simpleDefinition": "Primary female sex hormones responsible for reproductive development and secondary sex characteristics.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "fallopian tubes",
-      "ar": "قناتا فالوب",
-      "simpleDefinition": "Tubes connecting the ovaries to the uterus where fertilization takes place.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "Fibrinolysin",
-      "ar": "فيبرينوليزين",
-      "simpleDefinition": "An enzyme that dissolves blood clots inside the uterine cavity.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "FSH",
-      "ar": "هرمون تحفيز الجريب",
-      "simpleDefinition": "Pituitary hormone promoting ovarian follicular development.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "GnRH",
-      "ar": "الهرمون المفرز لموجهة القد التناسلية",
-      "simpleDefinition": "Hypothalamic hormone stimulating pituitary gonadotropin release.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "Graafian follicles",
-      "ar": "حويصلات غراف",
-      "simpleDefinition": "Mature ovarian follicles ready to ovulate.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "granulosa cell",
-      "ar": "خلية حبيبية",
-      "simpleDefinition": "Somatic cell of the sex cord surrounding the oocyte in the ovary.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "Granulosa cells",
-      "ar": "الخلايا الحبيبية",
-      "simpleDefinition": "Cells surrounding the oocyte in the ovarian follicle that secrete hormones.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "inhibin",
-      "ar": "إنهيبين",
-      "simpleDefinition": "Hormone that selectively inhibits FSH secretion.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "Leucorrhea",
-      "ar": "سيلان أبيض / ليوكوريا",
-      "simpleDefinition": "The presence of numerous white blood cells in the menstrual flow.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "LH",
-      "ar": "الهرمون الملوتن",
-      "simpleDefinition": "Pituitary hormone triggering ovulation and corpus luteum formation.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "LH surge",
-      "ar": "ذروة الهرمون الملوتن",
-      "simpleDefinition": "Rapid release of LH that triggers ovulation.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "menarche",
-      "ar": "حيض أول",
-      "simpleDefinition": "The first menstrual period.",
-      "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "menopause",
-      "ar": "سن اليأس (انقطاع الطمث)",
-      "simpleDefinition": "Permanent cessation of menstruation.",
-      "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "Menstrual cycle",
-      "ar": "الدورة الشهرية",
-      "simpleDefinition": "Synonym for the uterine cycle involving rhythmic hormonal changes and menstruation.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "Menstruation",
-      "ar": "الطمث",
-      "simpleDefinition": "The shedding of the endometrial lining accompanied by bleeding.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "myometrium",
-      "ar": "عضل الرحم",
-      "simpleDefinition": "The middle smooth muscle layer of the uterus.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "osteoblastic",
-      "ar": "بناء العظام",
-      "simpleDefinition": "Relating to cells that build new bone tissue.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "osteoclastic",
-      "ar": "هدم العظام",
-      "simpleDefinition": "Relating to cells that break down and resorb bone tissue.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "osteoporosis",
-      "ar": "هشاشة العظام",
-      "simpleDefinition": "A systemic skeletal disease characterized by low bone mass and micro-architectural deterioration of bone tissue.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "oxytocin",
-      "ar": "أوكسيتوسين",
-      "simpleDefinition": "A hormone that stimulates uterine contractions and milk ejection.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "placenta",
-      "ar": "المشيمة",
-      "simpleDefinition": "Feto-maternal organ providing endocrine and nutritional support during pregnancy.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "portal hypophysial vessels",
-      "ar": "الأوعية البوابية النخامية",
-      "simpleDefinition": "Blood vessels connecting the hypothalamus to the anterior pituitary.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "progesterone",
-      "ar": "بروجستيرون",
-      "simpleDefinition": "A key hormone maintaining pregnancy and secretory endometrial changes.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "progestins",
-      "ar": "البروجستينات",
-      "simpleDefinition": "A class of hormones including progesterone that have progestational activity.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "Proliferative phase",
-      "ar": "طور التكاثر",
-      "simpleDefinition": "The phase of the uterine cycle where the endometrium regenerates under estrogen.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "Prostaglandin",
-      "ar": "بروستاجلاندين",
-      "simpleDefinition": "A lipid compound that induces vasoconstriction of endometrial vessels and uterine contractions.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "pubarche",
-      "ar": "بدء ظهور شعر العانة",
-      "simpleDefinition": "Appearance of pubic and axillary hair in puberty.",
-      "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "puberty",
-      "ar": "البلوغ",
-      "simpleDefinition": "The period during which adolescents reach sexual maturity.",
-      "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "Secretory phase",
-      "ar": "الطور الإفرازي",
-      "simpleDefinition": "The phase where the endometrium prepares for implantation under progesterone.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "Theca interna",
-      "ar": "الطبقة الداخليّة للغلاف الجريبي",
-      "simpleDefinition": "An inner layer of ovarian follicular cells that helps produce sex steroids.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "thelarche",
-      "ar": "بدء نمو الثدي",
-      "simpleDefinition": "Beginning of breast development in puberty.",
-      "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "thermogenic effect",
-      "ar": "التأثير المولّد للحرارة",
-      "simpleDefinition": "Ability to raise core body temperature.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "Uterine cycle",
-      "ar": "دورة الرحم",
-      "simpleDefinition": "The monthly cycle of changes in the inner lining of the uterus.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "uterus",
-      "ar": "الرحم",
-      "simpleDefinition": "The muscular reproductive organ where fetal development occurs.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "vagina",
-      "ar": "المهبل",
-      "simpleDefinition": "The muscular canal leading from the external genitalia to the cervix.",
-      "confidence": "high",
-      "page": 6
-    }
-  ],
-  "warnings": [],
-  "synthesis": {
-    "overview": "This lecture provides a comprehensive overview of the female reproductive system, focusing on the uterine cycle and ovarian hormones. It covers the normal 28-day menstrual cycle, dividing it into menstruation, the proliferative phase, and the secretory phase, and details the hormonal control driven by estrogen, progesterone, FSH, and LH. Key physiological effects of these ovarian hormones on target organs such as the uterus, fallopian tubes, vagina, and bones are explored, alongside the axes of hypothalamic-pituitary control, the developmental milestones of puberty, and the endocrine consequences of menopause.",
-    "mindMap": "- Uterine and Ovarian Cycle\n  - Uterine Cycle Phases\n    - Menstruation (Days 1-5)\n      - Caused by corpus luteum regression\n      - Estrogen and progesterone withdrawal\n      - Prostaglandin-induced vasoconstriction and uterine contractions\n      - Normal blood loss 50-150 ml, prevented from clotting by fibrinolysin\n      - Presence of leukocytes (Leucorrhea)\n    - Proliferative Phase (Days 5-14)\n      - Driven by estrogen from growing follicles\n      - Endometrial repair and thickening to 3-4 mm\n    - Secretory Phase (Days 14-28)\n      - Driven by progesterone and estrogen from the corpus luteum\n      - Coiled, tortuous glands and glycogen/lipid accumulation\n      - Endometrial thickness reaches 5-8 mm\n  - Ovarian Hormones\n    - Estrogens\n      - Types: Estradiol, estrone, estriol (estradiol most potent)\n      - Secretion: Theca interna, granulosa cells, corpus luteum, placenta\n      - Peaks: Preovulatory and midluteal\n      - Effects: Endometrial proliferation, myometrial growth/oxytocin sensitivity, cervical mucus thinning, tubal motility, vaginal keratinization, breast development, feminine habitus, bone osteoblast stimulation and epiphyseal closure\n    - Progesterone\n      - Secretion: Corpus luteum, placenta\n      - Effects: Secretory endometrial changes, decreased myometrial contractions, thickened cervical mucus, breast lobuloalveolar growth, reduced GI motility, and a 0.5 °C thermogenic temperature rise\n  - Hypothalamic-Pituitary Control & Feedback\n    - Pulsatile GnRH stimulates anterior pituitary FSH and LH\n    - FSH: Granulosa cell proliferation, estrogen production, LH receptor induction, inhibin synthesis\n    - LH: Final follicular maturation, LH surge, corpus luteum formation\n    - Feedback mechanisms: Early/mid-follicular negative feedback by estrogen/inhibin; preovulatory positive feedback triggering the LH surge\n  - Puberty and Menopause\n    - Puberty: Gonadotropin increase, thelarche, pubarche, menarche (ages 11-16)\n    - Menopause: Ovarian exhaustion, amenorrhea for 12 consecutive months, high FSH/LH, low estrogen/progesterone, and risk of osteoporosis and myocardial infarction",
-    "glossary": [
-      {
-        "en": "atresia",
-        "ar": "رتق الجريب",
-        "simpleDefinition": "Degeneration and resorption of ovarian follicles before reaching maturity.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "breast",
-        "ar": "الثدي",
-        "simpleDefinition": "Glandular and adipose tissue structure responsible for lactation.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "cervical mucus",
-        "ar": "مخاط عنق الرحم",
-        "simpleDefinition": "Secretions from the cervix that change consistency across the menstrual cycle.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "Corpus luteum",
-        "ar": "الجسم الأصفر",
-        "simpleDefinition": "A temporary endocrine structure formed in the ovary after ovulation that secretes progesterone and estrogen.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "epiphysis",
-        "ar": "المشاش (نهاية العظم الطويل)",
-        "simpleDefinition": "The rounded end of a long bone, site of epiphyseal plate closure.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "Estradiol",
-        "ar": "إستراديول",
-        "simpleDefinition": "The most potent naturally occurring estrogen.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "Estrogens",
-        "ar": "الإستروجينات",
-        "simpleDefinition": "Primary female sex hormones responsible for reproductive development and secondary sex characteristics.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "fallopian tubes",
-        "ar": "قناتا فالوب",
-        "simpleDefinition": "Tubes connecting the ovaries to the uterus where fertilization takes place.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "Fibrinolysin",
-        "ar": "فيبرينوليزين",
-        "simpleDefinition": "An enzyme that dissolves blood clots inside the uterine cavity.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "FSH",
-        "ar": "هرمون تحفيز الجريب",
-        "simpleDefinition": "Pituitary hormone promoting ovarian follicular development.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "GnRH",
-        "ar": "الهرمون المفرز لموجهة القد التناسلية",
-        "simpleDefinition": "Hypothalamic hormone stimulating pituitary gonadotropin release.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "Graafian follicles",
-        "ar": "حويصلات غراف",
-        "simpleDefinition": "Mature ovarian follicles ready to ovulate.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "granulosa cell",
-        "ar": "خلية حبيبية",
-        "simpleDefinition": "Somatic cell of the sex cord surrounding the oocyte in the ovary.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "Granulosa cells",
-        "ar": "الخلايا الحبيبية",
-        "simpleDefinition": "Cells surrounding the oocyte in the ovarian follicle that secrete hormones.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "inhibin",
-        "ar": "إنهيبين",
-        "simpleDefinition": "Hormone that selectively inhibits FSH secretion.",
-        "confidence": "high",
-        "pages": [
-          9
-        ]
-      },
-      {
-        "en": "Leucorrhea",
-        "ar": "سيلان أبيض / ليوكوريا",
-        "simpleDefinition": "The presence of numerous white blood cells in the menstrual flow.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "LH",
-        "ar": "الهرمون الملوتن",
-        "simpleDefinition": "Pituitary hormone triggering ovulation and corpus luteum formation.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "LH surge",
-        "ar": "ذروة الهرمون الملوتن",
-        "simpleDefinition": "Rapid release of LH that triggers ovulation.",
-        "confidence": "high",
-        "pages": [
-          9
-        ]
-      },
-      {
-        "en": "menarche",
-        "ar": "حيض أول",
-        "simpleDefinition": "The first menstrual period.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "menopause",
-        "ar": "سن اليأس (انقطاع الطمث)",
-        "simpleDefinition": "Permanent cessation of menstruation.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "Menstrual cycle",
-        "ar": "الدورة الشهرية",
-        "simpleDefinition": "Synonym for the uterine cycle involving rhythmic hormonal changes and menstruation.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "Menstruation",
-        "ar": "الطمث",
-        "simpleDefinition": "The shedding of the endometrial lining accompanied by bleeding.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "myometrium",
-        "ar": "عضل الرحم",
-        "simpleDefinition": "The middle smooth muscle layer of the uterus.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "osteoblastic",
-        "ar": "بناء العظام",
-        "simpleDefinition": "Relating to cells that build new bone tissue.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "osteoclastic",
-        "ar": "هدم العظام",
-        "simpleDefinition": "Relating to cells that break down and resorb bone tissue.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "osteoporosis",
-        "ar": "هشاشة العظام",
-        "simpleDefinition": "A systemic skeletal disease characterized by low bone mass and micro-architectural deterioration of bone tissue.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "oxytocin",
-        "ar": "أوكسيتوسين",
-        "simpleDefinition": "A hormone that stimulates uterine contractions and milk ejection.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "placenta",
-        "ar": "المشيمة",
-        "simpleDefinition": "Feto-maternal organ providing endocrine and nutritional support during pregnancy.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "portal hypophysial vessels",
-        "ar": "الأوعية البوابية النخامية",
-        "simpleDefinition": "Blood vessels connecting the hypothalamus to the anterior pituitary.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "progesterone",
-        "ar": "بروجستيرون",
-        "simpleDefinition": "A key hormone maintaining pregnancy and secretory endometrial changes.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "progestins",
-        "ar": "البروجستينات",
-        "simpleDefinition": "A class of hormones including progesterone that have progestational activity.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "Proliferative phase",
-        "ar": "طور التكاثر",
-        "simpleDefinition": "The phase of the uterine cycle where the endometrium regenerates under estrogen.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "Prostaglandin",
-        "ar": "بروستاجلاندين",
-        "simpleDefinition": "A lipid compound that induces vasoconstriction of endometrial vessels and uterine contractions.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "pubarche",
-        "ar": "بدء ظهور شعر العانة",
-        "simpleDefinition": "Appearance of pubic and axillary hair in puberty.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "puberty",
-        "ar": "البلوغ",
-        "simpleDefinition": "The period during which adolescents reach sexual maturity.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "Secretory phase",
-        "ar": "الطور الإفرازي",
-        "simpleDefinition": "The phase where the endometrium prepares for implantation under progesterone.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "Theca interna",
-        "ar": "الطبقة الداخليّة للغلاف الجريبي",
-        "simpleDefinition": "An inner layer of ovarian follicular cells that helps produce sex steroids.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "thelarche",
-        "ar": "بدء نمو الثدي",
-        "simpleDefinition": "Beginning of breast development in puberty.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "thermogenic effect",
-        "ar": "التأثير المولّد للحرارة",
-        "simpleDefinition": "Ability to raise core body temperature.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "Uterine cycle",
-        "ar": "دورة الرحم",
-        "simpleDefinition": "The monthly cycle of changes in the inner lining of the uterus.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "uterus",
-        "ar": "الرحم",
-        "simpleDefinition": "The muscular reproductive organ where fetal development occurs.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "vagina",
-        "ar": "المهبل",
-        "simpleDefinition": "The muscular canal leading from the external genitalia to the cervix.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      }
-    ],
-    "flashcards": [
-      {
-        "front": "What is the normal duration range of the uterine cycle?",
-        "back": "28 plus or minus 7 days.",
-        "page": 1
-      },
-      {
-        "front": "What direct physiological trigger causes menstruation to start?",
-        "back": "The degeneration of the corpus luteum leading to a drop in estrogen and progesterone levels.",
-        "page": 2
-      },
-      {
-        "front": "What role does fibrinolysin play during menstruation?",
-        "back": "It rapidly dissolves blood clots within the uterine cavity before blood passes out.",
-        "page": 3
-      },
-      {
-        "front": "What hormone drives the proliferative phase, and what is its typical duration?",
-        "back": "Driven by estrogen; spans from the end of menses to ovulation (approximately days 5 to 14).",
-        "page": 3
-      },
-      {
-        "front": "What histological changes characterize the uterine glands during the secretory phase?",
-        "back": "They become coiled, tortuous, and full of secretory substances.",
-        "page": 4
-      },
-      {
-        "front": "Which estrogen is the most potent?",
-        "back": "Estradiol.",
-        "page": 5
-      },
-      {
-        "front": "Name the two distinct peaks of estrogen secretion during the menstrual cycle.",
-        "back": "Just before ovulation and during the midluteal phase.",
-        "page": 5
-      },
-      {
-        "front": "How does estrogen affect the vaginal epithelium?",
-        "back": "It transforms the epithelium from cuboidal to stratified squamous.",
-        "page": 6
-      },
-      {
-        "front": "What effect do estrogens have on bone epiphyseal plates?",
-        "back": "They stimulate osteoblastic activity and cause early closure of the epiphysis.",
-        "page": 6
-      },
-      {
-        "front": "What is the primary site of progesterone secretion in non-pregnant females?",
-        "back": "The corpus luteum.",
-        "page": 7
-      },
-      {
-        "front": "What is the thermogenic effect of progesterone during the luteal phase?",
-        "back": "It causes a rise in basal body temperature by approximately 0.5 °C.",
-        "page": 8
-      },
-      {
-        "front": "What are the primary ovarian functions of FSH?",
-        "back": "Granulosa cell proliferation, antral follicle development, estrogen production, induction of LH receptors, and inhibin synthesis.",
-        "page": 8
-      },
-      {
-        "front": "What feedback mechanism triggers the preovulatory LH surge?",
-        "back": "A positive feedback effect driven by high blood levels of estrogens 36-48 hours before ovulation.",
-        "page": 9
-      },
-      {
-        "front": "What milestone defines Stage 1 of puberty?",
-        "back": "Thelarche (breast development).",
-        "page": 10
-      },
-      {
-        "front": "How is menopause clinically defined?",
-        "back": "The cessation of menstruation when no menstrual periods occur for 12 consecutive months.",
-        "page": 10
-      },
-      {
-        "front": "Why are FSH and LH levels elevated in postmenopausal women?",
-        "back": "Due to the loss of negative feedback inhibition by estrogen on the hypothalamic-pituitary axis.",
-        "page": 11
-      }
-    ],
-    "mcqs": [
-      {
-        "question": "A 26-year-old woman presents with normal regular 28-day menstrual cycles. Which of the following best describes the hormonal driver and endometrial thickness during days 14 to 28?",
-        "options": [
-          "Estrogen alone; 3-4 mm",
-          "Progesterone and estrogen; 5-8 mm",
-          "Prostaglandin alone; thin basal layer only",
-          "LH and FSH surge; 1-2 mm"
-        ],
-        "correctIndex": 1,
-        "explanation": "The secretory phase (days 14-28) is characterized by large quantities of progesterone and estrogen secreted by the corpus luteum, causing the endometrium to reach a thickness of 5-8 mm.",
-        "page": 4
-      },
-      {
-        "question": "During menstruation, why do blood clots normally not pass through the vagina despite profuse tissue destruction?",
-        "options": [
-          "Progesterone prevents platelet aggregation in the uterine cavity",
-          "High leukocyte counts release heparin",
-          "Fibrinolysin rapidly dissolves blood clots within the uterine cavity",
-          "Prostaglandins completely inhibit the coagulation cascade systemically"
-        ],
-        "correctIndex": 2,
-        "explanation": "Blood shed during menstruation is rapidly dissolved within the uterine cavity by fibrinolysin before passing out, unless bleeding is so profuse that it overwhelms the enzyme.",
-        "page": 3
-      },
-      {
-        "question": "Which specific cell type in the non-pregnant ovary is primarily responsible for secreting progesterone during the luteal phase?",
-        "options": [
-          "Theca interna cells",
-          "Granulosa cells",
-          "Corpus luteum cells",
-          "Adrenal cortex cells"
-        ],
-        "correctIndex": 2,
-        "explanation": "In non-pregnant females, progesterone is secreted primarily by the corpus luteum.",
-        "page": 7
-      },
-      {
-        "question": "A patient tracking her basal body temperature for fertility awareness notes a sudden temperature rise of 0.5 °C midway through her cycle. Which hormone is directly responsible for this thermogenic shift?",
-        "options": [
-          "Estradiol",
-          "Progesterone",
-          "FSH",
-          "Oxytocin"
-        ],
-        "correctIndex": 1,
-        "explanation": "Progesterone has a thermogenic effect by acting on the preoptic area of the hypothalamus to reset the body's thermostat upward after ovulation.",
-        "page": 8
-      },
-      {
-        "question": "What primary mechanism causes the preovulatory LH surge 36 to 48 hours before ovulation?",
-        "options": [
-          "Negative feedback of inhibin on the anterior pituitary",
-          "Positive feedback of high blood estrogen levels on the hypothalamic-pituitary axis",
-          "Sudden withdrawal of progesterone from the regressing follicle",
-          "Pulsatile inhibition of GnRH by low testosterone levels"
-        ],
-        "correctIndex": 1,
-        "explanation": "High blood levels of estrogen just before ovulation exert a positive feedback effect that triggers the LH surge and subsequent ovulation.",
-        "page": 9
-      },
-      {
-        "question": "Why do girls generally reach their final adult height slightly earlier and end up slightly shorter than boys?",
-        "options": [
-          "Estrogens cause early closure of the epiphyseal plate in bones",
-          "Progesterone inhibits osteoblastic activity throughout childhood",
-          "Growth hormone secretion ceases earlier in biological females",
-          "Androgens delay epiphyseal fusion in males indefinitely"
-        ],
-        "correctIndex": 0,
-        "explanation": "Estrogens stimulate osteoblasts and cause early closure of the epiphysis, meaning girls reach adult height earlier than boys whose epiphyses close later.",
-        "page": 6
-      },
-      {
-        "question": "A 52-year-old woman presents with hot flushes, night sweats, and amenorrhea for the past 14 months. Laboratory tests reveal very high serum FSH and LH levels with very low estradiol and progesterone. What is the cause of the elevated gonadotropins?",
-        "options": [
-          "A pituitary gonadotroph adenoma secreting excess LH and FSH",
-          "Loss of negative feedback inhibition by estrogen and progesterone on the hypothalamus and pituitary",
-          "Upregulation of GnRH receptors due to chronic progesterone therapy",
-          "Hypersecretion of inhibin by depleted ovarian atretic follicles"
-        ],
-        "correctIndex": 1,
-        "explanation": "Menopause results in the loss of negative feedback inhibition by estrogen on the anterior pituitary and hypothalamus, leading to high circulating FSH and LH levels.",
-        "page": 11
-      },
-      {
-        "question": "What is the primary action of FSH on the developing ovarian follicle?",
-        "options": [
-          "Inducing the preovulatory LH surge",
-          "Causing vasoconstriction of endometrial vessels",
-          "Promoting granulosa cell proliferation, antral follicle development, and estrogen production",
-          "Decreasing myometrial sensitivity to oxytocin"
-        ],
-        "correctIndex": 2,
-        "explanation": "FSH functions include granulosa cell proliferation, antral follicle development, estrogen production, induction of LH receptors, and stimulation of inhibin synthesis.",
-        "page": 8
-      },
-      {
-        "question": "During the proliferative phase of the uterine cycle, which of the following changes occurs in the endometrium?",
-        "options": [
-          "Glands become highly coiled and tortuous with massive glycogen accumulation",
-          "Surface epithelium undergoes re-epithelialization and proliferation, reaching 3-4 mm in thickness",
-          "Stromal cells undergo extensive necrosis due to prostaglandin release",
-          "Myometrial oxytocin sensitivity decreases significantly"
-        ],
-        "correctIndex": 1,
-        "explanation": "During the proliferative phase, the surface epithelium repairs itself, glands elongate, and endometrial thickness increases to 3-4 mm due to the proliferation of stromal cells, glands, and blood vessels.",
-        "page": 3
-      },
-      {
-        "question": "Which of the following describes a characteristic cervical mucus change induced by progesterone during the luteal phase?",
-        "options": [
-          "Thin, watery, and alkaline mucus production",
-          "Complete cessation of all glandular secretions",
-          "Thิก, viscous, and cellular mucus with decreased secretion",
-          "Spinnbarkeit mucus pattern optimized for sperm penetration"
-        ],
-        "correctIndex": 2,
-        "explanation": "Progesterone decreases cervical mucus secretion, making it thick, viscous, and cellular (in contrast to the thin, alkaline mucus stimulated by estrogen).",
-        "page": 7
-      }
-    ],
-    "clinicalCase": {
-      "stem": "A 51-year-old woman visits her primary care physician reporting that she has not experienced a menstrual period in 14 consecutive months. She complains of intermittent hot flushes, night sweats, vaginal dryness, and mood disturbances. Laboratory workup reveals markedly elevated serum FSH and LH levels, alongside very low serum estradiol and progesterone concentrations. A dual-energy X-ray absorptiometry (DEXA) scan shows a T-score indicative of reduced bone mineral density.",
-      "questions": [
-        {
-          "question": "What is the clinical diagnosis for this patient's cessation of menses?",
-          "answer": "Menopause, diagnosed clinically by the absence of menstrual periods for 12 consecutive months between ages 48 and 54."
-        },
-        {
-          "question": "Why are serum FSH and LH levels elevated despite very low circulating estrogen and progesterone?",
-          "answer": "The exhaustion of the ovarian reserve leads to a loss of negative feedback inhibition by estrogen and progesterone on the hypothalamus and anterior pituitary."
-        },
-        {
-          "question": "What is the primary underlying mechanism for the reduced bone mineral density observed in this patient?",
-          "answer": "Increased osteoclastic activity in the bones, decreased bone matrix, and decreased bone deposition of calcium and phosphate resulting from the systemic loss of ovarian steroids."
-        }
-      ],
-      "pages": [
-        10,
-        11
-      ],
-      "label": "AI-generated practice case"
-    }
-  },
-  "coverage": {
-    "pages": [
-      {
-        "page": 1,
-        "status": "explained",
-        "sectionTitles": [
-          "Introduction to Female Reproduction and Uterine Cycle Overview"
-        ]
-      },
-      {
-        "page": 2,
-        "status": "explained",
-        "sectionTitles": [
-          "Introduction to Female Reproduction and Uterine Cycle Overview"
-        ]
-      },
-      {
-        "page": 3,
-        "status": "explained",
-        "sectionTitles": [
-          "Proliferative and Secretory Phases of the Uterine Cycle"
-        ]
-      },
-      {
-        "page": 4,
-        "status": "explained",
-        "sectionTitles": [
-          "Proliferative and Secretory Phases of the Uterine Cycle"
-        ]
-      },
-      {
-        "page": 5,
-        "status": "explained",
-        "sectionTitles": [
-          "Ovarian Hormones: Estrogens"
-        ]
-      },
-      {
-        "page": 6,
-        "status": "explained",
-        "sectionTitles": [
-          "Estrogenic Effects on Target Organs and Systemic Physiology"
-        ]
-      },
-      {
-        "page": 7,
-        "status": "explained",
-        "sectionTitles": [
-          "Progesterone Secretion, Metabolism, and Systemic Functions"
-        ]
-      },
-      {
-        "page": 8,
-        "status": "explained",
-        "sectionTitles": [
-          "Progesterone Secretion, Metabolism, and Systemic Functions",
-          "Hypothalamic-Pituitary Control, Gonadotropin Functions, and Feedback Mechanisms"
-        ]
-      },
-      {
-        "page": 9,
-        "status": "explained",
-        "sectionTitles": [
-          "Hypothalamic-Pituitary Control, Gonadotropin Functions, and Feedback Mechanisms"
-        ]
-      },
-      {
-        "page": 10,
-        "status": "explained",
-        "sectionTitles": [
-          "Puberty and Menopause"
-        ]
-      },
-      {
-        "page": 11,
-        "status": "explained",
-        "sectionTitles": [
-          "Menopause and Ovarian Steroid Loss Consequences"
-        ]
-      }
-    ],
-    "explained": 11,
-    "warned": 0,
-    "missing": 0,
-    "clampedPages": 0,
-    "figureCheck": {
-      "checked": 4,
-      "missingLabels": [
-        3,
-        6,
-        7,
-        10
-      ]
-    }
+  "finishedAt": "2026-12-28T11:50:00.000Z",
+  "requests": 0,
+  "usage": {
+   "inputTokens": 0,
+   "outputTokens": 0,
+   "thoughtTokens": 0
   }
+ },
+ "terms": [
+  {
+   "en": "endometrium",
+   "ar": "بطانة الرحم",
+   "simpleDefinition": "The lining that sheds in menstruation, rebuilds in the proliferative phase and secretes in the luteal phase.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "prostaglandin",
+   "ar": "البروستاجلاندين",
+   "simpleDefinition": "Released in the uterus when ovarian hormones fall; constricts the vessels, produces necrosis and drives the contractions of menstruation.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "fibrinolysin",
+   "ar": "الفبرينوليسين",
+   "simpleDefinition": "The enzyme that dissolves the menstrual clot before it leaves the uterus.",
+   "confidence": "high",
+   "page": 3
+  },
+  {
+   "en": "corpus luteum",
+   "ar": "الجسم الأصفر",
+   "simpleDefinition": "Formed from the ruptured follicle after ovulation; secretes progesterone and oestrogen, and degenerates if there is no pregnancy.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "estradiol",
+   "ar": "الإستراديول",
+   "simpleDefinition": "The most potent of the three oestrogens.",
+   "confidence": "high",
+   "page": 5
+  },
+  {
+   "en": "inhibin",
+   "ar": "الإنهيبين",
+   "simpleDefinition": "Secreted by the granulosa cells of the growing follicle; suppresses FSH.",
+   "confidence": "high",
+   "page": 9
+  },
+  {
+   "en": "GnRH",
+   "ar": "الهرمون المطلق للجونادوتروبين",
+   "simpleDefinition": "Hypothalamic hormone reaching the pituitary through the portal vessels; must be pulsatile.",
+   "confidence": "high",
+   "page": 8
+  },
+  {
+   "en": "anovular",
+   "ar": "بلا تبويض",
+   "simpleDefinition": "A cycle with bleeding but no ovulation, typical of the years before the menopause.",
+   "confidence": "high",
+   "page": 11
+  },
+  {
+   "en": "thelarche",
+   "ar": "بداية نمو الثدي",
+   "simpleDefinition": "The first stage of puberty, the start of breast development.",
+   "confidence": "high",
+   "page": 10
+  },
+  {
+   "en": "atresia",
+   "ar": "ضمور الجريبات",
+   "simpleDefinition": "Degeneration of oocytes and follicles, which depletes the ovary and ends at the menopause.",
+   "confidence": "high",
+   "page": 11
+  },
+  {
+   "en": "osteoporosis",
+   "ar": "هشاشة العظم",
+   "simpleDefinition": "Bone loss from more osteoclastic activity with less matrix and less calcium and phosphate deposition after oestrogen falls.",
+   "confidence": "high",
+   "page": 11
+  }
+ ],
+ "warnings": [
+  {
+   "page": 2,
+   "issue": "The objectives line writes 'that occurs' where occur is meant."
+  },
+  {
+   "page": 3,
+   "issue": "Two slips in the same paragraph: 'It begin' for it begins, and 'may not exposed' for may not be exposed."
+  },
+  {
+   "page": 9,
+   "issue": "The mid-follicular box says the inhibin comes from the corpus luteum; at that stage no corpus luteum exists yet, and the narration gives inhibin from the granulosa cells of the growing follicle."
+  }
+ ],
+ "synthesis": {
+  "overview": "The uterine cycle as three phases driven by ovarian hormones, then the oestrogens and progesterone one by one, then the hypothalamic control of the ovary with its three feedback situations, and finally puberty and the menopause with their consequences.",
+  "mindMap": "- Uterine cycle\n  - Menstruation: days one to five, corpus luteum degenerates, hormones fall, prostaglandin, sloughing\n  - Proliferative: days five to fourteen, oestrogen, rebuild, glands elongate without secretion\n  - Secretory: days fourteen to twenty eight, progesterone, coiled glands, five to eight millimetres\n- Oestrogens: estradiol, estrone, estriol\n  - Source: theca interna, granulosa, corpus luteum, adrenal, placenta\n  - Peaks: preovulatory and midluteal\n  - Effects: reproductive organs, secondary characters, bone, metabolism, electrolytes\n- Progesterone\n  - Source: corpus luteum, placenta\n  - Uterus: secretory change, implantation, quiet myometrium\n  - Cervix thick mucus, tubes nutrition, breast alveoli, heat, constipation, ovulation block\n- Control: GnRH pulses, FSH, LH, three feedback situations\n- Puberty: gonadotropin rise, thelarche, pubarche, menarche, growth spurt\n- Menopause: atresia, no surge, high FSH and LH, bone and heart consequences",
+  "glossary": [
+   {
+    "en": "secretory phase",
+    "ar": "الطور الإفرازي",
+    "simpleDefinition": "Day fourteen to twenty eight, progesterone dominated, glands coiled and full of secretion, thickness five to eight millimetres.",
+    "confidence": "high",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "en": "leucorrhoea",
+    "ar": "الإفراز الأبيض",
+    "simpleDefinition": "The leucocyte rich discharge of menstruation that defends the shed endometrium against infection.",
+    "confidence": "high",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "en": "menarche",
+    "ar": "أول دورة شهرية",
+    "simpleDefinition": "The third stage of puberty, the first menstruation.",
+    "confidence": "high",
+    "pages": [
+     10
+    ]
+   },
+   {
+    "en": "myometrium",
+    "ar": "عضلة الرحم",
+    "simpleDefinition": "The muscle layer whose blood flow, mass, contractile proteins, excitability and oxytocin sensitivity oestrogen raises.",
+    "confidence": "high",
+    "pages": [
+     6
+    ]
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What causes the endometrium to shed?",
+    "back": "The corpus luteum degenerates, oestrogen and progesterone fall, and prostaglandin constricts the vessels.",
+    "page": 2
+   },
+   {
+    "front": "Why do clots appear in a heavy period?",
+    "back": "The flow outruns fibrinolysin, which normally dissolves the clot before it passes.",
+    "page": 3
+   },
+   {
+    "front": "What is the thickness of the endometrium in the secretory phase?",
+    "back": "Five to eight millimetres, with coiled glands and tortuous vessels.",
+    "page": 4
+   },
+   {
+    "front": "Where does inhibin come from at mid follicular phase?",
+    "back": "The granulosa cells of the growing follicle, since the corpus luteum has not formed yet.",
+    "page": 9
+   },
+   {
+    "front": "What produces the LH surge?",
+    "back": "High oestrogen switching to positive feedback thirty six to forty eight hours before ovulation.",
+    "page": 9
+   },
+   {
+    "front": "Why is there no LH surge after the menopause?",
+    "back": "No preovulatory oestrogen peak remains to drive positive feedback.",
+    "page": 11
+   }
+  ],
+  "mcqs": [
+   {
+    "question": "A woman has a twenty eight day cycle. On day twenty two, what is the endometrium doing and under which hormone?",
+    "options": [
+     "Proliferating under oestrogen",
+     "Secreting under progesterone",
+     "Shedding under prostaglandin",
+     "Regenerating under inhibin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Day twenty two is the luteal phase, so the corpus luteum drives progesterone and the glands are coiled and secretory, five to eight millimetres thick.",
+    "page": 4,
+    "answer": "Secreting under progesterone"
+   },
+   {
+    "question": "A woman in the mid follicular phase has a rising FSH. Which hormone is suppressing it least at this point?",
+    "options": [
+     "Inhibin from the corpus luteum",
+     "Oestrogen and inhibin from the growing follicle",
+     "Progesterone from the corpus luteum",
+     "Oxytocin from the pituitary"
+    ],
+    "correctIndex": 1,
+    "explanation": "At mid follicular phase the growing follicle supplies both oestrogen and inhibin; there is no corpus luteum yet, so it cannot be the source.",
+    "page": 9,
+    "answer": "Oestrogen and inhibin from the growing follicle"
+   },
+   {
+    "question": "A woman of fifty two has had no period for fourteen months and reports hot flushes. What explains her high FSH?",
+    "options": [
+     "A pituitary adenoma",
+     "Loss of oestrogen and inhibin negative feedback",
+     "Rising progesterone",
+     "Increased hypothalamic GnRH pulses alone"
+    ],
+    "correctIndex": 1,
+    "explanation": "Follicular atresia removes both oestrogen and inhibin, so the brake on FSH is gone and it rises, without any LH surge because there is no preovulatory oestrogen peak.",
+    "page": 11,
+    "answer": "Loss of oestrogen and inhibin negative feedback"
+   }
+  ],
+  "clinicalCase": {
+   "stem": "A 26-year-old woman has regular twenty eight day cycles. She notices clear stretchy discharge around day thirteen, mild lower abdominal pain at mid cycle, and her basal temperature is half a degree higher from day fifteen onwards.",
+   "questions": [
+    {
+     "question": "What is happening around day thirteen?",
+     "answer": "Ovulation: oestrogen peaks, the LH surge follows, and cervical mucus becomes thin and alkaline."
+    },
+    {
+     "question": "Why does the temperature rise afterwards?",
+     "answer": "The corpus luteum secretes progesterone, which is thermogenic."
+    },
+    {
+     "question": "What would the endometrium show on day twenty one?",
+     "answer": "A secretory phase: coiled glands full of secretion, tortuous vessels, and a thickness of five to eight millimetres."
+    }
+   ],
+   "pages": [
+    4,
+    8
+   ],
+   "label": "AI-generated practice case"
+  }
+ },
+ "sections": [
+  {
+   "title": "الدورة الرحمية: تعريفها وحسابها",
+   "pages": [
+    1
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "المحاضرة دي عن التكاثر في الأنثى، والجزء اللي هناخده هو الدورة الرحمية وهرمونات المبيض.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والدورة الرحمية هي نفسها الدورة الشهرية؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، نفس الحاجة باسمين. اسمها رحمي لأنها بتتكلم عن تغيرات بطانة الرحم، وشهري لأنها بتتكرر كل شهر. ومدة الدورة الطبيعية تمانية وعشرين يوم، بزيادة أو نقص سبعة أيام.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبتتحسب من يوم إيه؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "من أول يوم في النزول، مش من آخره. وده تفصيلة مهمة، لأن كل حساب التبويض وكل فحص بيمشي على اليوم الأول ده.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبتبدأ إمتى وتقف إمتى؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بتبدأ عند البلوغ وبتقف عند سن اليأس، واللي بيقطعها في النص حمل أو مرض. يعني هي مؤشر مباشر على إن المحور كله شغال.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والمحاضرة ماشية في أنهي ترتيب؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أطوار الدورة، وبعدها هرمونات المبيض واحدة واحدة، وبعدها التحكم في وظيفة المبيض، وفي الآخر البلوغ وسن اليأس. وكل جزء بيبني على اللي قبله، فمتستعجلش على الهرمونات قبل ما تفهم الأطوار.",
+     "page": 1
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "The uterine cycle is the monthly change in the endometrium driven by cyclic oestrogen and progesterone from the ovaries.",
+    "Normal duration is twenty eight days, give or take seven, counted from the first day of menstruation.",
+    "It starts at puberty, stops at menopause, and is interrupted only by pregnancy or disease."
+   ],
+   "questions": [
+    {
+     "question": "From which day is the cycle counted?",
+     "answer": "From the first day of menstruation, not the last.",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "title": "الحيض: مدته وسببه",
+   "pages": [
+    2
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "قبل ما ندخل، المحاضرة بتحط أربع أهداف: توصف أطوار الدورة، وتفهم وظايف هرمونات المبيض، وتعرف التحكم في وظيفة المبيض، وتفهم البلوغ وسن اليأس.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والدورة بتتغير ليه أصلاً؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأنها تغيرات شهرية في بطانة الرحم بتحصل مع الإنتاج الدوري لل estrogen وال progesterone من المبيض. يعني البطانة بتستجيب لهرمونات المبيض، مش بتشتغل لوحدها.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "طيب أول طور؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الحيض، وأول تلاتة لخمسة أيام من الدورة، وطبيعي يتفاوت من يوم لتمانية أيام.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وسببه إيه؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "إن ال corpus luteum بيضمر، فال estrogen وال progesterone بينزلوا في الدم. والنزول ده معناه إن البطانة اتسحبت منها الدعم الهرموني اللي كانت عايشة عليه.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والنزول نفسه بيحصل إزاي؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "نزول الهرمونات بيحرر prostaglandin في الرحم، وال prostaglandin ده بيعمل تضييق في أوعية البطانة، فتقل التغذية، فتحصل necrosis، والبطانة تتقشر وتنزل، ما عدا طبقة رقيقة أساسية هي اللي بيتبني عليها التجديد بعد كده.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وال prostaglandin بيعمل حاجة تانية؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، بيحفز انقباضات خفيفة منتظمة في الرحم، والانقباضات دي بتساعد في طرد الدم وبقايا البطانة من الرحم للخارج.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والانقباضات دي هي اللي بتعمل المغص؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "هي الأساس، وال prostaglandin هو المسؤول، وده اللي بيفسر ليه أدوية ال prostaglandin بتقلل المغص في الدورة.",
+     "page": 2
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "Menstruation lasts three to five days, with a normal range of one to eight days.",
+    "Cause: the corpus luteum degenerates, oestrogen and progesterone fall, and the endometrium loses its hormonal support.",
+    "The fall releases uterine prostaglandin, which constricts the vessels and produces necrosis; the endometrium sloughs except a thin basal layer.",
+    "Prostaglandin also drives mild rhythmic contractions that expel blood and debris."
+   ],
+   "questions": [
+    {
+     "question": "What makes the endometrium slough in menstruation?",
+     "answer": "The withdrawal of oestrogen and progesterone after the corpus luteum degenerates, with prostaglandin driven vasoconstriction and necrosis.",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "title": "مواصفات الحيض الطبيعي والطور التكاثري",
+   "pages": [
+    3
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الحيض الطبيعي له مواصفات، وأولها كمية الدم: في المتوسط من خمسين لمية وخمسين ملليلتر.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والجلطات؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الدم بيتجلط جوه الرحم، وبعدها fibrinolysin بيحل الجلطة قبل ما تنزل. لكن لو النزول غزير، الدم بينزل بسرعة أكتر من قدرة ال fibrinolysin، فتظهر جلطات. فوجود جلطات معناه إن النزيف غزير، مش حاجة طبيعية.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وفيه حاجة تالتة؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، عدد كبير من كرات الدم البيضاء في النزول، وده اسمه leucorrhea، ولها دور دفاعي، لأنها بتساعد بطانة الرحم تقاوم العدوى.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبعد الحيض يجي إيه؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الطور التاني، proliferative، ومعناه التكاثري، وبينادي عليه كمان estrogenic لأن ال estrogen هو المسيطر. بيبدأ من آخر الحيض لحد التبويض، يعني تقريبًا من اليوم الخامس للرابع عشر.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وال estrogen جاي منين؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "من ال ovarian follicles اللي بتكبر. وال estrogen هنا شغله بناء: البطانة بتصلح نفسها، وال surface epithelium بيكتمل تاني في أربعة لسبعة أيام، والغدد بتطول لكن مش بتفرز، وأوعية جديدة بتتكون، والسُمك بيزيد لثلاثة لأربعة ملليمتر.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبعد التبويض؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الطور التالت، secretory، من اليوم الرابع عشر لليوم التمانية وعشرين، وبيمهد للدورة اللي بعدها.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه الغدد بتطول من غير إفراز؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأنها بتستعد، مش بتشتغل لسه. الطول ده تحضير، والإفراز بييجي في الطور اللي بعده لما ال progesterone يدخل.",
+     "page": 3
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "Normal menstrual loss averages fifty to one hundred and fifty millilitres.",
+    "Clots are dissolved by fibrinolysin before they pass; profuse flow overwhelms it, so clots appear.",
+    "Many leucocytes, called leucorrhoea, defend the shed surface against infection.",
+    "Proliferative phase: end of menses to ovulation, days five to fourteen, driven by oestrogen from growing follicles; re-epithelialisation in four to seven days, glands elongate without secreting, thickness three to four millimetres."
+   ],
+   "questions": [
+    {
+     "question": "What does the presence of clots in the menstrual flow indicate?",
+     "answer": "Bleeding heavy enough to outrun the fibrinolysin that normally dissolves the clot.",
+     "page": 3
+    },
+    {
+     "question": "What does the proliferative phase do to the glands?",
+     "answer": "They elongate but do not secrete, as the endometrium rebuilds.",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "title": "الطور الإفرازي والرسم البياني للدورة",
+   "pages": [
+    4
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الطور الإفرازي بيبقى تحت تأثير ال progesterone بشكل أساسي، ومعاه estrogen، والاتنين بيطلعوا بكميات كبيرة من corpus luteum.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والبطانة بيتغير فيها إيه؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الغدد بتلتف وتبقى متعرجة ومليانة مواد إفرازية، والأوعية بتلتف جدًا، والدهون وال glycogen بيزيدوا في الخلايا اللي بين الغدد، والسُمك بيوصل لخمسة لتمانية ملليمتر. يعني البطانة بقت جاهزة لاستقبال الجنين.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والرسمة بتجمع إيه؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بتجمع أربع طبقات على نفس المحور الزمني: هرمونات الغدة النخامية، وأطوار الجريب في المبيض، وهرمونات المبيض، وتغيرات البطانة، وتحتهم حرارة الجسم الأساسية.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "نبدأ من فوق؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال FSH و LH لهم surge في نص الدورة، وال LH هو الأكبر. وتحته الجريب بيكبر، وبعدها التبويض، وبعدها corpus luteum، وبعدها mature corpus luteum، وفي الآخر corpus albicans.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وهرمونات المبيض؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال estrogens لهم قمتين: واحدة قبل التبويض وواحدة في نص الطور الأصفر. وال inhibin له قمة واحدة مع التبويض. وال progesterone بيطلع بعد التبويض ويفضل عالي في الطور الأصفر.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وتحتهم البطانة؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "البطانة بتتقشر في الحيض، وبتتجدد في الطور التكاثري، وبتفرز في الطور الإفرازي. والطبقات دي متزامنة، فأي اضطراب في طبقة بيبان في اللي تحتها.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وآخر طبقة؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "حرارة الجسم الأساسية. في النص الأول من الدورة بتفضل واطية، وبعد التبويض بترتفع نص درجة مئوية وتفضل عالية للآخر. والمحور مرسوم من ستة وتلاتين وأربعة من عشرة لستة وتلاتين وسبعة من عشرة، يعني الفرق نص درجة تقريبًا.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والرسمة دي بتفيدني في إيه؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "إنها بتخليك تشوف السبب والنتيجة في نفس المكان: لما ال LH يعمل surge، التبويض يحصل، وال progesterone يعلى، والحرارة تعلى، والبطانة تفرز. أي انقطاع في السلسلة دي بيبان في طبقة من الطبقات.",
+     "page": 4
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "Secretory phase: day fourteen to twenty eight, dominated by progesterone with oestrogen, both from the corpus luteum.",
+    "Glands become coiled and tortuous and full of secretion; vessels are highly tortuous; lipid and glycogen increase in the stroma; thickness five to eight millimetres.",
+    "The chart stacks gonadotropins, follicle stages, ovarian hormones, endometrial change and basal body temperature on one axis.",
+    "Basal temperature rises by half a degree Celsius after ovulation and stays high until the end of the cycle."
+   ],
+   "questions": [
+    {
+     "question": "Why does basal body temperature rise after ovulation?",
+     "answer": "Because progesterone is thermogenic, so the luteal phase runs about half a degree higher.",
+     "page": 4
+    },
+    {
+     "question": "Which hormone peaks once, at ovulation, in the ovarian hormone panel?",
+     "answer": "Inhibin.",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "title": "ال estrogens: المصدر والقمتين والوظايف",
+   "pages": [
+    5
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "هرمونات المبيض تلات أنواع من ال estrogen: estradiol و estrone و estriol، وأقواهم estradiol، وهو اللي بيتقاس عليه الأثر.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبيتفرز منين؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في الأنثى غير الحامل، من theca interna و granulosa cells بتاعة الجريب اللي بيكبر، ومن corpus luteum، وبكميات صغيرة جدًا من قشرة الكظر. وفي الحمل، ال placenta هي المصدر الكبير.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وطلعته ثابتة ولا متغيرة؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "متغيرة، وله قمتين في الشهر: قمة قبل التبويض من theca interna وال granulosa بتاعة الجريب الناضج، وقمة في نص الطور الأصفر من corpus luteum، والتانية أضعف وأطول من الأولى.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ووظايفه؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بنقسمها لأعضاء تناسلية أولية وتانية. الأولية: بيحفز نمو الجريبات بزيادة عدد الخلايا وحجمها، وهو أساسي للتبويض ولتكوين corpus luteum. والتانية: عند البلوغ بيخلي الرحم وقناتي فالوب والمهبل يكبروا بسرعة.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه التقسيم ده مهم؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأنه بيفرق بين تأثير على قدرة الإنجاب نفسها، وتأثير على الأعضاء اللي بتخدم الإنجاب. الأول لو نقص، مفيش تبويض. والتاني لو نقص، فيه تبويض لكن الجهاز مش جاهز.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه القمة التانية أضعف؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن ال corpus luteum بيطلع كمية أقل من ال estrogen، لكنه بيفضل شغال مدة أطول، فالقمة بتبقى منخفضة وعريضة، وده اللي بيميزها على الرسمة.",
+     "page": 5
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "The three oestrogens are estradiol, estrone and estriol; estradiol is the most potent.",
+    "In the non-pregnant woman they come from the theca interna and granulosa cells of the growing follicle, the corpus luteum and small amounts from the adrenal cortex; in pregnancy the placenta.",
+    "Two peaks: just before ovulation from the mature follicle, and a lesser, longer midluteal peak from the corpus luteum.",
+    "On primary sex organs oestrogen drives follicle growth and is essential for ovulation and corpus luteum formation; on secondary sex organs it produces the pubertal growth of uterus, tubes and vagina."
+   ],
+   "questions": [
+    {
+     "question": "Which oestrogen is the most potent, and where does the preovulatory peak come from?",
+     "answer": "Estradiol, from the theca interna and granulosa cells of the mature follicle.",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "title": "تأثيرات ال estrogen على الأعضاء والصفات الجنسية",
+   "pages": [
+    6
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في الرحم، ال estrogen بيعمل proliferation في البطانة، وده اللي بيبنيها من جديد بعد الحيض.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وفي العضلة نفسها؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في myometrium بزيادة الدم، وزيادة كتلة العضلة، وزيادة البروتينات الانقباضية، وزيادة الاستثارة، وزيادة الحساسية لل oxytocin. يعني الرحم بيكبر ويبقى أقوى وأسرع في الاستجابة.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وعلى عنق الرحم والمهبل؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "عنق الرحم بيفرز mucus رقيق قلوي، وده بيخلي البيئة مناسبة للحيوانات المنوية. والمهبل بيتحول من خلايا مكعبة لخلايا مطبقة، وده اللي بيخليه مقاوم.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وقناتي فالوب؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال estrogen بيزود الحركة والأهداب، والاتنين مهمين لنقل البويضة، لأن الأنبوبة مش أنبوبة ساكنة، دي عضلة وأهداب شغالين.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والثدي؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بيزود الستروما، والقنوات، والحلمة، والتصبغ في الهالة، والدهون. يعني بيبني الأساس، لكن إفراز اللبن مش شغله، ده شغل ال progesterone وال prolactin بعد كده.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والصفات الجنسية التانية؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "شعر أقل في الجسم وشعر أكتر في الرأس، وجلد أنعم، وصوت حاد زي قبل البلوغ، وكتفين أضيق وحوض أعرض، والدراعين بيتباعدوا والفخذين بيقربوا، وتوزيع دهون مختلف. وكلها علامات بتشوفها بالعين قبل أي تحليل.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والعضم؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بيزود نشاط ال osteoblasts، وبيزود سرعة النمو عند البلوغ، وده اللي بيفسر طفرة النمو اللي بتحصل في البنات في سن معين.",
+     "page": 6
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "On the uterus oestrogen proliferates the endometrium; on the myometrium it raises blood flow, muscle mass, contractile proteins, excitability and oxytocin sensitivity.",
+    "Cervix: thin alkaline mucus. Tubes: motility and cilia. Vagina: cuboidal to stratified squamous, more resistant.",
+    "Breast: stroma, ducts, nipples, areolar pigmentation and fat.",
+    "Secondary sexual characters: less body hair and more scalp hair, soft skin, high pitched voice, narrow shoulders, broad pelvis, and a female fat distribution.",
+    "Bone: increases osteoblastic activity and the growth rate at puberty."
+   ],
+   "questions": [
+    {
+     "question": "What does oestrogen do to the cervical mucus, and why does it matter?",
+     "answer": "It makes it thin and alkaline, which suits sperm transport.",
+     "page": 6
+    },
+    {
+     "question": "Which oestrogen effect on bone shows at puberty?",
+     "answer": "It increases osteoblastic activity and the growth rate.",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "title": "ال estrogen على العضم والأيض، وبداية ال progesterone",
+   "pages": [
+    7
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "نكمل ال estrogen على العضم: بيقلل نشاط ال osteoclasts، وبيعمل إغلاق مبكر لمراكز النمو في العضم الطويل. وده اللي بيفسر إن البنت بتقف عن الطول قبل الولد بشوية، وبتطلع أقصر منه في المتوسط.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وعلى الأيض؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "تأثير anabolic على البروتين، وبيوزع الدهون في الأنسجة تحت الجلد والثدي والمقعدة والفخذين. وبيقلل الكوليسترول في البلازما، وبيعوق تصلب الشرايين، وده اللي بيفسر إن خطر القلب بيزيد بعد سن اليأس.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والأملاح والمياه؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بيحتجز الصوديوم والمياه، وده اللي بيفسر الانتفاخ اللي بتحس بيه بعض الستات قبل الدورة.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبعد كده ال progesterone؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال progestins نوعين: progesterone، و 17-alpha-hydroxyprogesterone، والأهم هو progesterone نفسه.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبيتفرز منين؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "من corpus luteum بشكل أساسي، وبكميات صغيرة من الجريبات الناضجة وقشرة الكظر، وفي الحمل من ال placenta.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وعلى الرحم بيعمل إيه؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بيعمل التغيرات الإفرازية اللي بتحضر البطانة للانغراس، وبيساعد في الانغراس نفسه وفي تكوين ال placenta، وبيقلل تردد وقوة الانقباضات، وبيقلل حساسية العضلة لل oxytocin. يعني بيهدي الرحم بدل ما يحركه.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه تهدئة الرحم مهمة؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن الرحم اللي بينقبض بقوة مش هيسمح للبويضة الملقحة إنها تنغرز. فالهدوء ده مش عرض جانبي، ده وظيفة أساسية.",
+     "page": 7
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "Oestrogen inhibits osteoclasts and closes the epiphyses early, which is why girls stop growing sooner.",
+    "Protein anabolic, redistributes fat to subcutaneous tissue, breast, buttocks and thighs, lowers plasma cholesterol and inhibits atherosclerosis before the menopause.",
+    "Retains sodium and water.",
+    "Progestins include progesterone and 17-alpha-hydroxyprogesterone, progesterone being the most important.",
+    "Progesterone comes from the corpus luteum, small amounts from mature follicles and the adrenal cortex, and the placenta in pregnancy.",
+    "On the uterus it produces the secretory changes of implantation, helps implantation and placenta formation, and decreases contraction frequency, intensity and oxytocin sensitivity."
+   ],
+   "questions": [
+    {
+     "question": "Why do girls stop growing before boys?",
+     "answer": "Oestrogen closes the epiphyses early, so growth ends sooner.",
+     "page": 7
+    },
+    {
+     "question": "Why is the progesterone effect on contractions physiological rather than incidental?",
+     "answer": "A contracting uterus will not allow implantation, so quieting the myometrium is part of preparing for pregnancy.",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "title": "ال progesterone على الأعضاء والتحكم في وظيفة المبيض",
+   "pages": [
+    8
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "على عنق الرحم، ال progesterone بيقلل ال mucus ويخليه تخين ولزج وفيه خلايا، وده بيسد الطريق نسبيًا. وعلى قناتي فالوب بيزود ال mucus اللي بيغذي البويضة الملقحة.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والمهبل؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "mucus تخين، وتكاثر في الخلايا الظهارية، وارتشاح كرات دم بيضاء. وعلى الثدي بيكبر الفصيصات والحويصلات، وده اللي بيجهز الثدي للإفراز.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والحرارة؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "تأثير حراري: بيرفع حرارة الجسم نص درجة مئوية في الطور الأصفر، وده أساس قياس الحرارة الأساسية لمعرفة التبويض حصل ولا لأ.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والجهاز الهضمي؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بيقلل الحركة، فالامساك بيزيد في الحمل. والجرعات الكبيرة بتمنع التبويض لأنها بتثبط ال LH، وده أساس حبوب منع الحمل الهرمونية.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ونبدأ التحكم في وظيفة المبيض؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال GnRH بيتفرز في الأوعية البابية للغدة النخامية، وبيتفرز بشكل متقطع ونبضي، والنبض ده هو اللي بيحفز إفراز FSH و LH بشكل نبضي كمان. والانتظام النبضي ده أساسي، لأن الإفراز المستمر بيكتم المحور بدل ما يحفزه.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ووظايف FSH؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أول حاجة: تكاثر خلايا ال granulosa. تاني حاجة: تطوير الجريب من الطور الأولي للطور اللي فيه تجويف، يعني antral follicle.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبعد كده؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "باقي وظايفه بيكملها مع ال LH، وخصوصًا اختيار الجريب المسيطر، وهنشوفهم ورا بعض.",
+     "page": 8
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "Progesterone on the cervix: less, thick viscous cellular mucus. Tubes: more mucus to nourish the fertilised ovum. Vagina: thick mucus, epithelial proliferation, leucocyte infiltration. Breast: lobules and alveoli.",
+    "Thermogenic effect of half a degree Celsius in the luteal phase.",
+    "Gastrointestinal motility is inhibited, so constipation is common in pregnancy; large doses prevent ovulation by inhibiting LH.",
+    "GnRH reaches the pituitary through the portal vessels and must be secreted in an intermittent pulsatile way; pulsatility is essential.",
+    "FSH: granulosa cell proliferation and development of the antral follicle."
+   ],
+   "questions": [
+    {
+     "question": "Why must GnRH be pulsatile?",
+     "answer": "Continuous secretion desensitises the axis; only intermittent pulses drive pulsatile FSH and LH.",
+     "page": 8
+    },
+    {
+     "question": "How do large doses of progesterone prevent ovulation?",
+     "answer": "By inhibiting LH, so the surge and ovulation do not occur.",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "title": "باقي وظايف FSH و LH وال feedback",
+   "pages": [
+    9
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "نكمل FSH: تالت وظيفة، إنتاج ال estrogen. رابع وظيفة، تحريض مستقبلات LH على الجريب المسيطر. خامس وظيفة، تصنيع ال inhibin.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وال LH؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بيكمل نضوج الجريب الناضج، وال LH surge هو اللي بيعمل التبويض، وبعدها بيكوّن corpus luteum.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والتحكم بال feedback؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "تلات حالات. أول حالة، في أول الطور الجريبي، ال estrogen واطي، فبيشتغل feedback سلبي على FSH، وال FSH يعلى شوية ويبني جريبات جديدة.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وتاني حالة؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في نص الطور الجريبي، ال estrogen العالي وال inhibin بيثبطوا FSH. وال inhibin هنا جاي من ال granulosa cells بتاعة الجريب اللي بيكبر، مش من corpus luteum، لأن في المرحلة دي مفيش corpus luteum أصلاً. ال corpus luteum بيتكون بعد التبويض، فمينفعش يكون مصدر ال inhibin في نص الطور الجريبي.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وتالت حالة؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "قبل التبويض بستة وتلاتين لتمانية وأربعين ساعة، ال estrogen العالي بيقلب الآية ل feedback إيجابي، فبيطلع LH surge، وال surge ده هو اللي بيعمل التبويض.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والرسمة بتوضح إيه؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بتوضح الفرق بين الاتنين: feedback إيجابي في الأيام الاتناشر لأربعتاشر، و feedback سلبي في باقي الدورة. والفكرة إن نفس الهرمون بيعمل عكس الحاجة حسب مستواه وحسب وقت الدورة.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه ال corpus luteum مينفعش يكون مصدر ال inhibin في نص الطور الجريبي؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأنه لسه مش موجود. الجريب بيكبر الأول، والتبويض يحصل، وبعدها الحويصلة بتتحول ل corpus luteum. فالترتيب الزمني نفسه بيرفض الفكرة دي، والصح إن ال inhibin في المرحلة دي من ال granulosa cells.",
+     "page": 9
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "FSH also drives oestrogen production, induces LH receptors on the dominant follicle, and stimulates inhibin synthesis.",
+    "LH completes maturation of the Graafian follicle, its surge causes ovulation, and it forms the corpus luteum.",
+    "Early follicular low oestrogen feeds back negatively on FSH; mid follicular oestrogen with inhibin from the granulosa cells of the growing follicle suppresses FSH.",
+    "Thirty six to forty eight hours before ovulation high oestrogen switches to positive feedback and produces the LH surge.",
+    "Figure six contrasts positive feedback on days twelve to fourteen with negative feedback over most of the cycle."
+   ],
+   "questions": [
+    {
+     "question": "Where does inhibin come from at mid follicular phase?",
+     "answer": "From the granulosa cells of the growing follicle, since no corpus luteum exists at that stage.",
+     "page": 9
+    },
+    {
+     "question": "What turns the LH surge on?",
+     "answer": "High oestrogen switching to positive feedback thirty six to forty eight hours before ovulation.",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "title": "البلوغ وسن اليأس",
+   "pages": [
+    10
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "البلوغ هو بداية الحياة الجنسية الناضجة، ومش حدث لحظي، ده عملية بتستغرق سنين.",
+     "page": 10
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبيبدأ إزاي؟",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بارتفاع تدريجي في gonadotropins من الغدة النخامية الأمامية، والارتفاع ده بيبدأ حوالي السنة التامنة، وبيوصل قمته بين حداشر وستاشر سنة، والمتوسط تلاتاشر.",
+     "page": 10
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والاختلاف بين الناس؟",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أربع عوامل. الوراثة، وبتشوفها في تتابع البلوغ بين الأم والبنت. والتغذية، والمجاعة بتأخر البلوغ. وتكوين الجسم، والسمنة بتأخر أول دورة، وقلة الدهون بتأخر البلوغ وتمنع التبويض. والمكان، فالبعد عن خط الاستواء والارتفاع الأقل بيعجلوا البلوغ.",
+     "page": 10
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والمراحل؟",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أول مرحلة thelarche، يعني بداية نمو الثدي. تاني مرحلة pubarche، يعني ظهور شعر العانة. تالت مرحلة menarche، يعني أول دورة. رابع مرحلة طفرة النمو، من حداشر لتلاتة عشر ونص سنة.",
+     "page": 10
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وسن اليأس؟",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وقف الحيض، وعادة بين تمانية وأربعين وأربعة وخمسين سنة، وبيتأكد بعد اتناشر شهر متتالي من غير دورة، وبيمثل انحدار تدريجي في الجهاز التناسلي.",
+     "page": 10
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه بنقيس البلوغ بال gonadotropins؟",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن الهرمونات دي هي المحرك. لما تلاقي gonadotropins بتعلى تدريجي في طفل، ده معناه إن المحور بدأ يستيقظ، والعمر مجرد مؤشر مش قرار.",
+     "page": 10
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "Puberty is the onset of adult sexual life, driven by a gradual pulsatile rise in gonadotropins that starts around year eight and peaks between eleven and sixteen, average thirteen.",
+    "Variations: genetic, nutritional, body composition and geography.",
+    "Stages: thelarche, pubarche, menarche, then the growth spurt from eleven or twelve to thirteen and a half.",
+    "Menopause is cessation of menstruation, usually between forty eight and fifty four, confirmed after twelve consecutive months without periods."
+   ],
+   "questions": [
+    {
+     "question": "Which factors shift the timing of puberty?",
+     "answer": "Genetics, nutrition, body composition and geography, with starvation and low body fat delaying it.",
+     "page": 10
+    },
+    {
+     "question": "How is menopause confirmed?",
+     "answer": "Twelve consecutive months without menstruation, usually between forty eight and fifty four years.",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "title": "فسيولوجيا سن اليأس ونتائجه",
+   "pages": [
+    11
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في سن اليأس، البويضات بتنتهي بال atresia، فالمبيض بيقل عدد الجريبات اللي فيه، وده بيقلل استجابته لل FSH و LH.",
+     "page": 11
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والدورة بتعمل إيه قبل ما تقف؟",
+     "page": 11
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بتقلب غير منتظمة، وبتبقى anovular، يعني فيها نزيف من غير تبويض، وبعدها تقف خالص.",
+     "page": 11
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والهرمونات؟",
+     "page": 11
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال estrogen وال progesterone بينزلوا، و FSH و LH بيعلى جدًا بسبب فقدان ال feedback السلبي اللي كان جاي من ال estrogen. لكن مفيش LH surge، لأن مفيش قمة estrogen قبل التبويض، فمفيش إشارة تعمل ال surge.",
+     "page": 11
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه FSH أعلى من LH عادة؟",
+     "page": 11
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن ال inhibin كمان نزل مع قلة الجريبات، وال inhibin كان بيثبط FSH بالذات، فغيابه بيخلي FSH يعلى أكتر.",
+     "page": 11
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والنتايج؟",
+     "page": 11
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "جفاف في المهبل، وتليف في عضلة الرحم، وفقدان في نسيج الثدي، واكتئاب وتعرق ليلي وهبات حرارية، وزيادة خطر جلطة القلب، وزيادة ارتشاف العضم اللي بتوصل لهشاشة العضم.",
+     "page": 11
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والهشاشة بتحصل إزاي؟",
+     "page": 11
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بنشاط osteoclastic أكتر، و matrix عضم أقل، وترسيب أقل للكالسيوم والفوسفات. يعني العضم بيتكسر أسرع من ما بيتبني، والنتيجة عضم أضعف.",
+     "page": 11
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والخلاصة؟",
+     "page": 11
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "سن اليأس مش مرض، هو نهاية طبيعية لمحور شغال من البلوغ. لكن غياب ال estrogen بيسيب أجهزة كتير من غير حماية، فالنتايج بتظهر في العضم والقلب والمهبل والثدي، وده اللي بيتابع.",
+     "page": 11
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "Oocytes are depleted by atresia and ovarian responsiveness to FSH and LH falls, so cycles become anovular and irregular before they stop.",
+    "Oestrogen and progesterone fall; FSH and LH rise from loss of negative feedback, but there is no LH surge because there is no preovulatory oestrogen peak.",
+    "Consequences: vaginal dryness, uterine muscle fibrosis, loss of breast tissue, depression, night sweats and hot flushes, higher risk of myocardial infarction, and increased bone resorption with osteoporosis.",
+    "Osteoporosis arises from more osteoclastic activity, less bone matrix and less deposition of calcium and phosphate."
+   ],
+   "questions": [
+    {
+     "question": "Why is there no LH surge after the menopause?",
+     "answer": "There is no preovulatory oestrogen peak to switch on positive feedback, so no surge is triggered.",
+     "page": 11
+    },
+    {
+     "question": "What cellular change underlies postmenopausal osteoporosis?",
+     "answer": "More osteoclastic activity with less bone matrix and less calcium and phosphate deposition.",
+     "page": 11
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "pages": [
+   {
+    "page": 1,
+    "status": "explained",
+    "sectionTitles": [
+     "الدورة الرحمية: تعريفها وحسابها"
+    ]
+   },
+   {
+    "page": 2,
+    "status": "explained",
+    "sectionTitles": [
+     "الحيض: مدته وسببه"
+    ]
+   },
+   {
+    "page": 3,
+    "status": "explained",
+    "sectionTitles": [
+     "مواصفات الحيض الطبيعي والطور التكاثري"
+    ]
+   },
+   {
+    "page": 4,
+    "status": "explained",
+    "sectionTitles": [
+     "الطور الإفرازي والرسم البياني للدورة"
+    ]
+   },
+   {
+    "page": 5,
+    "status": "explained",
+    "sectionTitles": [
+     "ال estrogens: المصدر والقمتين والوظايف"
+    ]
+   },
+   {
+    "page": 6,
+    "status": "explained",
+    "sectionTitles": [
+     "تأثيرات ال estrogen على الأعضاء والصفات الجنسية"
+    ]
+   },
+   {
+    "page": 7,
+    "status": "explained",
+    "sectionTitles": [
+     "ال estrogen على العضم والأيض، وبداية ال progesterone"
+    ]
+   },
+   {
+    "page": 8,
+    "status": "explained",
+    "sectionTitles": [
+     "ال progesterone على الأعضاء والتحكم في وظيفة المبيض"
+    ]
+   },
+   {
+    "page": 9,
+    "status": "explained",
+    "sectionTitles": [
+     "باقي وظايف FSH و LH وال feedback"
+    ]
+   },
+   {
+    "page": 10,
+    "status": "explained",
+    "sectionTitles": [
+     "البلوغ وسن اليأس"
+    ]
+   },
+   {
+    "page": 11,
+    "status": "explained",
+    "sectionTitles": [
+     "فسيولوجيا سن اليأس ونتائجه"
+    ]
+   }
+  ],
+  "explained": 11,
+  "warned": 0,
+  "missing": 0,
+  "clampedPages": 0,
+  "figureCheck": {
+   "checked": 11,
+   "missingLabels": []
+  },
+  "arabicGloss": {
+   "turns": 137,
+   "glossedTurns": 137,
+   "inBand": true,
+   "measuredShare": 91.2,
+   "band": "at least 70 percent Arabic, English terminology only",
+   "note": "inBand follows the word share while no audio is measured."
+  }
+ }
 }

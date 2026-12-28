@@ -7,12 +7,12 @@
 //   The question data keeps stable names but is scoped to the build by the cache name itself: a new
 //   build starts an empty cache and refetches, so within a build the cached copy is always the
 //   right one and needs no request at all.
-const CACHE = 'erd313-v327';
+const CACHE = 'erd313-v328';
 // The recordings live in their own cache, whose name does not carry the build number: a new build
 // must not make him download yesterday's lecture again. Their URL carries the recording's own size
 // in bytes, so a re-recorded file is a different URL and finds an empty slot by itself.
 const AUDIO = CACHE.replace(/-v[0-9]+$/, '-audio');
-const CORE = ["./","./main.js?v=327","./main.css?v=327","./chunk-M2LNCUF7.js","./chunk-KFGQASWJ.js","./data/index.csv","./manifest.json"];
+const CORE = ["./","./main.js?v=328","./main.css?v=328","./chunk-M2LNCUF7.js","./chunk-KFGQASWJ.js","./data/index.csv","./manifest.json"];
 
 // A sign-in return, a magic link, a recovery link: never cached, never answered from a cache. These
 // are one-time secrets, and a cached copy of one is a link that has already been used.

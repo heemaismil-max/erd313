@@ -1,995 +1,1219 @@
 {
-  "schemaVersion": "2.0",
-  "lecture": {
-    "id": "L08",
-    "title": "Posterior pituitary syndromes and craniopharyngioma",
-    "subject": "Physiology",
-    "sourceFile": "5 slide images from slides/L08",
-    "sourceKind": "images",
-    "pages": 5,
-    "sha256": "ad7f670e6f5c12c4fb385f5e371cda96372894f38de65c214c4c470b921b63f4",
-    "mode": "mastery",
-    "format": "dialogue",
-    "language": "en"
+ "schemaVersion": "2.0",
+ "lecture": {
+  "id": "L08",
+  "title": "Posterior pituitary syndromes and craniopharyngioma",
+  "subject": "Pathology",
+  "sourceFile": "5 slide images from assets/L08",
+  "sourceKind": "images",
+  "pages": 5,
+  "sha256": "ad7f670e6f5c12c4fb385f5e371cda96372894f38de65c214c4c470b921b63f4",
+  "mode": "mastery",
+  "format": "dialogue",
+  "language": "en-ar",
+  "doctor": "Dr. Asmaa Mahmoud Ahmed",
+  "number": 8
+ },
+ "generated": {
+  "provider": "instinct",
+  "model": "bilingual-writer",
+  "promptVersions": {
+   "explain": "explain.v13.md",
+   "synthesize": "synthesize.v1.md"
   },
-  "generated": {
-    "provider": "gemini",
-    "model": "gemini-3.5-flash-lite",
-    "promptVersions": {
-      "explain": "explain.v13.md",
-      "synthesize": "synthesize.v1.md"
-    },
-    "finishedAt": "2026-12-27T19:35:53.505Z",
-    "requests": 4,
-    "usage": {
-      "inputTokens": 10300,
-      "outputTokens": 8105,
-      "thoughtTokens": 0
-    }
-  },
-  "sections": [
-    {
-      "title": "Posterior Pituitary Syndromes",
-      "pages": [
-        1,
-        2
-      ],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "Let us start the pathology of the pituitary gland by looking at posterior pituitary syndromes, which involve problems with Antidiuretic hormone, or ADH, production. In normal amounts, ADH helps the renal collecting ducts [أنابيب الكلى الجامِعة] reabsorb water to concentrate urine.",
-          "page": 1
-        },
-        {
-          "speaker": "student",
-          "text": "So if ADH is low, patients cannot concentrate their urine, right?",
-          "page": 1
-        },
-        {
-          "speaker": "teacher",
-          "text": "Exactly, that is Central diabetes insipidus, caused by absent or low ADH release. Causes include fifty percent idiopathic cases, plus brain surgery, radiation, head injury, tumors, and infections like tuberculosis.",
-          "page": 1
-        },
-        {
-          "speaker": "student",
-          "text": "How does that manifest clinically?",
-          "page": 1
-        },
-        {
-          "speaker": "teacher",
-          "text": "Patients get polyuria, meaning large volumes of dilute urine with a low specific gravity, because the kidney cannot resorb water properly. This leads to hypernatremia, where serum sodium and osmolality are increased, causing dehydration, thirst, and polydipsia [العطش الشديد].",
-          "page": 1
-        },
-        {
-          "speaker": "student",
-          "text": "Is nephrogenic diabetes insipidus the same thing?",
-          "page": 2
-        },
-        {
-          "speaker": "teacher",
-          "text": "No, in nephrogenic diabetes insipidus the ADH secretion is normal, but the kidneys are unresponsive to it. Now, let us look at the opposite condition, Syndrome of inappropriate ADH secretion, or SIADH, which results from excessive ADH release.",
-          "page": 2
-        },
-        {
-          "speaker": "student",
-          "text": "What causes the pituitary to release too much ADH?",
-          "page": 2
-        },
-        {
-          "speaker": "teacher",
-          "text": "Causes include paraneoplastic syndrome like small-cell lung carcinomas, CNS disorders such as meningitis, encephalitis, and brain hemorrhage, plus pulmonary diseases and drugs like Carbamazepine. Let us look at figure one on this slide. On the left, the arrow from drugs shows Carbamazepine and SSRIs leading to vasopressin. In the middle, primary brain injury points to vasopressin. On the right, infective causes like pneumonia point to vasopressin, and at the bottom left, small cell lung cancer also drives vasopressin up.",
-          "page": 2
-        },
-        {
-          "speaker": "student",
-          "text": "So all these different triggers converge to stimulate ADH release.",
-          "page": 2
-        },
-        {
-          "speaker": "teacher",
-          "text": "Yes, exactly. And the clinical manifestations are oliguria, meaning small volumes of concentrated urine from water retention, and hyponatremia due to sodium dilution in the blood, which you can remember as SIADH meaning Sodium Is Always Decreased Here.",
-          "page": 2
-        }
-      ],
-      "keyPoints": [
-        "Posterior pituitary disorders involve ADH underproduction in central diabetes insipidus or overproduction in SIADH.",
-        "Central diabetes insipidus causes polyuria, dilute urine, and hypernatremia due to lack of ADH.",
-        "SIADH causes oliguria and hyponatremia due to excessive ADH from ectopic sources, CNS disorders, or drugs."
-      ],
-      "questions": [
-        {
-          "question": "What is the primary electrolyte abnormality in central diabetes insipidus?",
-          "answer": "Hypernatremia due to free water loss.",
-          "page": 1
-        },
-        {
-          "question": "What malignancy is frequently associated with SIADH?",
-          "answer": "Small-cell carcinoma of the lung.",
-          "page": 2
-        }
-      ],
-      "audio": {
-        "file": "L08-s01.mp3",
-        "durationSeconds": 131.4,
-        "bytes": 525933
-      }
-    },
-    {
-      "title": "Craniopharyngioma",
-      "pages": [
-        3,
-        4,
-        5
-      ],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "Now we move to craniopharyngioma, a benign tumor derived from Rathke pouch remnants of oral ectoderm located above the sella turcica [السرج التركي]. It has a bimodal age distribution, with one peak in children aged five to fifteen where it is the most common cause of hypopituitarism, and a second peak in adults over sixty-five.",
-          "page": 3
-        },
-        {
-          "speaker": "student",
-          "text": "Are there different types of craniopharyngioma?",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "text": "Yes, the first type is adamantinomatous craniopharyngioma [ورم القحف البلعومي الميامي], which is common in children. Grossly, it is capsulated and cystic, containing thick brownish-yellow machinery oil-like fluid due to cholesterol and hemorrhage, and calcification is very common.",
-          "page": 3
-        },
-        {
-          "speaker": "student",
-          "text": "What does it look like under the microscope?",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "text": "It resembles adamantinoma of the jaw, composed of nests of keratinizing stratified squamous epithelium with basal palisading lining the cyst, and loose stellate cells in the center.",
-          "page": 3
-        },
-        {
-          "speaker": "student",
-          "text": "Can we trace those features on the next slide's figure?",
-          "page": 4
-        },
-        {
-          "speaker": "teacher",
-          "text": "On slide four, figure two shows the microscopic features of adamantinomatous craniopharyngioma. On the left, the blue arrow points to the keratinizing stratified squamous epithelium. At the top right, the arrow points to the basal palisading cells. In the middle right, the arrow points to the loose cells in the center.",
-          "page": 4
-        },
-        {
-          "speaker": "student",
-          "text": "Got it, epithelium on the left, palisading at the top, and loose cells in the center.",
-          "page": 4
-        },
-        {
-          "speaker": "teacher",
-          "text": "Spot on. The second type is papillary craniopharyngioma, which is more common in adults, commonly solid, and has no calcification. Under the microscope, it shows papillary structures lined by stratified squamous epithelium around central fibrovascular cores.",
-          "page": 4
-        },
-        {
-          "speaker": "student",
-          "text": "Let me guess, slide five shows the microscopic picture for this papillary type?",
-          "page": 5
-        },
-        {
-          "speaker": "teacher",
-          "text": "Yes, figure four on slide five shows papillae lined by stratified squamous epithelium indicated by the top arrow, and the fibrovascular core inside indicated by the bottom arrow. Finally, the clinical effects of craniopharyngioma include pressure on the optic chiasm causing visual field defects, cranial nerve six abnormalities in the cavernous sinus leading to abducens nerve palsy, hypothalamic syndrome from pressure on the hypothalamus, and hypopituitarism from pituitary destruction.",
-          "page": 5
-        }
-      ],
-      "keyPoints": [
-        "Craniopharyngioma is a benign tumor from Rathke pouch remnants with a bimodal age distribution.",
-        "Adamantinomatous type occurs in children, is cystic with machinery-oil fluid, calcifications, and adamantinoma-like histology.",
-        "Papillary type occurs in adults, is solid, lacks calcification, and features fibrovascular cores lined by squamous epithelium.",
-        "Clinical effects involve mass-effect symptoms on the optic chiasm, cranial nerves, hypothalamus, and pituitary gland."
-      ],
-      "questions": [
-        {
-          "question": "What type of fluid is typically found in adamantinomatous craniopharyngioma cysts?",
-          "answer": "Thick brownish-yellow machinery oil-like fluid due to cholesterol and hemorrhage.",
-          "page": 3
-        },
-        {
-          "question": "What visual defect is caused by craniopharyngioma pressing on the optic chiasm?",
-          "answer": "Visual field defect, typically bitemporal hemianopia.",
-          "page": 5
-        }
-      ],
-      "audio": {
-        "file": "L08-s02.mp3",
-        "durationSeconds": 130.2,
-        "bytes": 521421
-      }
-    }
-  ],
-  "terms": [
-    {
-      "en": "polydipsia",
-      "ar": "العطش الشديد",
-      "simpleDefinition": "Excessive thirst leading to high fluid intake.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "renal collecting ducts",
-      "ar": "أنابيب الكلى الجامِعة",
-      "simpleDefinition": "The final part of the kidney nephron that concentrates urine.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "sella turcica",
-      "ar": "السرج التركي",
-      "simpleDefinition": "The bony depression where the pituitary gland sits.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "Antidiuretic hormone",
-      "ar": "الهرمون المانع لإدرار البول",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "ADH",
-      "ar": "الهرمون المانع لإدرار البول",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Central diabetes insipidus",
-      "ar": "مرض السكري الكاذب المركزي",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "polyuria",
-      "ar": "بوال",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "hypernatremia",
-      "ar": "فرط صوديوم الدم",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "nephrogenic diabetes insipidus",
-      "ar": "مرض السكري الكاذب الكلوي المنشأ",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Syndrome of inappropriate ADH secretion",
-      "ar": "متلازمة إفراز الهرمون المضاد لإدرار البول غير الملائم",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "SIADH",
-      "ar": "متلازمة إفراز الهرمون المضاد لإدرار البول غير الملائم",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "paraneoplastic syndrome",
-      "ar": "متلازمة جرانبليائية",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "meningitis",
-      "ar": "التهاب السحايا",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "encephalitis",
-      "ar": "التهاب الدماغ",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "brain hemorrhage",
-      "ar": "نزيف الدماغ",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Carbamazepine",
-      "ar": "كاربابامازيبين",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "vasopressin",
-      "ar": "فازوبريسين",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "SSRIs",
-      "ar": "مسببات امتصاص السيروتونين الانتقائية",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "pneumonia",
-      "ar": "التهاب رئوي",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "oliguria",
-      "ar": "قلة البول",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "hyponatremia",
-      "ar": "نقص صوديوم الدم",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "craniopharyngioma",
-      "ar": "ورم القحف البلعومي",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "hypopituitarism",
-      "ar": "قصور النخامية",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "adamantinomatous craniopharyngioma",
-      "ar": "ورم القحف البلعومي الميامي",
-      "simpleDefinition": "",
-      "confidence": "low",
-      "page": 1
-    },
-    {
-      "en": "adamantinoma",
-      "ar": "ورم أرومي مينايي",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "squamous epithelium",
-      "ar": "ظهارة حرشفية",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "papillary craniopharyngioma",
-      "ar": "ورم القحف البلعومي الحليمي",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "optic chiasm",
-      "ar": "تصالب بصري",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "cavernous sinus",
-      "ar": "الجيب الكهفي",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "abducens nerve palsy",
-      "ar": "شلل العصب المبعد",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "hypothalamic syndrome",
-      "ar": "متلازمة تحت المهاد",
-      "simpleDefinition": "",
-      "confidence": "high",
-      "page": 1
-    }
-  ],
-  "warnings": [
-    {
-      "page": 1,
-      "issue": "الصوت ناقص فيه 6 عبارات قصيرة في الأقسام 1 و 2 - هتترجع في مراجعة تانية."
-    }
-  ],
-  "synthesis": {
-    "overview": "This lecture covers posterior pituitary syndromes and craniopharyngioma. Posterior pituitary disorders focus on Antidiuretic hormone (ADH) abnormalities, contrasting central diabetes insipidus (caused by deficient ADH release, leading to polyuria, dilute urine, and hypernatremia) with SIADH (caused by excessive ADH release from ectopic sources, CNS disorders, or drugs, leading to oliguria and hyponatremia). The second part details craniopharyngioma, a benign tumor derived from Rathke pouch remnants with a bimodal age distribution. It contrasts the adamantinomatous type (common in children, cystic with machinery-oil fluid, calcification, and keratinizing stratified squamous epithelium with basal palisading) with the papillary type (common in adults, solid without calcification, and featuring fibrovascular cores lined by stratified squamous epithelium). Clinical effects include visual field defects from optic chiasm pressure, abducens nerve palsy, hypothalamic syndrome, and hypopituitarism.",
-    "mindMap": "- Posterior Pituitary Syndromes\n  - Central Diabetes Insipidus\n    - Definition: Absent or low ADH release\n    - Causes: Idiopathic, brain surgery, radiation, head injury, tumors, tuberculosis\n    - Manifestations: Polyuria, dilute urine, low specific gravity, hypernatremia, thirst, polydipsia\n  - Nephrogenic Diabetes Insipidus\n    - Definition: Normal ADH secretion but kidneys are unresponsive\n  - SIADH (Syndrome of Inappropriate ADH Secretion)\n    - Definition: Excessive ADH release\n    - Causes: Small-cell lung carcinoma, CNS disorders (meningitis, encephalitis, brain hemorrhage), pulmonary diseases, drugs (Carbamazepine, SSRIs)\n    - Manifestations: Oliguria, concentrated urine, hyponatremia\n- Craniopharyngioma\n  - Overview\n    - Origin: Rathke pouch remnants of oral ectoderm above sella turcica\n    - Bimodal age distribution: Children (5-15 years) and adults (>65 years)\n  - Adamantinomatous Craniopharyngioma\n    - Common in children, most common cause of hypopituitarism in children\n    - Gross: Capsulated, cystic, brownish-yellow machinery oil-like fluid, calcification common\n    - Microscopic: Keratinizing stratified squamous epithelium, basal palisading, loose stellate cells in center\n  - Papillary Craniopharyngioma\n    - Common in adults\n    - Gross: Solid, no calcification\n    - Microscopic: Papillary structures lined by stratified squamous epithelium around central fibrovascular cores\n  - Clinical Effects\n    - Optic chiasm pressure: Visual field defects\n    - Cavernous sinus pressure: Abducens nerve palsy (cranial nerve VI)\n    - Hypothalamus pressure: Hypothalamic syndrome\n    - Pituitary destruction: Hypopituitarism",
-    "glossary": [
-      {
-        "en": "polydipsia",
-        "ar": "العطش الشديد",
-        "simpleDefinition": "Excessive thirst leading to high fluid intake.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "renal collecting ducts",
-        "ar": "أنابيب الكلى الجامِعة",
-        "simpleDefinition": "The final part of the kidney nephron that concentrates urine.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "sella turcica",
-        "ar": "السرج التركي",
-        "simpleDefinition": "The bony depression where the pituitary gland sits.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "Antidiuretic hormone",
-        "ar": "الهرمون المانع لإدرار البول",
-        "simpleDefinition": "Hormone that helps renal collecting ducts reabsorb water.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "Central diabetes insipidus",
-        "ar": "مرض السكري الكاذب المركزي",
-        "simpleDefinition": "Condition caused by absent or low ADH release.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "polyuria",
-        "ar": "بوال",
-        "simpleDefinition": "Production of large volumes of dilute urine.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "hypernatremia",
-        "ar": "فرط صوديوم الدم",
-        "simpleDefinition": "Increased serum sodium and osmolality.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "nephrogenic diabetes insipidus",
-        "ar": "مرض السكري الكاذب الكلوي المنشأ",
-        "simpleDefinition": "Condition with normal ADH secretion but unresponsive kidneys.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "Syndrome of inappropriate ADH secretion",
-        "ar": "متلازمة إفراز الهرمون المضاد لإدرار البول غير الملائم",
-        "simpleDefinition": "Condition resulting from excessive ADH release.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "paraneoplastic syndrome",
-        "ar": "متلازمة جرانبليائية",
-        "simpleDefinition": "Syndrome caused by cancer-associated ectopic hormone production.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "meningitis",
-        "ar": "التهاب السحايا",
-        "simpleDefinition": "Infection and inflammation of the meninges.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "encephalitis",
-        "ar": "التهاب الدماغ",
-        "simpleDefinition": "Inflammation of the brain tissue.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "brain hemorrhage",
-        "ar": "نزيف الدماغ",
-        "simpleDefinition": "Bleeding within the brain tissue.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "Carbamazepine",
-        "ar": "كاربابامازيبين",
-        "simpleDefinition": "A medication known to trigger ADH release.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "vasopressin",
-        "ar": "فازوبريسين",
-        "simpleDefinition": "Alternative name for antidiuretic hormone.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "SSRIs",
-        "ar": "مسببات امتصاص السيروتونين الانتقائية",
-        "simpleDefinition": "Selective serotonin reuptake inhibitors linked to ADH release.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "pneumonia",
-        "ar": "التهاب رئوي",
-        "simpleDefinition": "Infectious disease of the lungs triggering ADH release.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "oliguria",
-        "ar": "قلة البول",
-        "simpleDefinition": "Production of small volumes of concentrated urine.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "hyponatremia",
-        "ar": "نقص صوديوم الدم",
-        "simpleDefinition": "Low serum sodium due to water retention and dilution.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "craniopharyngioma",
-        "ar": "ورم القحف البلعومي",
-        "simpleDefinition": "Benign tumor derived from Rathke pouch remnants above the sella turcica.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "hypopituitarism",
-        "ar": "قصور النخامية",
-        "simpleDefinition": "Deficiency of pituitary hormone production.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "adamantinomatous craniopharyngioma",
-        "ar": "ورم القحف البلعومي الميامي",
-        "simpleDefinition": "Cystic craniopharyngioma type with machinery-oil fluid common in children.",
-        "confidence": "low",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "adamantinoma",
-        "ar": "ورم أرومي مينايي",
-        "simpleDefinition": "A jaw tumor whose histologic pattern resembles adamantinomatous craniopharyngioma.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "squamous epithelium",
-        "ar": "ظهارة حرشفية",
-        "simpleDefinition": "Flat epithelial cell lining seen in craniopharyngiomas.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "papillary craniopharyngioma",
-        "ar": "ورم القحف البلعومي الحليمي",
-        "simpleDefinition": "Solid craniopharyngioma type with fibrovascular cores common in adults.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "optic chiasm",
-        "ar": "تصالب بصري",
-        "simpleDefinition": "Neural structure compressed by tumors causing visual defects.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "cavernous sinus",
-        "ar": "الجيب الكهفي",
-        "simpleDefinition": "Venous structure containing cranial nerves near the sella.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "abducens nerve palsy",
-        "ar": "شلل العصب المبعد",
-        "simpleDefinition": "Cranial nerve VI injury leading to eye movement abnormalities.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "hypothalamic syndrome",
-        "ar": "متلازمة تحت المهاد",
-        "simpleDefinition": "Syndrome resulting from tumor pressure on the hypothalamus.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      }
-    ],
-    "flashcards": [
-      {
-        "front": "What is the primary function of normal Antidiuretic hormone (ADH)?",
-        "back": "Helps the renal collecting ducts reabsorb water to concentrate urine.",
-        "page": 1
-      },
-      {
-        "front": "What causes central diabetes insipidus?",
-        "back": "Absent or low ADH release.",
-        "page": 1
-      },
-      {
-        "front": "What percentage of central diabetes insipidus cases are idiopathic?",
-        "back": "Fifty percent.",
-        "page": 1
-      },
-      {
-        "front": "What are the clinical manifestations of central diabetes insipidus?",
-        "back": "Polyuria with low specific gravity, hypernatremia, dehydration, thirst, and polydipsia.",
-        "page": 1
-      },
-      {
-        "front": "How does nephrogenic diabetes insipidus differ from central diabetes insipidus regarding ADH?",
-        "back": "ADH secretion is normal, but the kidneys are unresponsive to it.",
-        "page": 2
-      },
-      {
-        "front": "What does SIADH stand for?",
-        "back": "Syndrome of inappropriate ADH secretion.",
-        "page": 2
-      },
-      {
-        "front": "What malignancy is a classic paraneoplastic cause of SIADH?",
-        "back": "Small-cell lung carcinoma.",
-        "page": 2
-      },
-      {
-        "front": "Name two classes of drugs mentioned that can trigger SIADH.",
-        "back": "Carbamazepine and SSRIs.",
-        "page": 2
-      },
-      {
-        "front": "What is the mnemonic phrase given to remember SIADH blood findings?",
-        "back": "Sodium Is Always Decreased Here (hyponatremia).",
-        "page": 2
-      },
-      {
-        "front": "What embryonic structure is the origin of craniopharyngioma?",
-        "back": "Rathke pouch remnants of oral ectoderm.",
-        "page": 3
-      },
-      {
-        "front": "Where is a craniopharyngioma anatomically located?",
-        "back": "Above the sella turcica.",
-        "page": 3
-      },
-      {
-        "front": "What is the age distribution of craniopharyngioma?",
-        "back": "Bimodal: one peak in children aged 5-15 years, and a second peak in adults over 65 years.",
-        "page": 3
-      },
-      {
-        "front": "What is the most common cause of hypopituitarism in children?",
-        "back": "Craniopharyngioma.",
-        "page": 3
-      },
-      {
-        "front": "What fluid is typically found inside the cysts of adamantinomatous craniopharyngioma?",
-        "back": "Thick brownish-yellow machinery oil-like fluid due to cholesterol and hemorrhage.",
-        "page": 3
-      },
-      {
-        "front": "What feature is very common grossly in adamantinomatous craniopharyngioma?",
-        "back": "Calcification.",
-        "page": 3
-      },
-      {
-        "front": "What histological features characterize adamantinomatous craniopharyngioma?",
-        "back": "Nests of keratinizing stratified squamous epithelium with basal palisading and loose stellate cells in the center.",
-        "page": 3
-      },
-      {
-        "front": "Which craniopharyngioma type is more common in adults and usually solid without calcification?",
-        "back": "Papillary craniopharyngioma.",
-        "page": 4
-      },
-      {
-        "front": "What microscopic structure is seen in papillary craniopharyngioma?",
-        "back": "Papillary structures lined by stratified squamous epithelium around central fibrovascular cores.",
-        "page": 5
-      },
-      {
-        "front": "What clinical effect results from a craniopharyngioma pressing on the optic chiasm?",
-        "back": "Visual field defects.",
-        "page": 5
-      },
-      {
-        "front": "Which cranial nerve is affected by pressure in the cavernous sinus by craniopharyngioma?",
-        "back": "Cranial nerve VI (abducens nerve), leading to abducens nerve palsy.",
-        "page": 5
-      }
-    ],
-    "mcqs": [
-      {
-        "question": "A 30-year-old patient presents with severe polyuria, dilute urine with low specific gravity, and hypernatremia following head trauma. Which mechanism best explains these findings?",
-        "options": [
-          "Excessive renal resistance to vasopressin",
-          "Ectopic secretion of ADH from a pulmonary tumor",
-          "Absent or low release of antidiuretic hormone from the posterior pituitary",
-          "Increased sensitivity of the collecting ducts to circulating vasopressin"
-        ],
-        "correctIndex": 2,
-        "explanation": "The patient exhibits central diabetes insipidus, which is caused by absent or low ADH release following brain injury or trauma, leading to free water loss and hypernatremia.",
-        "page": 1
-      },
-      {
-        "question": "A patient with small-cell lung carcinoma presents with oliguria, concentrated urine, and severe hyponatremia. What is the underlying hormonal derangement?",
-        "options": [
-          "Deficient secretion of antidiuretic hormone",
-          "Excessive release of antidiuretic hormone",
-          "Renal unresponsiveness to normal vasopressin levels",
-          "Complete destruction of the anterior pituitary gland"
-        ],
-        "correctIndex": 1,
-        "explanation": "Small-cell lung carcinoma can cause SIADH through paraneoplastic secretion, resulting in excessive ADH release, water retention, oliguria, and hyponatremia.",
-        "page": 2
-      },
-      {
-        "question": "Which of the following medications is specifically noted in the lecture as a trigger for vasopressin release leading to SIADH?",
-        "options": [
-          "Furosemide",
-          "Carbamazepine",
-          "Desmopressin",
-          "Hydrochlorothiazide"
-        ],
-        "correctIndex": 1,
-        "explanation": "Carbamazepine and SSRIs are explicitly listed as drugs that lead to increased vasopressin release and subsequent SIADH.",
-        "page": 2
-      },
-      {
-        "question": "A 10-year-old child presents with hypopituitarism and a suprasellar tumor containing thick brownish-yellow machinery oil-like fluid and prominent calcifications. What is the most likely diagnosis?",
-        "options": [
-          "Papillary craniopharyngioma",
-          "Adamantinomatous craniopharyngioma",
-          "Pituitary adenoma",
-          "Small-cell lung carcinoma"
-        ],
-        "correctIndex": 1,
-        "explanation": "Adamantinomatous craniopharyngioma is common in children, cystic with machinery-oil fluid, calcified, and is the most common cause of childhood hypopituitarism.",
-        "page": 3
-      },
-      {
-        "question": "During microscopy of a pediatric suprasellar brain tumor, a pathologist observes nests of keratinizing stratified squamous epithelium with basal palisading and loose stellate cells. What tumor is this?",
-        "options": [
-          "Papillary craniopharyngioma",
-          "Adamantinomatous craniopharyngioma",
-          "Pituitary carcinoma",
-          "Adamantinoma of the jaw"
-        ],
-        "correctIndex": 1,
-        "explanation": "These are the classic microscopic features of adamantinomatous craniopharyngioma, resembling adamantinoma of the jaw.",
-        "page": 3
-      },
-      {
-        "question": "A 70-year-old patient is diagnosed with a solid suprasellar tumor lacking calcifications. Biopsy reveals fibrovascular cores lined by stratified squamous epithelium. What is the diagnosis?",
-        "options": [
-          "Adamantinomatous craniopharyngioma",
-          "Papillary craniopharyngioma",
-          "Central diabetes insipidus",
-          "Pituitary adenoma"
-        ],
-        "correctIndex": 1,
-        "explanation": "Papillary craniopharyngioma is more common in adults, solid, lacks calcification, and displays papillary structures with fibrovascular cores lined by stratified squamous epithelium.",
-        "page": 4
-      },
-      {
-        "question": "A patient with a craniopharyngioma develops double vision and an inability to laterally gaze with one eye due to nerve compression within the cavernous sinus. Which nerve is involved?",
-        "options": [
-          "Optic nerve (CN II)",
-          "Oculomotor nerve (CN III)",
-          "Abducens nerve (CN VI)",
-          "Trigeminal nerve (CN V)"
-        ],
-        "correctIndex": 2,
-        "explanation": "Craniopharyngioma pressure in the cavernous sinus leads to cranial nerve six abnormalities, resulting in abducens nerve palsy.",
-        "page": 5
-      },
-      {
-        "question": "What is the primary embryonic remnant source from which craniopharyngiomas develop?",
-        "options": [
-          "Rathke pouch",
-          "Neuroectoderm",
-          "Neural crest",
-          "Endoderm of the foregut"
-        ],
-        "correctIndex": 0,
-        "explanation": "Craniopharyngiomas are benign tumors derived from Rathke pouch remnants of oral ectoderm.",
-        "page": 3
-      },
-      {
-        "question": "If a patient presents with polyuria and hypernatremia, and laboratory testing reveals normal ADH levels but failure of the kidneys to concentrate urine, how is this classified?",
-        "options": [
-          "Central diabetes insipidus",
-          "Nephrogenic diabetes insipidus",
-          "Syndrome of inappropriate ADH secretion",
-          "Paraneoplastic syndrome"
-        ],
-        "correctIndex": 1,
-        "explanation": "Nephrogenic diabetes insipidus is characterized by normal ADH secretion coupled with renal unresponsiveness to the hormone.",
-        "page": 2
-      },
-      {
-        "question": "Which clinical manifestation is directly caused by a craniopharyngioma compressing the hypothalamus?",
-        "options": [
-          "Abducens nerve palsy",
-          "Hypothalamic syndrome",
-          "Visual field defects",
-          "Hyponatremia"
-        ],
-        "correctIndex": 1,
-        "explanation": "Pressure on the hypothalamus by the tumor directly leads to hypothalamic syndrome.",
-        "page": 5
-      }
-    ],
-    "clinicalCase": {
-      "stem": "An 8-year-old boy is brought to the pediatric clinic by his parents complaining of persistent severe thirst, drinking enormous amounts of water, and waking up multiple times at night to urinate. His medical history notes a surgical resection of a benign brain lesion 6 months ago. Laboratory investigations reveal serum sodium of 152 mEq/L and high serum osmolality, alongside very dilute urine with a low specific gravity.",
-      "questions": [
-        {
-          "question": "What is the most likely diagnosis for this patient's water balance disorder?",
-          "answer": "Central diabetes insipidus."
-        },
-        {
-          "question": "What is the underlying pathophysiological cause of this condition based on his history?",
-          "answer": "Absent or low ADH release resulting from prior brain surgery."
-        },
-        {
-          "question": "What specific electrolyte and fluid balance abnormalities are expected in his blood work?",
-          "answer": "Hypernatremia and increased serum osmolality due to free water loss from polyuria."
-        }
-      ],
-      "pages": [
-        1
-      ],
-      "label": "AI-generated practice case"
-    }
-  },
-  "coverage": {
-    "pages": [
-      {
-        "page": 1,
-        "status": "explained",
-        "sectionTitles": [
-          "Posterior Pituitary Syndromes"
-        ]
-      },
-      {
-        "page": 2,
-        "status": "explained",
-        "sectionTitles": [
-          "Posterior Pituitary Syndromes"
-        ]
-      },
-      {
-        "page": 3,
-        "status": "explained",
-        "sectionTitles": [
-          "Craniopharyngioma"
-        ]
-      },
-      {
-        "page": 4,
-        "status": "explained",
-        "sectionTitles": [
-          "Craniopharyngioma"
-        ]
-      },
-      {
-        "page": 5,
-        "status": "explained",
-        "sectionTitles": [
-          "Craniopharyngioma"
-        ]
-      }
-    ],
-    "explained": 5,
-    "warned": 0,
-    "missing": 0,
-    "clampedPages": 0,
-    "figureCheck": {
-      "checked": 0,
-      "missingLabels": []
-    },
-    "arabicGloss": {
-      "turns": 22,
-      "glossedTurns": 4,
-      "inBand": true
-    }
+  "finishedAt": "2026-12-28T11:44:37.000Z",
+  "requests": 0,
+  "usage": {
+   "inputTokens": 0,
+   "outputTokens": 0,
+   "thoughtTokens": 0
   }
+ },
+ "sections": [
+  {
+   "title": "Posterior pituitary syndromes: ADH and central diabetes insipidus",
+   "pages": [
+    1
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "المحاضرة دي في أمراض الغدة النخامية، وفيها هدفين: إنك تعرف متلازمات النخامية الخلفية، وتوصف ورم القحف البلعومي.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "text": "متلازمات النخامية الخلفية المهمة سريريًا كلها بتدور حوالين الهرمون المانع لإدرار البول، اللي بنسميه ADH، يا إما نقص في إفرازه يا إما زيادة.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "text": "ووظيفته الطبيعية إيه بالظبط؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "text": "في التركيز الفسيولوجي الطبيعي، بيزوّد إعادة امتصاص الماء من الأنابيب الجامعة في الكلى، فيركّز البول ويحافظ على الماء اللي في الجسم. يعني شغله إنه يمسك الماء مش إنه يطلّعه.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "text": "فلو قل، البول هيبقى كتير ومخفف؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالظبط، وده اسمه السكري الكاذب المركزي. سببه إن إفراز ال ADH من النخامية الخلفية غايب أو قليل، فالكلى مش واخدة الأمر إنها ترجّع الماء.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "text": "والأسباب: نص الحالات مجهولة السبب، وفيه حالات تخريب للنخامية الخلفية بالجراحة أو الأشعة أو إصابة الراس، أو أورام أولية زي ورم القحف البلعومي، أو أورام منتشرة زي سرطان الثدي، أو أمراض حبيبية زي الساركويد، أو عدوى زي السل.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "text": "والأعراض بتظهر إزاي؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "text": "بوال بكميات كبيرة من بول مخفف وكثافة نوعية واطية، لأن الكلية مش قادرة ترجّع الماء. وبالتالي الصوديوم والأسمولية في الدم بيعلى، وده فرط صوديوم، ومعاه جفاف وعطش شديد.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "text": "وليه الصوديوم بيعلى؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأن الماء الحر بيتفقد في البول بكميات كبيرة، فالصوديوم بيفضل في الدم من غير الماء اللي كان بيخففه، فتركيزه يعلى. والجسم بيحاول يعوّض بالعطش، فالمريض بيشرب كميات كبيرة، وده اللي بنسميه العطش الشديد.",
+     "page": 1
+    }
+   ],
+   "keyPoints": [
+    "Posterior pituitary syndromes are disorders of ADH: too little in central diabetes insipidus, too much in SIADH.",
+    "At physiological concentration ADH increases water reabsorption from the renal collecting ducts.",
+    "Central diabetes insipidus: absent or low ADH release, from idiopathic causes, surgery, radiation, head injury, tumours, granulomatous disease or infection.",
+    "It gives polyuria with dilute urine and low specific gravity, hypernatraemia, dehydration, thirst and polydipsia."
+   ],
+   "questions": [
+    {
+     "question": "What is the electrolyte abnormality of central diabetes insipidus and why?",
+     "answer": "Hypernatraemia, because free water is lost in the urine and sodium is left concentrated in the blood.",
+     "page": 1
+    },
+    {
+     "question": "What proportion of central diabetes insipidus is idiopathic?",
+     "answer": "Half of the cases.",
+     "page": 1
+    }
+   ],
+   "audio": null
+  },
+  {
+   "title": "Nephrogenic diabetes insipidus and SIADH",
+   "pages": [
+    2
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "قبل ما نسيب السكري الكاذب، فيه نوع تاني لازم تفرقه. النوع الكلوي المنشأ، وفيه إفراز ال ADH طبيعي، بس الكلية نفسها مش مستجيبة، يعني فيه مقاومة كلوية للهرمون.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "text": "يبقى التحليل هو اللي يفرّق بينهم؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه. لو الهرمون طبيعي والكلية مش بتستجيب، تبقى المشكلة في الكلية مش في النخامية، وده الفرق العملي اللي بيميز الحالتين عن بعض.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "text": "وبعدها الحالة المعاكسة: متلازمة إفراز ال ADH غير المناسب، وسببها زيادة إفرازه مش نقصه.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "text": "وأسبابها: متلازمة جانب ورمية، والورم بيطلع ال ADH بنفسه، وأشهرها سرطان الرئة صغير الخلايا. وأمراض الجهاز العصبي المركزي زي التهاب السحايا والتهاب الدماغ وخراج المخ، والنزيف زي تحت الجافية وتحت العنكبوتية.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "text": "وفيه أسباب رئوية كمان؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه: السل والربو وخراج الرئة والالتهاب الرئوي، والسبب إن نقص الأكسجين بيحفّز إفراز ال ADH. وأخيرًا الأدوية، وأشهرها carbamazepine.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "text": "وطيب إيه اللي يجمع الأسباب دي كلها؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "text": "إن كل الطرق دي بتصب في نفس النقطة. الأدوية زي carbamazepine و amitriptyline و morphine، وكمان الـ SSRIs، اللي هي مثبطات إعادة امتصاص serotonin، وإصابة المخ الأولية زي التهاب السحايا والنزيف تحت العنكبوتية، والعدوى زي الالتهاب الرئوي وخراج المخ، والورم الخبيث زي سرطان الرئة صغير الخلايا. كلهم في الآخر بيزوّدوا إفراز vasopressin.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "text": "والأعراض؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "text": "قلة بول، وبول قليل ومركّز، لأن الماء بيتحجز. ونقص صوديوم في الدم، لأن الصوديوم بيتخفف بالماء المحتجز. والاختصار اللي يساعدك إن الصوديوم دايمًا ناقص هنا، وده نفسه أول حروف اسم المتلازمة بالإنجليزي.",
+     "page": 2
+    }
+   ],
+   "keyPoints": [
+    "Nephrogenic diabetes insipidus: normal ADH secretion with kidneys that do not respond.",
+    "SIADH: excessive ADH release from ectopic tumour production, CNS disease, lung disease or drugs.",
+    "Figure 1 shows drugs, primary brain injury, infection and malignancy all driving vasopressin up.",
+    "SIADH gives oliguria with concentrated urine and hyponatraemia from dilution."
+   ],
+   "questions": [
+    {
+     "question": "What malignancy is a classic paraneoplastic cause of SIADH?",
+     "answer": "Small cell carcinoma of the lung.",
+     "page": 2
+    },
+    {
+     "question": "How do the urine findings of SIADH differ from central diabetes insipidus?",
+     "answer": "SIADH gives small volumes of concentrated urine; central diabetes insipidus gives large volumes of dilute urine.",
+     "page": 2
+    }
+   ],
+   "audio": null
+  },
+  {
+   "title": "Craniopharyngioma: origin, age distribution and the adamantinomatous type",
+   "pages": [
+    3
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الجزء التاني من المحاضرة هو ورم القحف البلعومي. ورم حميد أصله بقايا كيس راتكه من الأديم الظاهر للفم، ومكانه عادة فوق السرج التركي، وممكن ينزل لتحت ويهد النخامية.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "text": "وممكن ينزل لحد فين؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "text": "لحد ما يوصل للنخامية ويهدها، وده اللي يفسّر ليه الورم حميد في نسجه لكن خطير في مكانه. وقربه من التصالب البصري وتحت المهاد هو اللي بيعمل أغلب الأعراض.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "text": "وتوزيعه العمري ذو قمتين. قمة في الأطفال من خمسة لخمستاشر سنة، وفيهم هو أشهر سبب لقصور النخامية. وقمة تانية في الكبار فوق خمسة وستين سنة.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "text": "وفيه أنواع للورم؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، النوع الأول هو المنشوري المينائي، وهو الشائع في الأطفال. شكله الكلي: مغلّف بكبسولة، وكيسي، وجواه سائل لزج أصفر بني شبه زيت الماكينة، والسبب فيه cholesterol والنزيف، والتكلس فيه شائع جدًا.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "text": "وتحت الميكروسكوب بيبان إيه؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "text": "بيشبه المنشوري المينائي بتاع الفك، وده سبب اسمه. بيتكوّن من أعشاش من ظهارة حرشفية مطبقة متقرنة، ومعاها تراص قاعدي للخلايا اللي بيبطّن الكيس، وخلايا نجمية سائبة في المركز.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "text": "وشكله الكلي في العينة بيبان إزاي؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "text": "بيبان كيس جوه نسيج المخ، وجواه السائل اللي وصفناه. وشكله الكلي مع شكله تحت الميكروسكوب هو اللي يخليك تشك في النوع ده عند طفل.",
+     "page": 3
+    }
+   ],
+   "keyPoints": [
+    "Craniopharyngioma is a benign tumour from Rathke pouch remnants of oral ectoderm, above the sella turcica, able to extend down and destroy the pituitary.",
+    "Bimodal age distribution: children five to fifteen, where it is the commonest cause of hypopituitarism, and adults over sixty five.",
+    "Adamantinomatous type is common in children: capsulated, cystic, brownish-yellow machinery-oil fluid from cholesterol and haemorrhage, calcification common.",
+    "Microscopically it resembles adamantinoma of the jaw: keratinizing stratified squamous epithelium with basal palisading and loose stellate cells in the centre."
+   ],
+   "questions": [
+    {
+     "question": "What fluid fills the cyst of an adamantinomatous craniopharyngioma?",
+     "answer": "Thick brownish-yellow machinery-oil-like fluid, from cholesterol and haemorrhage.",
+     "page": 3
+    },
+    {
+     "question": "Why is craniopharyngioma dangerous although benign?",
+     "answer": "Because of its site: it presses on the optic chiasm and hypothalamus and can destroy the pituitary.",
+     "page": 3
+    }
+   ],
+   "audio": null
+  },
+  {
+   "title": "Microscopy of the adamantinomatous type and the papillary type",
+   "pages": [
+    4
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "لو حطيت النوع ده تحت الميكروسكوب، بتلاقي تلات حاجات مع بعض: ظهارة حرشفية مطبقة متقرنة على السطح، وخلايا قاعدية متراصة تحتها، وخلايا سائبة في المركز.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "text": "يعني التلاتة دول بصمة النوع ده؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، ولو شفتهم مع طفل وسائل زيتي وتكلس، تبقى عرفت النوع من غير أي شك.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "text": "النوع التاني هو الحليمي، وأشهر في الكبار. شكله الكلي غالبًا صلب، ومفيش فيه تكلس.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "text": "وتحت الميكروسكوب؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "text": "تراكيب حليمية مبطنة بظهارة حرشفية مطبقة، وجواها نوى ليفية وعائية في المركز. يعني الظهارة على السطح، والنواة الوعائية جوه الحلمة.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "text": "وشكله الكلي بيفرق إزاي؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "text": "كتلة صلبة من غير التكلس اللي شفناه في النوع الأول. والفرق العملي بين الاتنين في سن المريض، وفي إن الأول كيسي ومتكلس والتاني صلب من غير تكلس.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "text": "طب لو الاتنين في نفس السن؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "text": "ساعتها الشكل هو اللي يحكم. الكيسي بالسائل الزيتي والتكلس والتراص القاعدي يوديك للنوع المنشوري المينائي، والصلب من غير تكلس بالحلمات والنوى الوعائية يوديك للحليمي.",
+     "page": 4
+    }
+   ],
+   "keyPoints": [
+    "Figure 2 labels the keratinizing stratified squamous epithelium, the basal palisading and the loose cells in the centre.",
+    "Papillary craniopharyngioma is common in adults, usually solid, with no calcification.",
+    "Microscopically it shows papillary structures lined by stratified squamous epithelium around central fibrovascular cores.",
+    "Age and gross appearance separate the two types; when they overlap, the histology decides."
+   ],
+   "questions": [
+    {
+     "question": "Which craniopharyngioma type is solid with no calcification?",
+     "answer": "The papillary type, common in adults.",
+     "page": 4
+    },
+    {
+     "question": "What lines a papilla in the papillary type?",
+     "answer": "Stratified squamous epithelium around a central fibrovascular core.",
+     "page": 4
+    }
+   ],
+   "audio": null
+  },
+  {
+   "title": "Clinical effects of craniopharyngioma",
+   "pages": [
+    5
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الحلمات في النوع الحليمي تحت الميكروسكوب: الظهارة الحرشفية المطبقة على السطح، والنواة الليفية الوعائية جواها. والاتنين هما اللي بيميزوا النوع ده عن الأول.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "text": "وآثار الورم على المريض؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "text": "أربع حاجات بالترتيب. الأول: ضغط على التصالب البصري، وده بيعمل نقص في مجال الإبصار.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "text": "التاني: تأثير على الأعصاب اللي جوه الجيب الكهفي. وأهمها العصب القحفي السادس، فبيحصل شلل في العصب المبعد، والمريض بيلاقي صعوبة في تحريك العين للجنب.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "text": "والتالت والرابع؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "text": "التالت: ضغط على تحت المهاد، فبيحصل متلازمة تحت المهاد، يعني فقدان في وظايفها. والرابع: هد النخامية، فبيحصل قصور نخامية، وممكن يظهر في صورة سكري كاذب أو تأخر نمو في الأطفال.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "text": "يعني الأعراض كلها من الضغط مش من الورم نفسه؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "text": "أغلبها من الضغط على اللي جنبه، وده اللي يخلي الأربع نقط دول مرتبطين بمكان الورم مش بحجمه. ولو الورم كبر ناحية التصالب البصري، هتلاقي شكوى النظر، ولو ناحية تحت المهاد، هتلاقي أعراض المتلازمة.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "text": "والخلاصة اللي أخرج بيها؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "text": "إن الورم حميد في نسجه لكن خطير في مكانه، لأن مكانه بين التصالب البصري وتحت المهاد والنخامية، وكل عرض من الأربعة بيرجع لمكان واحد من التلاتة دول.",
+     "page": 5
+    }
+   ],
+   "keyPoints": [
+    "Figure 4 labels papillae lined by stratified squamous epithelium and the fibrovascular core.",
+    "Pressure on the optic chiasm gives a visual field defect.",
+    "Pressure on cranial nerve six in the cavernous sinus gives abducens palsy.",
+    "Pressure on the hypothalamus gives hypothalamic syndrome; destruction of the pituitary gives hypopituitarism, such as diabetes insipidus or growth retardation in children."
+   ],
+   "questions": [
+    {
+     "question": "Which nerve is affected by pressure within the cavernous sinus?",
+     "answer": "Cranial nerve six, the abducens nerve, giving abducens palsy.",
+     "page": 5
+    },
+    {
+     "question": "What does pituitary destruction by the tumour cause?",
+     "answer": "Hypopituitarism, for example diabetes insipidus or growth retardation in children.",
+     "page": 5
+    }
+   ],
+   "audio": null
+  }
+ ],
+ "terms": [
+  {
+   "en": "polydipsia",
+   "ar": "العطش الشديد",
+   "simpleDefinition": "Excessive thirst leading to high fluid intake.",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "renal collecting ducts",
+   "ar": "الأنابيب الجامعة في الكلى",
+   "simpleDefinition": "The final part of the kidney nephron that concentrates urine.",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "sella turcica",
+   "ar": "السرج التركي",
+   "simpleDefinition": "The bony depression where the pituitary gland sits.",
+   "confidence": "high",
+   "page": 3
+  },
+  {
+   "en": "Antidiuretic hormone",
+   "ar": "الهرمون المانع لإدرار البول",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "ADH",
+   "ar": "الهرمون المانع لإدرار البول",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "Central diabetes insipidus",
+   "ar": "مرض السكري الكاذب المركزي",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "polyuria",
+   "ar": "بوال",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "hypernatremia",
+   "ar": "فرط صوديوم الدم",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "nephrogenic diabetes insipidus",
+   "ar": "مرض السكري الكاذب الكلوي المنشأ",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "Syndrome of inappropriate ADH secretion",
+   "ar": "متلازمة إفراز الهرمون المضاد لإدرار البول غير الملائم",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "SIADH",
+   "ar": "متلازمة إفراز الهرمون المضاد لإدرار البول غير الملائم",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "paraneoplastic syndrome",
+   "ar": "متلازمة مصاحبة للورم",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "meningitis",
+   "ar": "التهاب السحايا",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "encephalitis",
+   "ar": "التهاب الدماغ",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "brain hemorrhage",
+   "ar": "نزيف الدماغ",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "Carbamazepine",
+   "ar": "كاربابامازيبين",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "vasopressin",
+   "ar": "فازوبريسين",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "SSRIs",
+   "ar": "مسببات امتصاص السيروتونين الانتقائية",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "pneumonia",
+   "ar": "التهاب رئوي",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "oliguria",
+   "ar": "قلة البول",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "hyponatremia",
+   "ar": "نقص صوديوم الدم",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "craniopharyngioma",
+   "ar": "ورم القحف البلعومي",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "hypopituitarism",
+   "ar": "قصور النخامية",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "adamantinomatous craniopharyngioma",
+   "ar": "ورم القحف البلعومي المنشوري المينائي",
+   "simpleDefinition": "",
+   "confidence": "low",
+   "page": 1
+  },
+  {
+   "en": "adamantinoma",
+   "ar": "الورم المنشوري المينائي",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "squamous epithelium",
+   "ar": "ظهارة حرشفية",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "papillary craniopharyngioma",
+   "ar": "ورم القحف البلعومي الحليمي",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "optic chiasm",
+   "ar": "تصالب بصري",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "cavernous sinus",
+   "ar": "الجيب الكهفي",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "abducens nerve palsy",
+   "ar": "شلل العصب المبعد",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "hypothalamic syndrome",
+   "ar": "متلازمة تحت المهاد",
+   "simpleDefinition": "",
+   "confidence": "high",
+   "page": 1
+  }
+ ],
+ "warnings": [],
+ "synthesis": {
+  "overview": "This lecture covers posterior pituitary syndromes and craniopharyngioma. Posterior pituitary disorders focus on Antidiuretic hormone (ADH) abnormalities, contrasting central diabetes insipidus (caused by deficient ADH release, leading to polyuria, dilute urine, and hypernatremia) with SIADH (caused by excessive ADH release from ectopic sources, CNS disorders, or drugs, leading to oliguria and hyponatremia). The second part details craniopharyngioma, a benign tumor derived from Rathke pouch remnants with a bimodal age distribution. It contrasts the adamantinomatous type (common in children, cystic with machinery-oil fluid, calcification, and keratinizing stratified squamous epithelium with basal palisading) with the papillary type (common in adults, solid without calcification, and featuring fibrovascular cores lined by stratified squamous epithelium). Clinical effects include visual field defects from optic chiasm pressure, abducens nerve palsy, hypothalamic syndrome, and hypopituitarism.",
+  "mindMap": "- Posterior Pituitary Syndromes\n  - Central Diabetes Insipidus\n    - Definition: Absent or low ADH release\n    - Causes: Idiopathic, brain surgery, radiation, head injury, tumors, tuberculosis\n    - Manifestations: Polyuria, dilute urine, low specific gravity, hypernatremia, thirst, polydipsia\n  - Nephrogenic Diabetes Insipidus\n    - Definition: Normal ADH secretion but kidneys are unresponsive\n  - SIADH (Syndrome of Inappropriate ADH Secretion)\n    - Definition: Excessive ADH release\n    - Causes: Small-cell lung carcinoma, CNS disorders (meningitis, encephalitis, brain hemorrhage), pulmonary diseases, drugs (Carbamazepine, SSRIs)\n    - Manifestations: Oliguria, concentrated urine, hyponatremia\n- Craniopharyngioma\n  - Overview\n    - Origin: Rathke pouch remnants of oral ectoderm above sella turcica\n    - Bimodal age distribution: Children (5-15 years) and adults (>65 years)\n  - Adamantinomatous Craniopharyngioma\n    - Common in children, most common cause of hypopituitarism in children\n    - Gross: Capsulated, cystic, brownish-yellow machinery oil-like fluid, calcification common\n    - Microscopic: Keratinizing stratified squamous epithelium, basal palisading, loose stellate cells in center\n  - Papillary Craniopharyngioma\n    - Common in adults\n    - Gross: Solid, no calcification\n    - Microscopic: Papillary structures lined by stratified squamous epithelium around central fibrovascular cores\n  - Clinical Effects\n    - Optic chiasm pressure: Visual field defects\n    - Cavernous sinus pressure: Abducens nerve palsy (cranial nerve VI)\n    - Hypothalamus pressure: Hypothalamic syndrome\n    - Pituitary destruction: Hypopituitarism",
+  "glossary": [
+   {
+    "en": "polydipsia",
+    "ar": "العطش الشديد",
+    "simpleDefinition": "Excessive thirst leading to high fluid intake.",
+    "confidence": "high",
+    "pages": [
+     1
+    ]
+   },
+   {
+    "en": "renal collecting ducts",
+    "ar": "الأنابيب الجامعة في الكلى",
+    "simpleDefinition": "The final part of the kidney nephron that concentrates urine.",
+    "confidence": "high",
+    "pages": [
+     1
+    ]
+   },
+   {
+    "en": "sella turcica",
+    "ar": "السرج التركي",
+    "simpleDefinition": "The bony depression where the pituitary gland sits.",
+    "confidence": "high",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "en": "Antidiuretic hormone",
+    "ar": "الهرمون المانع لإدرار البول",
+    "simpleDefinition": "Hormone that helps renal collecting ducts reabsorb water.",
+    "confidence": "high",
+    "pages": [
+     1
+    ]
+   },
+   {
+    "en": "Central diabetes insipidus",
+    "ar": "مرض السكري الكاذب المركزي",
+    "simpleDefinition": "Condition caused by absent or low ADH release.",
+    "confidence": "high",
+    "pages": [
+     1
+    ]
+   },
+   {
+    "en": "polyuria",
+    "ar": "بوال",
+    "simpleDefinition": "Production of large volumes of dilute urine.",
+    "confidence": "high",
+    "pages": [
+     1
+    ]
+   },
+   {
+    "en": "hypernatremia",
+    "ar": "فرط صوديوم الدم",
+    "simpleDefinition": "Increased serum sodium and osmolality.",
+    "confidence": "high",
+    "pages": [
+     1
+    ]
+   },
+   {
+    "en": "nephrogenic diabetes insipidus",
+    "ar": "مرض السكري الكاذب الكلوي المنشأ",
+    "simpleDefinition": "Condition with normal ADH secretion but unresponsive kidneys.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "Syndrome of inappropriate ADH secretion",
+    "ar": "متلازمة إفراز الهرمون المضاد لإدرار البول غير الملائم",
+    "simpleDefinition": "Condition resulting from excessive ADH release.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "paraneoplastic syndrome",
+    "ar": "متلازمة مصاحبة للورم",
+    "simpleDefinition": "Syndrome caused by cancer-associated ectopic hormone production.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "meningitis",
+    "ar": "التهاب السحايا",
+    "simpleDefinition": "Infection and inflammation of the meninges.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "encephalitis",
+    "ar": "التهاب الدماغ",
+    "simpleDefinition": "Inflammation of the brain tissue.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "brain hemorrhage",
+    "ar": "نزيف الدماغ",
+    "simpleDefinition": "Bleeding within the brain tissue.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "Carbamazepine",
+    "ar": "كاربابامازيبين",
+    "simpleDefinition": "A medication known to trigger ADH release.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "vasopressin",
+    "ar": "فازوبريسين",
+    "simpleDefinition": "Alternative name for antidiuretic hormone.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "SSRIs",
+    "ar": "مسببات امتصاص السيروتونين الانتقائية",
+    "simpleDefinition": "Selective serotonin reuptake inhibitors linked to ADH release.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "pneumonia",
+    "ar": "التهاب رئوي",
+    "simpleDefinition": "Infectious disease of the lungs triggering ADH release.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "oliguria",
+    "ar": "قلة البول",
+    "simpleDefinition": "Production of small volumes of concentrated urine.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "hyponatremia",
+    "ar": "نقص صوديوم الدم",
+    "simpleDefinition": "Low serum sodium due to water retention and dilution.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "craniopharyngioma",
+    "ar": "ورم القحف البلعومي",
+    "simpleDefinition": "Benign tumor derived from Rathke pouch remnants above the sella turcica.",
+    "confidence": "high",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "en": "hypopituitarism",
+    "ar": "قصور النخامية",
+    "simpleDefinition": "Deficiency of pituitary hormone production.",
+    "confidence": "high",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "en": "adamantinomatous craniopharyngioma",
+    "ar": "ورم القحف البلعومي المنشوري المينائي",
+    "simpleDefinition": "Cystic craniopharyngioma type with machinery-oil fluid common in children.",
+    "confidence": "low",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "en": "adamantinoma",
+    "ar": "الورم المنشوري المينائي",
+    "simpleDefinition": "A jaw tumor whose histologic pattern resembles adamantinomatous craniopharyngioma.",
+    "confidence": "high",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "en": "squamous epithelium",
+    "ar": "ظهارة حرشفية",
+    "simpleDefinition": "Flat epithelial cell lining seen in craniopharyngiomas.",
+    "confidence": "high",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "en": "papillary craniopharyngioma",
+    "ar": "ورم القحف البلعومي الحليمي",
+    "simpleDefinition": "Solid craniopharyngioma type with fibrovascular cores common in adults.",
+    "confidence": "high",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "en": "optic chiasm",
+    "ar": "تصالب بصري",
+    "simpleDefinition": "Neural structure compressed by tumors causing visual defects.",
+    "confidence": "high",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "en": "cavernous sinus",
+    "ar": "الجيب الكهفي",
+    "simpleDefinition": "Venous structure containing cranial nerves near the sella.",
+    "confidence": "high",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "en": "abducens nerve palsy",
+    "ar": "شلل العصب المبعد",
+    "simpleDefinition": "Cranial nerve VI injury leading to eye movement abnormalities.",
+    "confidence": "high",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "en": "hypothalamic syndrome",
+    "ar": "متلازمة تحت المهاد",
+    "simpleDefinition": "Syndrome resulting from tumor pressure on the hypothalamus.",
+    "confidence": "high",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is the primary function of normal Antidiuretic hormone (ADH)?",
+    "back": "Helps the renal collecting ducts reabsorb water to concentrate urine.",
+    "page": 1
+   },
+   {
+    "front": "What causes central diabetes insipidus?",
+    "back": "Absent or low ADH release.",
+    "page": 1
+   },
+   {
+    "front": "What percentage of central diabetes insipidus cases are idiopathic?",
+    "back": "Fifty percent.",
+    "page": 1
+   },
+   {
+    "front": "What are the clinical manifestations of central diabetes insipidus?",
+    "back": "Polyuria with low specific gravity, hypernatremia, dehydration, thirst, and polydipsia.",
+    "page": 1
+   },
+   {
+    "front": "How does nephrogenic diabetes insipidus differ from central diabetes insipidus regarding ADH?",
+    "back": "ADH secretion is normal, but the kidneys are unresponsive to it.",
+    "page": 2
+   },
+   {
+    "front": "What does SIADH stand for?",
+    "back": "Syndrome of inappropriate ADH secretion.",
+    "page": 2
+   },
+   {
+    "front": "What malignancy is a classic paraneoplastic cause of SIADH?",
+    "back": "Small-cell lung carcinoma.",
+    "page": 2
+   },
+   {
+    "front": "Name two classes of drugs mentioned that can trigger SIADH.",
+    "back": "Carbamazepine and SSRIs.",
+    "page": 2
+   },
+   {
+    "front": "What is the mnemonic phrase given to remember SIADH blood findings?",
+    "back": "Sodium Is Always Decreased Here (hyponatremia).",
+    "page": 2
+   },
+   {
+    "front": "What embryonic structure is the origin of craniopharyngioma?",
+    "back": "Rathke pouch remnants of oral ectoderm.",
+    "page": 3
+   },
+   {
+    "front": "Where is a craniopharyngioma anatomically located?",
+    "back": "Above the sella turcica.",
+    "page": 3
+   },
+   {
+    "front": "What is the age distribution of craniopharyngioma?",
+    "back": "Bimodal: one peak in children aged 5-15 years, and a second peak in adults over 65 years.",
+    "page": 3
+   },
+   {
+    "front": "What is the most common cause of hypopituitarism in children?",
+    "back": "Craniopharyngioma.",
+    "page": 3
+   },
+   {
+    "front": "What fluid is typically found inside the cysts of adamantinomatous craniopharyngioma?",
+    "back": "Thick brownish-yellow machinery oil-like fluid due to cholesterol and hemorrhage.",
+    "page": 3
+   },
+   {
+    "front": "What feature is very common grossly in adamantinomatous craniopharyngioma?",
+    "back": "Calcification.",
+    "page": 3
+   },
+   {
+    "front": "What histological features characterize adamantinomatous craniopharyngioma?",
+    "back": "Nests of keratinizing stratified squamous epithelium with basal palisading and loose stellate cells in the center.",
+    "page": 3
+   },
+   {
+    "front": "Which craniopharyngioma type is more common in adults and usually solid without calcification?",
+    "back": "Papillary craniopharyngioma.",
+    "page": 4
+   },
+   {
+    "front": "What microscopic structure is seen in papillary craniopharyngioma?",
+    "back": "Papillary structures lined by stratified squamous epithelium around central fibrovascular cores.",
+    "page": 5
+   },
+   {
+    "front": "What clinical effect results from a craniopharyngioma pressing on the optic chiasm?",
+    "back": "Visual field defects.",
+    "page": 5
+   },
+   {
+    "front": "Which cranial nerve is affected by pressure in the cavernous sinus by craniopharyngioma?",
+    "back": "Cranial nerve VI (abducens nerve), leading to abducens nerve palsy.",
+    "page": 5
+   }
+  ],
+  "mcqs": [
+   {
+    "question": "A 30-year-old patient presents with severe polyuria, dilute urine with low specific gravity, and hypernatremia following head trauma. Which mechanism best explains these findings?",
+    "options": [
+     "Excessive renal resistance to vasopressin",
+     "Ectopic secretion of ADH from a pulmonary tumor",
+     "Absent or low release of antidiuretic hormone from the posterior pituitary",
+     "Increased sensitivity of the collecting ducts to circulating vasopressin"
+    ],
+    "correctIndex": 2,
+    "explanation": "The patient exhibits central diabetes insipidus, which is caused by absent or low ADH release following brain injury or trauma, leading to free water loss and hypernatremia.",
+    "page": 1
+   },
+   {
+    "question": "A patient with small-cell lung carcinoma presents with oliguria, concentrated urine, and severe hyponatremia. What is the underlying hormonal derangement?",
+    "options": [
+     "Deficient secretion of antidiuretic hormone",
+     "Excessive release of antidiuretic hormone",
+     "Renal unresponsiveness to normal vasopressin levels",
+     "Complete destruction of the anterior pituitary gland"
+    ],
+    "correctIndex": 1,
+    "explanation": "Small-cell lung carcinoma can cause SIADH through paraneoplastic secretion, resulting in excessive ADH release, water retention, oliguria, and hyponatremia.",
+    "page": 2
+   },
+   {
+    "question": "Which of the following medications is specifically noted in the lecture as a trigger for vasopressin release leading to SIADH?",
+    "options": [
+     "Furosemide",
+     "Carbamazepine",
+     "Desmopressin",
+     "Hydrochlorothiazide"
+    ],
+    "correctIndex": 1,
+    "explanation": "Carbamazepine and SSRIs are explicitly listed as drugs that lead to increased vasopressin release and subsequent SIADH.",
+    "page": 2
+   },
+   {
+    "question": "A 10-year-old child presents with hypopituitarism and a suprasellar tumor containing thick brownish-yellow machinery oil-like fluid and prominent calcifications. What is the most likely diagnosis?",
+    "options": [
+     "Papillary craniopharyngioma",
+     "Adamantinomatous craniopharyngioma",
+     "Pituitary adenoma",
+     "Small-cell lung carcinoma"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adamantinomatous craniopharyngioma is common in children, cystic with machinery-oil fluid, calcified, and is the most common cause of childhood hypopituitarism.",
+    "page": 3
+   },
+   {
+    "question": "During microscopy of a pediatric suprasellar brain tumor, a pathologist observes nests of keratinizing stratified squamous epithelium with basal palisading and loose stellate cells. What tumor is this?",
+    "options": [
+     "Papillary craniopharyngioma",
+     "Adamantinomatous craniopharyngioma",
+     "Pituitary carcinoma",
+     "Adamantinoma of the jaw"
+    ],
+    "correctIndex": 1,
+    "explanation": "These are the classic microscopic features of adamantinomatous craniopharyngioma, resembling adamantinoma of the jaw.",
+    "page": 3
+   },
+   {
+    "question": "A 70-year-old patient is diagnosed with a solid suprasellar tumor lacking calcifications. Biopsy reveals fibrovascular cores lined by stratified squamous epithelium. What is the diagnosis?",
+    "options": [
+     "Adamantinomatous craniopharyngioma",
+     "Papillary craniopharyngioma",
+     "Central diabetes insipidus",
+     "Pituitary adenoma"
+    ],
+    "correctIndex": 1,
+    "explanation": "Papillary craniopharyngioma is more common in adults, solid, lacks calcification, and displays papillary structures with fibrovascular cores lined by stratified squamous epithelium.",
+    "page": 4
+   },
+   {
+    "question": "A patient with a craniopharyngioma develops double vision and an inability to laterally gaze with one eye due to nerve compression within the cavernous sinus. Which nerve is involved?",
+    "options": [
+     "Optic nerve (CN II)",
+     "Oculomotor nerve (CN III)",
+     "Abducens nerve (CN VI)",
+     "Trigeminal nerve (CN V)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Craniopharyngioma pressure in the cavernous sinus leads to cranial nerve six abnormalities, resulting in abducens nerve palsy.",
+    "page": 5
+   },
+   {
+    "question": "What is the primary embryonic remnant source from which craniopharyngiomas develop?",
+    "options": [
+     "Rathke pouch",
+     "Neuroectoderm",
+     "Neural crest",
+     "Endoderm of the foregut"
+    ],
+    "correctIndex": 0,
+    "explanation": "Craniopharyngiomas are benign tumors derived from Rathke pouch remnants of oral ectoderm.",
+    "page": 3
+   },
+   {
+    "question": "If a patient presents with polyuria and hypernatremia, and laboratory testing reveals normal ADH levels but failure of the kidneys to concentrate urine, how is this classified?",
+    "options": [
+     "Central diabetes insipidus",
+     "Nephrogenic diabetes insipidus",
+     "Syndrome of inappropriate ADH secretion",
+     "Paraneoplastic syndrome"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nephrogenic diabetes insipidus is characterized by normal ADH secretion coupled with renal unresponsiveness to the hormone.",
+    "page": 2
+   },
+   {
+    "question": "Which clinical manifestation is directly caused by a craniopharyngioma compressing the hypothalamus?",
+    "options": [
+     "Abducens nerve palsy",
+     "Hypothalamic syndrome",
+     "Visual field defects",
+     "Hyponatremia"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pressure on the hypothalamus by the tumor directly leads to hypothalamic syndrome.",
+    "page": 5
+   }
+  ],
+  "clinicalCase": {
+   "stem": "An 8-year-old boy is brought to the pediatric clinic by his parents complaining of persistent severe thirst, drinking enormous amounts of water, and waking up multiple times at night to urinate. His medical history notes a surgical resection of a benign brain lesion 6 months ago. Laboratory investigations reveal serum sodium of 152 mEq/L and high serum osmolality, alongside very dilute urine with a low specific gravity.",
+   "questions": [
+    {
+     "question": "What is the most likely diagnosis for this patient's water balance disorder?",
+     "answer": "Central diabetes insipidus."
+    },
+    {
+     "question": "What is the underlying pathophysiological cause of this condition based on his history?",
+     "answer": "Absent or low ADH release resulting from prior brain surgery."
+    },
+    {
+     "question": "What specific electrolyte and fluid balance abnormalities are expected in his blood work?",
+     "answer": "Hypernatremia and increased serum osmolality due to free water loss from polyuria."
+    }
+   ],
+   "pages": [
+    1
+   ],
+   "label": "AI-generated practice case"
+  }
+ },
+ "coverage": {
+  "pages": [
+   {
+    "page": 1,
+    "status": "explained",
+    "sectionTitles": [
+     "Posterior pituitary syndromes: ADH and central diabetes insipidus"
+    ]
+   },
+   {
+    "page": 2,
+    "status": "explained",
+    "sectionTitles": [
+     "Nephrogenic diabetes insipidus and SIADH"
+    ]
+   },
+   {
+    "page": 3,
+    "status": "explained",
+    "sectionTitles": [
+     "Craniopharyngioma: origin, age distribution and the adamantinomatous type"
+    ]
+   },
+   {
+    "page": 4,
+    "status": "explained",
+    "sectionTitles": [
+     "Microscopy of the adamantinomatous type and the papillary type"
+    ]
+   },
+   {
+    "page": 5,
+    "status": "explained",
+    "sectionTitles": [
+     "Clinical effects of craniopharyngioma"
+    ]
+   }
+  ],
+  "explained": 5,
+  "warned": 0,
+  "missing": 0,
+  "clampedPages": 0,
+  "figureCheck": {
+   "checked": 5,
+   "missingLabels": []
+  },
+  "arabicGloss": {
+   "turns": 52,
+   "glossedTurns": 52,
+   "inBand": false,
+   "measuredShare": 98.9
+  }
+ }
 }

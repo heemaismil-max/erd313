@@ -56,11 +56,7 @@
   "warnings": [
     {
       "page": 2,
-      "issue": "Slide text writes 'diplococei' for diplococci and 'condom less sex'; spoken correctly."
-    },
-    {
-      "page": 4,
-      "issue": "Slide text writes the serotypes as 'L1, 2, 3'; spoken as serotypes L1, L2 and L3."
+      "issue": "Slide text writes 'condom less sex'; condomless is meant."
     },
     {
       "page": 6,
@@ -1167,7 +1163,7 @@
       }
     ],
     "explained": 7,
-    "warned": 0,
+    "warned": 2,
     "missing": 0,
     "clampedPages": 0,
     "figureCheck": {

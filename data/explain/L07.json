@@ -3,14 +3,16 @@
   "lecture": {
     "id": "L07",
     "title": "Pituitary pathology: adenomas",
-    "subject": "Physiology",
+    "subject": "Pathology",
     "sourceFile": "5 slide images from slides/L07",
     "sourceKind": "images",
     "pages": 5,
     "sha256": "f2387e10944e5ff08230a74af3ac35ef59bde7624e7fad1585e79a74c5fd9379",
     "mode": "mastery",
     "format": "dialogue",
-    "language": "en"
+    "language": "en",
+    "number": 7,
+    "doctor": "Dr. Asmaa Mahmoud Ahmed"
   },
   "generated": {
     "provider": "gemini",
@@ -36,57 +38,80 @@
       "turns": [
         {
           "speaker": "teacher",
-          "text": "Let us start the pathology of the pituitary gland by looking at anterior pituitary disorders.",
-          "page": 1
-        },
-        {
-          "speaker": "student",
-          "text": "Are these disorders usually caused by malignant tumors or benign ones?",
+          "lang": "ar",
+          "text": "يلا بينا ندخل في pathology الخاص ب pituitary gland ونبدا ب anterior pituitary disorders.",
           "page": 1
         },
         {
           "speaker": "teacher",
-          "text": "Most cases are benign adenomas, and they are mostly sporadic.",
-          "page": 1
-        },
-        {
-          "speaker": "student",
-          "text": "Is there any genetic link we should watch out for?",
+          "lang": "ar",
+          "text": "المشاكل هنا غالبا بتكون بسبب أورام خبيثة ولا حميدة؟ ركز في السؤال ده عشان مهم.",
           "page": 1
         },
         {
           "speaker": "teacher",
-          "text": "Yes, less than five percent are familial with a germline mutation in the MEN1 gene, which occurs as part of multiple endocrine neoplasia type one syndrome.",
-          "page": 1
-        },
-        {
-          "speaker": "student",
-          "text": "How do we classify these adenomas by size?",
+          "lang": "ar",
+          "text": "معظم الحالات بتكون benign adenomas وغالبا بتكون sporadic.",
           "page": 1
         },
         {
           "speaker": "teacher",
-          "text": "We call them microadenomas [ورم غدي دقيق] if they are less than one centimeter, and macroadenomas [ورم غدي كبير] if they are greater than one centimeter.",
-          "page": 1
-        },
-        {
-          "speaker": "student",
-          "text": "And functionally, what is the main split?",
+          "lang": "ar",
+          "text": "هل فيه أي link جيني؟ أيوة، نسبة قليلة أقل من خمسة في المية بتكون familial.",
           "page": 1
         },
         {
           "speaker": "teacher",
-          "text": "They split into functioning adenomas that overproduce at least one hormone, and non-functioning adenomas that do not.",
-          "page": 1
-        },
-        {
-          "speaker": "student",
-          "text": "What is the most common functioning one?",
+          "lang": "ar",
+          "text": "السبب بيكون germline mutation في ال MEN1 gene كجزء من multiple endocrine neoplasia type one syndrome.",
           "page": 1
         },
         {
           "speaker": "teacher",
-          "text": "That is the prolactinoma [ورم مفرز للحليب], where lactotroph cells secrete excess prolactin, leading to hyperprolactinemia.",
+          "lang": "ar",
+          "text": "بنقسم ال adenomas دي حسب الحجم لإيه وإيه؟",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "لو الحجم أقل من واحد سنتيمتر بنسميها microadenoma.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ولو الحجم أكبر من واحد سنتيمتر بنسميها macroadenoma.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "من الناحية ال functional بنقسمهم لنوعين أساسيين.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "functioning adenomas بتعمل overproduce لهرمون واحد على الأقل، و non-functioning مش بتعمل كده.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "إيه هو أكتر نوع functioning مشهور؟",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "هو ال prolactinoma اللي فيه lactotroph cells بتفرز زيادة من ال prolactin.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وده بيؤدي في الاخر لحالة hyperprolactinemia الشهيرة.",
           "page": 1
         }
       ],
@@ -107,11 +132,8 @@
           "page": 1
         }
       ],
-      "audio": {
-        "file": "L07-s01.mp3",
-        "durationSeconds": 69.2,
-        "bytes": 277389
-      }
+      "audio": null,
+      "blocks": []
     },
     {
       "title": "Types of Adenomas and Gross Features",
@@ -121,47 +143,50 @@
       "turns": [
         {
           "speaker": "teacher",
-          "text": "Elevated prolactin inhibits gonadotropin-releasing hormone [الهرمون المطلق لموجهة الغدد التناسلية], which decreases FSH and LH, leading to amenorrhea and infertility in females, and impotence in males.",
-          "page": 2
-        },
-        {
-          "speaker": "student",
-          "text": "Why do these patients get visual problems?",
+          "lang": "ar",
+          "text": "ركزوا يا دكاترة، لما يزيد ال prolactin بيحصل إيه؟ بيعمل inhibition لل GnRH ، ف ال FSH وال LH يقلوا خالص.",
           "page": 2
         },
         {
           "speaker": "teacher",
-          "text": "Bitemporal hemianopsia [عمى شقي صدغي ثنائي] happens because the growing tumor compresses the optic chiasm located directly above it.",
-          "page": 2
-        },
-        {
-          "speaker": "student",
-          "text": "What about somatotroph and corticotroph adenomas?",
+          "lang": "ar",
+          "text": "ده بيؤدي إذن ل amenorrhea و infertility عند البنات، وعمل impotence عند الولاد. سؤال الامتحان المهم بقى، ليه بيجيلهم مشاكل في النظر؟",
           "page": 2
         },
         {
           "speaker": "teacher",
-          "text": "Somatotroph adenomas produce growth hormone, causing gigantism in children and acromegaly in adults, while corticotroph adenomas secrete excess ACTH, leading to Cushing disease.",
-          "page": 2
-        },
-        {
-          "speaker": "student",
-          "text": "Do non-functioning adenomas cause any trouble if they do not make hormones?",
+          "lang": "ar",
+          "text": "عشان الورم لما يكبر بيضغط على ال optic chiasm اللي فوقه مباشرة، فبيحصل Bitemporal hemianopsia.",
           "page": 2
         },
         {
           "speaker": "teacher",
-          "text": "Yes, they present with mass effects and pressure on adjacent structures because they tend to be larger when diagnosed.",
-          "page": 2
-        },
-        {
-          "speaker": "student",
-          "text": "What do they look like on gross pathology?",
+          "lang": "ar",
+          "text": "نيجي بقى لل somatotroph adenomas ، دي بتطلع growth hormone ، فبتعمل gigantism في الأطفال و acromegaly في الكبار.",
           "page": 2
         },
         {
           "speaker": "teacher",
-          "text": "Grossly, pituitary adenomas are spherical, soft, well-circumscribed, and encapsulated.",
+          "lang": "ar",
+          "text": "أما ال corticotroph adenomas فبتبلغنا بزيادة إفراز ال ACTH ، وده بيؤدي مباشرة إلى Cushing disease.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "سؤال تاني ذكي، ال non-functioning adenomas بتعمل مشاكل وهي ما بتطلعش هرمونات أصلا؟",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "طبعاً، عشان هي بتكبر في الحجم أكتر، فبتعمل mass effects وضغط جامد على اللي حواليها.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "واخر حاجة في ال gross pathology ، ال pituitary adenomas بتكون spherical ، و soft ، و well-circumscribed ، وكمان encapsulated.",
           "page": 2
         }
       ],
@@ -182,11 +207,8 @@
           "page": 2
         }
       ],
-      "audio": {
-        "file": "L07-s02.mp3",
-        "durationSeconds": 60.0,
-        "bytes": 240621
-      }
+      "audio": null,
+      "blocks": []
     },
     {
       "title": "Microscopic and Gross Pathology Figures",
@@ -196,27 +218,62 @@
       "turns": [
         {
           "speaker": "teacher",
-          "text": "Looking at figure one on this slide, the circumscribed mass lesion visible right there in the sella turcica is our pituitary adenoma.",
-          "page": 3
-        },
-        {
-          "speaker": "student",
-          "text": "And in figure two, what do those lettered diagrams show?",
+          "lang": "ar",
+          "text": "ركزوا يا شباب، لما نبص على ال sella turcica هنلاقي mass lesion محدودة بوضوح، ودي عبارة عن pituitary adenoma.",
           "page": 3
         },
         {
           "speaker": "teacher",
-          "text": "Diagram A shows the tumor confined to the sella turcica, while B, C, and D show progressive suprasellar and parasellar extension as it erodes the bone.",
-          "page": 3
-        },
-        {
-          "speaker": "student",
-          "text": "What does the histology look like under the microscope?",
+          "lang": "ar",
+          "text": "ليه سميناها كدة؟ لأنها عبارة عن ورم غدي، وتعالوا نشوف ال diagram عشان نفهم المراحل.",
           "page": 3
         },
         {
           "speaker": "teacher",
-          "text": "Under light microscopy, the adenoma is composed predominantly of one normal cell type of the anterior pituitary, arranged in sheets with delicate scanty stroma [سدى ضئيل رقيق].",
+          "lang": "ar",
+          "text": "في diagram A الورم محبوس جوه ال sella turcica بس ومفيش أي انتشار خالص.",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "أما في B و C و D فهنلاحظ تدريجياً وجود suprasellar extension و parasellar extension.",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ايه اللي بيحصل هنا ك mechanism ؟ الورم بيكبر لدرجة إنه بيعمل erosion للعظم بتاع المكان ده.",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "النقطة دي مهمة جداً امتحانياً، اعرفوا كويس أشكال ال extension في ال diagrams.",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "نيجي بقى نشوف الشكل تحت ال microscope شكله ايه، ونركز في تفاصيل ال histology.",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "باستخدام light microscopy بنلاقي ال adenoma بتتكون بشكل أساسي من نوع واحد بس من الخلايا الطبيعية.",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "خلايا ال anterior pituitary دي بتترتب على هيئة sheets ورا بعضها ومنتظمة.",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وكمان بنلاقي معاها stromal tissue بيكون delicate و scanty جداً.",
           "page": 3
         }
       ],
@@ -237,11 +294,8 @@
           "page": 3
         }
       ],
-      "audio": {
-        "file": "L07-s03.mp3",
-        "durationSeconds": 33.6,
-        "bytes": 135021
-      }
+      "audio": null,
+      "blocks": []
     },
     {
       "title": "Clinical Effects and Panhypopituitarism",
@@ -251,37 +305,74 @@
       "turns": [
         {
           "speaker": "teacher",
-          "text": "Moving to clinical effects, we divide them into hormonal effects causing hyper-pituitarism [فرط نشاط الغدة النخامية], and pressure effects from tumor expansion.",
-          "page": 4
-        },
-        {
-          "speaker": "student",
-          "text": "What does pressure atrophy lead to?",
+          "lang": "ar",
+          "text": "ركزوا معايا يا شباب عشان الآثار السريرية لورم الغدة النخامية مهمة جدا في الامتحان.",
           "page": 4
         },
         {
           "speaker": "teacher",
-          "text": "It destroys surrounding glandular tissue and can result in panhypopituitarism [قصور النخامية الشامل].",
-          "page": 4
-        },
-        {
-          "speaker": "student",
-          "text": "What is pituitary apoplexy?",
+          "lang": "ar",
+          "text": "الآثار دي بنقسمها نوعين أساسيين، أولهم hormonal effects وتاني حاجة pressure effects.",
           "page": 4
         },
         {
           "speaker": "teacher",
-          "text": "That is sudden hemorrhage within the adenoma, resulting in a sudden onset of severe headache, visual symptoms, and hypopituitarism.",
-          "page": 4
-        },
-        {
-          "speaker": "student",
-          "text": "How much gland destruction is needed to cause clinically significant hypopituitarism?",
+          "lang": "ar",
+          "text": "بالنسبة للآثار الهرمونية، الورم حسب نوع خلاياه بيطلع هرمونات بزيادة وتعملنا hyper-pituitarism.",
           "page": 4
         },
         {
           "speaker": "teacher",
-          "text": "Clinically significant hypopituitarism occurs when seventy-five percent or more of the anterior pituitary parenchyma is lost.",
+          "lang": "ar",
+          "text": "تاني نوع هو التأثيرات الناشئة عن الضغط بسبب تمدد حجم الورم نفسه.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الضغط المستمر ده بيعمل pressure atrophy ، يعني ضمور بالضغط للنسيج الغدي المحيط بالورم.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الضمور الناتج عن الضغط ده ممكن يدمر الأنسجة ويؤدي في الآخر إلى panhypopituitarism.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "خلونا نسأل سؤال مهم، إيه اللي بيحصل في حالة pituitary apoplexy ؟",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "دي عبارة عن نزيف مفاجئ جوه ال adenoma نفسها يا دكاترة.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "النزيف المفاجئ ده بينتج عنه صداع شديد بشكل مفاجئ مع أعراض في الرؤية وقصور في الهرمونات.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "سؤال امتحان متكرر، كام نسبة الدمار المطلوبة عشان يحس العيان بأعراض واضحة؟",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "قصور النخامية الإكلينيكي الواضح بيحصل لما نفقس كام في المية من نسيج الغدة؟",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "فقد خمسة وسبعين بالمية أو أكتر من ال anterior pituitary parenchyma هو اللي بيعمل المشكلة دي.",
           "page": 4
         }
       ],
@@ -302,11 +393,8 @@
           "page": 4
         }
       ],
-      "audio": {
-        "file": "L07-s04.mp3",
-        "durationSeconds": 40.9,
-        "bytes": 164013
-      }
+      "audio": null,
+      "blocks": []
     },
     {
       "title": "Causes of Hypopituitarism and Presentation",
@@ -316,37 +404,74 @@
       "turns": [
         {
           "speaker": "teacher",
-          "text": "Primary causes directly affecting the pituitary include tumors, apoplexy, infections, granulomatous infiltration by sarcoidosis [الغرناوية], head trauma, and iatrogenic ablation.",
+          "lang": "ar",
+          "text": "ركزوا يا شباب، إيه هي الأسباب الأساسية اللي بتأثر مباشرة على pituitary ؟",
           "page": 5
         },
         {
           "speaker": "student",
-          "text": "Can you explain Sheehan syndrome again?",
+          "lang": "ar",
+          "text": "عندنا tumors ، و apoplexy ، وتاني infections ، و granulomatous infiltration زي sarcoidosis ، وبعدين head trauma و iatrogenic ablation.",
           "page": 5
         },
         {
           "speaker": "teacher",
-          "text": "That is ischemic necrosis of the pituitary following postpartum hemorrhage [نزيف ما بعد الولادة], where hypovolemic shock causes arteriolar spasm and subsequent ischemia in a gland enlarged by pregnancy.",
+          "lang": "ar",
+          "text": "ممتاز. ممكن تشرح لنا تاني إيه هو Sheehan syndrome ؟",
           "page": 5
         },
         {
           "speaker": "student",
-          "text": "Are there secondary causes that affect the hypothalamus instead?",
+          "lang": "ar",
+          "text": "ده ischemic necrosis بيحصل لل pituitary بعد postpartum hemorrhage.",
           "page": 5
         },
         {
           "speaker": "teacher",
-          "text": "Yes, though less common, they include hypothalamic tumors, surgery, infection, or trauma.",
+          "lang": "ar",
+          "text": "تمام، وإيه الميكانيزم هنا عشان ده سؤال امتحان؟",
           "page": 5
         },
         {
           "speaker": "student",
-          "text": "How do these patients ultimately present?",
+          "lang": "ar",
+          "text": "ال hypovolemic shock بتعمل arteriolar spasm يسبب ischemia في gland بتكون أصلاً حجمها كبير بسبب الحمل.",
           "page": 5
         },
         {
           "speaker": "teacher",
-          "text": "They present with signs and symptoms of any or all anterior pituitary deficiencies, affecting ACTH, TSH, FSH, LH, growth hormone, and prolactin.",
+          "lang": "ar",
+          "text": "جميل جداً. هل فيه أسباب ثانوية تأثر على ال hypothalamus بدل الغدة نفسها؟",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "أه، بس هي أقل شيوعاً، زي hypothalamic tumors ، أو surgery ، أو infection ، أو trauma.",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "عظيم. المرضى دول بقى بييجوا بيشتكوا من إيه في العيادة؟",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "بيظهر عليهم signs و symptoms لكل أو بعض ال anterior pituitary deficiencies.",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "عاش يا دكتور، سمي لنا الهرمونات دي بالمرة عشان نتأكد إنك فاكرها.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "النقص بياثر على ACTH ، و TSH ، و FSH ، و LH ، و growth hormone ، و prolactin.",
           "page": 5
         }
       ],
@@ -367,11 +492,8 @@
           "page": 5
         }
       ],
-      "audio": {
-        "file": "L07-s05.mp3",
-        "durationSeconds": 56.7,
-        "bytes": 227277
-      }
+      "audio": null,
+      "blocks": []
     }
   ],
   "terms": [
@@ -621,7 +743,12 @@
       "page": 1
     }
   ],
-  "warnings": [],
+  "warnings": [
+    {
+      "page": 1,
+      "issue": "Slide one prints 'sporadiac' for sporadic."
+    }
+  ],
   "synthesis": {
     "overview": "This lecture covers the pathology of the anterior pituitary gland, focusing on benign adenomas, their classification by size and function, and their clinical manifestations. It discusses specific tumor types such as prolactinomas, somatotroph, and corticotroph adenomas, alongside gross and microscopic features. Furthermore, the lecture details complications like bitemporal hemianopsia, pituitary apoplexy, and panhypopituitarism, and reviews primary and secondary causes of hypopituitarism including Sheehan syndrome.",
     "mindMap": "- Anterior Pituitary Disorders\n  - Benign Adenomas\n    - Sporadic or familial (MEN1 germline mutation <5%)\n    - Classification by size\n      - Microadenomas (<1 cm)\n      - Macroadenomas (>1 cm)\n    - Functional status\n      - Functioning (overproduce hormones, e.g., prolactinoma)\n      - Non-functioning (mass effect, larger at presentation)\n  - Gross and Microscopic Features\n    - Spherical, soft, well-circumscribed, encapsulated\n    - Histology: uniform cells in sheets with delicate scanty stroma\n  - Clinical Effects\n    - Hormonal hyper-pituitarism\n    - Compression of optic chiasm -> bitemporal hemianopsia\n    - Pituitary apoplexy (sudden hemorrhage into adenoma)\n    - Panhypopituitarism (loss of >=75% of parenchyma)\n  - Causes of Hypopituitarism\n    - Primary causes: tumors, apoplexy, infections, sarcoidosis, head trauma, Sheehan syndrome\n    - Secondary causes: hypothalamic lesions, tumors, surgery, trauma",
@@ -1237,9 +1364,10 @@
       "missingLabels": []
     },
     "arabicGloss": {
-      "turns": 39,
-      "glossedTurns": 9,
-      "inBand": true
+      "turns": 55,
+      "glossedTurns": 41,
+      "inBand": true,
+      "arabicSecondsShare": 0.78
     }
   }
 }

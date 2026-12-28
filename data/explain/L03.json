@@ -804,7 +804,11 @@
     },
     {
       "page": 8,
-      "issue": "The slide heading prints \"second massenger\" (misspelling of messenger) and carries an emoji in the title; the narration says second messenger correctly, so the spoken word is unaffected."
+      "issue": "The slide heading prints \"second massanger\" (misspelling of messenger) and carries an emoji in the title."
+    },
+    {
+      "page": 7,
+      "issue": "Slide seven prints 'trimetric G proteins' for trimeric."
     }
   ],
   "synthesis": {

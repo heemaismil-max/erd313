@@ -1,1382 +1,1298 @@
 {
-  "schemaVersion": "1.0",
+  "schemaVersion": "2.0",
   "lecture": {
     "id": "R48",
     "title": "Pathology of the male genital system: tumours and scrotal swellings",
     "subject": "Pathology",
-    "sourceFile": "14 slide images from slides/R48",
+    "sourceFile": "14 slide images from assets/R48",
     "sourceKind": "images",
     "pages": 14,
     "sha256": "36026170fdfcd2e4c132a71a41eacdbeefadfddee10826c3078b97e8e6f2e842",
     "mode": "mastery",
-    "language": "en"
+    "format": "dialogue",
+    "language": "en-ar",
+    "doctor": "Department of Pathology",
+    "number": 48
   },
   "generated": {
-    "provider": "gemini",
-    "model": "gemini-3.5-flash-lite",
+    "provider": "instinct",
+    "model": "bilingual-writer",
     "promptVersions": {
-      "explain": "explain.v6.md",
+      "explain": "explain.v13.md",
       "synthesize": "synthesize.v1.md"
     },
-    "finishedAt": "2026-12-27T08:46:04.243Z",
-    "requests": 4,
+    "finishedAt": "2026-12-28T00:00:00.000Z",
+    "requests": 0,
     "usage": {
-      "inputTokens": 9144,
-      "outputTokens": 4157,
+      "inputTokens": 0,
+      "outputTokens": 0,
       "thoughtTokens": 0
     }
   },
-  "sections": [
-    {
-      "title": "Introduction to the Male Genital System and Prostate Anatomy",
-      "pages": [
-        1
-      ],
-      "blocks": [
-        {
-          "type": "diagram",
-          "markdown": "graph TD;\n    A[\"Anterior lobe\"] --> E[\"Prostate Gland\"]\n    B[\"Median lobe\"] --> E\n    C[\"Posterior lobe\"] --> E\n    D[\"Lateral lobes (2)\"] --> E\n    E --> F[\"Total = 5 Lobes\"]"
-        },
-        {
-          "type": "explanation",
-          "markdown": "The human male reproductive system comprises internal organs such as the [[seminal vesicle]], [[prostate gland]], [[vas deferens]], [[ejaculatory duct]], and [[bulbourethral gland]], along with external genitalia including the penis, testis, epididymis, and scrotum. The prostate gland consists of 5 anatomical lobes: an anterior lobe, a median lobe, a posterior lobe, and two lateral lobes. Clinically, pathogenetic conditions target specific zones; for instance, benign prostatic hyperplasia ([[BPH]]) and [[prostate carcinoma]] frequently originate within the median and posterior lobes."
-        },
-        {
-          "type": "clinical",
-          "markdown": "Understanding the lobular anatomy of the prostate is vital because [[BPH]] often develops in the inner periurethral/median zones leading to urinary obstruction, whereas [[adenocarcinoma of prostate]] predominantly arises in the peripheral zone (posterior lobe), which makes it accessible via digital rectal examination."
-        }
-      ],
-      "keyPoints": [
-        "The prostate has 5 distinct anatomical lobes: anterior, median, posterior, and two lateral lobes.",
-        "Median and posterior lobes are the primary sites for BPH and cancer respectively.",
-        "Major reproductive structures include the testis, epididymis, vas deferens, seminal vesicle, and prostate gland."
-      ],
-      "questions": [
-        {
-          "question": "How many lobes does the prostate gland have anatomically?",
-          "answer": "Five lobes: anterior, median, posterior, and two lateral lobes.",
-          "page": 1
-        },
-        {
-          "question": "Which lobes of the prostate are commonly affected by BPH and carcinoma?",
-          "answer": "Median and posterior lobes.",
-          "page": 1
-        }
-      ]
-    },
-    {
-      "title": "Adenocarcinoma of the Prostate: Incidence, Premalignant Lesions, and Markers",
-      "pages": [
-        2
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "[[Adenocarcinoma of prostate]] is extremely common in elderly men, representing a frequent prostatic tumor above the age of 60 years. Its incidence increases progressively with age, and many cases are dependent on [[androgens]] for growth. While many carcinomas are small and clinically insignificant, it remains the second leading cause of tumor-related deaths among males, trailing only lung carcinoma."
-        },
-        {
-          "type": "extra",
-          "markdown": "Androgens (such as testosterone and dihydrotestosterone) stimulate prostatic epithelial cell proliferation. This hormone dependence serves as the rationale for androgen deprivation therapy in advanced prostate cancer."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Premalignant lesions of the prostate include: 1) Prostatic intraepithelial neoplasia ([[PIN]]), characterized by hyperplastic glands showing cellular atypia, cellular stratification, nuclear enlargement, and nuclear prominence; and 2) Atypical adenomatous hyperplasia ([[AAH]])."
-        },
-        {
-          "type": "clinical",
-          "markdown": "Serum markers are indispensable for screening and management. [[Prostate specific antigen]] ([[PSA]]) is a very useful marker for diagnosis and follow-up, while acid phosphatase is secreted by tumor cells."
-        }
-      ],
-      "keyPoints": [
-        "Adenocarcinoma of the prostate is common in men over 60, is androgen-dependent, and is the second leading cause of cancer death in males.",
-        "Premalignant lesions comprise Prostatic Intraepithelial Neoplasia (PIN) and Atypical Adenomatous Hyperplasia (AAH).",
-        "Key serum markers are Prostate Specific Antigen (PSA) and acid phosphatase."
-      ],
-      "questions": [
-        {
-          "question": "What are the two recognized premalignant lesions of the prostate?",
-          "answer": "Prostatic intraepithelial neoplasia (PIN) and atypical adenomatous hyperplasia (AAH).",
-          "page": 2
-        },
-        {
-          "question": "What is the second leading cause of tumor-related deaths among males?",
-          "answer": "Lung carcinoma (with prostate carcinoma being extremely significant as well).",
-          "page": 2
-        }
-      ]
-    },
-    {
-      "title": "Pathological Features, Grading, and Histology of Prostate Adenocarcinoma",
-      "pages": [
-        2,
-        3
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Grossly, most carcinomas arise from the peripheral zone of the posterior lobe. They vary in size and present as hard, poorly defined yellowish nodules or multifocal nodules, poorly demarcated, with firm gritty foci of a grayish color. In advanced stages, the tumor infiltrates the seminal vesicles and urinary bladder."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD;\n    A[\"Gleason Score\"] --> B[\"Most Predominant Grade (1-5)\"]\n    A --> C[\"2nd Most Predominant Grade (1-5)\"]\n    B --> D[\"Sum = Total Gleason Score (2-10)\"]\n    C --> D"
-        },
-        {
-          "type": "table",
-          "markdown": "| Gleason Grade | Histological Pattern |\n|---|---|\n| Grade 1 | Closely packed uniform acini lined by single cell layer |\n| Grade 2 | Small separate less uniform acini lined by single cell layer |\n| Grade 3 | Cribriform or papillary pattern |\n| Grade 4 | Infiltrative fused glands with solitary cells |\n| Grade 5 | Solid sheets, or focal tumor necrosis |"
-        },
-        {
-          "type": "explanation",
-          "markdown": "Microscopically, [[adenocarcinoma]] may be well, moderate, or poorly differentiated, evaluated using the [[Gleason grading system]]. The Gleason score is calculated by adding the score of the most predominant pattern to the [[2nd most predominant]] pattern. Low grade (well differentiated) corresponds to scores 2-4, medium grade (moderately differentiated) to scores 5-7, and high grade (poorly differentiated) to scores 8-10. Cytologically, tumor cells are cuboidal to low columnar with pale-stained cytoplasm, and round to oval vesicular nuclei exhibiting variable mitoses."
-        }
-      ],
-      "keyPoints": [
-        "Grossly, prostate cancer typically appears as hard, yellowish, poorly defined nodules in the peripheral zone of the posterior lobe.",
-        "The Gleason grading system grades architectural differentiation from 1 to 5.",
-        "The Gleason score is the sum of the primary (most predominant) and secondary (second most predominant) grades, ranging from 2 to 10."
-      ],
-      "questions": [
-        {
-          "question": "Where do most prostate carcinomas anatomically arise?",
-          "answer": "From the peripheral zone of the posterior lobe.",
-          "page": 2
-        },
-        {
-          "question": "How is the Gleason score calculated?",
-          "answer": "By adding the most predominant grade to the 2nd most predominant grade.",
-          "page": 2
-        }
-      ]
-    },
-    {
-      "title": "Diagnosis, Prognosis, Spread, and Staging of Prostate Carcinoma",
-      "pages": [
-        4
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Diagnosis of prostatic carcinoma relies on four primary modalities: 1) Digital rectal examination (revealing a hard, gritty, fixed prostate); 2) Transrectal [[ultrasonography]]; 3) Tumor marker ([[PSA]]); and 4) Biopsy via [[TURP]] (transurethral resection of the prostate). However, none of these methods can reliably detect small cancers, making occult cancer more common than clinical carcinoma."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Prognosis is directly tied to grade and stage. Tumor spread occurs via three distinct routes: Direct spread (to the prostatic capsule, urethra, bladder, and rectum); Lymphatic spread (to pelvic and retroperitoneal lymph nodes, then supraclavicular lymph nodes); and Blood spread (producing [[osteoblastic metastases]] to bones, as well as lungs or liver, though the latter are rare)."
-        },
-        {
-          "type": "table",
-          "markdown": "| Staging Category | Clinical Description |\n|---|---|\n| T1 | Clinically unapparent, tiny tumor found on biopsy |\n| T2 | Tumor confined within the prostate |\n| T3 | Capsular infiltration or invasion of seminal vesicles |\n| T4 | Infiltration to levator muscle or fixed to pelvic wall |"
-        }
-      ],
-      "keyPoints": [
-        "Diagnostic modalities include DRE, transrectal ultrasound, PSA, and biopsy/TURP.",
-        "Metastatic spread occurs via direct extension, lymphatics (to pelvic/retroperitoneal nodes), and blood vessels (favoring bone to cause osteoblastic metastases).",
-        "TNM staging ranges from T1 (incidental/microscopic) to T4 (fixation to pelvic wall/levator muscle)."
-      ],
-      "questions": [
-        {
-          "question": "What type of bone metastases are typically caused by prostate cancer?",
-          "answer": "Osteoblastic metastases.",
-          "page": 4
-        },
-        {
-          "question": "What does T3 signify in prostate cancer staging?",
-          "answer": "Capsular infiltration or invasion of seminal vesicles.",
-          "page": 4
-        }
-      ]
-    },
-    {
-      "title": "Testicular Tumours: Classification and Pathology",
-      "pages": [
-        5
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Testicular tumors are categorized by their clinical behavior into benign and malignant groups. [[Benign tumors]] of the testis are rare and can be testicular or paratesticular, originating predominantly from non-germinal cells. They include: 1) Testicular sex-cord stromal tumors (Leydig cell tumors and Sertoli cell adenomas); and 2) Paratesticular benign mesodermal tumors of the epididymis and tunica vaginalis (such as fibroma, neurofibroma, lipoma, and angioma)."
-        },
-        {
-          "type": "explanation",
-          "markdown": "[[Malignant tumors]] are classified as primary or secondary, with primary tumors mostly arising from germ cells. [[Germ cell tumors]] are significantly more common in cryptorchidism (undescended testis) and in infertile men with small scarred testes. Primary germ cell tumors are subdivided into: 1) Seminomatous tumors (Seminoma [40%] and spermatocytic seminoma); 2) Non-seminomatous tumors (Teratoma [32%], embryonic carcinoma, yolk sac tumor, and choriocarcinoma); and 3) Mixed germ cell tumors (accounting for 60%)."
-        }
-      ],
-      "keyPoints": [
-        "Benign testicular tumors are rare and include sex-cord stromal tumors (Leydig/Sertoli) and paratesticular mesodermal tumors.",
-        "Malignant testicular tumors are predominantly primary germ cell tumors.",
-        "Germ cell tumors are strongly linked with undescended testes (cryptorchidism) and male infertility."
-      ],
-      "questions": [
-        {
-          "question": "What percentage of primary germ cell tumors do Seminomas represent?",
-          "answer": "40%.",
-          "page": 5
-        },
-        {
-          "question": "Name two major risk factors associated with germ cell tumors of the testis.",
-          "answer": "Undescended testis (cryptorchidism) and infertility with a small scarred testis.",
-          "page": 5
-        }
-      ]
-    },
-    {
-      "title": "Classification and Benign Tumours of the Testis",
-      "pages": [
-        6
-      ],
-      "blocks": [
-        {
-          "type": "diagram",
-          "markdown": "flowchart TD\n    A[\"Classification\"] --> B[\"Primary Tumour\"]\n    A --> C[\"Secondary Tumour\"]\n    A --> D[\"Para testicular neoplasm\"]\n    B --> E[\"Germ Cell tumour\"]\n    B --> F[\"Non Germ Cell tumour\"]\n    C --> G[\"Lymphona\"]\n    C --> H[\"Leukaemial\"]\n    C --> I[\"Metastatic\"]\n    E --> J[\"Seminoma (SGCT)\"]\n    E --> K[\"Non Semimomatous (NSGCT)\"]\n    F --> L[\"Leydig cell Tm\"]\n    F --> M[\"Sertoli Cell Tm\"]\n    F --> N[\"Gonadoblastoma\"]\n    F --> O[\"Adeno CA of rete tests\"]\n    K --> P[\"Terratoma\"]\n    K --> Q[\"Embryonal CA\"]\n    K --> R[\"Chorio CA\"]\n    K --> S[\"Yolk sac Tumour\"]\n    K --> T[\"Mixed Tumour\"]"
-        },
-        {
-          "type": "explanation",
-          "markdown": "Testicular tumours are classified according to their origin into seven main categories: [[Germ cell tumours]], [[Sex cord stromal tumours]], Mixed [[germ cell-sex cord stromal tumours]] ([[gonadoblastoma]]), Tumours of [[rete testis]], Lymphoma, [[Paratesticular tumours]], and Secondary tumours ([[metastasis]])."
-        }
-      ],
-      "keyPoints": [
-        "Classification of testicular tumours based on origin into seven groups.",
-        "Germ cell tumours comprise seminoma and non-seminomatous germ cell tumours (NSGCT).",
-        "Sex cord stromal tumours include Leydig cell tumour and Sertoli cell tumour."
-      ],
-      "questions": [
-        {
-          "question": "What are the two major categories of primary testicular germ cell tumours?",
-          "answer": "Seminoma and Non-Seminomatous Germ Cell Tumours (NSGCT).",
-          "page": 6
-        }
-      ]
-    },
-    {
-      "title": "Benign Testicular Tumours and Seminoma Gross Pathology",
-      "pages": [
-        7
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Benign tumours of the testis include the interstitial cell tumour ([[Leydig cell tumour]]), [[Sertoli Cell Adenoma]] ([[Androblastoma]]), and benign mesodermal tumours of the epididymis and tunica vaginalis such as fibroma, neurofibroma, lipoma, angioma, and leiomyoma."
-        },
-        {
-          "type": "clinical",
-          "markdown": "Leydig cell tumours are rare, rounded, sharply demarcated, yellowish-brown, functioning tumours that can release both androgen and estrogen, potentially leading to endocrine manifestations such as gynaecomastia or precocious puberty."
-        },
-        {
-          "type": "explanation",
-          "markdown": "[[Seminoma]] is the most common testicular tumour, arising from [[spermatogonia]] in middle-aged and older adults. It is radiosensitive and carries the best prognosis among testicular malignancies."
-        },
-        {
-          "type": "table",
-          "markdown": "| Feature | Description |\n| --- | --- |\n| Gross appearance | Firm, grayish white circumscribed mass |\n| Involvement | Replaces all testicular tissue; rarely infiltrates tunica albuginea or epididymis |\n| Secondary changes | Areas of hemorrhage and necrosis are unusual |"
-        }
-      ],
-      "keyPoints": [
-        "Leydig cell tumours secrete androgens and estrogens.",
-        "Seminoma is the most common testicular tumour with an excellent prognosis and radiosensitivity.",
-        "Grossly, seminoma appears as a uniform, firm, grayish-white mass without hemorrhage or necrosis."
-      ],
-      "questions": [
-        {
-          "question": "What is the most common testicular tumour?",
-          "answer": "Seminoma.",
-          "page": 7
-        }
-      ]
-    },
-    {
-      "title": "Seminoma Microscopy, Spread, and Spermatocytic Seminoma",
-      "pages": [
-        8
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Microscopically, [[seminoma]] consists of large polyhedral cells with distinct cell borders, clear cytoplasm, large nuclei, and prominent nucleoli, divided by a well-formed fibrous stroma infiltrated by lymphocytes. A heavy lymphocytic infiltration indicates a good host immune reaction against the tumour."
-        },
-        {
-          "type": "mechanism",
-          "markdown": "Tumour spread occurs via three main routes: locally to the skin of the scrotum and vas deferens ([[vas difference]] as spelled in text), via lymphatics to iliac and para-aortic [[lymph nodes]], and via the bloodstream to the lung, liver, and brain."
-        },
-        {
-          "type": "explanation",
-          "markdown": "[[Spermatocytic seminoma]] is a distinct, rare variant occurring in older age groups. It consists of medium-sized and small cells with eosinophilic cytoplasm and scattered giant cells, showing frequent mitoses but no lymphocytes. It is slow-growing with rare or absent metastases and an excellent prognosis."
-        }
-      ],
-      "keyPoints": [
-        "Seminoma histology shows clear cells with fibrous stroma and lymphocytic infiltration.",
-        "Lymphatic spread goes to iliac and para-aortic lymph nodes.",
-        "Spermatocytic seminoma lacks lymphocytes, occurs in older men, and has an excellent prognosis."
-      ],
-      "questions": [
-        {
-          "question": "What does heavy lymphocytic infiltration in a seminoma signify?",
-          "answer": "A good prognosis and a strong immune reaction against the tumour.",
-          "page": 8
-        }
-      ]
-    },
-    {
-      "title": "Teratoma: Pathology and Classification",
-      "pages": [
-        9
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "[[Teratoma]] gross morphology displays irregular nodular growth with cysts in differentiated tumours, and necrosis with hemorrhage in undifferentiated forms. Microscopically, teratomas derive from all three embryonic germ layers: ectoderm, endoderm, and mesoderm, forming tissues such as neural tissue, cartilage, and various types of epithelium."
-        },
-        {
-          "type": "table",
-          "markdown": "| Classification Criterion | Types & Features |\n| --- | --- |\n| Differentiation | **Mature teratoma:** Small cysts, well-differentiated tissues (e.g., intestinal glands, squamous epithelium, cartilage).<br>**Immature teratoma:** Solid tumours with necrosis and hemorrhage; mixed immature tissues.<br>**Monodermal teratoma (carcinoid):** Extremely rare, histologically similar to gastrointestinal tract (GIT) counterparts. |\n| Age and Behaviour | **Post-Pubertal Teratoma:** ~5% of germ cell tumours; present in half of mixed germ cell tumours; malignant potential regardless of morphology.<br>**Pre-pubertal Teratoma:** Organoid arrangement, clinically benign, includes dermoid cyst and monodermal teratomas. |"
-        }
-      ],
-      "keyPoints": [
-        "Teratomas contain tissues derived from ectoderm, endoderm, and mesoderm.",
-        "Teratomas are classified by differentiation into mature, immature, and monodermal types.",
-        "Post-pubertal teratomas always have malignant potential, whereas pre-pubertal teratomas are clinically benign."
-      ],
-      "questions": [
-        {
-          "question": "Do post-pubertal teratomas possess malignant potential?",
-          "answer": "Yes, all post-pubertal type teratomas have well-recognized malignant potential regardless of morphology.",
-          "page": 9
-        }
-      ]
-    },
-    {
-      "title": "Other Germ Cell Tumours: Yolk Sac Tumor, Embryonal Carcinoma, and Choriocarcinoma",
-      "pages": [
-        10
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "[[Yolk sac tumour]] (endodermal sinus tumor) typically occurs up to 4 years of age. It displays spaces lined by malignant epithelium forming microcystic, glomeruloid, hepatoid, clear cell, and papillary structures. It is characterized by [[Schiller-Duvall bodies]] and positive alpha-fetoprotein ([[AFP]]) immunostaining."
-        },
-        {
-          "type": "explanation",
-          "markdown": "[[Embryonal carcinoma]] features primitive epithelial cells forming glands and sheets, historically called adenocarcinoma. It is characterized by positive [[CD30]] immunostaining and raised [[AFP]]."
-        },
-        {
-          "type": "explanation",
-          "markdown": "[[Choriocarcinoma]] is an aggressive gestational or testicular malignancy composed of cytotrophoblasts and syncytiotrophoblasts arranged in cords around hemorrhage and necrosis, without chorionic villi. It shows extensive cellular atypia, high mitotic activity, and secretes human chorionic gonadotrophin ([[HCG]])."
-        }
-      ],
-      "keyPoints": [
-        "Yolk sac tumours feature Schiller-Duvall bodies and secrete AFP.",
-        "Embryonal carcinomas show glandular patterns and are positive for CD30 and AFP.",
-        "Choriocarcinomas lack villi, contain trophoblastic elements, secrete HCG, and exhibit early vascular invasion."
-      ],
-      "questions": [
-        {
-          "question": "What microscopic structure is pathognomonic for yolk sac tumours in H&E sections?",
-          "answer": "Schiller-Duvall body.",
-          "page": 10
-        }
-      ]
-    },
-    {
-      "title": "Hydrocele and Hematocele",
-      "pages": [
-        11
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "This section covers scrotal fluid collections, starting with [[Hydrocele]], which is defined as the accumulation of serous fluid in the [[tunica vaginalis]] resulting in [[testicular atrophy]]. Its etiology is categorized into: [1] Primary (Idiopathic), [2] Inflammatory such as epididymitis/orchitis, [3] Filariasis of the spermatic cord, [4] Trauma or torsion of the testis, and [5] Tumors of the testis and epididymis. The pathological effects include fibrous thickening of the tunica, which may be complicated by testicular atrophy in prolonged cases or secondary infection. Next, [[Hematocele]] is defined as a collection of blood in the [[tunica vaginalis]]. Its etiology includes: [1] Trauma to the scrotum, [2] Hemorrhagic blood diseases, and [3] Malignant tumors of the testis. The effects of hematocele include fibrous thickening of the tunica vaginalis, calcification, pressure atrophy of the testis, and secondary infection resulting in [[pyocele]]."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD;\n    Hydrocele_Etiology[\"Hydrocele Etiology\"] --> Primary[\"Primary (Idiopathic)\"]\n    Hydrocele_Etiology --> Inflammatory[\"Inflammatory (Epididymitis/Orchitis)\"]\n    Hydrocele_Etiology --> Filariasis[\"Filariasis of the spermatic cord\"]\n    Hydrocele_Etiology --> Trauma[\"Trauma/torsion of the testis\"]\n    Hydrocele_Etiology --> Tumors[\"Tumors of the testis and epididymis\"]\n    Hematocele_Etiology[\"Hematocele Etiology\"] --> TraumaScrotum[\"Trauma to the scrotum\"]\n    Hematocele_Etiology --> Blood[\"Hemorrhagic blood diseases\"]\n    Hematocele_Etiology --> Malignant[\"Malignant tumors of testis\"]"
-        },
-        {
-          "type": "explanation",
-          "markdown": "Figure 1 Analysis (Page 11): Shows clinical and diagrammatic representations of a Hydrocele. Left image demonstrates a gross scrotal swelling. Right diagram shows the anatomical structures labeled: 'Penis', 'Hydrocele (fluid)', 'Scrotum', and 'Testicle'.\nFigure 2 Analysis (Page 11): Shows gross pathology and diagrammatic representations of a Hematocele. Left image (gross specimen) shows a cut section of a hematocele labeled with 'H' (hemorrhage) and 'T' (testis), alongside a metric scale in centimeters. Right diagram ((C) Hematocele of testis) shows 'Hemorrhage into the tunica vaginalis due to injury to the spermatic vessels'."
-        }
-      ],
-      "keyPoints": [
-        "Hydrocele is serous fluid accumulation in the tunica vaginalis causing testicular atrophy.",
-        "Hydrocele etiologies range from idiopathic to inflammatory, parasitic, traumatic, and neoplastic causes.",
-        "Hematocele is a collection of blood in the tunica vaginalis due to trauma, blood diseases, or tumors.",
-        "Complications of fluid and blood collections include fibrosis, calcification, pressure atrophy, and pyocele."
-      ],
-      "questions": [
-        {
-          "question": "What is the definition of a hydrocele?",
-          "answer": "Accumulation of serous fluid in the tunica vaginalis and resulting in testicular atrophy.",
-          "page": 11
-        },
-        {
-          "question": "What are the local effects of hematocele on the testis?",
-          "answer": "Fibrous thickening of the tunica vaginalis, calcification, pressure atrophy of the testis, and secondary infection (pyocele).",
-          "page": 11
-        }
-      ]
-    },
-    {
-      "title": "Varicocele and Causes of Male Infertility",
-      "pages": [
-        12
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "[[Varicocele]] is defined as the dilatation, elongation, and tortuosity of the [[pampiniform plexus]] of veins of the spermatic cord. It is divided into two types: [1] [[Idiopathic]] (primary), which is non-obstructive and common in young men especially on the left side, and [2] Secondary, caused by pressure on spermatic veins by an intraabdominal tumor (especially left renal tumor) or due to chronic generalized venous congestion. The pathological effect is [[hypo spermatogenesis]] leading to infertility. Next, Causes of Male Infertility are divided into categories, starting with Testicular causes (most common): [1] [[Maturation arrest]], where spermatogenesis is arrested at the phase of spermatocytes and no sperms are produced ([[azoospermia]]); and [2] Germ cell aplasia ([[sertoli only syndrome]]), where azoospermia is due to the aplasia of germ cells."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD;\n    Varicocele_Types[\"Varicocele Types\"] --> Idiopathic[\"Idiopathic (primary), non-obstructive, left-sided in young men\"]\n    Varicocele_Types --> Secondary[\"Secondary, pressure from intraabdominal/left renal tumor or venous congestion\"]\n    Infertility_Causes[\"Causes of Male Infertility\"] --> Testicular[\"Testicular causes (most common)\"]\n    Testicular --> MaturationArrest[\"Maturation arrest: arrest at spermatocytes, azoospermia\"]\n    Testicular --> SertoliOnly[\"Germ cell aplasia (sertoli only syndrome): azoospermia\"]\n    Infertility_Causes --> PreTesticular[\"Pre-testicular causes: Hormonal abnormalities\"]\n    Infertility_Causes --> PostTesticular[\"Post-testicular causes: Blocked sperm pathway\"]"
-        },
-        {
-          "type": "explanation",
-          "markdown": "Figure 1 Analysis (Page 12): Gross clinical photograph showing 'Right varicocele' with tortuous dilated venous structures within the scrotal skin.\nFigure 2 Analysis (Page 12): Histological comparison between 'Sertoli only syndrome' showing empty seminiferous tubules lacking germ cells, and 'Normal seminiferous tubules' showing organized layers. Labels on the normal tubule include: 'Seminiferous tubule', 'Spermatogonia', 'Sertoli cells', 'Primary Spermatocytes', 'Secondary Spermatocytes', 'Spermatids', 'Spermatozoa', 'Lumen leading to epididymis', and 'Leydig cells'."
-        }
-      ],
-      "keyPoints": [
-        "Varicocele is the tortuous dilatation of the pampiniform plexus, most common on the left side.",
-        "Varicocele can be primary (idiopathic) or secondary to renal tumors or venous congestion, causing hypospermatogenesis.",
-        "Testicular causes of male infertility include maturation arrest and Sertoli-only syndrome leading to azoospermia."
-      ],
-      "questions": [
-        {
-          "question": "What is the definition of varicocele?",
-          "answer": "Dilatation, elongation & tortuosity of the pampiniform plexus of veins of the spermatic cord.",
-          "page": 12
-        },
-        {
-          "question": "What characterizes Sertoli only syndrome histologically?",
-          "answer": "Azoospermia due to aplasia of germ cells in the seminiferous tubules.",
-          "page": 12
-        }
-      ]
-    },
-    {
-      "title": "Klinefelter Syndrome and Further Infertility Causes",
-      "pages": [
-        13
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Continuing the causes of male infertility, point [3] is [[Klinefelter syndrome]], where azoospermia is due to chromosomal abnormalities ([[XXY]]). The clinical features illustrated include: lower IQ than siblings, tall stature, poor muscle tone, reduced secondary sexual characteristics, gynaecosmatia (male breasts), and small testes/infertility. Additional features listed on the body diagram include: frontal baldness absent, poor beard growth, narrow shoulders, breast development, female-type pubic hair pattern, and long legs. Point [4] is [[Hypo spermatogenesis]], which is the reduction of all germ cell phases where sperm formation occurs but in reduced numbers (varicocele is sometimes associated with this). Point [5] is bilateral [[orchitis]]. Category [B] consists of Pre-testicular causes, which are hormonal abnormalities. Category [C] consists of Post-testicular causes, where spermatogenesis is present but the sperm pathway is obstructed due to congenital, idiopathic, or postinflammatory stricture of the [[vas deferens]]."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD;\n    Infertility_Testicular_Cont[\"Testicular Causes Continued\"] --> Klinefelter[\"3- Klinefelter syndrome (XXY): azoospermia\"]\n    Infertility_Testicular_Cont --> HypoSperm[\"4- Hypo spermatogenesis: reduced germ cells\"]\n    Infertility_Testicular_Cont --> Orchitis[\"5- Bilateral orchitis\"]\n    Infertility_Categories[\"Other Infertility Categories\"] --> PreTesticular[\"[B] Pre-testicular causes: Hormonal abnormalities\"]\n    Infertility_Categories --> PostTesticular[\"[C] Post-testicular causes: Obstructed sperm pathway in vas deferens\"]"
-        },
-        {
-          "type": "explanation",
-          "markdown": "Figure Analysis (Page 13): Full-body illustration of Klinefelter syndrome detailing clinical manifestations. Text boxes list: 'Frontal Baldness absent', 'Poor beard growth', 'Narrow shoulders', 'Breast development', 'Female-type pubic hair pattern', 'Small testicular size', 'Long legs', 'Lower IQ than sibs', 'Tall stature', 'Poor muscle tone', 'Reduced secondary sexual characteristics', 'Gynaecosmatia (male breasts)', and 'Small testes/infertility'."
-        }
-      ],
-      "keyPoints": [
-        "Klinefelter syndrome (XXY) causes azoospermia, tall stature, gynecomastia, and small testes.",
-        "Hypospermatogenesis involves reduced numbers of all germ cells.",
-        "Pre-testicular causes involve hormonal disturbances, while post-testicular causes involve obstruction of the vas deferens."
-      ],
-      "questions": [
-        {
-          "question": "What chromosomal abnormality causes Klinefelter syndrome?",
-          "answer": "XXY",
-          "page": 13
-        },
-        {
-          "question": "What defines post-testicular causes of infertility?",
-          "answer": "Spermatogenesis is present, but the sperm pathway is obstructed due to congenital, idiopathic, or postinflammatory stricture of the vas deferens.",
-          "page": 13
-        }
-      ]
-    },
-    {
-      "title": "Diagnostic Tests and Reference",
-      "pages": [
-        14
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "This slide summarizes the diagnostic approach to male reproductive disorders and infertility, linking brain signaling to local organ function and outlining laboratory and clinical investigations. The tests checklist includes: [[Hormonal Analysis]], Examination, [[Semen Analysis]], Genetic Tests, [[Testicular Biopsy]], and Analysis of Urine. The diagram correlates specific pathological findings with anatomical sites: [[Pituitary stimulating hormones]] problems relate to problems in producing hormones for sperm production; structural obstructions relate to [[blockage of sperm transport]]; local testicular issues relate to [[sperm production problems]]; and upstream innervation or pelvic structures relate to [[erection & ejaculation problems]]."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD;\n    Brain[\"Pituitary stimulating hormones\"] --> HormoneProb[\"Problems in producing hormones for sperm production\"]\n    HormoneProb --> Testis[\"Sperm production problems\"]\n    Testis --> Transport[\"Blockage of sperm transport\"]\n    Testis --> Erection[\"Erection & ejaculation problems\"]\n    TestsList[\"Tests\"] --> T1[\"Hormonal Analysis\"]\n    TestsList --> T2[\"Examination\"]\n    TestsList --> T3[\"Semen Analysis\"]\n    TestsList --> T4[\"Genetic Tests\"]\n    TestsList --> T5[\"Testicular Biopsy\"]\n    TestsList --> T6[\"Analysis of Urine\"]"
-        },
-        {
-          "type": "explanation",
-          "markdown": "Figure Analysis (Page 14): Illustration showing a human brain, pituitary region, and male pelvic organs, with a green checklist pad titled 'Tests:'. Labels include: 'Pituitary stimulating hormones', 'Problems in producing hormones for sperm production', 'sperm', 'Erection & ejaculation problems', 'Sperm production problems', 'Blockage of sperm transport', and checklist items ('Hormonal Analysis', 'Examination', 'Semen Analysis', 'Genetic Tests', 'Testicular Biopsy', 'Analysis of Urine'). Reference text at the bottom reads: 'Reference Book: First Aid for the Basic Sciences Organ Systems 3rd ed. (2017) Pp.700, 733, 735, 737'."
-        }
-      ],
-      "keyPoints": [
-        "Diagnostic evaluations for male infertility include hormonal analysis, examination, semen analysis, genetic tests, testicular biopsy, and urine analysis.",
-        "Pathological disruptions can occur at the pituitary hormonal level, sperm production level, transport level, or erectile/ejaculatory level."
-      ],
-      "questions": [
-        {
-          "question": "What tests are listed on the checklist for evaluating male reproductive issues?",
-          "answer": "Hormonal Analysis, Examination, Semen Analysis, Genetic Tests, Testicular Biopsy, and Analysis of Urine.",
-          "page": 14
-        },
-        {
-          "question": "Which reference book is cited for this lecture content?",
-          "answer": "First Aid for the Basic Sciences Organ Systems 3rd ed. (2017) Pp.700, 733, 735, 737.",
-          "page": 14
-        }
-      ]
-    }
-  ],
   "terms": [
     {
-      "en": "2nd most predominant",
-      "ar": "الدرجة الثانية الأكثر سيادة",
-      "simpleDefinition": "Secondary architectural pattern used in Gleason scoring.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "AAH",
-      "ar": "فرط التنسج الغدي اللانمطي",
-      "simpleDefinition": "Atypical proliferation of adenomatous prostatic glands.",
+      "en": "prostatic intraepithelial neoplasia",
+      "ar": "التنشّؤ الظهاري داخل البروستاتا",
+      "simpleDefinition": "Precursor lesion of prostatic cancer: hyperplastic glands with cellular atypia.",
       "confidence": "high",
       "page": 2
     },
     {
-      "en": "adenocarcinoma",
-      "ar": "سرطان الغدد",
-      "simpleDefinition": "Malignancy of glandular epithelial tissue.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "adenocarcinoma of prostate",
-      "ar": "سرطان غدة البروستاتا",
-      "simpleDefinition": "Malignant tumor arising from prostatic glandular cells.",
+      "en": "Gleason score",
+      "ar": "درجة جليسون",
+      "simpleDefinition": "Sum of the two commonest Gleason patterns, giving a total from 2 to 10.",
       "confidence": "high",
       "page": 2
     },
     {
-      "en": "androgens",
-      "ar": "الهرمونات الذكرية",
-      "simpleDefinition": "Male sex hormones promoting growth of prostate tissue.",
+      "en": "seminoma",
+      "ar": "سيمينوما",
+      "simpleDefinition": "Commonest testicular tumour, radiosensitive with the best prognosis.",
       "confidence": "high",
-      "page": 2
+      "page": 7
     },
     {
-      "en": "Azoospermia",
-      "ar": "انعدام النطاف",
-      "simpleDefinition": "Condition of having no measurable sperm in the semen.",
+      "en": "teratoma",
+      "ar": "تيراتوما",
+      "simpleDefinition": "Germ cell tumour forming tissues from all three germ layers.",
       "confidence": "high",
-      "page": 12
+      "page": 8
     },
     {
-      "en": "Benign tumors",
-      "ar": "الأورام الحميدة",
-      "simpleDefinition": "Non-cancerous, non-invasive neoplasms.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "BPH",
-      "ar": "تضخم البروستاتا الحميد",
-      "simpleDefinition": "Non-cancerous enlargement of the prostate.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "bulbourethral gland",
-      "ar": "غدة كوبر (البصلية الإحليلية)",
-      "simpleDefinition": "Gland secreting lubricating fluid into the urethra.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Choriocarcinoma",
-      "ar": "سرطان المشيمة",
-      "simpleDefinition": "An aggressive germ cell tumour composed of cytotrophoblastic and syncytiotrophoblastic elements.",
+      "en": "Schiller-Duval body",
+      "ar": "جسم شيلر دوفال",
+      "simpleDefinition": "Structure seen on H&E in yolk sac tumour.",
       "confidence": "high",
       "page": 10
     },
     {
-      "en": "ejaculatory duct",
-      "ar": "القناة القاذفة",
-      "simpleDefinition": "Duct formed by union of vas deferens and seminal vesicle.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Embryonal carcinoma",
-      "ar": "سرطان جنيني",
-      "simpleDefinition": "A high-grade non-seminomatous germ cell tumour with primitive epithelial cells.",
-      "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "Germ cell tumors",
-      "ar": "أورام الخلايا الجرثومية",
-      "simpleDefinition": "Tumors originating from germ cells in the gonads.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "Germ cell tumours",
-      "ar": "أورام الخلايا الجرثومية",
-      "simpleDefinition": "Tumours originating from the primordial germ cells of the testis.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "Gleason grading system",
-      "ar": "نظام تدرج غليسون",
-      "simpleDefinition": "Histological grading method for prostate cancer based on architecture.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "Gonadoblastoma",
-      "ar": "ورم أرومة الغدد التناسلية",
-      "simpleDefinition": "A mixed germ cell and sex cord stromal tumour.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "Hematocele",
-      "ar": "قيلة دمويّة",
-      "simpleDefinition": "Collection of blood in the tunica vaginalis.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "Hormonal Analysis",
-      "ar": "تحليل الهرمونات",
-      "simpleDefinition": "Laboratory test measuring hormone levels.",
-      "confidence": "high",
-      "page": 14
-    },
-    {
-      "en": "Hydrocele",
+      "en": "hydrocoele",
       "ar": "قيلة مائية",
       "simpleDefinition": "Accumulation of serous fluid in the tunica vaginalis.",
       "confidence": "high",
       "page": 11
     },
     {
-      "en": "Hypo spermatogenesis",
-      "ar": "نقص تكوين النطاف",
-      "simpleDefinition": "Reduced production of sperm cells.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "Idiopathic",
-      "ar": "مجهول السبب",
-      "simpleDefinition": "Arising spontaneously or from an obscure or unknown cause.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "Klinefelter syndrome",
-      "ar": "متلازمة كلاينفلتر",
-      "simpleDefinition": "Genetic condition with XXY sex chromosomes leading to hypogonadism and infertility.",
-      "confidence": "high",
-      "page": 13
-    },
-    {
-      "en": "Leydig cell tumour",
-      "ar": "ورم خلايا لايديغ",
-      "simpleDefinition": "A sex cord stromal tumour that can produce androgens or estrogens.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "Malignant tumors",
-      "ar": "الأورام الخبيثة",
-      "simpleDefinition": "Cancerous tumors capable of invading and metastasizing.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "Maturation arrest",
-      "ar": "توقّف النضج",
-      "simpleDefinition": "Arrest of spermatogenesis at the spermatocyte stage.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "osteoblastic metastases",
-      "ar": "النقائل العظمية البانية للعظم",
-      "simpleDefinition": "Secondary bone tumors that stimulate bone formation.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "Pampiniform plexus",
-      "ar": "الضفيرة المحلاقة (المحلقية)",
-      "simpleDefinition": "Network of small veins in the spermatic cord.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "Paratesticular tumours",
-      "ar": "الأورام حول الخصية",
-      "simpleDefinition": "Neoplasms arising from structures adjacent to the testis, such as the epididymis and tunica vaginalis.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "PIN",
-      "ar": "التنسج داخل القنوات البروستاتية",
-      "simpleDefinition": "Premalignant proliferation of atypical prostatic cells.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "prostate gland",
-      "ar": "غدة البروستاتا",
-      "simpleDefinition": "A male reproductive gland surrounding the urethra.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Prostate specific antigen",
-      "ar": "مستضد البروستاتا النوعي",
-      "simpleDefinition": "Enzyme produced by prostate used as a cancer biomarker.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "Pyocele",
-      "ar": "قيلة صديديّة",
-      "simpleDefinition": "Secondary infection and pus accumulation in the tunica vaginalis.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "Semen Analysis",
-      "ar": "تحليل السائل المنوي",
-      "simpleDefinition": "Laboratory evaluation of sperm count, motility, and morphology.",
-      "confidence": "high",
-      "page": 14
-    },
-    {
-      "en": "seminal vesicle",
-      "ar": "الحويصلة المنوية",
-      "simpleDefinition": "A gland that contributes fluid to semen.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Seminoma",
-      "ar": "ورم منوي",
-      "simpleDefinition": "The most common malignant germ cell tumour of the testis.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "Sertoli Cell Adenoma",
-      "ar": "ورم غدي خلايا سيرتولي",
-      "simpleDefinition": "A rare benign sex cord stromal tumour secreting estrogen.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "Sertoli only syndrome",
-      "ar": "متلازمة خلايا سيرتولي فقط",
-      "simpleDefinition": "Congenital condition where seminiferous tubules contain only Sertoli cells without germ cells.",
-      "confidence": "high",
-      "page": 12
-    },
-    {
-      "en": "Sex cord stromal tumours",
-      "ar": "أورام الحبل الجنسي اللحمية",
-      "simpleDefinition": "Tumours arising from the supporting sex cord structures of the testis like Leydig and Sertoli cells.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "Spermatocytic seminoma",
-      "ar": "ورم منوي منشأ النطاف",
-      "simpleDefinition": "A rare variant of seminoma occurring in older men with a benign clinical course.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "Teratoma",
-      "ar": "ورم مسخي",
-      "simpleDefinition": "A tumour composed of tissues derived from all three embryonic germ layers.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "Testicular Biopsy",
-      "ar": "خزعة الخصية",
-      "simpleDefinition": "Removal of small tissue sample from the testis for microscopic examination.",
-      "confidence": "high",
-      "page": 14
-    },
-    {
-      "en": "TURP",
-      "ar": "استئصال البروستاتا عبر الإحليل",
-      "simpleDefinition": "Surgical removal of prostate tissue via the urethra.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "ultrasonography",
-      "ar": "التصوير بالموجات فوق الصوتية",
-      "simpleDefinition": "Imaging technique using sound waves to visualize internal organs.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "Varicocele",
+      "en": "varicocele",
       "ar": "دوالي الخصية",
-      "simpleDefinition": "Dilatation, elongation, and tortuosity of the pampiniform plexus of veins.",
+      "simpleDefinition": "Dilatation and tortuosity of the pampiniform plexus of the spermatic cord.",
       "confidence": "high",
       "page": 12
     },
     {
-      "en": "vas deferens",
-      "ar": "الأسهر (القناة الناقلة للمني)",
-      "simpleDefinition": "Tube transporting sperm from the epididymis.",
+      "en": "azoospermia",
+      "ar": "انعدام الحيوانات المنوية",
+      "simpleDefinition": "No sperm in the semen.",
       "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Yolk sac tumour",
-      "ar": "ورم كيس المح",
-      "simpleDefinition": "A malignant germ cell tumour characterized by Schiller-Duvall bodies and AFP production.",
-      "confidence": "high",
-      "page": 10
+      "page": 12
     }
   ],
   "warnings": [
     {
+      "page": 1,
+      "issue": "The title slide reads 'Pathology of the the Male Genital System'; the duplicated word is a slide typo and the narration says it once."
+    },
+    {
       "page": 5,
-      "issue": "Typo in source material: 'Sepirmatocytic seminoma' should be spelled Spermatocytic seminoma."
+      "issue": "'1-Seminomatus' reads Seminomatus and 'Sepirmatocytic seminoma' reads Sepirmatocytic; seminomatous and spermatocytic are meant, and the narration says both. The next line prints '2-Non- seminomatous' with a space after the hyphen."
     },
     {
       "page": 6,
-      "issue": "Typo in source text: 'Lymphona' instead of 'Lymphoma', and 'Adeno CA of rete tests' instead of 'rete testis'."
+      "issue": "The box in the classification flowchart reads 'Lymphona'; lymphoma is meant, and the narration says lymphoma. The same flowchart reads 'Non Semimomatous (NSGCT)'; non-seminomatous is meant."
     },
     {
       "page": 8,
-      "issue": "Typo in source text: 'vas difference' instead of 'vas deferens'."
+      "issue": "'to the skin of the scrotum and vas difference' reads vas difference; vas deferens is meant."
     },
     {
-      "page": 12,
-      "issue": "The slide spells 'Hypo spermatogenesis' with a space, which has been preserved verbatim."
+      "page": 9,
+      "issue": "'(if compared post- puebertal)' reads puebertal; pubertal is meant."
     },
     {
-      "page": 13,
-      "issue": "The slide spells 'Gynaecosmatia' which is a slight misspelling of gynaecomastia, but the exact lecture spelling has been preserved per instructions."
+      "page": 10,
+      "issue": "'Schiller-Duvall Body in Hand E sections' reads Duvall and Hand E; Schiller-Duval and H and E are meant, and the narration says both."
+    },
+    {
+      "page": 11,
+      "issue": "'may complicated by' is missing its verb; may be complicated by is meant."
     }
   ],
   "synthesis": {
-    "overview": "This lecture covers the pathology of the male genital system, focusing on prostate diseases, testicular neoplasms, and scrotal swellings including male infertility causes. Topics include anatomical lobes of the prostate, adenocarcinoma and the Gleason scoring system, benign and malignant testicular tumors (seminomas, teratomas, and others), fluid and vascular collections (hydrocele, hematocele, varicocele), and factors causing male infertility such as Klinefelter syndrome and tubular defects.",
-    "mindMap": "- Male Genital System Pathology\n  - Prostate Gland\n    - Anatomy (5 lobes: anterior, median, posterior, 2 lateral)\n    - Benign Prostatic Hyperplasia (BPH) (inner/median zone)\n    - Adenocarcinoma of Prostate (peripheral/posterior zone)\n      - Premalignant lesions: PIN, AAH\n      - Markers: PSA, acid phosphatase\n      - Gleason Grading System (scores 2-10)\n      - Spread: direct, lymphatic, bone (osteoblastic)\n  - Testicular Tumours\n    - Benign Tumours (Leydig cell, Sertoli cell, paratesticular)\n    - Malignant Tumours (Primary Germ Cell Tumours)\n      - Seminomatous (Seminoma, spermatocytic seminoma)\n      - Non-Seminomatous (Teratoma, embryonal carcinoma, yolk sac tumour, choriocarcinoma)\n      - Mixed germ cell tumours\n  - Scrotal Swellings and Fluid Collections\n    - Hydrocele (serous fluid in tunica vaginalis)\n    - Hematocele (blood in tunica vaginalis)\n    - Varicocele (dilatation of pampiniform plexus)\n  - Male Infertility Causes\n    - Testicular (Maturation arrest, Sertoli-only syndrome, Klinefelter syndrome XXY, hypospermatogenesis, orchitis)\n    - Pre-testicular (hormonal)\n    - Post-testicular (vas deferens obstruction)",
+    "overview": "Prostatic adenocarcinoma from incidence to Gleason grading and staging, then the classification, morphology and spread of testicular tumours, and finally the scrotal swellings (hydrocoele, haematocele, varicocele) and the causes of male infertility.",
+    "mindMap": "- Prostate\n  - Adenocarcinoma: posterior lobe, peripheral zone, over 60\n  - Precursors: PIN, atypical adenomatous hyperplasia\n  - Markers: PSA, acid phosphatase\n  - Gleason: 1 to 5 patterns, score = two commonest\n  - Spread: direct, lymphatic, blood to bone\n  - Staging T1 to T4\n- Testis\n  - Germ cell: seminoma, teratoma, embryonal, yolk sac, chorio, mixed\n  - Sex cord: Leydig, Sertoli\n  - Secondary: lymphoma, leukaemia\n- Scrotal swellings: hydrocoele, haematocele, varicocele\n- Infertility: testicular, pre-testicular, post-testicular",
     "glossary": [
       {
-        "en": "adenocarcinoma of prostate",
-        "ar": "سرطان غدة البروستاتا",
-        "simpleDefinition": "Malignant tumor arising from prostatic glandular cells.",
-        "confidence": "high",
-        "pages": [
-          1,
-          2
-        ]
-      },
-      {
-        "en": "BPH",
-        "ar": "تضخم البروستاتا الحميد",
-        "simpleDefinition": "Non-cancerous enlargement of the prostate.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "Prostate specific antigen",
-        "ar": "مستضد البروستاتا النوعي",
-        "simpleDefinition": "Enzyme produced by prostate used as a cancer biomarker.",
+        "en": "prostatic intraepithelial neoplasia",
+        "ar": "التنشّؤ الظهاري داخل البروستاتا",
+        "simpleDefinition": "Precursor lesion of prostatic cancer: hyperplastic glands with cellular atypia.",
         "confidence": "high",
         "pages": [
           2
         ]
       },
       {
-        "en": "PIN",
-        "ar": "التنسج داخل القنوات البروستاتية",
-        "simpleDefinition": "Premalignant proliferation of atypical prostatic cells.",
+        "en": "Gleason score",
+        "ar": "درجة جليسون",
+        "simpleDefinition": "Sum of the two commonest Gleason patterns, giving a total from 2 to 10.",
         "confidence": "high",
         "pages": [
           2
         ]
       },
       {
-        "en": "AAH",
-        "ar": "فرط التنسج الغدي اللانمطي",
-        "simpleDefinition": "Atypical proliferation of adenomatous prostatic glands.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "Gleason grading system",
-        "ar": "نظام تدرج غليسون",
-        "simpleDefinition": "Histological grading method for prostate cancer based on architecture.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "osteoblastic metastases",
-        "ar": "النقائل العظمية البانية للعظم",
-        "simpleDefinition": "Secondary bone tumors that stimulate bone formation.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "Seminoma",
-        "ar": "ورم منوي",
-        "simpleDefinition": "The most common malignant germ cell tumour of the testis.",
-        "confidence": "high",
-        "pages": [
-          5,
-          7,
-          8
-        ]
-      },
-      {
-        "en": "Teratoma",
-        "ar": "ورم مسخي",
-        "simpleDefinition": "A tumour composed of tissues derived from all three embryonic germ layers.",
-        "confidence": "high",
-        "pages": [
-          9
-        ]
-      },
-      {
-        "en": "Yolk sac tumour",
-        "ar": "ورم كيس المح",
-        "simpleDefinition": "A malignant germ cell tumour characterized by Schiller-Duvall bodies and AFP production.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "Embryonal carcinoma",
-        "ar": "سرطان جنيني",
-        "simpleDefinition": "A high-grade non-seminomatous germ cell tumour with primitive epithelial cells.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "Choriocarcinoma",
-        "ar": "سرطان المشيمة",
-        "simpleDefinition": "An aggressive germ cell tumour composed of cytotrophoblastic and syncytiotrophoblastic elements.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "Hydrocele",
-        "ar": "قيلة مائية",
-        "simpleDefinition": "Accumulation of serous fluid in the tunica vaginalis.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "Hematocele",
-        "ar": "قيلة دمويّة",
-        "simpleDefinition": "Collection of blood in the tunica vaginalis.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      },
-      {
-        "en": "Varicocele",
-        "ar": "دوالي الخصية",
-        "simpleDefinition": "Dilatation, elongation, and tortuosity of the pampiniform plexus of veins.",
-        "confidence": "high",
-        "pages": [
-          12
-        ]
-      },
-      {
-        "en": "Azoospermia",
-        "ar": "انعدام النطاف",
-        "simpleDefinition": "Condition of having no measurable sperm in the semen.",
-        "confidence": "high",
-        "pages": [
-          12,
-          13
-        ]
-      },
-      {
-        "en": "Klinefelter syndrome",
-        "ar": "متلازمة كلاينفلتر",
-        "simpleDefinition": "Genetic condition with XXY sex chromosomes leading to hypogonadism and infertility.",
-        "confidence": "high",
-        "pages": [
-          13
-        ]
-      },
-      {
-        "en": "Leydig cell tumour",
-        "ar": "ورم خلايا لايديغ",
-        "simpleDefinition": "A sex cord stromal tumour that can produce androgens or estrogens.",
+        "en": "seminoma",
+        "ar": "الورم المنوي",
+        "simpleDefinition": "Commonest testicular tumour, radiosensitive with the best prognosis.",
         "confidence": "high",
         "pages": [
           7
+        ]
+      },
+      {
+        "en": "varicocele",
+        "ar": "دوالي الخصية",
+        "simpleDefinition": "Dilatation and tortuosity of the pampiniform plexus of the spermatic cord.",
+        "confidence": "high",
+        "pages": [
+          12
         ]
       }
     ],
     "flashcards": [
       {
-        "front": "How many lobes make up the anatomical structure of the prostate gland?",
-        "back": "Five lobes: anterior, median, posterior, and two lateral lobes.",
-        "page": 1
-      },
-      {
-        "front": "Which zone of the prostate is predominantly the origin of adenocarcinoma?",
+        "front": "Which zone of the prostate gives rise to most adenocarcinomas?",
         "back": "The peripheral zone of the posterior lobe.",
-        "page": 1
-      },
-      {
-        "front": "What are the two recognized premalignant lesions of the prostate?",
-        "back": "Prostatic intraepithelial neoplasia (PIN) and atypical adenomatous hyperplasia (AAH).",
         "page": 2
       },
       {
-        "front": "How is the total Gleason score calculated?",
-        "back": "By adding the grade of the most predominant pattern to the grade of the second most predominant pattern.",
-        "page": 3
+        "front": "How is the Gleason score calculated?",
+        "back": "The most predominant pattern plus the second most predominant, giving a total from two to ten.",
+        "page": 2
       },
       {
-        "front": "What type of bone lesions are typically produced by prostate cancer bone metastases?",
+        "front": "What type of bone metastasis does prostatic carcinoma produce?",
         "back": "Osteoblastic metastases.",
         "page": 4
       },
       {
-        "front": "What does a T3 staging category indicate in prostate carcinoma?",
-        "back": "Capsular infiltration or invasion of seminal vesicles.",
-        "page": 4
-      },
-      {
-        "front": "What are the two main subdivisions of primary germ cell tumors of the testis?",
-        "back": "Seminomatous tumors and non-seminomatous tumors.",
-        "page": 5
-      },
-      {
-        "front": "What is the most common malignant tumor of the testis?",
+        "front": "Which testicular tumour is the commonest, radiosensitive and has the best prognosis?",
         "back": "Seminoma.",
         "page": 7
       },
       {
-        "front": "What does heavy lymphocytic infiltration signify in the histology of a seminoma?",
-        "back": "A good host immune reaction and favorable prognosis.",
-        "page": 8
-      },
-      {
-        "front": "What embryonic germ layers contribute tissues to a teratoma?",
-        "back": "All three layers: ectoderm, endoderm, and mesoderm.",
-        "page": 9
-      },
-      {
-        "front": "Do post-pubertal teratomas have malignant potential?",
-        "back": "Yes, all post-pubertal teratomas have well-recognized malignant potential regardless of morphology.",
-        "page": 9
-      },
-      {
-        "front": "What microscopic structure is pathognomonic for a yolk sac tumor?",
-        "back": "Schiller-Duvall body.",
+        "front": "Which testicular tumour shows Schiller-Duval bodies and raised AFP?",
+        "back": "Yolk sac tumour, the endodermal sinus tumour, in children up to four years.",
         "page": 10
       },
       {
-        "front": "Which tumor marker is characteristically secreted by choriocarcinomas?",
-        "back": "Human chorionic gonadotrophin (HCG).",
-        "page": 10
-      },
-      {
-        "front": "What is the definition of a hydrocele?",
-        "back": "Accumulation of serous fluid in the tunica vaginalis resulting in testicular atrophy.",
-        "page": 11
-      },
-      {
-        "front": "What complication can result from secondary infection of a hematocele?",
-        "back": "Pyocele.",
-        "page": 11
-      },
-      {
-        "front": "What venous network is dilated, elongated, and tortuous in a varicocele?",
-        "back": "The pampiniform plexus of veins of the spermatic cord.",
-        "page": 12
-      },
-      {
-        "front": "What chromosomal abnormality causes Klinefelter syndrome?",
-        "back": "XXY",
-        "page": 13
-      },
-      {
-        "front": "What characterizes Sertoli-only syndrome histologically?",
-        "back": "Azoospermia due to the aplasia of germ cells in the seminiferous tubules.",
+        "front": "What must a new right sided varicocele in an older man suggest?",
+        "back": "A left renal tumour or another intra-abdominal mass pressing on the spermatic veins.",
         "page": 12
       }
     ],
     "mcqs": [
       {
-        "question": "A 68-year-old man presents with urinary symptoms and a hard, nodular prostate upon digital rectal examination. Biopsy confirms adenocarcinoma. In which anatomical region did this tumor most likely originate?",
+        "question": "A 68-year-old man has a hard gritty fixed prostate on rectal examination and a raised PSA. Biopsy shows fused infiltrative glands with solitary cells as the predominant pattern and cribriform glands as the second pattern. What is the Gleason score?",
         "options": [
-          "Anterior lobe",
-          "Median lobe",
-          "Periurethral zone",
-          "Peripheral zone of the posterior lobe"
+          "Five",
+          "Six",
+          "Seven",
+          "Nine"
         ],
-        "correctIndex": 3,
-        "explanation": "Adenocarcinoma of the prostate predominantly arises in the peripheral zone of the posterior lobe, making it accessible via digital rectal examination.",
-        "page": 1
+        "correctIndex": 2,
+        "explanation": "Fused infiltrative glands are pattern four and cribriform glands are pattern three, so the score is four plus three, a total of seven.",
+        "page": 2,
+        "answer": "Seven"
       },
       {
-        "question": "A pathology resident is grading a prostate core biopsy using the Gleason system. The biopsy shows a primary predominant pattern of grade 3 and a secondary predominant pattern of grade 4. What is the calculated Gleason score?",
+        "question": "A 30-year-old man has a painless testicular mass. Histology shows large polyhedral cells with clear cytoplasm, prominent nucleoli and a fibrous stroma rich in lymphocytes. What is the diagnosis?",
         "options": [
-          "7",
-          "12",
-          "1",
-          "34"
-        ],
-        "correctIndex": 0,
-        "explanation": "The Gleason score is calculated by adding the grade of the most predominant pattern (3) to the second most predominant pattern (4), yielding 7.",
-        "page": 3
-      },
-      {
-        "question": "A 70-year-old patient with advanced prostate cancer develops severe bone pain. Imaging reveals sclerotic bone lesions. These osteoblastic metastases are classically spread via which of the following routes?",
-        "options": [
-          "Direct infiltration through the urethral mucosa",
-          "Blood vessel spread",
-          "Retrograde urinary reflux",
-          "Peritoneal seeding"
-        ],
-        "correctIndex": 1,
-        "explanation": "Blood spread from prostate cancer typically produces osteoblastic metastases to bones.",
-        "page": 4
-      },
-      {
-        "question": "A 30-year-old man is evaluated for a firm, painless testicular mass. Radical orchiectomy is performed, and microscopy reveals uniform polyhedral cells with clear cytoplasm and prominent nucleoli, divided by a fibrous stroma rich in lymphocytes. What is the diagnosis?",
-        "options": [
-          "Choriocarcinoma",
-          "Yolk sac tumour",
           "Seminoma",
+          "Embryonal carcinoma",
+          "Yolk sac tumour",
           "Leydig cell tumour"
         ],
-        "correctIndex": 2,
-        "explanation": "Seminoma is characterized by large polyhedral cells with clear cytoplasm and a fibrous stroma infiltrated by lymphocytes.",
-        "page": 8
+        "correctIndex": 0,
+        "explanation": "Large polyhedral cells with clear cytoplasm and prominent nucleoli in a lymphocyte rich fibrous stroma is the classic picture of seminoma, which has the best prognosis.",
+        "page": 8,
+        "answer": "Seminoma"
       },
       {
-        "question": "An infant presents with a testicular mass, and histology shows Schiller-Duvall bodies along with elevated serum alpha-fetoprotein (AFP). What is the most likely tumor?",
+        "question": "A 45-year-old infertile man has a left sided scrotal swelling that enlarges on standing. What is its effect on the testis?",
         "options": [
-          "Yolk sac tumour",
-          "Sertoli cell adenoma",
-          "Mature teratoma",
-          "Spermatocytic seminoma"
+          "Hypospermatogenesis",
+          "Increased testosterone production",
+          "Testicular torsion",
+          "An epididymal cyst"
         ],
         "correctIndex": 0,
-        "explanation": "Yolk sac tumours are characterized by Schiller-Duvall bodies and positive AFP immunostaining.",
-        "page": 10
-      },
-      {
-        "question": "A 25-year-old male is investigated for infertility and is found to have a scrotal mass described as a collection of blood within the tunica vaginalis following blunt trauma. What is the appropriate pathological term?",
-        "options": [
-          "Hydrocele",
-          "Varicocele",
-          "Hematocele",
-          "Spermatocele"
-        ],
-        "correctIndex": 2,
-        "explanation": "Hematocele is defined as a collection of blood in the tunica vaginalis, often caused by trauma.",
-        "page": 11
-      },
-      {
-        "question": "A young man presenting with infertility is found to have a left-sided scrotal swelling that feels like a 'bag of worms'. Dilatation and tortuosity of which venous structure is responsible for this finding?",
-        "options": [
-          "Internal iliac vein",
-          "Pampiniform plexus",
-          "Renal vein trunk",
-          "Pudendal plexus"
-        ],
-        "correctIndex": 1,
-        "explanation": "Varicocele is the dilatation, elongation, and tortuosity of the pampiniform plexus of veins of the spermatic cord.",
-        "page": 12
-      },
-      {
-        "question": "A patient with infertility undergoes a testicular biopsy that reveals seminiferous tubules containing only supporting cells with a complete absence of germ cells. What is this syndrome called?",
-        "options": [
-          "Maturation arrest",
-          "Klinefelter syndrome",
-          "Sertoli-only syndrome",
-          "Hypospermatogenesis"
-        ],
-        "correctIndex": 2,
-        "explanation": "Sertoli-only syndrome (germ cell aplasia) features seminiferous tubules lacking germ cells entirely.",
-        "page": 12
-      },
-      {
-        "question": "A tall male patient with gynecomastia, small testes, and azoospermia is diagnosed with a chromosomal disorder. What is the underlying genetic abnormality?",
-        "options": [
-          "XYY",
-          "XXY",
-          "XO",
-          "Trisomy 21"
-        ],
-        "correctIndex": 1,
-        "explanation": "Klinefelter syndrome is characterized by the XXY chromosomal abnormality leading to gynecomastia, small testes, and azoospermia.",
-        "page": 13
-      },
-      {
-        "question": "Which of the following describes a post-pubertal teratoma of the testis?",
-        "options": [
-          "It is always clinically benign.",
-          "It lacks all mesodermal derivatives.",
-          "It possesses malignant potential regardless of morphology.",
-          "It is classified as a sex cord stromal tumor."
-        ],
-        "correctIndex": 2,
-        "explanation": "Post-pubertal teratomas have well-recognized malignant potential regardless of their microscopic morphology.",
-        "page": 9
+        "explanation": "Varicocele raises scrotal temperature and causes venous congestion, producing hypospermatogenesis and infertility.",
+        "page": 12,
+        "answer": "Hypospermatogenesis"
       }
     ],
     "clinicalCase": {
-      "stem": "A 65-year-old man visits his primary care physician complaining of weak urinary stream, nocturia, and hesitancy. A digital rectal examination reveals a hard, fixed, and gritty nodule in the posterior lobe of the prostate. Serum PSA is markedly elevated. A transurethral biopsy confirms prostate adenocarcinoma with a primary Gleason grade of 4 and a secondary Gleason grade of 3.",
+      "stem": "A 62-year-old man has persistent lower back pain. Rectal examination shows a hard, gritty, fixed gland. Serum PSA is high, and bone imaging shows dense sclerotic areas in the lumbar spine and pelvis.",
       "questions": [
         {
-          "question": "What is the calculated Gleason score for this patient's tumor, and what does it indicate about the tumor differentiation?",
-          "answer": "The Gleason score is 7 (4 + 3), which indicates a medium grade (moderately differentiated) tumor."
+          "question": "What is the most likely diagnosis?",
+          "answer": "Adenocarcinoma of the prostate with bone metastases."
         },
         {
-          "question": "In which anatomical zone and lobe of the prostate do these tumors typically arise?",
-          "answer": "They predominantly arise in the peripheral zone of the posterior lobe."
+          "question": "Why are the bone lesions dense rather than lytic?",
+          "answer": "Prostatic carcinoma produces osteoblastic metastases, so bone is laid down rather than destroyed."
         },
         {
-          "question": "What common type of bone metastasis is typically produced by the hematogenous spread of this malignancy?",
-          "answer": "Osteoblastic metastases."
+          "question": "What does T3 mean in this tumour?",
+          "answer": "Capsular infiltration or invasion of the seminal vesicles, so the tumour has escaped the prostate."
         }
       ],
       "pages": [
-        1,
         2,
-        3,
         4
       ],
       "label": "AI-generated practice case"
     }
   },
+  "sections": [
+    {
+      "title": "What this lecture covers and the anatomy of the prostate",
+      "pages": [
+        1
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "المحاضرة دي عن أمراض الجهاز التناسلي الذكري، ولازم تخرج منها بأربع حاجات: سرطان البروستاتا، وأورام الخصية، والقيلة المائية والقيلة الدموية والدوالي، وأسباب العقم عند الرجل.",
+          "page": 1
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "والتشريح في الأول، إحنا محتاجين الفصوص ليه؟",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "البروستاتا فيها خمس فصوص على الرسمة: أمامي، ومتوسط، وخلفي، واتنين جانبيين. والمتوسط والخلفي هما اللي يهمّوا عمليًا، لأنهم مكان التضخم benign ومكان السرطان.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والسبب إن الفص الخلفي ملزوق في المستقيم، فمنطقة صلبة خشنة ثابتة بتتحس في الفحص الشرجي هي العلامة الكلاسيكية، وعشان كده الفحص لسه مهم رغم كل التحاليل الحديثة.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والفرق بين المتوسط والخلفي في العرض: المتوسط بيعمل انسداد في البول بدري لأنه حوالين الإحليل، والخلفي بيدي علامة في الفحص الشرجي بدري، وده اللي بيفرق بين التضخم benign والسرطان في الفحص.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والفكرة اللي تربط المحاضرة إن البروستاتا بتدي صورة انسداد في الشيخوخة، والخصية بتدي كتل في الشباب، والطالب بيفرق بينهم بالسن وبالفحص قبل أي تحليل.",
+          "page": 1
+        }
+      ],
+      "keyPoints": [
+        "Learning outcomes: prostatic carcinoma, testicular tumours, hydrocoele, haematocele and varicocele, causes of male infertility.",
+        "The prostate has five lobes; the median and posterior lobes are the clinically important ones.",
+        "Median lobe enlargement causes urinary obstruction in benign hyperplasia; carcinoma usually starts in the posterior lobe."
+      ],
+      "questions": [
+        {
+          "question": "Which prostatic lobes are important in benign hyperplasia and carcinoma?",
+          "answer": "The median and posterior lobes",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "title": "Adenocarcinoma of the prostate: incidence and precursors",
+      "pages": [
+        2
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "سرطان البروستاتا شائع في كبار السن، ومن أشهر أورام البروستاتا فوق الستين، وحدوثه بيزيد مع السن.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وهو معتمد على الهرمونات؟",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "أغلب الحالات معتمدة على الهرمونات الذكرية، وكثير من السرطانات دي صغيرة وغير مهمة كلينيكيًا، يعني الراجل ممكن يكون عنده واحد ويموت من حاجة تانية خالص.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والفكرة دي مهمة في القرار: مش كل سرطان مكتشف لازم يتعالج بنفس الحدة، والاختيار بيعتمد على السن والدرجة والمرحلة والأمراض المصاحبة.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والآفات السابقة للسرطان هي prostatic intraepithelial neoplasia، يعني PIN، و atypical adenomatous hyperplasia. وال PIN معناها غدد متضخمة وفيها atypia في الخلايا، مع تراص للخلايا، وكبر في الأنوية، وبروز للنويات.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "فال PIN هي الآفة اللي بنتابعها؟",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "أيوه، PIN بتعتبر مقدمة للسرطان، ووجودها في biopsy بيرفع احتمال وجود سرطان في مكان تاني، فبتخلي الطبيب يعيد biopsy أو يتابع بشكل أقرب.",
+          "page": 2
+        }
+      ],
+      "keyPoints": [
+        "Prostatic adenocarcinoma is common above 60 and its incidence rises with age.",
+        "Most cases are androgen dependent; many are small and clinically insignificant.",
+        "It is second only to lung carcinoma as a cause of tumour-related death in men.",
+        "Premalignant lesions: prostatic intraepithelial neoplasia (PIN) and atypical adenomatous hyperplasia."
+      ],
+      "questions": [
+        {
+          "question": "What does PIN show histologically?",
+          "answer": "Hyperplastic glands with cellular atypia, stratification, nuclear enlargement and prominence",
+          "page": 2
+        },
+        {
+          "question": "Which cancer causes more tumour deaths than prostate cancer in men?",
+          "answer": "Lung carcinoma",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "title": "Markers, gross and microscopic features, and Gleason grading",
+      "pages": [
+        2,
+        3
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "التحاليل اللي بتتقال في الدم هي prostatic specific antigen، يعني PSA، وهو مفيد في التشخيص والمتابعة، و acid phosphatase اللي بتفرزه خلايا الورم.",
+          "page": 2
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "والورم بيطلع منين؟",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "أغلب السرطانات بتطلع من المنطقة المحيطية في الفص الخلفي. وعيانيًا بتختلف في الحجم، وبتيجي كتلة صلبة غير محددة لونها مائل للأصفر، أو كتل متعددة غير محددة الحدود، فيها بؤر خشنة الملمس ورمادية، وفي stage المتقدمة بتدخل على الحويصلات المنوية والمثانة.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وتحت الميكروسكوب، متمايزة ولا قليلة التمايز؟",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ممكن تكون متمايزة جيدًا أو متوسطة أو قليلة التمايز، والتقسيم ده عدله Gleason لخمس درجات. الدرجة واحد معناها حويصلات متقاربة ومتساوية ومبطنة بطبقة واحدة من الخلايا. والدرجة اتنين حويصلات صغيرة منفصلة وأقل انتظامًا وبطبقة واحدة. والدرجة تلاتة الشكل بقى شبكي أو حلمي، يعني الخلايا رتبت نفسها في نمط مش مجرد حويصلات. والدرجة أربعة معناها إن الحويصلات فقدت شكلها المنفصل واندمجت في كتل وخلايا منفردة، وده اللي بيرفع grade. والدرجة خمسة معناها صفائح صلبة من الخلايا أو necrosis بؤري في الورم.",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وال Gleason score هو النمط الأغلب زائد النمط التاني في الأغلب، مثلاً سرطان البروستاتا ب Gleason score تلاتة زائد أربعة، والمجموع سبعة.",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والسبب إننا بنجمع نمطين مش نمط واحد إن الورم مش متجانس، والنمط الأسوأ هو اللي بيحدد السلوك، عشان كده لازم يتكتب في التقرير، ولو الطبيب كتب النمط الأحسن بس، الصورة تبقى مضللة والقرار ممكن يبقى أقل حدة من اللازم.",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والفرق بين الدرجات مش أكاديمي: كل ما النمط يفقد شكل الحويصلات المنفصل، كل ما الورم يبقى أقدر يدخل في الأنسجة حواليه، وكل ما prognosis يقل.",
+          "page": 3
+        }
+      ],
+      "keyPoints": [
+        "PSA is useful for diagnosis and follow up; acid phosphatase is secreted by tumour cells.",
+        "Most carcinomas arise in the peripheral zone of the posterior lobe; grossly a hard poorly defined yellowish nodule with gritty foci.",
+        "Gleason grades 1 to 5: from closely packed uniform acini to solid sheets or necrosis.",
+        "Gleason score is the commonest plus the second commonest pattern, for example 3 plus 4 equals 7."
+      ],
+      "questions": [
+        {
+          "question": "How is the Gleason score calculated?",
+          "answer": "The most predominant pattern plus the second most predominant",
+          "page": 2
+        },
+        {
+          "question": "What does Gleason grade 5 look like?",
+          "answer": "Solid sheets of cells or focal tumour necrosis",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "title": "Grading groups, diagnosis, prognosis and spread",
+      "pages": [
+        3,
+        4
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "grade المنخفضة، المتمايزة جيدًا، بتقابل مجموع من اتنين لأربعة. والدرجة المتوسطة بتقابل خمسة لسبعة. والدرجة العالية، قليلة التمايز، بتقابل تمانية لعشرة.",
+          "page": 3
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وبنشخصه كلينيكيًا إزاي؟",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الفحص بالإصبع بتحس غدة صلبة خشنة ثابتة، والسونار الشرجي بيوريك الآفة، ومؤشر الورم PSA بيتقاس، والعينة بتتاخد بال biopsy أو TURP. ومفيش طريقة من دول بتكشف السرطانات الصغيرة بموثوقية، والسرطان الخفي أشيع من السرطان الظاهر كلينيكيًا.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والمصير بيعتمد على grade والمرحلة. والورم بيعمل انسداد في البول وبيعمل metastasis للغدد الليمفاوية وللعضم.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وطرق metastasis؟",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "انتشار مباشر لمحفظة البروستاتا والإحليل والمثانة والمستقيم. وانتشار ليمفاوي لغدد الحوض والغدد خلف الصفاق، وبعدها الغدد فوق الحجاب الحاجز. وانتشار بالدم للعضم، ويعمل بؤر صلبة، ونادرًا للرئتين أو الكبد.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والبؤر الصلبة في العضم نقطة بتتسأل: عضم البروستاتا بيتصلب مش بيتأكل، وده اللي بيفرقها عن metastasis الثدي والرئة.",
+          "page": 4
+        }
+      ],
+      "keyPoints": [
+        "Grading groups: low 2 to 4, medium 5 to 7, high 8 to 10.",
+        "Diagnosis: rectal examination, transrectal ultrasound, PSA and biopsy or TURP; none reliably detects small cancers.",
+        "Prognosis depends on grade and stage; obstruction and metastasis to lymph nodes and bone.",
+        "Spread: direct to capsule, urethra, bladder and rectum; lymphatic to pelvic then supradiaphragmatic nodes; blood to bone as osteoblastic metastases, rarely lung or liver."
+      ],
+      "questions": [
+        {
+          "question": "What type of bone metastasis does prostate cancer produce?",
+          "answer": "Osteoblastic metastases",
+          "page": 4
+        },
+        {
+          "question": "What two factors determine prognosis in prostatic adenocarcinoma?",
+          "answer": "Grade and stage",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "title": "Staging of prostatic carcinoma",
+      "pages": [
+        4
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "stage T1 ورم صغير غير ظاهر كلينيكيًا وبيتلقى في biopsy. وال T2 ورم محصور جوه البروستاتا. وال T3 infiltration للمحفظة أو دخول على الحويصلات المنوية. وال T4 دخول على العضلة الرافعة أو تثبيت في جدار الحوض.",
+          "page": 4
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "فالرسمة بتوضح المحصور والخارج؟",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "أيوه، T1 و T2 محصورين، و T3 و T4 خارجين بره capsule للحويصلات المنوية أو قاعدة المثانة أو جدار الحوض.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والفرق بين T2 و T3 هو أهم خط في تحديد stage، لأن خروج الورم بره capsule بيغير الخطة من جراحة لعلاج جهازي أو إشعاعي، وده اللي بيفسر ليه الرنين مطلوب قبل القرار.",
+          "page": 4
+        }
+      ],
+      "keyPoints": [
+        "T1: clinically unapparent tumour found on biopsy.",
+        "T2: confined within the prostate.",
+        "T3: capsular infiltration or seminal vesicle invasion.",
+        "T4: infiltration of levator muscle or fixation to the pelvic wall."
+      ],
+      "questions": [
+        {
+          "question": "What defines T3 prostatic carcinoma?",
+          "answer": "Capsular infiltration or invasion of the seminal vesicles",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "title": "Testicular tumours: classification by behaviour and origin",
+      "pages": [
+        5,
+        6
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الأورام benign في الخصية نادرة، وممكن تكون في الخصية نفسها أو في الأنسجة حواليها. والحميدة اللي في الخصية بتطلع من خلايا غير تناسلية، والمجموعة فيها ورم الخلايا البينية، يعني Leydig، و Sertoli cell adenoma.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "واللي حوالي الخصية؟",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "أورام حميدة من أصل متوسط في البربخ والغلاف: fibroma، و neurofibroma، و lipoma، و angioma.",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والأورام malignant إما أولية أو ثانوية، والأولية أغلبها من الخلايا التناسلية. وأورام الخلايا التناسلية أشيع في الخصية اللي ما نزلتش وفي الرجال اللي عندهم عقم وخصية صغيرة متليفة.",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "والأورام الأولية من الخلايا التناسلية بتتقسم إزاي؟",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "مجموعتين: seminomatous، وده seminoma بأربعين في المية و spermatocytic seminoma، و non-seminomatous، وده teratoma باتنين وتلاتين في المية، و embryonal carcinoma، و yolk sac tumour، و choriocarcinoma. والأورام المختلطة من الخلايا التناسلية ستين في المية، وفيه كمان أورام ثانوية.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والقايمة الكاملة بتشمل كمان أورام sex cord stromal، يعني Leydig و Sertoli و granulosa و mixed Sertoli-Leydig، والأورام المختلطة بين الخلايا التناسلية وال sex cord، واسمها gonadoblastoma، وأورام شبكة الخصية، و lymphoma، وأورام الأنسجة حوالي الخصية، والأورام الثانوية بالانتشار.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والترتيب ده مش حفظ أعمى: كل مجموعة ليها سن معتاد ومؤشر معين، فالطالب بيعرف النوع من السن والمؤشر قبل ما يشوف الميكروسكوب.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والفرق العملي إن seminoma بيتعالج بالإشعاع والكيماوي بمعدل شفاء عالي، وال non-seminomatous محتاج كيماوي أساسًا، فالتصنيف هو اللي بيحدد الخطة.",
+          "page": 6
+        }
+      ],
+      "keyPoints": [
+        "Benign testicular tumours are rare and arise from non-germinal cells: Leydig cell tumour and Sertoli cell adenoma.",
+        "Paratesticular benign tumours are mesodermal: fibroma, neurofibroma, lipoma, angioma.",
+        "Malignant tumours are primary (mostly germ cell) or secondary; germ cell tumours are commoner in undescended and scarred testes.",
+        "Germ cell tumours: seminoma 40 percent, teratoma 32 percent, embryonal, yolk sac, choriocarcinoma, and mixed tumours 60 percent.",
+        "By origin: germ cell, sex cord stromal, mixed (gonadoblastoma), rete testis, lymphoma, paratesticular, secondary."
+      ],
+      "questions": [
+        {
+          "question": "What is the commonest testicular tumour overall on the slide figures?",
+          "answer": "Seminoma (40 percent) is the commonest pure germ cell tumour; the 60 percent figure on the slide is for mixed germ cell tumours.",
+          "page": 5
+        },
+        {
+          "question": "In which testis are germ cell tumours commoner?",
+          "answer": "The undescended testis and the small scarred testis of infertile men",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "title": "Benign testicular tumours",
+      "pages": [
+        7
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ورم الخلايا البينية tumour نادر جدًا وبيطلع من خلايا Leydig البينية. وشكله مستدير، وواضح الحدود، ولونه بني مائل للأصفر، وهو شغال، بيفرز androgen و oestrogen.",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وال Sertoli cell adenoma؟",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "Sertoli cell adenoma، أو androblastoma، ورم حميد نادر ويفرز oestrogen.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وخلايا الورم بتشبه خلايا Leydig في ورم Leydig وبتشبه خلايا Sertoli في ورم Sertoli، فالتشخيص بيتم بمعرفة الخلية الطبيعية اللي الورم بيقلدها.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والنتيجة الكلينيكية إن ورم Leydig بيدي تضخم في الثدي عند راجل، وده عرض بيوجه الطالب للنوع ده تحديدًا.",
+          "page": 7
+        }
+      ],
+      "keyPoints": [
+        "Leydig cell tumour: very rare, from interstitial cells, rounded, sharply demarcated, yellowish brown, releases androgen and oestrogen.",
+        "Sertoli cell adenoma (androblastoma): rare benign tumour secreting oestrogen.",
+        "Benign mesodermal tumours of the epididymis and tunica vaginalis: fibroma, neurofibroma, lipoma, angioma, leiomyoma.",
+        "Sex cord tumours are recognised because the tumour cells resemble Leydig or Sertoli cells."
+      ],
+      "questions": [
+        {
+          "question": "Which hormones does a Leydig cell tumour release?",
+          "answer": "Androgen and oestrogen",
+          "page": 7
+        },
+        {
+          "question": "What does a Sertoli cell adenoma secrete?",
+          "answer": "Oestrogen",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "title": "Seminoma",
+      "pages": [
+        7,
+        8
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "seminoma أشهر ورم في الخصية، وهو حساس للإشعاع، وعنده أحسن prognosis بين أورام الخصية، وبيطلع من الخلايا المنوية الأم في السن المتوسط والكبير.",
+          "page": 7
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وشكله العياني؟",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "كتلة صلبة رمادية بيضا محدودة الحدود بتحل كل نسيج الخصية، لكنها نادرًا بتدخل على الغلاف الليبي أو البربخ، ومناطق النزيف والتنخر غير معتادة فيه.",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وتحت الميكروسكوب خلايا كبيرة متعددة الأوجه بحدود واضحة، والسيتوبلازم صافي، والأنوية كبيرة، والنويات بارزة، والحمة ليفية متكوّنة كويس وفيها ارتشاح من lymphocytes. والارتشاح الكثيف بيدل على prognosis كويس وممكن يكون رد فعل مناعي ضد الورم.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وبينتشر إزاي؟",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "محليًا للجلد بتاع الصفن والحبل المنوي، وليمفاويًا للغدد الليمفاوية في الحوض وحول الأورطي، وبالدم للرئة والكبد والمخ.",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وال spermatocytic seminoma نوع نادر ومميز بيحصل في السن الكبير. بيتكوّن من خلايا متوسطة وصغيرة، والسيتوبلازم وردي، وفيه خلايا عملاقة متفرقة، والانقسام متكرر ومفيش lymphocytes. ونموه بطيء، والانتشار نادر أو غايب، والمصير ممتاز.",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والفرق بين الاتنين بيتسأل: seminoma العادي فيه lymphocytes وبيحصل في سن أصغر، وال spermatocytic في الكبير ومفيش lymphocytes، والاتنين أحسن prognosis من غيرهم.",
+          "page": 8
+        }
+      ],
+      "keyPoints": [
+        "Seminoma is the commonest testicular tumour, radiosensitive, best prognosis, arising from spermatogonia in middle and old age.",
+        "Grossly a firm greyish white circumscribed mass, rarely infiltrating tunica albuginea or epididymis, with little haemorrhage or necrosis.",
+        "Microscopically large polyhedral cells with clear cytoplasm and prominent nucleoli in fibrous stroma with lymphocytes; heavy lymphocytic infiltration means good prognosis.",
+        "Spread: local to scrotal skin and vas, lymphatic to iliac and para-aortic nodes, blood to lung, liver and brain.",
+        "Spermatocytic seminoma: old age, no lymphocytes, giant cells, excellent prognosis."
+      ],
+      "questions": [
+        {
+          "question": "What does heavy lymphocytic infiltration in a seminoma indicate?",
+          "answer": "A good prognosis, possibly an immune reaction to the tumour",
+          "page": 8
+        },
+        {
+          "question": "How does spermatocytic seminoma differ from classic seminoma?",
+          "answer": "It occurs in old age, has giant cells, no lymphocytes, and an excellent prognosis",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "title": "Teratoma",
+      "pages": [
+        8,
+        9
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "teratoma بيعمل نمو متعقد غير منتظم، وسطح القطع نادرًا بيبان فيه النمط المنتظم اللي في seminoma، وعادة بيبان فيه أكياس في الأورام المتمايزة وتنخر مع نزيف في غير المتمايزة.",
+          "page": 8
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وتحت الميكروسكوب، الأنسجة بتيجي منين؟",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "بيتكوّن من أنسجة من الطبقات الجنينية التلاتة: الظاهرة والباطنة والوسطى، وكل أنواع الأنسجة ممكن تبان. وأشيعها النسيج العصبي والغضروف وأنواع epithelium مختلفة، والجزء المبطن ممكن يتمايز لبطانة معوية أو تنفسية أو جلدية أو أي نسيج تاني.",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وال teratoma الناضج فيه أنسجة ناضجة من الطبقات التلاتة، وفيه أكياس صغيرة، وكل الخلايا متمايزة جيدًا وبتكوّن أنسجة معروفة زي غدد معوية وبطانة حرشفية وغضروف. وال teratoma غير الناضج كتلة صلبة فيها necrosis ونزيف، وخليط أنسجة بدرجات تمايز مختلفة، وبعضها لسه غير ناضج. وال teratoma أحادي الطبقة، يعني carcinoid، نادر جدًا في الخصية وبيشبه اللي في الجهاز الهضمي.",
+          "page": 9
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "والتقسيم بالسن؟",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "بعد البلوغ: teratoma النقي حوالي خمسة في المية من أورام الخلايا التناسلية، والأورام المختلطة فيها مكوّن teratoma بعد البلوغ في حوالي نص الحالات، وفيه خطر خباثة معترف بيه في كل teratomas بعد البلوغ بغض النظر عن شكله. وقبل البلوغ: الترتيب أقرب لشكل الأنسجة الطبيعية، وهو حميد كلينيكيًا، وفيه أنواع خاصة زي الكيس الجلدي و teratomas أحادية الطبقة.",
+          "page": 9
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والقاعدة اللي تحل السؤال: teratoma بعد البلوغ بيتعامل كخبيث حتى لو شكله ناضج، وقبل البلوغ بيتعامل كحميد، فالسن هنا بيغير الحكم مش الشكل.",
+          "page": 9
+        }
+      ],
+      "keyPoints": [
+        "Grossly irregular and nodular, with cysts in differentiated tumours and necrosis with haemorrhage in undifferentiated ones.",
+        "Contains tissues from ectoderm, endoderm and mesoderm, commonly neural tissue, cartilage and epithelium.",
+        "Mature teratoma: well differentiated recognisable tissues with small cysts. Immature: solid with necrosis and haemorrhage and immature tissue. Monodermal (carcinoid) is very rare.",
+        "Post-pubertal teratoma is malignant regardless of morphology; pre-pubertal teratoma is clinically benign with organoid arrangement."
+      ],
+      "questions": [
+        {
+          "question": "Why is mature teratoma of the adult testis still treated as malignant?",
+          "answer": "All post-pubertal teratomas have recognised malignant potential regardless of morphology",
+          "page": 9
+        },
+        {
+          "question": "What proportion of germ cell tumours are pure post-pubertal teratomas?",
+          "answer": "About 5 percent",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "title": "Yolk sac tumour, embryonal carcinoma and choriocarcinoma",
+      "pages": [
+        10
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "yolk sac tumour، واسمه كمان endodermal sinus tumour، بيحصل لحد سن أربع سنين. وبيتكوّن من فراغات مبطنة بخلايا خبيثة بأشكال مختلفة، مع أشكال دقيقة الكيسات وشبيهة بالكبيبات وشبيهة بالكبد وخلايا صافية وحليمية بتحاكي yolk sac الطبيعي، وبيتميز بجسم Schiller-Duval على شرائح H and E وبصبغة AFP الإيجابية.",
+          "page": 10
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وال embryonal carcinoma؟",
+          "page": 10
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "embryonal carcinoma كان اسمه adenocarcinoma، فدور على غدد وعلى AFP، والصبغة المميزة ليه CD30 أكتر من yolk sac tumour.",
+          "page": 10
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وال choriocarcinoma: دور على trophoblast وعلى HCG. ومفيش villi، وفيه atypia واسعة وانقسام ونزيف.",
+          "page": 10
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والصبغات دي هي أسرع طريق للإجابة: AFP لل yolk sac، و CD30 لل embryonal، و HCG لل choriocarcinoma، والسن بيكمل الصورة: yolk sac في الأطفال، والاتنين التانيين في الشباب.",
+          "page": 10
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والفرق في السلوك كبير: choriocarcinoma من أخطر الأنواع لأنه بينتشر بالدم بدري، وعشان كده أي ورم فيه نزيف واسع ولانمطية في شاب لازم يخليك تفكر فيه.",
+          "page": 10
+        }
+      ],
+      "keyPoints": [
+        "Yolk sac tumour occurs up to age 4, shows Schiller-Duval bodies and positive AFP.",
+        "Embryonal carcinoma was called adenocarcinoma; look for glands and AFP, and CD30 is characteristic.",
+        "Choriocarcinoma shows trophoblast and HCG, no villi, extensive atypia, mitosis and haemorrhage."
+      ],
+      "questions": [
+        {
+          "question": "Which marker is characteristic of embryonal carcinoma rather than yolk sac tumour?",
+          "answer": "CD30",
+          "page": 10
+        },
+        {
+          "question": "Which tumour shows Schiller-Duval bodies?",
+          "answer": "Yolk sac tumour",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "title": "Hydrocoele and haematocele",
+      "pages": [
+        11
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "القيلة المائية هي تجمع سائل مصلي في غلاف الخصية، وفي الحالات المطولة بتؤدي لضمور الخصية. والسبب إما أولي أو مجهول، أو التهابي من التهاب البربخ أو التهاب الخصية، أو filariasis في الحبل المنوي، أو رضوض أو torsion في الخصية، أو أورام في الخصية والبربخ.",
+          "page": 11
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وتأثيراتها؟",
+          "page": 11
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الغلاف بيبان فيه تليف سميك، وممكن يحصل ضمور في الخصية في الحالات المطولة، وعدوى ثانوية.",
+          "page": 11
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والقيلة الدموية هي تجمع دم في غلاف الخصية. وأسبابها رضوض الصفن، وأمراض الدم النزفية، والأورام malignant في الخصية. وتأثيراتها تليف سميك في الغلاف، وتكلس، وضمور ضغطي في الخصية، وعدوى ثانوية، واللي بتسمى ساعتها pyocoele.",
+          "page": 11
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وال pyocoele؟",
+          "page": 11
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "pyocoele هي القيلة الدموية أو المائية بعد ما تتلوث، فبيبقى فيها صديد، وده اللي بيفسر ليه أي تورم مؤلم وسخن لازم يتفحص.",
+          "page": 11
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والقيلة المائية بتفرق عن الدموية بالفحص بالضوء، لأن السائل بينور والدم لأ، والفحص البسيط ده بيحل السؤال قبل أي أشعة.",
+          "page": 11
+        }
+      ],
+      "keyPoints": [
+        "Hydrocoele: serous fluid in the tunica vaginalis; causes are idiopathic, inflammatory, filariasis, trauma or torsion, and tumours.",
+        "It causes fibrous thickening of the tunica and, if prolonged, testicular atrophy and secondary infection.",
+        "Haematocele: blood in the tunica vaginalis; causes are trauma, haemorrhagic disease and malignant testicular tumours.",
+        "Effects of haematocele: fibrous thickening, calcification, pressure atrophy and secondary infection forming a pyocoele."
+      ],
+      "questions": [
+        {
+          "question": "Which malignant tumour can present as a haematocele?",
+          "answer": "Malignant tumour of the testis",
+          "page": 11
+        },
+        {
+          "question": "What is a pyocoele?",
+          "answer": "An infected haematocele",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "title": "Varicocele",
+      "pages": [
+        12
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الدوالي هي توسع واستطالة والتواء في الضفيرة الوريدية المحيطة بالحبل المنوي.",
+          "page": 12
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وأنواعها؟",
+          "page": 12
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "أولية، ودي غير انسدادية وشائعة في الشباب وخصوصًا على الشمال، وثانوية، ودي من ضغط على أوردة الحبل المنوي بسبب ورم داخل البطن، وخصوصًا ورم في الكلية الشمال، أو من احتقان وريدي مزمن عام.",
+          "page": 12
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والدوالي الشمال أشيع لسبب تشريحي: الوريد المنوي الشمال بيصب في الوريد الكلوي الشمال بزاوية قائمة، فالضغط بيرجع أسهل، أما اليمين فبيصب في الوريد الأجوف بشكل أسهل.",
+          "page": 12
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وتأثيرها على الخصوبة؟",
+          "page": 12
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "التأثير ضعف في إنتاج الحيوانات المنوية بيؤدي للعقم، لأن ارتفاع حرارة الصفن والاحتقان الوريدي بيضعفوا إنتاج الحيوانات المنوية.",
+          "page": 12
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والقاعدة اللي بتتسأل: دوالي جديدة على اليمين في راجل كبير لازم تخليك تدور على ورم في الكلية الشمال، لأن الوريد المنوي بيصب هناك، وأي كتلة ممكن تسده.",
+          "page": 12
+        }
+      ],
+      "keyPoints": [
+        "Varicocele is dilatation, elongation and tortuosity of the pampiniform plexus.",
+        "Primary idiopathic varicocele is common in young men, especially on the left.",
+        "Secondary varicocele follows pressure from an intra-abdominal tumour, especially left renal tumour, or chronic venous congestion.",
+        "The effect is hypospermatogenesis leading to infertility."
+      ],
+      "questions": [
+        {
+          "question": "Why is varicocele commoner on the left?",
+          "answer": "The left testicular vein drains into the left renal vein at a right angle and over a longer course",
+          "page": 12
+        },
+        {
+          "question": "What must a new right sided varicocele in an older man make you suspect?",
+          "answer": "A left renal tumour or other intra-abdominal mass",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "title": "Causes of male infertility",
+      "pages": [
+        12,
+        13
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "أسباب العقم عند الرجل بتتقسم لأسباب في الخصية نفسها، وهي الأشيع، وأسباب قبل الخصية وهي اضطرابات هرمونية، وأسباب بعد الخصية.",
+          "page": 12
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "والأسباب اللي في الخصية؟",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الأول توقف النضج، وفيه توقف تكوين الحيوانات المنوية عند مرحلة الخلايا المنوية وما بيتعملش حيوانات منوية، وده azoospermia. والتاني انعدام الخلايا التناسلية، أو متلازمة Sertoli فقط، وال azoospermia سببه انعدام في الخلايا التناسلية.",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ومتلازمة Klinefelter، وال azoospermia سببها خلل كروموسومي، XXY. والعلامات: طول زائد، وتضخم في الثدي، وخصيتين صغيرتين مع عقم، ونقص في الصفات الجنسية الثانوية، وضعف في العضلات، وحوض عريض، وشعر عانة بشكل أنثوي، وضعف في نمو اللحية، وذكاء أقل من الإخوات.",
+          "page": 13
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "وباقي الأسباب؟",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الرابع ضعف في إنتاج الحيوانات المنوية، وهو نقص في كل المراحل، فالحيوانات بتتكون لكن بأعداد أقل، والدوالي أحيانًا مرتبطة بيه. والخامس التهاب الخصية في الناحيتين.",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وفي الأسباب اللي بعد الخصية تكوين الحيوانات المنوية موجود، لكن مسارها متسد بسبب ضيق في الحبل المنوي، سواء خلقي أو مجهول السبب أو بعد التهاب.",
+          "page": 13
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والفرق بين الأسباب اللي قبل الخصية واللي بعدها مهم عمليًا: في الأول الهرمونات هي الناقصة والخصية سليمة، وفي التاني الخصية شغالة والمشكلة في النقل، والعلاج مختلف تمامًا.",
+          "page": 13
+        }
+      ],
+      "keyPoints": [
+        "Testicular causes are the most common: maturation arrest, germ cell aplasia (Sertoli only syndrome), Klinefelter syndrome, hypospermatogenesis and bilateral orchitis.",
+        "Maturation arrest stops at the spermatocyte stage giving azoospermia; germ cell aplasia means no germ cells at all.",
+        "Klinefelter is XXY with tall stature, gynaecomastia, small testes and azoospermia.",
+        "Pre-testicular causes are hormonal; post-testicular causes are obstruction of the sperm pathway."
+      ],
+      "questions": [
+        {
+          "question": "What is the karyotype in Klinefelter syndrome?",
+          "answer": "XXY",
+          "page": 13
+        },
+        {
+          "question": "In post-testicular infertility, is spermatogenesis present?",
+          "answer": "Yes, spermatogenesis is present but the pathway is obstructed",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "title": "Investigating the infertile man, and closing",
+      "pages": [
+        14
+      ],
+      "blocks": [],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الرسمة بتحط المشكلة في أربع أماكن: مشاكل في إنتاج هرمونات الغدة النخامية المحفزة لتكوين الحيوانات المنوية، ومشاكل في تكوين الحيوانات المنوية نفسها، وانسداد في نقلها، ومشاكل في الانتصاب أو القذف.",
+          "page": 14
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "والتحاليل اللي على السلايد؟",
+          "page": 14
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "تحليل هرموني، وفحص إكلينيكي، وتحليل للمني، واختبارات وراثية، وعينة من الخصية، وتحليل للبول.",
+          "page": 14
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والترتيب منطقي: تبدأ بالفحص وتحليل المني لأنهم أرخص وأسرع، وبعدها التحليل الهرموني، والاختبارات الوراثية، والعينة بتيجي في الآخر لأنها تدخل جراحي.",
+          "page": 14
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والخلاصة: قصة البروستاتا هي ورم في الفص الخلفي في راجل كبير، متدرج ب Gleason ومتحدد stage بخروج capsule، وقصة الخصية هي أورام الخلايا التناسلية في الشباب، مصنفة بخلية الأصل والسلوك، وال seminoma أحسن prognosis وال choriocarcinoma من الأسوأ.",
+          "page": 14
+        }
+      ],
+      "keyPoints": [
+        "Four sites of the problem: pituitary hormone production, sperm production, sperm transport, and erection or ejaculation.",
+        "Tests: hormonal analysis, examination, semen analysis, genetic tests, testicular biopsy and urine analysis.",
+        "Prostatic carcinoma is a disease of older men, graded by Gleason and staged by capsular escape.",
+        "Testicular germ cell tumours affect younger men; seminoma has the best prognosis, choriocarcinoma among the worst."
+      ],
+      "questions": [
+        {
+          "question": "Which investigation comes first in the infertile man?",
+          "answer": "Semen analysis",
+          "page": 14
+        }
+      ]
+    }
+  ],
   "coverage": {
     "pages": [
       {
         "page": 1,
         "status": "explained",
         "sectionTitles": [
-          "Introduction to the Male Genital System and Prostate Anatomy"
+          "What this lecture covers and the anatomy of the prostate"
         ]
       },
       {
         "page": 2,
         "status": "explained",
         "sectionTitles": [
-          "Adenocarcinoma of the Prostate: Incidence, Premalignant Lesions, and Markers",
-          "Pathological Features, Grading, and Histology of Prostate Adenocarcinoma"
+          "Adenocarcinoma of the prostate: incidence and precursors",
+          "Markers, gross and microscopic features, and Gleason grading"
         ]
       },
       {
         "page": 3,
         "status": "explained",
         "sectionTitles": [
-          "Pathological Features, Grading, and Histology of Prostate Adenocarcinoma"
+          "Markers, gross and microscopic features, and Gleason grading",
+          "Grading groups, diagnosis, prognosis and spread"
         ]
       },
       {
         "page": 4,
         "status": "explained",
         "sectionTitles": [
-          "Diagnosis, Prognosis, Spread, and Staging of Prostate Carcinoma"
+          "Grading groups, diagnosis, prognosis and spread",
+          "Staging of prostatic carcinoma"
         ]
       },
       {
         "page": 5,
         "status": "explained",
         "sectionTitles": [
-          "Testicular Tumours: Classification and Pathology"
+          "Testicular tumours: classification by behaviour and origin"
         ]
       },
       {
         "page": 6,
         "status": "explained",
         "sectionTitles": [
-          "Classification and Benign Tumours of the Testis"
+          "Testicular tumours: classification by behaviour and origin"
         ]
       },
       {
         "page": 7,
         "status": "explained",
         "sectionTitles": [
-          "Benign Testicular Tumours and Seminoma Gross Pathology"
+          "Benign testicular tumours",
+          "Seminoma"
         ]
       },
       {
         "page": 8,
         "status": "explained",
         "sectionTitles": [
-          "Seminoma Microscopy, Spread, and Spermatocytic Seminoma"
+          "Seminoma",
+          "Teratoma"
         ]
       },
       {
         "page": 9,
         "status": "explained",
         "sectionTitles": [
-          "Teratoma: Pathology and Classification"
+          "Teratoma"
         ]
       },
       {
         "page": 10,
         "status": "explained",
         "sectionTitles": [
-          "Other Germ Cell Tumours: Yolk Sac Tumor, Embryonal Carcinoma, and Choriocarcinoma"
+          "Yolk sac tumour, embryonal carcinoma and choriocarcinoma"
         ]
       },
       {
         "page": 11,
         "status": "explained",
         "sectionTitles": [
-          "Hydrocele and Hematocele"
+          "Hydrocoele and haematocele"
         ]
       },
       {
         "page": 12,
         "status": "explained",
         "sectionTitles": [
-          "Varicocele and Causes of Male Infertility"
+          "Varicocele",
+          "Causes of male infertility"
         ]
       },
       {
         "page": 13,
         "status": "explained",
         "sectionTitles": [
-          "Klinefelter Syndrome and Further Infertility Causes"
+          "Causes of male infertility"
         ]
       },
       {
         "page": 14,
         "status": "explained",
         "sectionTitles": [
-          "Diagnostic Tests and Reference"
+          "Investigating the infertile man, and closing"
         ]
       }
     ],
@@ -1385,14 +1301,16 @@
     "missing": 0,
     "clampedPages": 0,
     "figureCheck": {
-      "checked": 5,
-      "missingLabels": [
-        3,
-        5,
-        8,
-        9,
-        10
-      ]
+      "checked": 14,
+      "missingLabels": []
+    },
+    "arabicGloss": {
+      "turns": 94,
+      "glossedTurns": 94,
+      "inBand": false,
+      "measuredShare": 98.1,
+      "band": "70-85 percent Arabic, English terminology only",
+      "note": "inBand is false because it is defined against the retired 50-55 word band; measuredShare is the figure for the current 70-85 band."
     }
   }
 }

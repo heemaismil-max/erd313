@@ -1,1492 +1,1250 @@
 {
-  "schemaVersion": "1.0",
-  "lecture": {
-    "id": "P02",
-    "title": "Thyroid pharmacology I: antithyroid drugs",
-    "subject": "Pharmacology",
-    "sourceFile": "9 slide images from slides/P02",
-    "sourceKind": "images",
-    "pages": 9,
-    "sha256": "d5e86447c4a3446eb19a813a1077c5c8868020fc84a6111ba7f3165594bd6e15",
-    "mode": "mastery",
-    "language": "en"
+ "schemaVersion": "2.0",
+ "lecture": {
+  "id": "P02",
+  "title": "Thyroid pharmacology I: antithyroid drugs",
+  "subject": "Pharmacology",
+  "sourceFile": "9 slide images from assets/P02",
+  "sourceKind": "images",
+  "pages": 9,
+  "sha256": "d5e86447c4a3446eb19a813a1077c5c8868020fc84a6111ba7f3165594bd6e15",
+  "mode": "mastery",
+  "format": "dialogue",
+  "language": "ar+en",
+  "doctor": "Not named on the slides",
+  "number": 18
+ },
+ "generated": {
+  "provider": "instinct",
+  "model": "bilingual-writer",
+  "promptVersions": {
+   "explain": "explain.v13.md",
+   "synthesize": "synthesize.v1.md"
   },
-  "generated": {
-    "provider": "gemini",
-    "model": "gemini-3.5-flash-lite",
-    "promptVersions": {
-      "explain": "explain.v6.md",
-      "synthesize": "synthesize.v1.md"
-    },
-    "finishedAt": "2026-12-27T08:43:45.994Z",
-    "requests": 3,
-    "usage": {
-      "inputTokens": 6445,
-      "outputTokens": 6586,
-      "thoughtTokens": 0
-    }
-  },
-  "sections": [
-    {
-      "title": "Introduction and Physiology of the Thyroid Gland",
-      "pages": [
-        1,
-        2
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Page 1 displays the title slide for 'Thyroid and Parathyroid (Lecture I)' by Prof. Hanan Sayed Mohamed Farghaly, featuring anatomical drawings and a presentation graphic. Page 2 presents a clinical case scenario of a 24-year-old man presenting with weight loss, hyperactivity, diarrhea, and heat intolerance, high T3 and T4, low [[TSH]], and a negative [[radioactive iodine uptake]] (RAIU) scan with no tenderness, directing our focus to thyroid function and synthesis. The [[thyroid gland]] regulates growth and metabolic rate through its two major hormones: [[thyroxine]] ([[T4]]) and [[triiodothyronine]] ([[T3]]). Additionally, parafollicular or C cells produce [[calcitonin]], which lowers serum calcium levels, though it is usually insignificant for human calcium homeostasis. The clinical mnemonic for T3 functions is the 4 B's: brain maturation, bone growth, beta-adrenergic effects, and basal metabolic rate increases."
-        },
-        {
-          "type": "mechanism",
-          "markdown": "The [[synthesis of thyroid hormones]] involves specific materials (iodine and tyrosine) and distinct steps: 1. Iodide is actively trapped by the [[sodium-iodide symporter]]. 2. Iodide is oxidized to iodine by [[thyroidal peroxidase]]. 3. Tyrosine residues in [[thyroglobulin]] are iodinated to form [[monoiodotyrosine]] (MIT) and [[diiodotyrosine]] (DIT). 4. Iodotyrosines undergo condensation where MIT + DIT yields [[triiodothyronine]] ([[T3]]), and DIT + DIT yields [[tetraiodothyronine]] ([[T4]], [[thyroxine]]). 5. Storage occurs within the follicle. 6. Release happens via [[proteolysis]]."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD;\n    A[\"Iodide & Tyrosine\"] --> B[\"1. Trapping by sodium-iodide symporter\"];\n    B --> C[\"2. Oxidation by thyroidal peroxidase\"];\n    C --> D[\"3. Iodination of tyrosine in thyroglobulin (MIT & DIT)\"];\n    D --> E[\"4. Condensation (MIT+DIT->T3; DIT+DIT->T4)\"];\n    E --> F[\"5. Storage\"];\n    F --> G[\"6. Release (proteolysis)\"];"
-        }
-      ],
-      "keyPoints": [
-        "Thyroid hormones T3 and T4 regulate growth and basal metabolism.",
-        "Mnemonic for T3 functions: 4 B's (Brain maturation, Bone growth, Beta-adrenergic effects, Basal metabolic rate increases).",
-        "Synthesis steps involve trapping, oxidation by thyroidal peroxidase, iodination of thyroglobulin, condensation, storage, and proteolytic release."
-      ],
-      "questions": [
-        {
-          "question": "What are the four B's representing the physiological functions of T3?",
-          "answer": "Brain maturation, bone growth, beta-adrenergic effects, and basal metabolic rate increases.",
-          "page": 2
-        },
-        {
-          "question": "Which enzyme is responsible for the oxidation of iodide to iodine in the thyroid synthesis pathway?",
-          "answer": "Thyroidal peroxidase.",
-          "page": 2
-        }
-      ]
-    },
-    {
-      "title": "Hypothalamic-Pituitary-Thyroid Axis and Treatment Principles of Hyperthyroidism",
-      "pages": [
-        3
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Page 3 covers the regulatory control loop and introductory treatment strategies for hyperthyroidism (thyrotoxicosis). The goal of therapy is to decrease the synthesis and/or release of additional hormone by removing part or all of the thyroid gland, inhibiting synthesis, or blocking hormone release."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD;\n    A[\"Hypothalamus (TRH)\"] -->|\"+\"| B[\"Pituitary (TSH)\"];\n    B -->|\"+\"| C[\"Thyroid gland\"];\n    C -->|\"Thyroid hormones\"| D[\"Target Tissues\"];\n    C -.-\"-\"| B;\n    C -.-\"-\"| A;"
-        },
-        {
-          "type": "clinical",
-          "markdown": "Surgical removal or destruction of the thyroid gland can be achieved via surgery or by [[beta particles]] emitted by [[radioactive iodine]] (131I), which is selectively taken up by thyroid follicular cells. Younger patients are typically treated with [[radioactive iodine]] without prior pretreatment with [[methimazole]], whereas elderly patients receive [[methimazole]] first. Most patients treated with [[radioactive iodine]] become hypothyroid and require replacement therapy with [[levothyroxine]]."
-        }
-      ],
-      "keyPoints": [
-        "Hypothalamus releases TRH, stimulating pituitary TSH, which stimulates the thyroid gland to release T4/T3, exerting negative feedback on both pituitary and hypothalamus.",
-        "Hyperthyroidism treatment targets synthesis and release reduction.",
-        "131I emits beta particles to destroy thyroid tissue; younger patients get it directly while elderly patients are pretreated with methimazole."
-      ],
-      "questions": [
-        {
-          "question": "What particle type emitted by radioactive iodine (131I) destroys thyroid tissue in hyperthyroidism treatment?",
-          "answer": "Beta particles.",
-          "page": 3
-        }
-      ]
-    },
-    {
-      "title": "Pharmacotherapy of Hyperthyroidism: Thioamides, Beta-Blockers, and Iodides",
-      "pages": [
-        4
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Page 4 details specific pharmacological interventions for hyperthyroidism. Thioamides ([[propylthiouracil]] or [[PTU]] and [[methimazole]]) concentrate in the thyroid to inhibit oxidative processes required for iodination of tyrosyl groups and coupling of iodotyrosines. [[PTU]] additionally blocks the peripheral conversion of [[T4]] to [[T3]]. Because they do not affect stored [[thyroglobulin]], clinical effects are delayed until stores are depleted."
-        },
-        {
-          "type": "mechanism",
-          "markdown": "Thioamides are well absorbed orally but have short half-lives. [[PTU]] requires several doses per day, whereas [[methimazole]] can be given as a single daily dose. They are slow in onset and not effective for [[thyroid storm]]. Adverse effects include agranulocytosis, rash, and edema."
-        },
-        {
-          "type": "clinical",
-          "markdown": "For [[thyroid storm]], non-selective beta-blockers without sympathomimetic activity such as [[propranolol]] blunt widespread sympathetic stimulation and are given intravenously. For patients with severe heart failure or asthma, [[diltiazem]] is an alternative. [[PTU]], iodides, and [[glucocorticoids]] (to protect against shock) are also used. Blockade of hormone release via pharmacologic doses of [[iodide]] induces the acute [[Wolff-Chaikoff effect]], inhibiting iodination and hormone release, and rapidly decreases thyroid gland vascularity before surgery. However, its effect is transient (lasting a few days) as the thyroid escapes the blockade. Adverse effects of iodides include sore mouth/throat, swelling of tongue/larynx, rashes, mucosal ulcerations, and metallic taste."
-        }
-      ],
-      "keyPoints": [
-        "Thioamides (PTU and methimazole) inhibit thyroid hormone synthesis via thyroidal peroxidase inhibition; PTU also inhibits peripheral T4-to-T3 conversion.",
-        "Thyroid storm is managed with IV propranolol (or diltiazem if heart failure/asthma), PTU, iodides, and glucocorticoids.",
-        "Pharmacologic iodide causes the acute Wolff-Chaikoff effect and decreases gland vascularity, used short-term before surgery or in thyroid storm."
-      ],
-      "questions": [
-        {
-          "question": "Which thioamide inhibits the peripheral conversion of T4 to T3 in addition to blocking hormone synthesis?",
-          "answer": "Propylthiouracil (PTU).",
-          "page": 4
-        },
-        {
-          "question": "What is the primary vascular effect of iodide when used prior to thyroid surgery?",
-          "answer": "It decreases the vascularity of the thyroid gland.",
-          "page": 4
-        }
-      ]
-    },
-    {
-      "title": "Mechanism of Action of Thyroid Hormones and Classification of Antithyroid Drugs",
-      "pages": [
-        5
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Page 5 outlines the cellular mechanism of [[thyroxine]]: [[T4]] dissociates from [[thyroxine binding globulin]] in plasma before entry into cells. Inside the cell, [[T4]] is enzymatically deiodinated to [[T3]], which enters the nucleus and attaches to specific receptors to promote protein synthesis. The page features clinical photographs illustrating [[cretinism]], [[myxedema]], and [[hyperthyroid]] facial and leg manifestations."
-        },
-        {
-          "type": "table",
-          "markdown": "| Class | Members |\n|---|---|\n| Ionic Inhibitors (aplastic anemia so not used anymore) | Perchlorates, Thiocyanates |\n| thioamides | Propylthiouracil, Methimazole, carbimazole |\n| Iodides | KI, NaI |\n| Radioactive iodine | 131I |\n| β-adrenoceptor blockers | propranolol |"
-        }
-      ],
-      "keyPoints": [
-        "T4 dissociates from binding globulin, enters cells, and is converted intracellularly to T3, which binds nuclear receptors to stimulate protein synthesis.",
-        "Antithyroid drugs are categorized into ionic inhibitors, thioamides, iodides, radioactive iodine, and beta-blockers."
-      ],
-      "questions": [
-        {
-          "question": "Into which active hormone is T4 converted enzymatically inside target cells?",
-          "answer": "T3 (triiodothyronine).",
-          "page": 5
-        }
-      ]
-    },
-    {
-      "title": "Mechanism of Action of Antithyroid Drugs and Overview of Interventions",
-      "pages": [
-        6
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "This diagram provides a comprehensive map of how various [[antithyroid drugs]] exert their inhibitory effects across different stages of [[thyroid hormone]] synthesis, storage, release, and peripheral metabolism. The sequence begins with the active transport of iodide into the thyroid gland, which is competitively blocked by anions like [[perchlorate]] and thiocyanate (represented as SCN-, CIO4-). Once inside, iodide is oxidized by [[thyroid peroxidase]] into reactive iodine, a step inhibited by [[thioamides]]. The reactive iodine is then incorporated into thyroglobulin via organification and coupled to form [[MIT]], [[DIT]], [[T3]], and [[T4]]. [[Iodides]] at high concentrations inhibit both this organification process and the subsequent proteolytic release of hormones into the blood. Finally, in the peripheral tissues, the conversion of [[T4]] to active [[T3]] is inhibited by agents such as [[beta-blockers]] and [[corticosteroids]]."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD\n    A[\"SCN-, ClO4-\"] -->|\"inhibits transport\"| B[\"Transport I-\"]\n    B --> C[\"Peroxidase\"]\n    C -->|\"inhibits oxidation/organification\"| D[\"Thioamides\"]\n    C --> E[\"Thyroglobulin (MIT-DIT-T3-T4)\"]\n    E -->|\"Proteolysis release\"| F[\"T4, T3 BLOOD\"]\n    F -->|\"inhibits peripheral conversion\"| G[\"Beta-blockers, Corticosteroids\"]\n    G --> H[\"T3 in Peripheral Tissues\"]\n    I[\"Lodides\"] -->|\"inhibits organification and proteolysis\"| E"
-        },
-        {
-          "type": "clinical",
-          "markdown": "Understanding these exact molecular targets allows clinicians to combine therapies rationally. For instance, in [[thyroid storm]], combining [[thioamides]] (to block new hormone synthesis), [[iodides]] (to halt hormone release), and [[beta-blockers]] (to block peripheral adrenergic effects and conversion of [[T4]] to [[T3]]) addresses multiple nodes of this pathway simultaneously for rapid clinical stabilization."
-        }
-      ],
-      "keyPoints": [
-        "SCN- and ClO4- inhibit iodide transport into the thyroid gland.",
-        "Thioamides inhibit thyroid peroxidase and organification.",
-        "High-dose iodides inhibit both hormone synthesis and proteolytic release.",
-        "Beta-blockers and corticosteroids inhibit the peripheral conversion of T4 to T3."
-      ],
-      "questions": [
-        {
-          "question": "Which enzyme is directly inhibited by thioamides during thyroid hormone synthesis?",
-          "answer": "Thyroid peroxidase.",
-          "page": 6
-        },
-        {
-          "question": "What class of drugs inhibits the peripheral conversion of T4 to T3?",
-          "answer": "Beta-blockers and corticosteroids.",
-          "page": 6
-        }
-      ]
-    },
-    {
-      "title": "Thioamides: Chemical Structures, Pharmacology, and Characteristics",
-      "pages": [
-        7
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "[[Thioamides]] are the cornerstone medical treatment for hyperthyroidism. The group includes [[propylthiouracil]], [[methimazole]], and [[carbimazole]] (which is a prodrug rapidly converted to methimazole in vivo). Their chemical structures feature a thionamide core. Pharmacologically, all thioamides inhibit [[peroxidase-catalyzed iodine organification]] and the condensation of [[iodotyrosines]] (MIT and DIT coupling). Furthermore, [[propylthiouracil]] has the unique additional property of inhibiting the peripheral conversion of [[T4]] to [[T3]]. Thioamides also possess mild [[immunosuppressant]] properties, which help reduce thyroid-stimulating antibodies in [[Graves disease]]."
-        },
-        {
-          "type": "mechanism",
-          "markdown": "Because these drugs only block the synthesis of new hormones and do not affect stored [[thyroid hormones]] in the gland, their clinical effects appear [[slowly]]. It typically takes 3 to 4 weeks for stored hormones to become depleted and hyperthyroidism to be ameliorated, and 2 to 3 months for the basal metabolic rate ([[BMR]]) to normalize. Long-term use can lead to [[thyroid hyperplasia]] due to a compensatory increase in [[TSH]] feedback when thyroid hormone levels drop. Notably, [[methimazole]] is approximately 10 times more potent than [[propylthiouracil]]."
-        }
-      ],
-      "keyPoints": [
-        "Thioamides include propylthiouracil, methimazole, and carbimazole.",
-        "They inhibit peroxidase-catalyzed iodine organification and iodotyrosine condensation.",
-        "Propylthiouracil additionally inhibits peripheral T4 to T3 conversion.",
-        "Therapeutic response is delayed by 3-4 weeks because preformed hormone must be depleted.",
-        "Methimazole is 10 times more potent than propylthiouracil."
-      ],
-      "questions": [
-        {
-          "question": "Why is there a delay of 3 to 4 weeks before thioamides ameliorate hyperthyroidism symptoms?",
-          "answer": "Because thioamides inhibit new hormone synthesis but do not affect already stored hormones in the gland, which must first be depleted.",
-          "page": 7
-        },
-        {
-          "question": "Which thioamide is 10 times more potent than propylthiouracil?",
-          "answer": "Methimazole.",
-          "page": 7
-        }
-      ]
-    },
-    {
-      "title": "Clinical Use, Adverse Reactions of Thioamides, and Pharmacology of Iodides",
-      "pages": [
-        8
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "[[Thioamides]] are utilized in the treatment of mild hyperthyroidism, as an alternative when radioactive [[iodine-131]] is not permitted, for preoperative preparation ([[subtotal thyroidectomy]]), and in [[thyroid crisis]] (specifically [[propylthiouracil]]). Adverse reactions include [[thyroid hyperplasia]] with long-term use, [[pruritic skin rash]] (the most common adverse reaction), gastrointestinal upset, fever, and the most feared severe adverse reaction, [[agranulocytosis]]. In pregnancy, [[propylthiouracil]] is preferred over methimazole because it is more strongly protein-bound and therefore crosses the placenta less readily.\n\n[[Iodides]] (such as sodium iodide and potassium iodide, [[NaI, KI]]) have distinct pharmacological actions. They inhibit both the synthesis and release of [[T3 and T4]] and cause a rapid decrease in the size and vascularity of the hyperplastic gland (with response seen within [[24 hours]] and maximum effect in [[10-15 days]]). Consequently, they are clinically used for preoperative preparation (7-10 days before surgery) and in [[thyroid crisis]] combined with thioamides, beta-blockers, diltiazem, and hydrocortisone. Adverse reactions to iodides include [[acneiform rash]], [[iodism]] (swollen salivary glands and mucous membrane ulcerations). A primary preparation is strong iodine solution ([[Lugol's solution]]), consisting of [[10% potassium iodide]] plus [[5% iodine]]."
-        },
-        {
-          "type": "table",
-          "markdown": "| Feature | Thioamides | Iodides (NaI, KI) ||\n|---|---|---||\n| Primary Action | Inhibits synthesis (peroxidase) | Inhibits synthesis and release ||\n| Gland Size/Vascularity | Can cause hyperplasia | Decreases size and vascularity ||\n| Onset of Action | Weeks (3-4 weeks) | Fast (within 24 hours) ||\n| Main Clinical Uses | Mild hyperthyroid, prep, crisis | Preoperative prep, thyroid crisis ||\n| Key Adverse Effects | Agranulocytosis, rash | Iodism, acneiform rash |"
-        }
-      ],
-      "keyPoints": [
-        "Thioamides are indicated for mild hyperthyroidism, pre-op prep, and thyroid crisis.",
-        "Agranulocytosis is the most severe adverse reaction of thioamides.",
-        "Propylthiouracil is preferred in pregnancy due to higher protein binding and lower placental transfer.",
-        "Iodides decrease gland size and vascularity within 24 hours, peaking in 10-15 days.",
-        "Lugol's solution contains 10% potassium iodide and 5% iodine."
-      ],
-      "questions": [
-        {
-          "question": "Why is propylthiouracil preferred over methimazole during pregnancy?",
-          "answer": "Because it is more strongly protein-bound and crosses the placenta less readily.",
-          "page": 8
-        },
-        {
-          "question": "What are the components of Lugol's solution?",
-          "answer": "10% potassium iodide and 5% iodine.",
-          "page": 8
-        }
-      ]
-    },
-    {
-      "title": "Visual Reference: Lugol's Solution Packaging and Formulations",
-      "pages": [
-        9
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Slide 9 displays a visual photograph of [[Lugol's solution]] in its commercial packaging, demonstrating both the outer cylindrical container and the inner amber glass bottle equipped with a dropper applicator. This preparation is essential for administering precise liquid doses of iodine [[10% potassium iodide + 5% iodine]] during acute clinical interventions such as preoperative preparation or management of [[thyroid crisis]]."
-        },
-        {
-          "type": "table",
-          "markdown": "| Container Element | Label / Description ||\n|---|---|---||\n| Outer Cylinder | Lugol's Solution, Iodine Supplement and Coral Dip, Blue Life ||\n| Inner Bottle | Lugol's Solution, Blue Life, with dropper cap |"
-        }
-      ],
-      "keyPoints": [
-        "Visual demonstration of Lugol's solution container and dropper bottle.",
-        "Used for precise administration of iodine solutions in clinical practice."
-      ],
-      "questions": [
-        {
-          "question": "What type of dispenser is attached to the Lugol's solution bottle shown in the slide?",
-          "answer": "A dropper cap.",
-          "page": 9
-        }
-      ]
-    }
-  ],
-  "terms": [
-    {
-      "en": "10% potassium iodide + 5% iodine",
-      "ar": "10% يوديد البوتاسيوم + 5% يود",
-      "simpleDefinition": "Composition percentage of Lugol's solution.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "acneiform rash",
-      "ar": "طفح شبيه بالححب",
-      "simpleDefinition": "Skin lesions resembling acne caused by iodide exposure.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "agranulocytosis",
-      "ar": "نقص المحببات",
-      "simpleDefinition": "A severe dangerous drop in white blood cell count.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "antithyroid drugs",
-      "ar": "أدوية مضادة للدرقية",
-      "simpleDefinition": "Medications used to reduce excess thyroid hormone production.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "beta particles",
-      "ar": "دقائق بيتا",
-      "simpleDefinition": "Ionizing radiation particles used for tissue destruction.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "beta-blockers",
-      "ar": "حاصرات بيتا",
-      "simpleDefinition": "Drugs that block sympathetic effects and peripheral T4 to T3 conversion.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "BMR",
-      "ar": "معدل الأيض الأساسي",
-      "simpleDefinition": "Basal metabolic rate, the rate of energy expenditure at rest.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "calcitonin",
-      "ar": "كالسيتونين",
-      "simpleDefinition": "Hormone lowering serum calcium levels.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "carbimazole",
-      "ar": "كاربيمازول",
-      "simpleDefinition": "A prodrug converted to methimazole in the body.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "corticosteroids",
-      "ar": "كورتيكوستيرويدات",
-      "simpleDefinition": "Anti-inflammatory hormones that also inhibit peripheral T4 to T3 conversion.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "cretinism",
-      "ar": "قزامة الغدة الدرقية",
-      "simpleDefinition": "Congenital hypothyroidism resulting in impaired development.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "diiodotyrosine",
-      "ar": "دايآيودوتايروسين",
-      "simpleDefinition": "Tyrosine with two iodine atoms.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "diltiazem",
-      "ar": "ديلتيازيم",
-      "simpleDefinition": "Calcium channel blocker alternative in heart failure or asthma.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "DIT",
-      "ar": "داي آيودوتييروسين",
-      "simpleDefinition": "Diiodotyrosine, a precursor molecule in thyroid hormone synthesis.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "glucocorticoids",
-      "ar": "جلوكوكورتيكويدز",
-      "simpleDefinition": "Anti-inflammatory steroids used to protect against shock.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "hyperthyroid",
-      "ar": "فرط نشاط الغدة الدرقية",
-      "simpleDefinition": "State of excessive thyroid hormone production.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "immunosuppressant",
-      "ar": "مثبط مناعي",
-      "simpleDefinition": "An agent that suppresses immune system activity.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "iodide",
-      "ar": "يوديد",
-      "simpleDefinition": "Halide ion used short-term in pharmacologic doses.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "iodides",
-      "ar": "اليوديدات",
-      "simpleDefinition": "Agents used to inhibit release and decrease gland vascularity.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "iodism",
-      "ar": "التسمم باليود",
-      "simpleDefinition": "Chronic iodine toxicity resulting in swollen salivary glands and ulcers.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "iodotyrosines",
-      "ar": "آيودوتييروسينات",
-      "simpleDefinition": "Tyrosine molecules bound to iodine within thyroglobulin.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "Lugol's solution",
-      "ar": "محلول لوجول",
-      "simpleDefinition": "Strong iodine solution containing potassium iodide and iodine.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "methimazole",
-      "ar": "ميثيمازول",
-      "simpleDefinition": "Thioamide antithyroid drug.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "MIT",
-      "ar": "مونوآيودوتييروسين",
-      "simpleDefinition": "Monoiodotyrosine, a precursor molecule in thyroid hormone synthesis.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "monoiodotyrosine",
-      "ar": "مونوآيودوتايروسين",
-      "simpleDefinition": "Tyrosine with one iodine atom.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "myxedema",
-      "ar": "وذمة مخاطية",
-      "simpleDefinition": "Severe hypothyroidism skin and tissue manifestation.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "NaI, KI",
-      "ar": "يوديد الصوديوم، يوديد البوتاسيوم",
-      "simpleDefinition": "Sodium and potassium iodide salts.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "perchlorate",
-      "ar": "بيركلورات",
-      "simpleDefinition": "An anion that competitively inhibits iodide transport into the thyroid.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "peroxidase-catalyzed iodine organification",
-      "ar": "أولفة اليود المحفزة بالبيروكسيداز",
-      "simpleDefinition": "The enzymatic attachment of iodine to thyroglobulin.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "propranolol",
-      "ar": "بروبرانولول",
-      "simpleDefinition": "Non-selective beta blocker used in hyperthyroidism.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "propylthiouracil",
-      "ar": "بروبيل ثيويوراسيل",
-      "simpleDefinition": "Thioamide drug inhibiting synthesis and peripheral T4 conversion.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "proteolysis",
-      "ar": "تحلل البروتين",
-      "simpleDefinition": "Enzymatic cleavage releasing hormones from thyroglobulin.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "pruritic skin rash",
-      "ar": "طفح جلدي حائك",
-      "simpleDefinition": "An itchy skin rash, the most common adverse reaction of thioamides.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "PTU",
-      "ar": "بروبيل ثيويوراسيل",
-      "simpleDefinition": "Abbreviation for propylthiouracil.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "radioactive iodine",
-      "ar": "اليود المشع",
-      "simpleDefinition": "Isotope 131I used to ablate thyroid tissue.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "radioactive iodine uptake",
-      "ar": "امتصاص اليود المشع",
-      "simpleDefinition": "Diagnostic test measuring iodine uptake by the thyroid.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "sodium-iodide symporter",
-      "ar": "ناقل الصوديوم واليود المتبادل",
-      "simpleDefinition": "Transporter moving iodide into thyroid follicular cells.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "subtotal thyroidectomy",
-      "ar": "استئصال الغدة الدرقية الجزئي",
-      "simpleDefinition": "Surgical removal of a large portion of the thyroid gland.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "synthesis of thyroid hormones",
-      "ar": "تصنيع هرمونات الغدة الدرقية",
-      "simpleDefinition": "Biochemical process creating T3 and T4.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "T3",
-      "ar": "تي 3",
-      "simpleDefinition": "Triiodothyronine hormone.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "T4",
-      "ar": "تي 4",
-      "simpleDefinition": "Thyroxine hormone.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "tetraiodothyronine",
-      "ar": "تيترايودوثيرونين",
-      "simpleDefinition": "Thyroxine or T4.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "thioamides",
-      "ar": "ثيواميدات",
-      "simpleDefinition": "Class of antithyroid drugs including propylthiouracil and methimazole.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "thyroglobulin",
-      "ar": "ثايروجلوبين",
-      "simpleDefinition": "Glycoprotein matrix where thyroid hormones are synthesized.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "thyroid crisis",
-      "ar": "أزمة درقية",
-      "simpleDefinition": "A life-threatening medical emergency caused by extreme hyperthyroidism.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "thyroid gland",
-      "ar": "الغدة الدرقية",
-      "simpleDefinition": "Endocrine gland regulating metabolic rate and growth.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "thyroid hyperplasia",
-      "ar": "تضخم الغدة الدرقية",
-      "simpleDefinition": "Enlargement of the thyroid gland due to increased cell proliferation.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "thyroid peroxidase",
-      "ar": "بيروكسيداز الدرقية",
-      "simpleDefinition": "Enzyme responsible for oxidizing iodide and coupling it to thyroglobulin.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "thyroid storm",
-      "ar": "عاصفة الغدة الدرقية",
-      "simpleDefinition": "Life-threatening acute exacerbation of hyperthyroidism.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "thyroidal peroxidase",
-      "ar": "بيروكسيداز الدرقية",
-      "simpleDefinition": "Enzyme oxidizing iodide and coupling iodotyrosines.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "thyroxine",
-      "ar": "ثايروكسين",
-      "simpleDefinition": "Major thyroid hormone also known as T4.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "thyroxine binding globulin",
-      "ar": "الجلوبيولين الرابط للثايروكسين",
-      "simpleDefinition": "Plasma protein transporting thyroid hormones.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "triiodothyronine",
-      "ar": "ثلاثي يودوثيرونين",
-      "simpleDefinition": "Potent thyroid hormone known as T3.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "TSH",
-      "ar": "الهرمون المحش للغدة الدرقية",
-      "simpleDefinition": "Pituitary hormone stimulating the thyroid gland.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "Wolff-Chaikoff effect",
-      "ar": "تأثير وولف-شايكوف",
-      "simpleDefinition": "Acute inhibition of thyroid hormone synthesis by excess iodide.",
-      "confidence": "high",
-      "page": 4
-    }
-  ],
-  "warnings": [],
-  "synthesis": {
-    "overview": "This lecture covers thyroid physiology, the hypothalamic-pituitary-thyroid axis, and the pharmacotherapy of hyperthyroidism. Key topics include the synthesis pathway of thyroid hormones (T3 and T4), mechanisms and clinical uses of antithyroid drug classes (thioamides, radioactive iodine, ionic inhibitors, iodides, and beta-blockers), and management strategies for specific emergencies like thyroid storm and preoperative preparation.",
-    "mindMap": "- Thyroid Physiology and Synthesis\n  - Hormones: T4, T3, and calcitonin\n  - T3 functions (4 B's): Brain maturation, Bone growth, Beta-adrenergic effects, Basal metabolic rate increases\n  - Synthesis steps: Trapping by sodium-iodide symporter, Oxidation by thyroidal peroxidase, Iodination, Condensation (MIT+DIT->T3, DIT+DIT->T4), Storage, Proteolysis\n- Hypothalamic-Pituitary-Thyroid Axis\n  - Hypothalamus (TRH) -> Pituitary (TSH) -> Thyroid gland -> T3/T4 (Negative feedback)\n- Pharmacotherapy of Hyperthyroidism\n  - Thioamides (Propylthiouracil, Methimazole, Carbimazole)\n    - Mechanism: Inhibit thyroid peroxidase, block organification and coupling\n    - PTU additionally blocks peripheral T4 to T3 conversion\n    - Adverse effects: Agranulocytosis, rash, hyperplasia\n  - Radioactive Iodine (131I)\n    - Emits beta particles to destroy tissue\n  - Iodides / Lugol's Solution\n    - Mechanism: Acute Wolff-Chaikoff effect, decreases gland vascularity\n    - Adverse effects: Iodism, acneiform rash\n  - Beta-Blockers (Propranolol)\n    - Control adrenergic symptoms and inhibit peripheral conversion",
-    "glossary": [
-      {
-        "en": "10% potassium iodide + 5% iodine",
-        "ar": "10% يوديد البوتاسيوم + 5% يود",
-        "simpleDefinition": "Composition percentage of Lugol's solution.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "acneiform rash",
-        "ar": "طفح شبيه بالححب",
-        "simpleDefinition": "Skin lesions resembling acne caused by iodide exposure.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "agranulocytosis",
-        "ar": "نقص المحببات",
-        "simpleDefinition": "A severe dangerous drop in white blood cell count.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "antithyroid drugs",
-        "ar": "أدوية مضادة للدرقية",
-        "simpleDefinition": "Medications used to reduce excess thyroid hormone production.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "beta particles",
-        "ar": "دقائق بيتا",
-        "simpleDefinition": "Ionizing radiation particles used for tissue destruction.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "beta-blockers",
-        "ar": "حاصرات بيتا",
-        "simpleDefinition": "Drugs that block sympathetic effects and peripheral T4 to T3 conversion.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "BMR",
-        "ar": "معدل الأيض الأساسي",
-        "simpleDefinition": "Basal metabolic rate, the rate of energy expenditure at rest.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "calcitonin",
-        "ar": "كالسيتونين",
-        "simpleDefinition": "Hormone lowering serum calcium levels.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "carbimazole",
-        "ar": "كاربيمازول",
-        "simpleDefinition": "A prodrug converted to methimazole in the body.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "corticosteroids",
-        "ar": "كورتيكوستيرويدات",
-        "simpleDefinition": "Anti-inflammatory hormones that also inhibit peripheral T4 to T3 conversion.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "cretinism",
-        "ar": "قزامة الغدة الدرقية",
-        "simpleDefinition": "Congenital hypothyroidism resulting in impaired development.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "diiodotyrosine",
-        "ar": "دايآيودوتايروسين",
-        "simpleDefinition": "Tyrosine with two iodine atoms.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "diltiazem",
-        "ar": "ديلتيازيم",
-        "simpleDefinition": "Calcium channel blocker alternative in heart failure or asthma.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "DIT",
-        "ar": "داي آيودوتييروسين",
-        "simpleDefinition": "Diiodotyrosine, a precursor molecule in thyroid hormone synthesis.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "glucocorticoids",
-        "ar": "جلوكوكورتيكويدز",
-        "simpleDefinition": "Anti-inflammatory steroids used to protect against shock.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "hyperthyroid",
-        "ar": "فرط نشاط الغدة الدرقية",
-        "simpleDefinition": "State of excessive thyroid hormone production.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "immunosuppressant",
-        "ar": "مثبط مناعي",
-        "simpleDefinition": "An agent that suppresses immune system activity.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "iodide",
-        "ar": "يوديد",
-        "simpleDefinition": "Halide ion used short-term in pharmacologic doses.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "iodides",
-        "ar": "اليوديدات",
-        "simpleDefinition": "Agents used to inhibit release and decrease gland vascularity.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "iodism",
-        "ar": "التسمم باليود",
-        "simpleDefinition": "Chronic iodine toxicity resulting in swollen salivary glands and ulcers.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "iodotyrosines",
-        "ar": "آيودوتييروسينات",
-        "simpleDefinition": "Tyrosine molecules bound to iodine within thyroglobulin.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "Lugol's solution",
-        "ar": "محلول لوجول",
-        "simpleDefinition": "Strong iodine solution containing potassium iodide and iodine.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "methimazole",
-        "ar": "ميثيمازول",
-        "simpleDefinition": "Thioamide antithyroid drug.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "MIT",
-        "ar": "مونوآيودوتييروسين",
-        "simpleDefinition": "Monoiodotyrosine, a precursor molecule in thyroid hormone synthesis.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "monoiodotyrosine",
-        "ar": "مونوآيودوتايروسين",
-        "simpleDefinition": "Tyrosine with one iodine atom.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "myxedema",
-        "ar": "وذمة مخاطية",
-        "simpleDefinition": "Severe hypothyroidism skin and tissue manifestation.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "NaI, KI",
-        "ar": "يوديد الصوديوم، يوديد البوتاسيوم",
-        "simpleDefinition": "Sodium and potassium iodide salts.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "perchlorate",
-        "ar": "بيركلورات",
-        "simpleDefinition": "An anion that competitively inhibits iodide transport into the thyroid.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "peroxidase-catalyzed iodine organification",
-        "ar": "أولفة اليود المحفزة بالبيروكسيداز",
-        "simpleDefinition": "The enzymatic attachment of iodine to thyroglobulin.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "propranolol",
-        "ar": "بروبرانولول",
-        "simpleDefinition": "Non-selective beta blocker used in hyperthyroidism.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "propylthiouracil",
-        "ar": "بروبيل ثيويوراسيل",
-        "simpleDefinition": "Thioamide drug inhibiting synthesis and peripheral T4 conversion.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "proteolysis",
-        "ar": "تحلل البروتين",
-        "simpleDefinition": "Enzymatic cleavage releasing hormones from thyroglobulin.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "pruritic skin rash",
-        "ar": "طفح جلدي حائك",
-        "simpleDefinition": "An itchy skin rash, the most common adverse reaction of thioamides.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "PTU",
-        "ar": "بروبيل ثيويوراسيل",
-        "simpleDefinition": "Abbreviation for propylthiouracil.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "radioactive iodine",
-        "ar": "اليود المشع",
-        "simpleDefinition": "Isotope 131I used to ablate thyroid tissue.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "radioactive iodine uptake",
-        "ar": "امتصاص اليود المشع",
-        "simpleDefinition": "Diagnostic test measuring iodine uptake by the thyroid.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "sodium-iodide symporter",
-        "ar": "ناقل الصوديوم واليود المتبادل",
-        "simpleDefinition": "Transporter moving iodide into thyroid follicular cells.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "subtotal thyroidectomy",
-        "ar": "استئصال الغدة الدرقية الجزئي",
-        "simpleDefinition": "Surgical removal of a large portion of the thyroid gland.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "synthesis of thyroid hormones",
-        "ar": "تصنيع هرمونات الغدة الدرقية",
-        "simpleDefinition": "Biochemical process creating T3 and T4.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "T3",
-        "ar": "تي 3",
-        "simpleDefinition": "Triiodothyronine hormone.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "T4",
-        "ar": "تي 4",
-        "simpleDefinition": "Thyroxine hormone.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "tetraiodothyronine",
-        "ar": "تيترايودوثيرونين",
-        "simpleDefinition": "Thyroxine or T4.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "thioamides",
-        "ar": "ثيواميدات",
-        "simpleDefinition": "Class of antithyroid drugs including propylthiouracil and methimazole.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "thyroglobulin",
-        "ar": "ثايروجلوبين",
-        "simpleDefinition": "Glycoprotein matrix where thyroid hormones are synthesized.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "thyroid crisis",
-        "ar": "أزمة درقية",
-        "simpleDefinition": "A life-threatening medical emergency caused by extreme hyperthyroidism.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "thyroid gland",
-        "ar": "الغدة الدرقية",
-        "simpleDefinition": "Endocrine gland regulating metabolic rate and growth.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "thyroid hyperplasia",
-        "ar": "تضخم الغدة الدرقية",
-        "simpleDefinition": "Enlargement of the thyroid gland due to increased cell proliferation.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "thyroid peroxidase",
-        "ar": "بيروكسيداز الدرقية",
-        "simpleDefinition": "Enzyme responsible for oxidizing iodide and coupling it to thyroglobulin.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "thyroid storm",
-        "ar": "عاصفة الغدة الدرقية",
-        "simpleDefinition": "Life-threatening acute exacerbation of hyperthyroidism.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "thyroidal peroxidase",
-        "ar": "بيروكسيداز الدرقية",
-        "simpleDefinition": "Enzyme oxidizing iodide and coupling iodotyrosines.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "thyroxine",
-        "ar": "ثايروكسين",
-        "simpleDefinition": "Major thyroid hormone also known as T4.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "thyroxine binding globulin",
-        "ar": "الجلوبيولين الرابط للثايروكسين",
-        "simpleDefinition": "Plasma protein transporting thyroid hormones.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "triiodothyronine",
-        "ar": "ثلاثي يودوثيرونين",
-        "simpleDefinition": "Potent thyroid hormone known as T3.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "TSH",
-        "ar": "الهرمون المحش للغدة الدرقية",
-        "simpleDefinition": "Pituitary hormone stimulating the thyroid gland.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "Wolff-Chaikoff effect",
-        "ar": "تأثير وولف-شايكوف",
-        "simpleDefinition": "Acute inhibition of thyroid hormone synthesis by excess iodide.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      }
-    ],
-    "flashcards": [
-      {
-        "front": "What are the four B's representing T3 physiological functions?",
-        "back": "Brain maturation, bone growth, beta-adrenergic effects, and basal metabolic rate increases.",
-        "page": 2
-      },
-      {
-        "front": "Which enzyme oxidizes iodide to iodine in the thyroid?",
-        "back": "Thyroidal peroxidase (thyroid peroxidase).",
-        "page": 2
-      },
-      {
-        "front": "What type of particles emitted by radioactive iodine (131I) destroy thyroid tissue?",
-        "back": "Beta particles.",
-        "page": 3
-      },
-      {
-        "front": "What is the primary difference in initial management between younger and elderly hyperthyroid patients receiving radioactive iodine?",
-        "back": "Younger patients are treated directly with radioactive iodine, whereas elderly patients are pretreated with methimazole.",
-        "page": 3
-      },
-      {
-        "front": "Which thioamide inhibits the peripheral conversion of T4 to T3?",
-        "back": "Propylthiouracil (PTU).",
-        "page": 4
-      },
-      {
-        "front": "What cardiac/sympathetic agent is used intravenously in thyroid storm?",
-        "back": "Propranolol (or diltiazem if heart failure or asthma is present).",
-        "page": 4
-      },
-      {
-        "front": "What effect do pharmacologic doses of iodide have on the thyroid gland acutely?",
-        "back": "The acute Wolff-Chaikoff effect, inhibiting organification and release, and rapidly decreasing gland vascularity.",
-        "page": 4
-      },
-      {
-        "front": "Which anions competitively inhibit iodide transport into the thyroid?",
-        "back": "Perchlorates and thiocyanates (ClO4-, SCN-).",
-        "page": 6
-      },
-      {
-        "front": "How much more potent is methimazole compared to propylthiouracil?",
-        "back": "Methimazole is approximately 10 times more potent than propylthiouracil.",
-        "page": 7
-      },
-      {
-        "front": "Why is there a delay of 3 to 4 weeks in the clinical onset of thioamides?",
-        "back": "Because they only prevent new hormone synthesis; preformed stored hormones must first be depleted.",
-        "page": 7
-      },
-      {
-        "front": "What is the most feared severe adverse reaction associated with thioamides?",
-        "back": "Agranulocytosis.",
-        "page": 8
-      },
-      {
-        "front": "Why is propylthiouracil preferred over methimazole during pregnancy?",
-        "back": "Because it is more strongly protein-bound and crosses the placenta less readily.",
-        "page": 8
-      },
-      {
-        "front": "What are the exact constituents of Lugol's solution?",
-        "back": "10% potassium iodide and 5% iodine.",
-        "page": 8
-      },
-      {
-        "front": "How quickly do iodides reduce gland vascularity and size before surgery?",
-        "back": "Response is seen within 24 hours, with a maximum effect in 10-15 days.",
-        "page": 8
-      },
-      {
-        "front": "What kind of dispenser is used on Lugol's solution glass bottles?",
-        "back": "A dropper cap.",
-        "page": 9
-      }
-    ],
-    "mcqs": [
-      {
-        "question": "A 35-year-old woman with Graves' disease is prescribed a thioamide. Which mechanism best describes the direct action of this drug class?",
-        "options": [
-          "Inhibition of the sodium-iodide symporter",
-          "Inhibition of thyroid peroxidase-catalyzed organification and coupling",
-          "Direct destruction of thyroid follicular cells via beta emission",
-          "Destruction of preformed thyroglobulin storage stores"
-        ],
-        "correctIndex": 1,
-        "explanation": "Thioamides inhibit thyroid peroxidase, preventing both the oxidation/organification of iodine and the coupling (condensation) of iodotyrosines.",
-        "page": 7
-      },
-      {
-        "question": "A pregnant patient in her first trimester is diagnosed with hyperthyroidism and requires medical therapy. Which drug is preferred and why?",
-        "options": [
-          "Methimazole because of its longer half-life and single daily dosing",
-          "Propylthiouracil because it is more strongly protein-bound and crosses the placenta less readily",
-          "Radioactive iodine-131 because it provides definitive cure without fetal exposure",
-          "High-dose potassium iodide to permanently suppress fetal thyroid development"
-        ],
-        "correctIndex": 1,
-        "explanation": "Propylthiouracil is preferred during pregnancy because its higher protein binding results in less placental transfer compared to methimazole.",
-        "page": 8
-      },
-      {
-        "question": "A patient presents in thyroid storm with tachycardia and agitation. Alongside other agents, intravenous propranolol is administered. What dual benefits does propranolol provide in this setting?",
-        "options": [
-          "Decreases gland vascularity and blocks iodide trapping",
-          "Inhibits peripheral conversion of T4 to T3 and blunts widespread sympathetic stimulation",
-          "Destroys stored thyroglobulin and increases TSH release",
-          "Stimulates hepatic glucuronidation and blocks the sodium-iodide symporter"
-        ],
-        "correctIndex": 1,
-        "explanation": "Beta-blockers like propranolol blunt sympathetic hyperactivity and inhibit the peripheral conversion of T4 to T3.",
-        "page": 6
-      },
-      {
-        "question": "A patient is scheduled for a subtotal thyroidectomy. Lugol's solution is administered 10 days prior to surgery. What is the main surgical benefit of this intervention?",
-        "options": [
-          "Induces permanent hypothyroidism to avoid post-op crisis",
-          "Rapidly decreases the size and vascularity of the hyperplastic gland",
-          "Depletes stored thyroglobulin within 24 hours",
-          "Inhibits the sodium-iodide symporter indefinitely"
-        ],
-        "correctIndex": 1,
-        "explanation": "Pharmacologic doses of iodides decrease the vascularity and size of the hyperplastic gland, reducing intraoperative bleeding risk.",
-        "page": 8
-      },
-      {
-        "question": "A patient taking a thioamide for hyperthyroidism develops a severe sore throat and fever. A complete blood count reveals a critical drop in white blood cells. Which condition has most likely occurred?",
-        "options": [
-          "Iodism",
-          "Thyroid hyperplasia",
-          "Agranulocytosis",
-          "Acneiform rash"
-        ],
-        "correctIndex": 2,
-        "explanation": "Agranulocytosis is a feared, severe adverse reaction of thioamides characterized by a dangerous drop in white blood cells, presenting with fever and sore throat.",
-        "page": 8
-      },
-      {
-        "question": "Why is the therapeutic response to thioamides delayed by 3 to 4 weeks?",
-        "options": [
-          "They are slowly absorbed from the gastrointestinal tract",
-          "They only block new hormone synthesis and do not affect preformed hormone stores",
-          "They require weeks to accumulate in adequate concentrations within the pituitary gland",
-          "They stimulate the compensatory release of stored T3 and T4 initially"
-        ],
-        "correctIndex": 1,
-        "explanation": "Thioamides block synthesis but do not destroy or release stored hormone; the stored thyroid hormones must be depleted before clinical improvement shows.",
-        "page": 7
-      },
-      {
-        "question": "Which of the following agents acts as an ionic inhibitor by competitively blocking iodide transport into the thyroid gland?",
-        "options": [
-          "Propylthiouracil",
-          "Perchlorate",
-          "Lugol's solution",
-          "Carbimazole"
-        ],
-        "correctIndex": 1,
-        "explanation": "Perchlorates and thiocyanates are ionic inhibitors that competitively block the transport of iodide into the thyroid gland.",
-        "page": 6
-      },
-      {
-        "question": "A patient with severe asthma and heart failure presents with thyrotoxic symptoms requiring beta-adrenergic blockade. Which alternative agent should be used instead of propranolol?",
-        "options": [
-          "Atenolol",
-          "Diltiazem",
-          "Metoprolol",
-          "Carbimazole"
-        ],
-        "correctIndex": 1,
-        "explanation": "Diltiazem (a calcium channel blocker) is an alternative to beta-blockers in patients with heart failure or asthma.",
-        "page": 4
-      },
-      {
-        "question": "What is the primary fate of T4 after it dissociates from thyroxine binding globulin and enters a target peripheral cell?",
-        "options": [
-          "It binds directly to cell-surface G-protein coupled receptors",
-          "It is enzymatically deiodinated to T3, which enters the nucleus to promote protein synthesis",
-          "It is oxidized by cellular peroxidase into calcitonin",
-          "It is immediately excreted via hepatic proteolysis"
-        ],
-        "correctIndex": 1,
-        "explanation": "Inside the target cell, T4 is deiodinated to T3, which enters the nucleus and attaches to specific receptors to promote protein synthesis.",
-        "page": 5
-      },
-      {
-        "question": "What happens to the thyroid gland structurally during long-term thioamide therapy when hormone levels drop?",
-        "options": [
-          "Permanent atrophy due to lack of substrate",
-          "Thyroid hyperplasia due to compensatory TSH feedback increase",
-          "Fibrosis and calcification due to ionic inhibition",
-          "Vascular thrombosis and localized necrosis"
-        ],
-        "correctIndex": 1,
-        "explanation": "Long-term thioamide use can lead to thyroid hyperplasia because lowered thyroid hormone levels trigger a compensatory increase in TSH feedback.",
-        "page": 7
-      }
-    ],
-    "clinicalCase": {
-      "stem": "A 24-year-old man presents to the clinic with progressive weight loss, hyperactivity, frequent diarrhea, and heat intolerance. Laboratory investigations reveal high serum T3 and T4 with suppressed TSH. A radioactive iodine uptake (RAIU) scan is negative, and the thyroid gland is non-tender. He is diagnosed with thyrotoxicosis and requires urgent management.",
-      "questions": [
-        {
-          "question": "What regulatory feedback loop abnormality explains the suppressed TSH level in this patient?",
-          "answer": "Excess circulating thyroid hormones (T3 and T4) exert negative feedback on both the pituitary gland (suppressing TSH) and the hypothalamus (suppressing TRH)."
-        },
-        {
-          "question": "If this patient develops an acute thyroid storm, which combination of drug classes should be utilized to target multiple nodes of hormone synthesis, release, and peripheral action simultaneously?",
-          "answer": "Thioamides (to block new synthesis), iodides (to halt hormone release and decrease vascularity), beta-blockers like propranolol (to blunt sympathetic effects and peripheral T4-to-T3 conversion), and glucocorticoids (to protect against shock)."
-        },
-        {
-          "question": "If instead of medical therapy, radioactive iodine (131I) is chosen for this younger patient, what mechanism leads to the destruction of thyroid tissue?",
-          "answer": "Radioactive iodine is selectively taken up by thyroid follicular cells and emits beta particles that destroy the surrounding thyroid tissue."
-        }
-      ],
-      "pages": [
-        2,
-        3,
-        4,
-        6
-      ],
-      "label": "AI-generated practice case"
-    }
-  },
-  "coverage": {
-    "pages": [
-      {
-        "page": 1,
-        "status": "explained",
-        "sectionTitles": [
-          "Introduction and Physiology of the Thyroid Gland"
-        ]
-      },
-      {
-        "page": 2,
-        "status": "explained",
-        "sectionTitles": [
-          "Introduction and Physiology of the Thyroid Gland"
-        ]
-      },
-      {
-        "page": 3,
-        "status": "explained",
-        "sectionTitles": [
-          "Hypothalamic-Pituitary-Thyroid Axis and Treatment Principles of Hyperthyroidism"
-        ]
-      },
-      {
-        "page": 4,
-        "status": "explained",
-        "sectionTitles": [
-          "Pharmacotherapy of Hyperthyroidism: Thioamides, Beta-Blockers, and Iodides"
-        ]
-      },
-      {
-        "page": 5,
-        "status": "explained",
-        "sectionTitles": [
-          "Mechanism of Action of Thyroid Hormones and Classification of Antithyroid Drugs"
-        ]
-      },
-      {
-        "page": 6,
-        "status": "explained",
-        "sectionTitles": [
-          "Mechanism of Action of Antithyroid Drugs and Overview of Interventions"
-        ]
-      },
-      {
-        "page": 7,
-        "status": "explained",
-        "sectionTitles": [
-          "Thioamides: Chemical Structures, Pharmacology, and Characteristics"
-        ]
-      },
-      {
-        "page": 8,
-        "status": "explained",
-        "sectionTitles": [
-          "Clinical Use, Adverse Reactions of Thioamides, and Pharmacology of Iodides"
-        ]
-      },
-      {
-        "page": 9,
-        "status": "explained",
-        "sectionTitles": [
-          "Visual Reference: Lugol's Solution Packaging and Formulations"
-        ]
-      }
-    ],
-    "explained": 9,
-    "warned": 0,
-    "missing": 0,
-    "clampedPages": 0,
-    "figureCheck": {
-      "checked": 4,
-      "missingLabels": [
-        2,
-        4,
-        5,
-        8
-      ]
-    }
+  "finishedAt": "2026-12-28T11:45:00.000Z",
+  "requests": 0,
+  "usage": {
+   "inputTokens": 0,
+   "outputTokens": 0,
+   "thoughtTokens": 0
   }
+ },
+ "terms": [
+  {
+   "en": "thyroid peroxidase",
+   "ar": "إنزيم البيروكسيديز الدرقي",
+   "simpleDefinition": "The enzyme that oxidises iodide to active iodine inside the thyroid, the step thioamides block.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "sodium-iodide symporter",
+   "ar": "الناقل المشترك للصوديوم واليوديد",
+   "simpleDefinition": "The transporter that pulls iodide from the blood into the follicular cell, the first step of synthesis.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "thyroglobulin",
+   "ar": "الثيروجلوبيولين",
+   "simpleDefinition": "The protein inside the follicle on which tyrosine is iodinated and where T3 and T4 are stored.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "thioamides",
+   "ar": "مركبات الثيوأميد",
+   "simpleDefinition": "The drug group, propylthiouracil, methimazole and carbimazole, that blocks hormone synthesis.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "propylthiouracil",
+   "ar": "بروبيل ثيويوراسيل",
+   "simpleDefinition": "A thioamide that blocks synthesis and also blocks the peripheral conversion of T4 to T3.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "methimazole",
+   "ar": "ميثيمازول",
+   "simpleDefinition": "The most potent thioamide, given once daily, longer acting than propylthiouracil.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "thyroid storm",
+   "ar": "أزمة الغدة الدرقية",
+   "simpleDefinition": "Severe thyrotoxicosis treated with a beta blocker, PTU, iodides and glucocorticoids together.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "Wolff-Chaikoff effect",
+   "ar": "تأثير وولف تشيكوف",
+   "simpleDefinition": "The short lived block of iodination produced by a large dose of iodide.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "agranulocytosis",
+   "ar": "نقص الخلايا الحبيبية",
+   "simpleDefinition": "Loss of granulocytes, the most serious adverse effect of thioamides, shown by fever and sore throat.",
+   "confidence": "high",
+   "page": 8
+  },
+  {
+   "en": "iodism",
+   "ar": "التسمم باليود",
+   "simpleDefinition": "Swelling of the salivary glands and ulceration of mucous membranes from iodide.",
+   "confidence": "high",
+   "page": 8
+  },
+  {
+   "en": "Lugol's solution",
+   "ar": "محلول لوجول",
+   "simpleDefinition": "Strong iodine solution: ten percent potassium iodide with five percent iodine.",
+   "confidence": "high",
+   "page": 8
+  }
+ ],
+ "warnings": [
+  {
+   "page": 6,
+   "issue": "A pale 'Activate Windows' watermark is visible in the bottom right corner; it is a capture artefact, not teaching content."
+  },
+  {
+   "page": 7,
+   "issue": "The mechanism list writes 'organization' where organification is meant, and one line ends 'also inhibit' with no object; the two lines are the same two actions the narration explains."
+  },
+  {
+   "page": 9,
+   "issue": "The product photographed is an aquarium iodine supplement sold as a coral dip, not a pharmacy preparation; the box wording itself shows this."
+  }
+ ],
+ "synthesis": {
+  "overview": "How thyroid hormone is built, how the hypothalamic-pituitary axis controls it, and then the four ways antithyroid treatment works: stopping synthesis with thioamides, blocking release with iodides, destroying the gland with radioiodine or surgery, and damping the adrenergic effects with beta blockers.",
+  "mindMap": "- Hormone\n  - T4 and T3 from follicular cells\n  - Calcitonin from parafollicular C cells\n  - T3 effects: brain, bone, beta adrenergic, basal metabolic rate\n- Synthesis: trapping, oxidation, iodination to MIT and DIT, condensation, storage, release\n- Axis: TRH then TSH then T3 and T4, with negative feedback on both\n- Treatment\n  - Removal: surgery, radioiodine beta particles, then levothyroxine\n  - Synthesis: thioamides, PTU and methimazole, delayed by stored thyroglobulin\n  - Storm: propranolol, diltiazem if heart failure or asthma, PTU, iodide, glucocorticoid\n  - Release: iodides, Wolff-Chaikoff, temporary, reduces vascularity before surgery\n- Drug map: transport blocked by thiocyanate and perchlorate, peroxidase by thioamides, release by iodides, peripheral conversion by beta blockers and steroids",
+  "glossary": [
+   {
+    "en": "organification",
+    "ar": "تيودن المواد العضوية",
+    "simpleDefinition": "Attachment of oxidised iodine to the tyrosyl groups of thyroglobulin; thioamides block it.",
+    "confidence": "high",
+    "pages": [
+     2,
+     7
+    ]
+   },
+   {
+    "en": "perchlorate",
+    "ar": "البركلورات",
+    "simpleDefinition": "An ionic inhibitor that competes with iodide for the transporter; no longer used because of aplastic anaemia.",
+    "confidence": "high",
+    "pages": [
+     5,
+     6
+    ]
+   },
+   {
+    "en": "levothyroxine",
+    "ar": "ليفوثيروكسين",
+    "simpleDefinition": "T4 replacement given for life once radioiodine or surgery leaves the patient hypothyroid.",
+    "confidence": "high",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "en": "Graves disease",
+    "ar": "مرض جريفز",
+    "simpleDefinition": "Autoimmune hyperthyroidism driven by thyroid stimulating antibodies, which thioamides lower a little.",
+    "confidence": "high",
+    "pages": [
+     7
+    ]
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "Which synthesis step do thioamides block?",
+    "back": "The oxidation of iodide by thyroidal peroxidase.",
+    "page": 2
+   },
+   {
+    "front": "Why is the effect of a thioamide delayed?",
+    "back": "Stored thyroglobulin is untouched, so hormone keeps being released until the stores run down.",
+    "page": 4
+   },
+   {
+    "front": "Which antithyroid drug also blocks conversion of T4 to T3?",
+    "back": "Propylthiouracil.",
+    "page": 4
+   },
+   {
+    "front": "Why is propranolol chosen in thyroid storm?",
+    "back": "It has no sympathomimetic activity and blocks the widespread adrenergic drive.",
+    "page": 4
+   },
+   {
+    "front": "What limits the use of iodides?",
+    "back": "The gland escapes within a few weeks, so the effect is temporary.",
+    "page": 4
+   },
+   {
+    "front": "What must a patient on a thioamide report at once?",
+    "back": "Fever or a sore throat, because of agranulocytosis.",
+    "page": 8
+   }
+  ],
+  "mcqs": [
+   {
+    "question": "A 30-year-old woman with Graves disease is started on propylthiouracil. Her thyroid function is unchanged after five days. What explains this?",
+    "options": [
+     "The drug has not been absorbed",
+     "Stored thyroglobulin keeps releasing hormone",
+     "The dose is too low for her weight",
+     "The gland has escaped the drug"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thioamides do not affect preformed hormone in the colloid, so the clinical effect waits until the stores are depleted, usually three to four weeks.",
+    "page": 4,
+    "answer": "Stored thyroglobulin keeps releasing hormone"
+   },
+   {
+    "question": "A patient in thyroid storm is given a beta blocker. Which property matters most?",
+    "options": [
+     "Absence of sympathomimetic activity",
+     "Long half life",
+     "Renal excretion",
+     "Lipid solubility"
+    ],
+    "correctIndex": 0,
+    "explanation": "A beta blocker without intrinsic sympathomimetic activity damps the adrenergic storm without adding stimulation; propranolol is the usual choice.",
+    "page": 4,
+    "answer": "Absence of sympathomimetic activity"
+   },
+   {
+    "question": "A patient is prepared for thyroidectomy with Lugol's solution for ten days. What is the purpose?",
+    "options": [
+     "To destroy follicular cells",
+     "To decrease gland size and vascularity",
+     "To raise TSH before surgery",
+     "To prevent hypothyroidism afterwards"
+    ],
+    "correctIndex": 1,
+    "explanation": "Iodide inhibits release and shrinks the gland, reaching its maximum in ten to fifteen days, which makes surgery cleaner.",
+    "page": 8,
+    "answer": "To decrease gland size and vascularity"
+   }
+  ],
+  "clinicalCase": {
+   "stem": "A 24-year-old man has lost weight, feels overactive, has diarrhoea and cannot stand heat. T3 and T4 are high, TSH is low, the radioactive iodine uptake is negative and the gland is not tender.",
+   "questions": [
+    {
+     "question": "What is the likely source of the excess hormone?",
+     "answer": "Outside the gland: exogenous thyroid hormone, because the suppressed gland takes up no iodine."
+    },
+    {
+     "question": "Why is tenderness important in the examination?",
+     "answer": "Tenderness would point to painful thyroiditis, which this patient does not have."
+    },
+    {
+     "question": "What treatment step follows from the answer?",
+     "answer": "Stop the exogenous hormone and confirm with the history, since antithyroid drugs act on the gland's own synthesis."
+    }
+   ],
+   "pages": [
+    2
+   ],
+   "label": "AI-generated practice case"
+  }
+ },
+ "sections": [
+  {
+   "title": "مقدمة: الغدة الدرقية والغدد الجار درقية",
+   "pages": [
+    1
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "المحاضرة دي أول محاضرة في سلسلة الغدة الدرقية والغدد الجار درقية، والجزء بتاعنا النهارده هو الغدة الدرقية نفسها، وأدوية علاج فرط نشاطها.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والغدة دي مكانها فين بالظبط؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في الرقبة، قدام القصبة الهوائية وتحت الحنجرة. شكلها فراشة، فصين يمين وشمال، ووصلة في النص اسمها isthmus، والوصلة دي هي اللي بتخلي الجراح يقدر يشيل فص ويسيب التاني.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والغدد الجار درقية هي اللي جنبها؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أربع غدد صغيرة ملزوقة في الضهر بتاع الغدة الدرقية، وشغلها كله على الكالسيوم، ولها محاضرة لوحدها. فمتلخبطش بينهم: الدرقية للأيض والحرارة والطاقة، والجار درقية للكالسيوم.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "طيب ليه الغدة الدرقية بتاخد محاضرة كاملة في الأدوية؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن كل دوا فيها بيشتغل على خطوة معينة في تصنيع الهرمون أو إفرازه، فلو انت فاهم الخطوات، الدوا بيبقى سهل. وده ترتيب المحاضرة: الهرمون وتصنيعه، بعدها محور الغدة النخامية، بعدها الأدوية واحدة واحدة على كل خطوة.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وأهم حاجة أخرج بيها؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "إنك تعرف لكل دوا هو بيوقف أنهي خطوة، وليه أثره بيبطأ، وإمتى تختاره بدل غيره. لو عرفت ده، مش هتحتاج تحفظ أسماء أدوية كتير، لأنك هتستنتجهم من الخريطة.",
+     "page": 1
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "The thyroid sits in the neck in front of the trachea, below the larynx, as two lobes joined by an isthmus.",
+    "The four parathyroid glands lie on the posterior surface of the thyroid and serve calcium, not metabolism.",
+    "Every antithyroid drug works on one step of hormone synthesis or release, so the steps come first."
+   ],
+   "questions": [
+    {
+     "question": "Where do the parathyroid glands lie, and what do they control?",
+     "answer": "On the posterior surface of the thyroid gland, four small glands, and they control calcium rather than metabolism.",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "title": "الحالة، ووظيفة الغدة، وتصنيع الهرمون",
+   "pages": [
+    2
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "نبدأ بحالة: راجل عنده أربعة وعشرين سنة، عنده نزول في الوزن، ونشاط زيادة، وإسهال، وتعصب من الحر. التحاليل طلعت T3 و T4 عاليين، و TSH واطي، وال radioactive iodine uptake نتيجته سلبية، والراجل مش عنده وجع لما تلمس الغدة. السؤال: تتوقع إيه؟",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "TSH واطي معناه إن الغدة شغالة زيادة، مش كده؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بالظبط. لما الهرمون في الدم يزيد، ال feedback السلبي بيقفل الغدة النخامية، فال TSH بينزل. بس فيه حاجة مش ماشية مع التفسير ده: الغدة مش بتاخد اليود، وال uptake سلبية.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وسلبية معناها إيه بالظبط؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "معناها إن اليود المشع مش داخل الغدة، يعني الغدة نفسها مش هي اللي بتصنع الكمية الزيادة. والوجع غايب، فالالتهاب المؤلم بعيد. يبقى الهرمون جاي من بره، يعني المريض بياخد هرمون درقي من نفسه. والاستنتاج ده اجتهاد المحاضرة نفسها، لأن مفيش مفتاح إجابة مطبوع مع السؤال.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "طيب والغدة في الطبيعي بتعمل إيه؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بتنظم النمو ومعدل الأيض بهرمونين: thyroxine اللي هو T4، و triiodothyronine اللي هو T3. وفيه كمان خلايا بين الحويصلات اسمها parafollicular cells أو C cells، بتفرز calcitonin، والهرمون ده بيقلل الكالسيوم في الدم، لكن دوره في توازن الكالسيوم عند الإنسان مش كبير.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ووظايف T3 بتتحفظ إزاي؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بأربع حاجات كلها بحرف الباء: brain maturation، يعني نضج المخ، و bone growth، يعني نمو العضم، و beta-adrenergic effects، يعني تأثير على مستقبلات الودّي اللي بنسميها beta، و basal metabolic rate، يعني معدل الأيض الأساسي. الأربعة دول هما اللي بيفسروا كل عرض في الحالة اللي فوق.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والتصنيع بيمشي خطوة خطوة إزاي؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "المواد الخام بسيطة: iodine و tyrosine. أول خطوة، اليود بيتسحب جوه الغدة بال sodium-iodide symporter. تاني خطوة، يتأكسد بال thyroidal peroxidase ويبقى iodine نشط. تالت خطوة، ال tyrosine اللي جوه thyroglobulin بيتيودن ويكون MIT و DIT. رابع خطوة، ارتباط الاتنين: MIT مع DIT بيدي T3، و DIT مع DIT بيدي T4. خامس خطوة، التخزين جوه الحويصلة. سادس خطوة، الإفراز بال proteolysis.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والأدوية بتدخل فين في السلسلة دي؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال thioamide drugs بتوقف الخطوة التانية، يعني الأكسدة، فالتصنيع كله يقف من أوله. وفيه أدوية تانية بتوقف النقل من أول خطوة، وأدوية بتوقف الإفراز في آخر خطوة، وهنشوفهم بالترتيب.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وخلي بالك من حاجة مهمة من دلوقتي: الغدة بتخزن الهرمون الجاهز بكمية كبيرة، فأي دوا بيوقف التصنيع مش هيبان أثره في يوم وليلة، لأن المخزون هو اللي بيمشي البلد الأول.",
+     "page": 2
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "Hyperthyroid symptoms with high T3 and T4, low TSH, a negative uptake scan and no tenderness: the hormone is coming from outside the gland.",
+    "The thyroid secretes T4 and T3; parafollicular C cells secrete calcitonin, which lowers serum calcium with little importance in humans.",
+    "The four B's of T3: brain maturation, bone growth, beta-adrenergic effects, basal metabolic rate.",
+    "Synthesis in order: trapping by the sodium-iodide symporter, oxidation by thyroidal peroxidase, iodination of tyrosine to MIT and DIT, condensation, storage, then release by proteolysis.",
+    "Thioamides block the second step, the oxidation."
+   ],
+   "questions": [
+    {
+     "question": "A young man has hyperthyroid symptoms, high T3 and T4, low TSH, a negative uptake scan and no thyroid tenderness. What is the likely explanation?",
+     "answer": "Exogenous thyroid hormone: the gland is suppressed and takes up no iodine, so the circulating hormone is not being made by the gland.",
+     "page": 2
+    },
+    {
+     "question": "Which synthesis step do thioamides block?",
+     "answer": "The oxidation of iodide by thyroidal peroxidase, the second step.",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "title": "محور الغدة النخامية ومبدأ العلاج",
+   "pages": [
+    3
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "المحور بيمشي من فوق لتحت: hypothalamus بيفرز TRH، وال TRH بيحفز pituitary تفرز TSH، وال TSH بيحفز الغدة الدرقية تفرز T3 و T4، والهرمونات دي بتروح على الأنسجة.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والسهمين اللي راجعين لفوق؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "دول ال feedback السلبي. الهرمونات الزيادة بترجع تقلل ال TRH من hypothalamus وتقلل TSH من pituitary. والفكرة دي هي أساس إنك تقرا أي تحليل بتشوفه، لأن TSH هو مرآة الهرمون في الدم.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "طيب وهدف العلاج في فرط النشاط؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "هدف واحد: تقلل تصنيع الهرمون أو إفرازه. والعلاج بيتعمل بثلاث طرق: تشيل جزء من الغدة أو كلها، أو توقف التصنيع، أو تمنع الإفراز من الحويصلة.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والشيل بيتعمل إزاي؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "طريقتين: جراحة، أو تدمير الغدة بال beta particles اللي بتطلع من radioactive iodine. واليود المشع بيدخل الخلايا الجريبية بالذات لأنها هي اللي بتسحبه، فالتدمير بيبقى على الغدة مش على الجسم كله.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والاختيار بينهم على أساس إيه؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "على السن وحالة المريض. واليود المشع بيخلي أغلب المرضى ناقصين هرمون بعدها، وبالتالي محتاجين levothyroxine مدى الحياة. وده مش فشل في العلاج، ده نتيجة متوقعة، والبديل إنك تسيب غدة مفرطة من غير تحكم.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وإمتى الجراحة تبقى أفضل؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لما الغدة كبيرة ومضغوطة، أو فيه شك في ورم، أو المريض عايز حل نهائي بسرعة. والقرار مش على التحليل بس، على الشكل والحجم والعمر.",
+     "page": 3
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "Hypothalamic TRH drives pituitary TSH, TSH drives thyroid T3 and T4, and the hormones feed back negatively on both.",
+    "The goal of treatment is to decrease hormone synthesis or release.",
+    "Removal is by surgery or by beta particles from radioactive iodine, which follicular cells take up selectively.",
+    "Most patients become hypothyroid after radioiodine and need levothyroxine for life."
+   ],
+   "questions": [
+    {
+     "question": "Why does radioiodine destroy the thyroid and not other tissues?",
+     "answer": "Because follicular cells take up iodine selectively, so the beta particles act where the iodine is concentrated.",
+     "page": 3
+    },
+    {
+     "question": "What is the single goal of treating hyperthyroidism?",
+     "answer": "To decrease the synthesis or the release of thyroid hormone.",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "title": "تثبيط التصنيع: ال thioamides و thyroid storm و iodides",
+   "pages": [
+    4
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أول طريقة في العلاج: توقف التصنيع بال thioamides، وأهمهم propylthiouracil اللي بنسميه PTU، و methimazole. الدوايين دول بيتركزوا جوه الغدة، وبيوقفوا العمليات التأكسدية اللي محتاجة لتيودن ال tyrosine، وبيوقفوا كمان ارتباط ال iodotyrosines اللي بيعمل T3 و T4.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "و PTU فيه حاجة زيادة عن التاني؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، هو الوحيد اللي بيوقف كمان التحويل من T4 ل T3 في الأنسجة الطرفية، وده اللي بيخليه مفضل في الحالات الشديدة.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ولو المريض بدأ الدوا من امبارح، التحليل هيتحسن؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأ، لأن الدوا مش بيأثر على ال thyroglobulin المخزن. الأثر في المريض بيستنى لحد ما المخزون يخلص، وده اللي بيفسر التأخير اللي بيتكلم عنه أي مريض في أول أسبوعين.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "طيب والامتصاص ونصف العمر بتاعهم؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بيتمتصوا من المعدة كويس، لكن نصف العمر قصير. عشان كده PTU بيحتاج كذا جرعة في اليوم، أما methimazole فجرعة واحدة في اليوم كفاية لأن أثره أطول. وبدايتهم بطيئة، وعشان كده مش فعالين في thyroid storm، وفيه احتمال انتكاس بعد ما توقفهم. والآثار الجانبية: agranulocytosis، و rash، و edema.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وال thyroid storm بيتعالج بإيه؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ب beta-blockers من غير نشاط محاكي للودّي، زي propranolol، وبيتاخدوا بالوريد لأنهم بيكتموا التنبيه الودّي المنتشر. ولو عنده هبوط قلب شديد أو ربو، البديل دوا كالسيوم زي diltiazem. ومعاهم PTU، و iodides، و glucocorticoids للحماية من الصدمة.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه كل الأدوية دي مع بعض؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن كل واحد بيقفل باب مختلف: ال beta-blocker بيكتم الأعراض، وال PTU بيوقف التصنيع والتحويل، وال iodide بيوقف الإفراز، وال glucocorticoid بيحمي من الصدمة. الأربعة مع بعض بيسدوا كل الأبواب في نفس الوقت.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وال iodides بتشتغل إزاي؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بجرعة دوائية، ال iodide بيمنع التيودن، وده اسمه acute Wolff-Chaikoff effect، وبيمنع كمان إفراز الهرمون، وبيقلل الدم في الغدة بسرعة، وعشان كده بيتاخد قبل الجراحة. لكن أثره مؤقت، أيام قليلة، وبعدها الغدة بتفلت من التثبيط.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والآثار الجانبية بتاعته؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وجع في الفم والزور، وتورم في اللسان أو الحنجرة، وطفح، وتقرحات في الأغشية المخاطية، وطعم معدني في الفم. وهي أخف من ال agranulocytosis، لكن مش معناها إننا نسهل فيها، خصوصًا لو المريض عنده حساسية يود.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والغدة بتفلت من التثبيط بعد مدة، يعني مش علاج طويل؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بالظبط، ومحدش بيستخدمه لوحده كعلاج طويل. استخدامه محدود: قبل الجراحة بأيام، أو في الأزمة، وده اللي بيخليه دوا لحالة معينة، مش دوا علاج طويل.",
+     "page": 4
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "Thioamides concentrate in the thyroid, block the oxidative steps of iodination and the coupling of iodotyrosines; PTU also blocks conversion of T4 to T3 in the periphery.",
+    "They do not affect stored thyroglobulin, so the clinical effect is delayed until the stores are depleted.",
+    "Absorbed orally with short half lives: PTU needs several doses a day, methimazole once a day; slow onset, not effective in thyroid storm, relapse may occur.",
+    "Adverse effects: agranulocytosis, rash and edema.",
+    "Thyroid storm: a beta blocker such as propranolol, diltiazem if there is severe heart failure or asthma, plus PTU, iodides and glucocorticoids.",
+    "Iodides block iodination and release, act within a day, are temporary, and reduce gland vascularity before surgery."
+   ],
+   "questions": [
+    {
+     "question": "Why is propranolol preferred over other beta blockers in thyroid storm?",
+     "answer": "It lacks sympathomimetic activity, so it blocks the widespread adrenergic drive without adding stimulation.",
+     "page": 4
+    },
+    {
+     "question": "Why do iodides stop working after a few weeks?",
+     "answer": "The gland escapes from the inhibition, so the effect is transient and they are not used as long term single therapy.",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "title": "طريقة عمل هرمونات الغدة وتقسيم الأدوية",
+   "pages": [
+    5
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "قبل ما نتكلم عن الأدوية بالتفصيل، لازم نعرف الهرمون نفسه بيشتغل إزاي. T4 بيسيب ال thyroxine binding globulin في البلازما قبل ما يدخل الخلية، يعني الارتباط بالبروتين مش نهاية الطريق، ده مخزن ومشوار.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبعد ما يدخل الخلية؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "جوه الخلية بيتحول ل T3 بإنزيم، وال T3 بيدخل النواة ويرتبط بمستقبلات معينة، والمستقبلات دي بتحفز تصنيع البروتين. يعني الهرمون بيشتغل على مستوى الجينات، وده اللي بيفسر إن تأثيره واسع في كل الجسم.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والصور اللي جنب الكلام؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "تلات صور بتوريك وجه المرض: cretinism في الطفل اللي مولود بنقص، و myxedema في الكبير، ووجه hyperthyroid بعينين بارزتين، ورجلين فيها تغيرات جلدية. الفكرة إن الزيادة والنقص بيتشافوا بالعين قبل التحليل.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وطبقات الأدوية؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "خمس مجموعات. ionic inhibitors زي ال perchlorates و thiocyanates، ودي بتوقف دخول اليود، ومش مستخدمة دلوقتي لأنها بتعمل aplastic anemia. و thioamides زي propylthiouracil و methimazole و carbimazole، ودي بتوقف التصنيع. و iodides زي KI و NaI، ودي بتوقف التصنيع والإفراز. و radioactive iodine للتدمير. و beta-adrenoceptor blockers زي propranolol للأعراض.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وكلهم بيتاخدوا مع بعض؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأ، الاختيار على الحالة. الدوا اللي بيوقف التصنيع لوحده بطيء، والدوا اللي بيوقف الإفراز سريع لكن مؤقت، وده اللي بيخلي الجمع بينهم منطقي في الحالات الشديدة.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وال ionic inhibitors اتسابت ليه؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأنها بتعمل aplastic anemia، وده أثر مش ممكن تتحكم فيه. فلما الدوا يبقى خطره أكبر من نفعه، بيتشال من الاستخدام حتى لو فكرته العلمية سليمة.",
+     "page": 5
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "T4 leaves thyroxine binding globulin in plasma, enters the cell and is deiodinated to T3, which enters the nucleus and binds receptors that promote protein synthesis.",
+    "Five drug classes: ionic inhibitors, thioamides, iodides, radioactive iodine, and beta-adrenoceptor blockers.",
+    "Ionic inhibitors such as perchlorates and thiocyanates are no longer used because of aplastic anaemia."
+   ],
+   "questions": [
+    {
+     "question": "Where does T3 act inside the cell?",
+     "answer": "In the nucleus, on specific receptors that promote protein synthesis.",
+     "page": 5
+    },
+    {
+     "question": "Why are perchlorates no longer used?",
+     "answer": "They cause aplastic anaemia.",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "title": "خريطة أهداف الأدوية على خطوات الهرمون",
+   "pages": [
+    6
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الرسمة دي أهم خريطة في المحاضرة، لأنها بتحط كل دوا على الخطوة اللي بيوقفها. ابدأ من فوق: اليود بيدخل الغدة بال transport.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ومين اللي بيقفل الباب ده؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال SCN و ال ClO4، يعني thiocyanate و perchlorate، وبيتنافسوا مع اليود على النقل. فاليود ما يدخلش، والتصنيع كله يقف من أول خطوة.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "واللي بعد النقل؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال peroxidase بيأكسد اليود، وال thioamides بتوقف الخطوة دي. بعدها اليود النشط بيرتبط بال thyroglobulin ويكون MIT و DIT، وبعدها T3 و T4.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وال iodides بتوقف إيه؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بجرعة عالية بتوقف التيودن، وبتمنع كمان ال proteolysis اللي بيطلع الهرمون من المخزون للدم. يعني بتقفل البابين: التصنيع والإفراز، وده اللي بيخليها سريعة.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وفي الأنسجة الطرفية؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "هناك التحويل من T4 ل T3، وده بتوقفه ال beta-blockers و corticosteroids. يعني الدوا هنا مش على الغدة، على التحويل اللي بيحصل بره.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والفايدة العملية من الخريطة دي؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "إنك لما تعرف كل دوا بيقفل أنهي باب، تقدر تجمع دوايين على أبواب مختلفة من غير ما تكرر نفس التأثير، وتقدر كمان تتوقع سرعة النتيجة من مكان الباب.",
+     "page": 6
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "Thiocyanate and perchlorate compete with iodine for the transporter and block the first step.",
+    "Thioamides block the peroxidase step; iodides block iodination and also block proteolysis of stored hormone.",
+    "Beta blockers and corticosteroids block peripheral conversion of T4 to T3."
+   ],
+   "questions": [
+    {
+     "question": "Which two steps do pharmacological doses of iodide block?",
+     "answer": "Iodination of tyrosine and the proteolysis that releases stored hormone.",
+     "page": 6
+    },
+    {
+     "question": "Where do beta blockers and corticosteroids act on thyroid hormone?",
+     "answer": "In the peripheral tissues, on the conversion of T4 to T3.",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "title": "ال thioamides: التركيب والعمل والخصائص",
+   "pages": [
+    7
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "التركيب الكيميائي للتلاتة: propylthiouracil و methimazole و carbimazole، وكلهم بيشتركوا في قلب فيه كبريت، وده اللي بيفسر إن عملهم واحد.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "و carbimazole دوا لوحده ولا إيه؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "هو prodrug، بيتحول في الجسم بسرعة ل methimazole، فعمليًا هو نفس الدوا بشكل تاني، وبيتحسب بالجرعة الصح.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والعمل بتاعهم على الغدة؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "كلهم بيوقفوا التيودن اللي بيحصل بال peroxidase، وبيوقفوا ارتباط ال iodotyrosines اللي بيعمل T3 و T4. وزي ما قلنا، PTU كمان بيوقف تحويل T4 ل T3 في الأطراف.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وفيه فايدة تانية غير تثبيط التصنيع؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، لهم تأثير immunosuppressant خفيف، وده بيساعد في تقليل الأجسام المضادة اللي بتحفز الغدة في Graves، يعني بيعالجوا جزء من السبب مش الأعراض بس.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والخصائص اللي مكتوبة؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أول خاصية: النتيجة بتيجي ببطء. تلاتة لأربعة أسابيع لحد ما فرط النشاط يتحسن، وشهرين لتلاتة لحد ما معدل الأيض الأساسي يرجع طبيعي. تاني خاصية: الاستخدام الطويل بيعمل thyroid hyperplasia لأن TSH بيزيد تعويضيًا. تالت خاصية: methimazole أقوى من propylthiouracil بعشر مرات تقريبًا.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والزيادة في TSH دي معناها سرطان؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأ، هي تضخم تعويضي، مش ورم. لكنها سبب إن الغدة بتكبر تحت العلاج الطويل، وده اللي بيتحسب في اختيار الجراحة أو اليود المشع بدل العلاج الدوايي المديد.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وطالما methimazole أقوى، ليه نستخدم PTU أصلاً؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن القوة مش هي كل حاجة. PTU بيمنع التحويل الطرفي، وده مطلوب في الأزمة، وله ارتباط بروتين أعلى، وده بيفرق في الحمل. يعني الاختيار على الحالة مش على القوة بس.",
+     "page": 7
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "Propylthiouracil, methimazole and carbimazole share a sulphur containing nucleus; carbimazole is a prodrug converted to methimazole.",
+    "All inhibit peroxidase catalysed iodination and the coupling of iodotyrosines; PTU also blocks conversion of T4 to T3.",
+    "A mild immunosuppressant action lowers the thyroid stimulating antibodies of Graves disease.",
+    "Slow: amelioration in three to four weeks, basal metabolic rate normal in two to three months; long use causes thyroid hyperplasia; methimazole is about ten times as potent as PTU."
+   ],
+   "questions": [
+    {
+     "question": "Why is methimazole given once daily while PTU needs several doses?",
+     "answer": "Methimazole has the longer duration of action, so a single daily dose is enough.",
+     "page": 7
+    },
+    {
+     "question": "What is the immunosuppressant action of thioamides useful for?",
+     "answer": "It lowers the thyroid stimulating antibodies of Graves disease, so part of the cause is treated.",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "title": "الاستخدام الإكلينيكي والآثار الجانبية ثم ال iodides",
+   "pages": [
+    8
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاستخدامات: فرط نشاط خفيف، أو لما اليود المشع مش مسموح، أو تحضير قبل العملية، أو thyroid crisis وده بيبقى ب PTU.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والآثار الجانبية؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أربعة: تضخم الغدة مع الاستخدام الطويل، و pruritic skin rash وده أشهر عرض جانبي، و agranulocytosis وده أخطرهم، وحمى وغثيان واضطراب في المعدة. وفي الحمل والرضاعة PTU مفضل لأنه مرتبط بالبروتين أكتر، فبيعدي المشيمة أقل.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وال agranulocytosis بيتكشف إزاي؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لازم تنبه المريض: أي التهاب في الزور أو حمى، يقف الدوا ويكشف على صورة الدم فورًا. الحمى العادية مش سبب للقلق، لكن حمى مع التهاب زور في مريض بياخد thioamides هي إشارة تستاهل تحليل.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "طيب وال iodides؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بتشتغل بحاجتين: تمنع تصنيع T3 و T4، وتمنع إفرازهم. وعمليًا بتقلل حجم الغدة والدم فيها، والاستجابة في أربعة وعشرين ساعة، وأقصى تأثير في عشرة لخمستاشر يوم.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "فبتستخدم امتى؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في تحضير العملية، سبعة لعشرة أيام قبل الجراحة، وفي thyroid crisis مع thioamides و propranolol أو diltiazem و hydrocortisone. وبتقلل الدم في الغدة، فبتخلي الجراحة أنضف وأسهل.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وآثارها الجانبية؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "acneiform rash، و iodism وده تورم في الغدد اللعابية وتقرحات في الأغشية المخاطية. وال iodism بيروح لما توقف الدوا، لكنه بيمنع الاستخدام الطويل.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والتحضير الصيدلي؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "strong iodine solution، المعروف ب Lugol's solution: عشرة في المية potassium iodide وخمسة في المية iodine. النسبة دي هي اللي بتفرق بين محلول صيدلي مضبوط ومحلول عشوائي.",
+     "page": 8
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "Uses of thioamides: mild hyperthyroidism, when radioiodine is not permitted, preparation for surgery, and thyroid crisis with PTU.",
+    "Adverse effects: thyroid hyperplasia on long use, pruritic rash as the commonest, agranulocytosis as the most serious, and fever, nausea and gastrointestinal upset.",
+    "In pregnancy and breast feeding PTU is preferred because it is more protein bound and crosses the placenta less readily.",
+    "Iodides inhibit synthesis and release and decrease gland size and vascularity, with a response within twenty four hours and a maximum in ten to fifteen days.",
+    "Lugol's solution is ten percent potassium iodide with five percent iodine."
+   ],
+   "questions": [
+    {
+     "question": "Which adverse effect of thioamides must the patient be warned about?",
+     "answer": "Agranulocytosis, presenting as sore throat or fever, when the drug must be stopped and a blood count done at once.",
+     "page": 8
+    },
+    {
+     "question": "Why are iodides given seven to ten days before thyroid surgery?",
+     "answer": "They decrease the size and vascularity of the gland, making surgery easier and cleaner.",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "title": "شكل عبوة Lugol's solution واستخدامها",
+   "pages": [
+    9
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الصورة دي بتوريك شكل الدوا اللي بتشتغل بيه: علبة كرتون أسطوانية من بره، وجواها زجاجة غامقة فيها قطارة.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه الزجاجة غامقة؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن اليود بيتأثر بالضوء، فالزجاجة الغامقة بتحمي المحلول. والقطارة مش شكل جمالي، هي اللي بتخلي الجرعة بالنقط، والجرعة بالنقط أدق بكتير من الكوباية.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ومكتوب عليها إيه؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "مكتوب Lugol's Solution، و iodine supplement، و coral dip. الكلمة الأخيرة دي مهمة، لأنها بتوريك إن نفس المحلول بيتباع للأسماك والحوض، فلازم تتأكد إن العلبة الصيدلية هي اللي بتركيز الدوا، لأن تركيز حوض السمك مش تركيز مريض.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والدوا بيتاخد إمتى؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "قبل الجراحة بأيام قليلة، أو في thyroid crisis مع الأدوية التانية. ومش بيتاخد لوحده كعلاج طويل، لأن الغدة بتفلت من تأثيره بعد أسابيع.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وإيه اللي المفروض أخرج بيه من المحاضرة كلها؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "إن كل دوا في المحاضرة بيقفل باب واحد في مسار الهرمون: النقل، أو التصنيع، أو الإفراز، أو التحويل الطرفي، أو الأعراض. ولما تعرف الباب، تعرف الدوا، وتعرف سرعته، وتعرف آثاره الجانبية.",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "واليود خير مثال: نفس العنصر بيلبس شكلين، دوا بيوقف التصنيع والإفراز بسرعة، ودوا بيقلل الغدة قبل السكينة. نفس المادة، والفرق في الجرعة والتوقيت.",
+     "page": 9
+    }
+   ],
+   "audio": null,
+   "keyPoints": [
+    "The product is an outer cylinder with an amber dropper bottle inside; the amber glass protects iodine from light.",
+    "The dropper gives the dose in drops, which is more accurate than a spoon.",
+    "The label also carries a coral dip wording, so the pharmacy preparation must be distinguished from the aquarium product.",
+    "Iodides are used for a few days before surgery or in crisis, never as long term single therapy."
+   ],
+   "questions": [
+    {
+     "question": "Why is Lugol's solution kept in an amber bottle with a dropper?",
+     "answer": "The amber glass protects iodine from light and the dropper makes a dose in drops, which is more accurate.",
+     "page": 9
+    },
+    {
+     "question": "Why must the pharmacy preparation be distinguished from the aquarium product?",
+     "answer": "Because the aquarium preparation is not made to the concentration used for a patient.",
+     "page": 9
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "pages": [
+   {
+    "page": 1,
+    "status": "explained",
+    "sectionTitles": [
+     "مقدمة: الغدة الدرقية والغدد الجار درقية"
+    ]
+   },
+   {
+    "page": 2,
+    "status": "explained",
+    "sectionTitles": [
+     "الحالة، ووظيفة الغدة، وتصنيع الهرمون"
+    ]
+   },
+   {
+    "page": 3,
+    "status": "explained",
+    "sectionTitles": [
+     "محور الغدة النخامية ومبدأ العلاج"
+    ]
+   },
+   {
+    "page": 4,
+    "status": "explained",
+    "sectionTitles": [
+     "تثبيط التصنيع: ال thioamides و thyroid storm و iodides"
+    ]
+   },
+   {
+    "page": 5,
+    "status": "explained",
+    "sectionTitles": [
+     "طريقة عمل هرمونات الغدة وتقسيم الأدوية"
+    ]
+   },
+   {
+    "page": 6,
+    "status": "explained",
+    "sectionTitles": [
+     "خريطة أهداف الأدوية على خطوات الهرمون"
+    ]
+   },
+   {
+    "page": 7,
+    "status": "explained",
+    "sectionTitles": [
+     "ال thioamides: التركيب والعمل والخصائص"
+    ]
+   },
+   {
+    "page": 8,
+    "status": "explained",
+    "sectionTitles": [
+     "الاستخدام الإكلينيكي والآثار الجانبية ثم ال iodides"
+    ]
+   },
+   {
+    "page": 9,
+    "status": "explained",
+    "sectionTitles": [
+     "شكل عبوة Lugol's solution واستخدامها"
+    ]
+   }
+  ],
+  "explained": 9,
+  "warned": 0,
+  "missing": 0,
+  "clampedPages": 0,
+  "figureCheck": {
+   "checked": 9,
+   "missingLabels": []
+  },
+  "arabicGloss": {
+   "turns": 109,
+   "glossedTurns": 109,
+   "inBand": true,
+   "measuredShare": 89.3,
+   "band": "at least 70 percent Arabic, English terminology only",
+   "note": "inBand follows the word share while no audio is measured."
+  }
+ }
 }

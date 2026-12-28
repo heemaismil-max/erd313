@@ -1,1228 +1,1819 @@
 {
-  "schemaVersion": "1.0",
-  "lecture": {
-    "id": "R35",
-    "title": "Male reproductive system I",
-    "subject": "Histology",
-    "sourceFile": "13 slide images from slides/R35",
-    "sourceKind": "images",
-    "pages": 13,
-    "sha256": "831b2eeaa7f2507a327fd56300f44f21d6cf6b3e8cb0441a32d2e1dede186286",
-    "mode": "mastery",
-    "language": "en"
-  },
-  "generated": {
-    "provider": "gemini",
-    "model": "gemini-3.5-flash-lite",
-    "promptVersions": {
-      "explain": "explain.v6.md",
-      "synthesize": "synthesize.v1.md"
-    },
-    "finishedAt": "2026-12-27T08:44:46.253Z",
-    "requests": 4,
-    "usage": {
-      "inputTokens": 7327,
-      "outputTokens": 4402,
-      "thoughtTokens": 0
-    }
-  },
-  "sections": [
-    {
-      "title": "Introduction to the Male Reproductive System and Testis Gross Anatomy",
-      "pages": [
-        1,
-        2
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "The male reproductive system is responsible for the production of [[spermatozoa]] and their delivery into the female reproductive tract. It is divided into four major functional components: (1) the [[testes]] or male gonads; (2) a system of ducts consisting of [[ductuli efferentes]], [[epididymis]], [[ductus (vas) deferens]], and [[ejaculatory duct]]; (3) two exocrine glands, the paired [[seminal vesicles]] and the single [[prostate gland]]; and (4) the [[penis]], which is the organ of copulation, accompanied by a pair of small accessory glands known as the [[bulbourethral glands of Cowper]]."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD\n    A[\"Male Reproductive System\"] --> B[\"1- Testes (male gonads)\"]\n    A --> C[\"2- System of Ducts\"]\n    A --> D[\"3- Exocrine Glands\"]\n    A --> E[\"4- Penis & Accessory Glands\"]\n    C --> C1[\"Ductuli efferentes\"]\n    C --> C2[\"Epididymis\"]\n    C --> C3[\"Ductus (vas) deferens\"]\n    C --> C4[\"Ejaculatory duct\"]\n    D --> D1[\"Paired seminal vesicles\"]\n    D --> D2[\"Single prostate gland\"]\n    E --> E1[\"Penis (organ of copulation)\"]\n    E --> E2[\"Bulbourethral glands of Cowper\"]\n"
-        },
-        {
-          "type": "explanation",
-          "markdown": "The adult [[testis]] is an ovoid organ surrounded by a serous membrane called the [[tunica vaginalis]] and enclosed within a tough connective tissue covering called the [[tunica albuginea]]. The [[tunica albuginea]] is continuous with many interlobular septa that divide the testis into approximately 250 pyramidal compartments known as testicular lobules."
-        },
-        {
-          "type": "clinical",
-          "markdown": "Understanding the gross and layered investments of the testis ([[tunica vaginalis]] and [[tunica albuginea]]) is essential for diagnosing intrascrotal pathologies, differentiating hydroceles from testicular tumors, and planning surgical approaches to the testis."
-        },
-        {
-          "type": "table",
-          "markdown": "| Component | Structures / Description |\n|---|---|\n| Gonads | Testes (produce spermatozoa) |\n| Duct System | Ductuli efferentes, epididymis, ductus deferens, ejaculatory duct |\n| Major Glands | Seminal vesicles (paired), prostate gland (single) |\n| Copulatory Organ & Accessory | Penis, bulbourethral glands of Cowper |"
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD\n    F[\"Testis Investments\"] --> G[\"Tunica vaginalis (serous membrane)\"]\n    F --> H[\"Tunica albuginea (tough connective tissue)\"]\n    H --> I[\"Interlobular septa\"]\n    I --> J[\"Approximately 250 testicular lobules (pyramidal compartments)\"]\n"
-        }
-      ],
-      "keyPoints": [
-        "The male reproductive system consists of testes, a duct system, accessory exocrine glands, and the penis with bulbourethral glands.",
-        "The adult testis is ovoid, covered by the tunica vaginalis and tunica albuginea.",
-        "The tunica albuginea forms septa dividing the testis into about 250 testicular lobules."
-      ],
-      "questions": [
-        {
-          "question": "What are the four major functional components of the male reproductive system?",
-          "answer": "The testes, a system of ducts, two exocrine glands (seminal vesicles and prostate), and the penis with bulbourethral glands.",
-          "page": 2
-        },
-        {
-          "question": "What membrane covers the exterior of the adult testis and what tough capsule lies deep to it?",
-          "answer": "The tunica vaginalis is the outer serous membrane, and the tunica albuginea is the tough connective tissue capsule.",
-          "page": 2
-        }
-      ]
-    },
-    {
-      "title": "Seminiferous Tubules and Epithelial Architecture",
-      "pages": [
-        3
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Within each testicular lobule, there are 1–4 [[seminiferous tubules]] where [[spermatozoa]] are produced. Each tubule is a coiled, non-branching closed loop measuring 150–200 [[micrometer|µm]] in diameter and 30–70 cm in length. Both ends of each tubule converge on the [[rete testes]]. The [[seminiferous tubules]] contain [[spermatogenic cells]], [[Sertoli cells]], and a well-defined [[basal lamina]]."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Each [[seminiferous tubule]] is lined with a complex, specialized stratified epithelium called [[germinal epithelium]] or [[spermatogenic epithelium]]. The [[spermatogenic cells]] are stacked in 4 to 8 layers that occupy the space between the basement membrane and the lumen. The [[germinal epithelium]] consists of two main types of cells: (1) dividing cells of the [[spermatogenic lineage]] (germ cells, [[spermatogenic cells]]); and (2) large non-dividing [[Sertoli cells]]."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD\n    K[\"Testicular Lobule\"] --> L[\"1-4 Seminiferous Tubules\"]\n    L --> M[\"Converge on Rete Testes\"]\n    L --> N[\"Lined by Germinal / Spermatogenic Epithelium\"]\n    N --> O[\"Dividing Spermatogenic Cells (Germ Cells)\"]\n    N --> P[\"Large Non-dividing Sertoli Cells\"]\n"
-        }
-      ],
-      "keyPoints": [
-        "Each lobule contains 1 to 4 seminiferous tubules which are closed loops terminating at the rete testes.",
-        "Seminiferous tubules are lined by germinal (spermatogenic) epithelium 4 to 8 layers thick.",
-        "Cellular constituents comprise spermatogenic lineage cells and non-dividing Sertoli cells resting on a basal lamina."
-      ],
-      "questions": [
-        {
-          "question": "How many seminiferous tubules are found in each testicular lobule, and what are their dimensions?",
-          "answer": "There are 1 to 4 seminiferous tubules per lobule, measuring 150-200 micrometers in diameter and 30-70 cm in length.",
-          "page": 3
-        },
-        {
-          "question": "What are the two major cell types found in the germinal epithelium of seminiferous tubules?",
-          "answer": "Dividing cells of the spermatogenic lineage and large non-dividing Sertoli cells.",
-          "page": 3
-        }
-      ]
-    },
-    {
-      "title": "Spermatogenic Lineage: Germ Cells and Spermatogenesis Stages",
-      "pages": [
-        4,
-        5
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "[[Spermatogonia]] are primordial germ cells that colonize the testis during embryogenesis, reside within [[seminiferous tubules]], and divide via mitosis. Stem cell [[spermatogonia]] lie adjacent to the basement membrane. As cells develop, they move from the basal to the luminal side of the tubules. There are three main types of [[spermatogonia]]: (I) [[Type A dark (Ad) spermatogonia]], thought to be reserve stem cells of the [[seminiferous epithelium]] that divide at irregular intervals to yield either reserve [[Ad spermatogonia]] or [[Ap spermatogonia]]; (II) [[Type A pale (Ap) spermatogonia]], which undergo successive mitotic divisions to multiply; and (III) [[Type B spermatogonia]], which differentiate from [[Type A spermatogonia]] after several divisions. The progeny of a single maturing spermatogonium remain connected by [[cytoplasmic bridges]] throughout differentiation into mature sperm."
-        },
-        {
-          "type": "mechanism",
-          "markdown": "1. [[Type B spermatogonia]] undergo further mitotic divisions to yield [[primary spermatocytes]] (4n, diploid). [[Primary spermatocytes]] migrate to the adluminal compartment before entering the first meiotic division. They have a long prophase lasting 10 days to 2 weeks, making them prominent and numerous in histological sections.\n2. The first meiotic division yields two [[secondary spermatocytes]] (2n, haploid).\n3. [[Secondary spermatocytes]] rapidly undergo the second meiotic division in a matter of minutes—rendering them rarely seen in histologic sections—to produce [[spermatids]] (1n, haploid).\n4. [[Spermatids]] undergo [[spermiogenesis]] to transform into [[spermatozoa]]."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD\n    Q[\"Type A dark (Ad) Spermatogonia (Reserve Stem Cells)\"] -->|Mitosis| R[\"Type A pale (Ap) Spermatogonia (Proliferative)\"]\n    R -->|Differentiation| S[\"Type B Spermatogonia\"]\n    S -->|Mitosis| T[\"Primary Spermatocytes (4n, Diploid)\"]\n    T -->|First Meiotic Division (Long Prophase)| U[\"Secondary Spermatocytes (2n, Haploid)\"]\n    U -->|Second Meiotic Division (Rapid)| V[\"Spermatids (1n, Haploid)\"]\n    V -->|Spermiogenesis| W[\"Spermatozoa (Sperm Cells)\"]\n"
-        },
-        {
-          "type": "explanation",
-          "markdown": "[[Spermiogenesis]] transforms haploid [[spermatids]] into [[spermatozoa]] via cellular differentiation involving: (1) formation of the [[acrosome]]; (2) condensation and elongation of the nucleus; (3) development of the [[flagellum]]; and (4) loss of much of the cytoplasm. A mature [[sperm cell]] ([[spermatozoon]]) is an extremely elongated cell consisting of three main components: head, neck, and tail. The tail is subdivided into middle piece, principal piece, and end piece."
-        },
-        {
-          "type": "explanation",
-          "markdown": "In humans, the sperm head has a flattened pear shape. The nucleus occupies most of the head and consists of very condensed chromatin. The anterior two-thirds of the nucleus are covered by the [[acrosomal cap]], a flattened membrane-bound vesicle derived from the Golgi apparatus of the spermatid. It contains several hydrolytic enzymes such as [[hyaluronidase]], [[neuraminidase]], and [[acid phosphatase]], which facilitate fertilization."
-        },
-        {
-          "type": "table",
-          "markdown": "| Spermatogenic Stage | Ploidy / Genetic State | Characteristics & Fate |\n|---|---|---|\n| Ad Spermatogonia | Diploid (stem) | Dark nuclei, reserve stem cells, divide irregularly |\n| Ap Spermatogonia | Diploid | Pale nuclei, undergo successive mitotic divisions |\n| Type B Spermatogonia | Diploid | Differentiate from Type A, give rise to primary spermatocytes |\n| Primary Spermatocyte | 4n (Diploid) | Long prophase (10 days-2 weeks), prominent in histology |\n| Secondary Spermatocyte | 2n (Haploid) | Short-lived, rarely seen in histological sections |\n| Spermatid | 1n (Haploid) | Results from second meiotic division, undergoes spermiogenesis |\n| Spermatozoon | 1n (Haploid) | Fully differentiated sperm with head, neck, and tail |"
-        }
-      ],
-      "keyPoints": [
-        "Spermatogonia include Type Ad (dark stem cells), Type Ap (pale mitotic cells), and Type B cells.",
-        "Developing germ cells remain connected by cytoplasmic bridges.",
-        "Primary spermatocytes (4n) undergo a prolonged prophase and enter meiosis I to form secondary spermatocytes (2n).",
-        "Secondary spermatocytes quickly divide in meiosis II into haploid spermatids (1n).",
-        "Spermiogenesis transforms spermatids into spermatozoa through acrosome formation, nuclear condensation, flagellum development, and cytoplasmic loss.",
-        "The spermatozoon features a head with an acrosomal cap, a neck, and a tail divided into middle, principal, and end pieces."
-      ],
-      "questions": [
-        {
-          "question": "What is the function of Type A dark (Ad) spermatogonia?",
-          "answer": "They act as reserve stem cells of the seminiferous epithelium that divide at irregular intervals.",
-          "page": 4
-        },
-        {
-          "question": "Why are secondary spermatocytes rarely seen in histological sections of the testis?",
-          "answer": "Because they rapidly undergo the second meiotic division in a matter of minutes.",
-          "page": 5
-        },
-        {
-          "question": "What are the four key morphological events of spermiogenesis?",
-          "answer": "Formation of the acrosome, condensation and elongation of the nucleus, development of the flagellum, and loss of much of the cytoplasm.",
-          "page": 5
-        },
-        {
-          "question": "Name three hydrolytic enzymes found within the acrosomal cap.",
-          "answer": "Hyaluronidase, neuraminidase, and acid phosphatase.",
-          "page": 5
-        }
-      ]
-    },
-    {
-      "title": "Sperm Structure and Sertoli Cells",
-      "pages": [
-        6,
-        7
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Page 6 continues the detailed structure of a spermatozoon, starting with the [[neck]], which is a short segment containing centriole vestiges that give rise to the axoneme. The [[axoneme]] features a standard 'nine plus two' arrangement of microtubule doublets surrounded by condensed fibrous rings. Next is the [[middle piece]], containing the flagellar axoneme surrounded by nine coarse outer dense fibers and a tightly packed helix of elongated [[mitochondria]] that burn fructose to generate [[ATP]] for movement. A fibrous thickening at its distal end called the [[annulus]] prevents mitochondria from sliding into the principal piece. Sliding of microtubules generates the whip-like motile force. The [[principal piece]] comprises the axoneme, coarse fibers, and circular fibrous ribs. Finally, the [[end piece]] is a short, tapering terminal portion containing only the axoneme."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD\n    A[Sperm Head & Acrosome] --> B[Neck: Centriole & 9+2 Axoneme]\n    B --> C[Middle Piece: Axoneme + 9 Coarse Fibers + Mitochondria + Annulus]\n    C --> D[Principal Piece: Axoneme + Coarse Fibers + Fibrous Ribs]\n    D --> E[End Piece: Axoneme Only]"
-        },
-        {
-          "type": "table",
-          "markdown": "| Region | Key Structural Components |\n|---|---||\n| Neck | Centriole vestiges, 9+2 axoneme, fibrous rings |\n| Middle piece | 9+2 axoneme, 9 coarse fibers, helical mitochondria, annulus |\n| Principal piece | Axoneme, 9 coarse fibers, circular fibrous ribs |\n| End piece | Axoneme only |"
-        },
-        {
-          "type": "explanation",
-          "markdown": "Page 6 includes a figure showing sperm structure with labels for: [[Acrosome]], Head, Mid-piece, Principal piece, End piece, Axoneme, Cross-section of principle piece, Cross-section of mid-piece, [[Axoneme]], Outer dense fibers, Mitochondria, and Plasma membrane. Also shown is a fibrous sheath."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Page 7 introduces [[Sertoli cells]] (sustentacular cells), which are tall columnar epithelial cells that serve as the predominant supporting cells in the seminiferous tubules prior to puberty and in elderly men, but comprise only 10% of cells during maximal spermatogenesis. Their bases adhere to the basal lamina and their apical ends reach the lumen. They do not divide during the reproductive period, and their lateral membranes form tight junctions with neighboring Sertoli cells, creating the [[blood–testis barrier]]."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Page 7 includes a figure titled 'Sertoli cells and their relation to germ cells' with labels for: late spermatid, early spermatid, pachytene-primary spermatocyte, Sertoli cell-to-Sertoli cell junctional complex, basal lamina, peritubular (myoid) cells, type B spermatogonium, type A pale spermatogonium, Sertoli cell, and type A dark spermatogonium."
-        }
-      ],
-      "keyPoints": [
-        "Sperm structure includes the neck, middle piece, principal piece, and end piece.",
-        "Mitochondria in the middle piece generate ATP to power the 9+2 axoneme.",
-        "Sertoli cells are tall columnar sustentacular cells providing structural and metabolic support.",
-        "Tight junctions between Sertoli cells form the blood-testis barrier."
-      ],
-      "questions": [
-        {
-          "question": "What structure prevents mitochondria from slipping into the principal piece of the sperm tail?",
-          "answer": "The annulus.",
-          "page": 6
-        },
-        {
-          "question": "What percentage of cells do Sertoli cells comprise during maximal spermatogenesis?",
-          "answer": "10%",
-          "page": 7
-        }
-      ]
-    },
-    {
-      "title": "Blood-Testis Barrier, Interstitial Tissue, and Intratesticular Ducts",
-      "pages": [
-        8,
-        9,
-        10
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Page 8 details the [[blood-testis barrier]], formed by tight junctions between [[Sertoli cells]]. This barrier divides the seminiferous tubule into a [[basal compartment]] (containing spermatogonia and earliest primary spermatocytes) and an [[adluminal compartment]] (containing remaining spermatocytes and spermatids). The basal compartment has free access to blood-borne nutrients, while the barrier shields advanced germ cells from immune system attack. Furthermore, Sertoli cells phagocytize residual bodies shed during [[spermiogenesis]] and unviable germ cells, and secrete [[androgen-binding protein]] (ABP), [[inhibin]], and anti-Müllerian hormone."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Page 8 includes a figure titled 'Blood testis barrier' with labels for: elongated spermatids, round spermatids, pachytene spermatocytes, blood-testis barrier, pre-leptotene spermatocytes, spermatogonia, peritubular myoid cells, Leydig cells, vasculature, macrophages, basement membrane, and Sertoli cell."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Page 9 covers the [[interstitial tissue]] lying between seminiferous tubules, consisting of a loose network with fibroblasts, collagen, fenestrated capillaries, lymphatic vessels, and [[Leydig cells]] (interstitial cells) which synthesize testosterone. Additionally, [[myoid cells]] (myofibroblasts) at the outermost margins of the seminiferous tubules possess contractile properties to help move seminal fluid and cells into exiting tubules."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Page 9 features a histological image titled 'Leydig cells' labeled with 'L'."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Page 10 explains the [[intratesticular ducts]] that convey spermatozoa out of the testis. These include [[straight tubules (tubuli recti)]], which mark the transition at the end of each seminiferous tubule, lined exclusively by Sertoli cells and transitioning to simple cuboidal epithelium. These empty into the [[rete testis]], a network of interconnecting channels within the mediastinum lined by simple cuboidal or low columnar epithelium."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Page 10 includes a figure titled 'Tubuli recti' with labels for: Transition zone, Tubulus rectus (straight tubule), Cuboidal Sertoli cells, Columnar Sertoli cells, Spermatocyte, and Lymphatic vessel."
-        }
-      ],
-      "keyPoints": [
-        "The blood-testis barrier separates the basal and adluminal compartments to protect germ cells from the immune system.",
-        "Sertoli cells secrete androgen-binding protein, inhibin, and anti-Müllerian hormone.",
-        "Leydig cells in the interstitial tissue synthesize testosterone.",
-        "Intratesticular ducts include straight tubules (tubuli recti) and the rete testis."
-      ],
-      "questions": [
-        {
-          "question": "Which cell type in the testicular interstitium synthesizes testosterone?",
-          "answer": "Leydig cells",
-          "page": 9
-        },
-        {
-          "question": "What epithelium lines the channels of the rete testis?",
-          "answer": "Simple cuboidal or low columnar epithelium",
-          "page": 10
-        }
-      ]
-    },
-    {
-      "title": "Rete Testis and Efferent Ductules",
-      "pages": [
-        11
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "The [[rete testis]] forms an interconnected network of channels lined by a single layer of epithelial cells located within the mediastinum testis. From here, [[efferent ductules]] ([[ductuli efferentes]]) connect the testis to the epididymis. In humans, this consists of a bundle of approximately 10 to 12 tubules. The ductuli are lined by a single layer of epithelial cells, some of which are ciliated. The ciliary action propels the nonmotile spermatozoa forward, while the non-ciliated cells reabsorb a portion of the fluid produced by the testis. Additionally, a thin band of smooth muscle surrounds each ductus to provide structural support and aid in transit."
-        },
-        {
-          "type": "diagram",
-          "markdown": "graph TD\n    A[Seminiferous Tubules] --> B[Rete Testis]\n    B --> C[Efferent Ductules / ductuli efferentes]\n    C --> D[Epididymis]\n    C --> E[Ciliated Epithelial Cells: Propel nonmotile spermatozoa]\n    C --> F[Non-ciliated Cells: Reabsorb fluid]\n    C --> G[Smooth Muscle Band: Surrounds each ductus]"
-        },
-        {
-          "type": "clinical",
-          "markdown": "Disruption in fluid reabsorption by the non-ciliated cells of the efferent ductules can lead to excess fluid entering the epididymis, potentially increasing hydrostatic pressure and damaging the delicate epithelium of the epididymis or causing backpressure on the testes."
-        }
-      ],
-      "keyPoints": [
-        "Rete testis is a network of channels lined by single epithelial layer.",
-        "Efferent ductules consist of 10-12 tubules connecting testis to epididymis.",
-        "Epithelium contains ciliated cells for sperm propulsion and non-ciliated cells for fluid reabsorption.",
-        "A thin band of smooth muscle surrounds each efferent ductus."
-      ],
-      "questions": [
-        {
-          "question": "What is the function of the ciliated cells in the efferent ductules?",
-          "answer": "Their ciliary action propels the nonmotile spermatozoa.",
-          "page": 11
-        },
-        {
-          "question": "What do the non-ciliated cells in the efferent ductules do?",
-          "answer": "They reabsorb some of the fluid produced by the testis.",
-          "page": 11
-        }
-      ]
-    },
-    {
-      "title": "References and Self Assessment",
-      "pages": [
-        12,
-        13
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "This section includes the academic references utilized for the lecture content, including standard medical histology and USMLE preparation texts: Kaplan Medical USMLE Step 1 Lecture Notes 2020, Lippincott Illustrated Reviews: Integrated Systems, First Aid for the Basic Sciences Organ Systems, and Elsevier's Integrated Histology. Furthermore, the self-assessment questions test foundational concepts regarding interstitial cells of Leydig, germinal epithelium features, and Sertoli cell functions."
-        },
-        {
-          "type": "clinical",
-          "markdown": "Understanding the location of Leydig cells in the interstitial tissue and the supportive, barrier-forming role of Sertoli cells is crucial for diagnosing pathologies like testicular tumors, cryptorchidism, and male infertility."
-        }
-      ],
-      "keyPoints": [
-        "References cover core USMLE and histology textbooks.",
-        "Self-assessment tests Leydig cell location, germinal epithelium, and Sertoli cell functions."
-      ],
-      "questions": [
-        {
-          "question": "Where are the interstitial cells of Leydig present?",
-          "answer": "a. Interstitial tissue.",
-          "page": 13
-        },
-        {
-          "question": "Which of the following features are seen in the germinal epithelium of the testes?",
-          "answer": "d. Is supported by Sertoli cells.",
-          "page": 13
-        },
-        {
-          "question": "What is a major function of Sertoli cells?",
-          "answer": "b. Form the blood testicular barrier.",
-          "page": 13
-        }
-      ]
-    }
+ "schemaVersion": "2.0",
+ "lecture": {
+  "id": "R35",
+  "title": "Male reproductive system I",
+  "subject": "Histology",
+  "sourceFile": "13 slide images from slides/R35",
+  "sourceKind": "images",
+  "pages": 13,
+  "sha256": "831b2eeaa7f2507a327fd56300f44f21d6cf6b3e8cb0441a32d2e1dede186286",
+  "mode": "mastery",
+  "format": "dialogue",
+  "language": "ar+en",
+  "doctor": "Prof. Nashwa Ahmed Mohamed",
+  "number": 35,
+  "narrationLanguages": [
+   "ar",
+   "en"
   ],
-  "terms": [
-    {
-      "en": "acid phosphatase",
-      "ar": "إنزيم الفوسفاتيز الحامضي",
-      "simpleDefinition": "Hydrolytic enzyme in the acrosome.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "acrosomal cap",
-      "ar": "القلنسوة الجسيمية الطرفية",
-      "simpleDefinition": "Enzyme-containing vesicle covering the anterior sperm nucleus.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "adluminal compartment",
-      "ar": "الحيز اللمعي",
-      "simpleDefinition": "Compartment of seminiferous tubule containing more advanced germ cells.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "androgen-binding protein",
-      "ar": "البروتين المرتبط بالأندروجين",
-      "simpleDefinition": "Protein secreted by Sertoli cells that concentrates testosterone in the tubule.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "annulus",
-      "ar": "الحلقة الفاصلة",
-      "simpleDefinition": "A fibrous ring anchoring mitochondria in the middle piece.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "axoneme",
-      "ar": "المحور الخيطي",
-      "simpleDefinition": "The central microtubular structure of a flagellum or cilium with a 9+2 arrangement.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "basal compartment",
-      "ar": "الحيز القاعدي",
-      "simpleDefinition": "Compartment of seminiferous tubule containing spermatogonia and early primary spermatocytes.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "basal lamina",
-      "ar": "الصفيحة القاعدية",
-      "simpleDefinition": "Extracellular matrix supporting the epithelium.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "blood-testis barrier",
-      "ar": "حاجز الدم في الخصية",
-      "simpleDefinition": "Diffusion barrier formed by Sertoli cell tight junctions protecting developing gametes.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "bulbourethral glands of Cowper",
-      "ar": "غدتا كوبر (البصلية الإحليلية)",
-      "simpleDefinition": "Accessory glands secreting lubricating mucus into the urethra.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "cytoplasmic bridges",
-      "ar": "جسور سيتوبلازمية",
-      "simpleDefinition": "Intercellular connections linking developing germ cell clones.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "ductuli efferentes",
-      "ar": "القنيات الصادرة",
-      "simpleDefinition": "Ducts connecting the rete testis to the epididymis.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "ductus (vas) deferens",
-      "ar": "الأسهر",
-      "simpleDefinition": "Tube that carries sperm from the epididymis to the ejaculatory duct.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "efferent ductules",
-      "ar": "القنيات الصادرة",
-      "simpleDefinition": "Tubes connecting the rete testis to the epididymis that transport and process sperm.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "ejaculatory duct",
-      "ar": "القناة القاذفة",
-      "simpleDefinition": "Duct formed by the union of the vas deferens and seminal vesicle duct.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "end piece",
-      "ar": "القطعة الطرفية",
-      "simpleDefinition": "The tapering terminal tip of the sperm tail containing only the axoneme.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "epididymis",
-      "ar": "البربخ",
-      "simpleDefinition": "Coiled tube attached to the back of the testis where sperm mature and are stored.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "germinal epithelium",
-      "ar": "الظهارة الجرثومية",
-      "simpleDefinition": "Specialized stratified epithelium lining seminiferous tubules.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "hyaluronidase",
-      "ar": "إنزيم الهيالورونيديز",
-      "simpleDefinition": "Hydrolytic enzyme helping sperm penetrate egg investments.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "inhibin",
-      "ar": "هرمون الإنهيبين",
-      "simpleDefinition": "Hormone secreted by Sertoli cells that suppresses FSH synthesis.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "interstitial tissue",
-      "ar": "النسيج الخلالي",
-      "simpleDefinition": "Loose connective tissue between seminiferous tubules containing Leydig cells.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "Leydig cells",
-      "ar": "خلايا لايديغ",
-      "simpleDefinition": "Endocrine cells in the interstitial space that produce testosterone.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "middle piece",
-      "ar": "القطعة الوسطى",
-      "simpleDefinition": "First part of the sperm tail containing helical mitochondria surrounding the axoneme.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "myoid cells",
-      "ar": "الخلايا العضلية المعينة",
-      "simpleDefinition": "Contractile cells surrounding seminiferous tubules that aid fluid transport.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "neck",
-      "ar": "عنق الحيوان المنوي",
-      "simpleDefinition": "Short connecting segment between sperm head and tail containing centrioles and axoneme.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "neuraminidase",
-      "ar": "إنزيم النيورامينيديز",
-      "simpleDefinition": "Hydrolytic enzyme in the acrosome.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "penis",
-      "ar": "القضيب",
-      "simpleDefinition": "Male copulatory organ.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "primary spermatocytes",
-      "ar": "خلايا منوية أولية",
-      "simpleDefinition": "Diploid (4n) germ cells entering the first meiotic division.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "principal piece",
-      "ar": "القطعة الرئيسية",
-      "simpleDefinition": "The longest portion of the sperm tail containing the axoneme and fibrous ribs.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "prostate gland",
-      "ar": "غدة البروستاتا",
-      "simpleDefinition": "Exocrine gland that produces seminal fluid components.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "rete testes",
-      "ar": "شبكة الخصية",
-      "simpleDefinition": "Network of tubules that collects sperm from seminiferous tubules.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "rete testis",
-      "ar": "شبكة الخصية",
-      "simpleDefinition": "An anastomosing network of channels in the mediastinum testis.",
-      "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "secondary spermatocytes",
-      "ar": "خلايا منوية ثانوية",
-      "simpleDefinition": "Haploid (2n) cells resulting from the first meiotic division.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "seminal vesicles",
-      "ar": "الحويصلات المنوية",
-      "simpleDefinition": "Glands that secrete fluid contributing to semen.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "seminiferous tubules",
-      "ar": "الأنابيب المنوية",
-      "simpleDefinition": "Tightly coiled tubules in testes where sperm production occurs.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "Sertoli cells",
-      "ar": "خلايا سيرتولي",
-      "simpleDefinition": "Supportive somatic cells in seminiferous tubules nourishing germ cells.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "spermatids",
-      "ar": "طلائع المنويات",
-      "simpleDefinition": "Haploid cells resulting from the second meiotic division.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "spermatogenic cells",
-      "ar": "الخلايا المولدة للحيوانات المنوية",
-      "simpleDefinition": "Cells giving rise to spermatozoa through spermatogenesis.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "Spermatogonia",
-      "ar": "أمهات المني",
-      "simpleDefinition": "Primordial germ cell precursors located at the basement membrane.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "spermatozoa",
-      "ar": "حيوانات منوية",
-      "simpleDefinition": "Mature male gametes produced in the testes.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "spermiogenesis",
-      "ar": "تكوين الحيوانات المنوية (مرحلة التمايز)",
-      "simpleDefinition": "Morphological transformation of spermatids into mature spermatozoa.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "straight tubules (tubuli recti)",
-      "ar": "الأنابيب المستقيمة",
-      "simpleDefinition": "Short terminal sections of seminiferous tubules lined by Sertoli cells.",
-      "confidence": "high",
-      "page": 10
-    },
-    {
-      "en": "testes",
-      "ar": "خصيتان",
-      "simpleDefinition": "Male gonads responsible for producing sperm and testosterone.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "tunica albuginea",
-      "ar": "الغلالة البيضاء",
-      "simpleDefinition": "Tough fibrous connective tissue capsule enclosing the testis.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "tunica vaginalis",
-      "ar": "الغلالة الغمدية",
-      "simpleDefinition": "Serous membrane covering the outer surface of the testis.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "Type A dark (Ad) spermatogonia",
-      "ar": "أمهات المني من النوع أ الداكن",
-      "simpleDefinition": "Stem cell spermatogonia with dark nuclei serving as reserve cells.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "Type A pale (Ap) spermatogonia",
-      "ar": "أمهات المني من النوع أ الفاتح",
-      "simpleDefinition": "Proliferative spermatogonia with pale nuclei undergoing mitosis.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "Type B spermatogonia",
-      "ar": "أمهات المني من النوع ب",
-      "simpleDefinition": "Differentiated spermatogonia that divide to form primary spermatocytes.",
-      "confidence": "high",
-      "page": 4
-    }
-  ],
-  "warnings": [
-    {
-      "page": 11,
-      "issue": "The top microscopic image labels are abbreviated as RT and the bottom shows DE for ductuli efferentes and SM for smooth muscle, requiring careful cross-referencing with the text."
-    }
-  ],
-  "synthesis": {
-    "overview": "This lecture covers the gross and microscopic anatomy of the male reproductive system, focusing on the structure and cellular organization of the testes. Key topics include the investments of the testis (tunica vaginalis and tunica albuginea), seminiferous tubules, the steps of spermatogenesis and spermiogenesis, detailed sperm morphology, the roles of Sertoli and Leydig cells, the blood-testis barrier, and the intratesticular and efferent duct systems.",
-    "mindMap": "- Male Reproductive System\n  - Testes & Investments\n    - Tunica vaginalis\n    - Tunica albuginea (forms ~250 lobules)\n  - Seminiferous Tubules\n    - 1-4 per lobule\n    - Lined by germinal epithelium\n  - Spermatogenesis & Cells\n    - Spermatogonia (Ad, Ap, Type B)\n    - Primary spermatocytes (4n)\n    - Secondary spermatocytes (2n)\n    - Spermatids (1n)\n    - Spermiogenesis to spermatozoa\n  - Sperm Structure\n    - Head and acrosomal cap\n    - Neck\n    - Middle piece (mitochondria, annulus)\n    - Principal piece\n    - End piece\n  - Supportive & Interstitial Cells\n    - Sertoli cells (blood-testis barrier, ABP, inhibin)\n    - Leydig cells (testosterone synthesis)\n    - Myoid cells\n  - Intratesticular & Efferent Ducts\n    - Tubuli recti\n    - Rete testis\n    - Efferent ductules (ciliated and non-ciliated cells)",
-    "glossary": [
-      {
-        "en": "testes",
-        "ar": "خصيتان",
-        "simpleDefinition": "Male gonads responsible for producing sperm and testosterone.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "tunica vaginalis",
-        "ar": "الغلالة الغمدية",
-        "simpleDefinition": "Serous membrane covering the outer surface of the testis.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "tunica albuginea",
-        "ar": "الغلالة البيضاء",
-        "simpleDefinition": "Tough fibrous connective tissue capsule enclosing the testis.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "seminiferous tubules",
-        "ar": "الأنابيب المنوية",
-        "simpleDefinition": "Tightly coiled tubules in testes where sperm production occurs.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "Sertoli cells",
-        "ar": "خلايا سيرتولي",
-        "simpleDefinition": "Supportive somatic cells in seminiferous tubules nourishing germ cells.",
-        "confidence": "high",
-        "pages": [
-          3,
-          7
-        ]
-      },
-      {
-        "en": "Type A dark (Ad) spermatogonia",
-        "ar": "أمهات المني من النوع أ الداكن",
-        "simpleDefinition": "Stem cell spermatogonia with dark nuclei serving as reserve cells.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "Type A pale (Ap) spermatogonia",
-        "ar": "أمهات المني من النوع أ الفاتح",
-        "simpleDefinition": "Proliferative spermatogonia with pale nuclei undergoing mitosis.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "Type B spermatogonia",
-        "ar": "أمهات المني من النوع ب",
-        "simpleDefinition": "Differentiated spermatogonia that divide to form primary spermatocytes.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "primary spermatocytes",
-        "ar": "خلايا منوية أولية",
-        "simpleDefinition": "Diploid (4n) germ cells entering the first meiotic division.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "secondary spermatocytes",
-        "ar": "خلايا منوية ثانوية",
-        "simpleDefinition": "Haploid (2n) cells resulting from the first meiotic division.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "spermatids",
-        "ar": "طلائع المنويات",
-        "simpleDefinition": "Haploid cells resulting from the second meiotic division.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "spermiogenesis",
-        "ar": "تكوين الحيوانات المنوية (مرحلة التمايز)",
-        "simpleDefinition": "Morphological transformation of spermatids into mature spermatozoa.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "acrosomal cap",
-        "ar": "القلنسوة الجسيمية الطرفية",
-        "simpleDefinition": "Enzyme-containing vesicle covering the anterior sperm nucleus.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "annulus",
-        "ar": "الحلقة الفاصلة",
-        "simpleDefinition": "A fibrous ring anchoring mitochondria in the middle piece.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "blood-testis barrier",
-        "ar": "حاجز الدم في الخصية",
-        "simpleDefinition": "Diffusion barrier formed by Sertoli cell tight junctions protecting developing gametes.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "Leydig cells",
-        "ar": "خلايا لايديغ",
-        "simpleDefinition": "Endocrine cells in the interstitial space that produce testosterone.",
-        "confidence": "high",
-        "pages": [
-          9
-        ]
-      },
-      {
-        "en": "rete testis",
-        "ar": "شبكة الخصية",
-        "simpleDefinition": "An anastomosing network of channels in the mediastinum testis.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      },
-      {
-        "en": "efferent ductules",
-        "ar": "القنيات الصادرة",
-        "simpleDefinition": "Tubes connecting the rete testis to the epididymis that transport and process sperm.",
-        "confidence": "high",
-        "pages": [
-          11
-        ]
-      }
-    ],
-    "flashcards": [
-      {
-        "front": "What serous membrane covers the exterior of the adult testis?",
-        "back": "Tunica vaginalis",
-        "page": 2
-      },
-      {
-        "front": "What tough connective tissue capsule lies deep to the tunica vaginalis?",
-        "back": "Tunica albuginea",
-        "page": 2
-      },
-      {
-        "front": "How many testicular lobules are formed by interlobular septa in the testis?",
-        "back": "Approximately 250 pyramidal compartments",
-        "page": 2
-      },
-      {
-        "front": "How many seminiferous tubules are found within each testicular lobule?",
-        "back": "1 to 4 seminiferous tubules",
-        "page": 3
-      },
-      {
-        "front": "What specialized epithelium lines the seminiferous tubules?",
-        "back": "Germinal (spermatogenic) epithelium, 4 to 8 layers thick",
-        "page": 3
-      },
-      {
-        "front": "Which type of spermatogonia act as reserve stem cells in the seminiferous epithelium?",
-        "back": "Type A dark (Ad) spermatogonia",
-        "page": 4
-      },
-      {
-        "front": "What connects developing germ cells to one another throughout their differentiation?",
-        "back": "Cytoplasmic bridges",
-        "page": 4
-      },
-      {
-        "front": "What is the ploidy and genetic state of primary spermatocytes before entering meiosis I?",
-        "back": "4n, diploid",
-        "page": 5
-      },
-      {
-        "front": "Why are secondary spermatocytes rarely seen in routine histological sections?",
-        "back": "Because they rapidly undergo the second meiotic division in a matter of minutes",
-        "page": 5
-      },
-      {
-        "front": "What four morphological events occur during spermiogenesis?",
-        "back": "Acrosome formation, nuclear condensation and elongation, flagellum development, and loss of cytoplasm",
-        "page": 5
-      },
-      {
-        "front": "Name three hydrolytic enzymes contained within the acrosomal cap.",
-        "back": "Hyaluronidase, neuraminidase, and acid phosphatase",
-        "page": 5
-      },
-      {
-        "front": "What microtubular arrangement is found in the flagellar axoneme of a sperm?",
-        "back": "Nine plus two (9+2) arrangement",
-        "page": 6
-      },
-      {
-        "front": "What structure prevents mitochondria from sliding into the principal piece of the tail?",
-        "back": "The annulus",
-        "page": 6
-      },
-      {
-        "front": "What cellular junction forms the blood-testis barrier?",
-        "back": "Tight junctions between adjacent Sertoli cells",
-        "page": 7
-      },
-      {
-        "front": "What compartments are created by the blood-testis barrier in seminiferous tubules?",
-        "back": "Basal compartment and adluminal compartment",
-        "page": 8
-      },
-      {
-        "front": "Name three substances secreted by Sertoli cells.",
-        "back": "Androgen-binding protein (ABP), inhibin, and anti-Müllerian hormone",
-        "page": 8
-      },
-      {
-        "front": "Which cells in the testicular interstitial tissue synthesize testosterone?",
-        "back": "Leydig cells (interstitial cells)",
-        "page": 9
-      },
-      {
-        "front": "What cells surround the seminiferous tubules and possess contractile properties to aid fluid movement?",
-        "back": "Myoid cells (myofibroblasts)",
-        "page": 9
-      },
-      {
-        "front": "What simple epithelium lines the channels of the rete testis?",
-        "back": "Simple cuboidal or low columnar epithelium",
-        "page": 10
-      },
-      {
-        "front": "How many efferent ductules connect the rete testis to the epididymis in humans?",
-        "back": "Approximately 10 to 12 tubules",
-        "page": 11
-      }
-    ],
-    "mcqs": [
-      {
-        "question": "A research group is studying the kinetics of germ cell development in male subjects. They note that a specific spermatogenic stage has an unusually prolonged prophase lasting up to two weeks, making it very prominent in histological preparations. Which cell type is this?",
-        "options": [
-          "Type A dark spermatogonia",
-          "Primary spermatocytes",
-          "Secondary spermatocytes",
-          "Spermatids"
-        ],
-        "correctIndex": 1,
-        "explanation": "Primary spermatocytes have a prolonged prophase lasting 10 days to 2 weeks, rendering them prominent and numerous in histological sections compared to the short-lived secondary spermatocytes.",
-        "page": 5
-      },
-      {
-        "question": "During a histological review of normal human testes, a medical student has difficulty finding secondary spermatocytes in the germinal epithelium. What is the primary reason for this?",
-        "options": [
-          "They are sequestered behind the blood-testis barrier in the basal compartment.",
-          "They undergo apoptosis at a very high rate under normal physiological conditions.",
-          "They rapidly undergo the second meiotic division within a matter of minutes.",
-          "They immediately transform into Sertoli cells rather than progressing to spermatids."
-        ],
-        "correctIndex": 2,
-        "explanation": "Secondary spermatocytes rapidly undergo the second meiotic division in a matter of minutes, making them extremely rare to find in standard histological sections.",
-        "page": 5
-      },
-      {
-        "question": "A pathology resident is examining an electron micrograph of a normal human spermatozoon. In the middle piece of the tail, she observes helical structures wrapping around the outer dense fibers that function to generate ATP for motility. What are these structures?",
-        "options": [
-          "Mitochondria",
-          "Centriole vestiges",
-          "Fibrous ribs",
-          "Annulus rings"
-        ],
-        "correctIndex": 0,
-        "explanation": "The middle piece contains a tightly packed helix of elongated mitochondria that burn fructose to generate ATP for whip-like flagellar movement.",
-        "page": 6
-      },
-      {
-        "question": "An immunologist is investigating protection mechanisms against autoimmune reactions directed against unique surface antigens on developing male germ cells. Which specific structural feature provides this immunological isolation?",
-        "options": [
-          "Tunica albuginea capsule",
-          "Basal lamina of the seminiferous tubule",
-          "Tight junctions between Sertoli cells",
-          "Myoid cell contractile sheath"
-        ],
-        "correctIndex": 2,
-        "explanation": "The blood-testis barrier is formed by tight junctions between adjacent Sertoli cells, dividing the tubule and shielding advanced meiotic germ cells from the immune system.",
-        "page": 7
-      },
-      {
-        "question": "In an experiment analyzing endocrine regulation within the testis, investigators measure factors released by sustentacular somatic cells within the seminiferous epithelium. Which of the following proteins is known to be secreted by Sertoli cells?",
-        "options": [
-          "Testosterone",
-          "Androgen-binding protein",
-          "Luteinizing hormone",
-          "Follicle-stimulating hormone"
-        ],
-        "correctIndex": 1,
-        "explanation": "Sertoli cells secrete androgen-binding protein (ABP), inhibin, and anti-Müllerian hormone. Testosterone is produced by Leydig cells in the interstitium.",
-        "page": 8
-      },
-      {
-        "question": "A pharmacologist is studying endocrine signaling pathways in the male gonad. Interstitial cells located in the loose connective tissue between seminiferous tubules are targeted for hormone production. What primary hormone do these cells synthesize?",
-        "options": [
-          "Inhibin",
-          "Testosterone",
-          "Anti-Müllerian hormone",
-          "Androgen-binding protein"
-        ],
-        "correctIndex": 1,
-        "explanation": "Leydig cells (interstitial cells) located in the interstitial tissue between seminiferous tubules synthesize testosterone.",
-        "page": 9
-      },
-      {
-        "question": "A histology student is examining the transition of spermatozoa out of the seminiferous tubules. The immediate continuation of the seminiferous tubule is lined exclusively by Sertoli cells before transitioning into a simple cuboidal epithelium. What is this initial duct segment called?",
-        "options": [
-          "Rete testis",
-          "Straight tubule (tubulus rectus)",
-          "Efferent ductule",
-          "Epididymis"
-        ],
-        "correctIndex": 1,
-        "explanation": "Straight tubules (tubuli recti) mark the transition at the end of each seminiferous tubule and are lined exclusively by Sertoli cells before transitioning to simple cuboidal epithelium.",
-        "page": 10
-      },
-      {
-        "question": "A physiology researcher is examining the mechanisms of fluid transport along the intratesticular duct system. In the efferent ductules connecting the testis to the epididymis, certain epithelial cells possess specific specializations to help move nonmotile spermatozoa forward. What are these specializations?",
-        "options": [
-          "Microvilli for heavy fluid secretion",
-          "Cilia that provide propulsion",
-          "Stereocilia for absorption",
-          "Contractile myoepithelial arms"
-        ],
-        "correctIndex": 1,
-        "explanation": "The efferent ductules are lined by epithelial cells, some of which are ciliated. Ciliary action propels the nonmotile spermatozoa forward.",
-        "page": 11
-      },
-      {
-        "question": "During a clinical case review on male infertility, a pathologist notes a defect in fluid reabsorption within the efferent ductules leading to increased hydrostatic pressure in the epididymis. Normally, which cells in the efferent ductules are responsible for reabsorbing a portion of the testicular fluid?",
-        "options": [
-          "Ciliated epithelial cells",
-          "Non-ciliated epithelial cells",
-          "Leydig interstitial cells",
-          "Myoid myofibroblasts"
-        ],
-        "correctIndex": 1,
-        "explanation": "The non-ciliated cells in the efferent ductules reabsorb a portion of the fluid produced by the testis.",
-        "page": 11
-      },
-      {
-        "question": "A 25-year-old male undergoes evaluation for a painless scrotal swelling. Imaging reveals that the fluid collection is confined within the serous membrane layer closely investing the exterior of the testis. Which anatomical layer is involved?",
-        "options": [
-          "Tunica albuginea",
-          "Tunica vaginalis",
-          "Germinal epithelium",
-          "Mediastinum testis"
-        ],
-        "correctIndex": 1,
-        "explanation": "The tunica vaginalis is the serous membrane that surrounds the adult testis and is the site of fluid accumulation in a hydrocele.",
-        "page": 2
-      }
-    ],
-    "clinicalCase": {
-      "stem": "A 32-year-old male is evaluated at an infertility clinic. Semen analysis reveals azoospermia (absence of sperm in the ejaculate) despite normal serum testosterone levels. Testicular biopsy shows normal interstitial Leydig cells, intact basal lamina, but a complete arrest of germ cell maturation beyond the primary spermatocyte stage, along with localized lymphocytic infiltration within the seminiferous epithelium.",
-      "questions": [
-        {
-          "question": "Which cellular component and junctional complex normally protect advanced germ cells from being targeted by the patient's immune system?",
-          "answer": "Tight junctions between adjacent Sertoli cells form the blood-testis barrier, which shields advanced meiotic germ cells from immune system attack."
-        },
-        {
-          "question": "What is the normal ploidy and genetic state of the primary spermatocytes observed in this patient's biopsy?",
-          "answer": "Primary spermatocytes are 4n and diploid."
-        },
-        {
-          "question": "Which cells in the testicular interstitium are responsible for maintaining normal serum testosterone levels in this patient?",
-          "answer": "Leydig cells (interstitial cells)."
-        }
-      ],
-      "pages": [
-        5,
-        7,
-        8,
-        9
-      ],
-      "label": "AI-generated practice case"
-    }
+  "arabicShareTarget": "0.70 or more of spoken words"
+ },
+ "generated": {
+  "provider": "instinct",
+  "model": "hand-written dialogue",
+  "promptVersions": {
+   "explain": "bilingual.v1.md",
+   "synthesize": "bilingual.v1.md"
   },
-  "coverage": {
-    "pages": [
-      {
-        "page": 1,
-        "status": "explained",
-        "sectionTitles": [
-          "Introduction to the Male Reproductive System and Testis Gross Anatomy"
-        ]
-      },
-      {
-        "page": 2,
-        "status": "explained",
-        "sectionTitles": [
-          "Introduction to the Male Reproductive System and Testis Gross Anatomy"
-        ]
-      },
-      {
-        "page": 3,
-        "status": "explained",
-        "sectionTitles": [
-          "Seminiferous Tubules and Epithelial Architecture"
-        ]
-      },
-      {
-        "page": 4,
-        "status": "explained",
-        "sectionTitles": [
-          "Spermatogenic Lineage: Germ Cells and Spermatogenesis Stages"
-        ]
-      },
-      {
-        "page": 5,
-        "status": "explained",
-        "sectionTitles": [
-          "Spermatogenic Lineage: Germ Cells and Spermatogenesis Stages"
-        ]
-      },
-      {
-        "page": 6,
-        "status": "explained",
-        "sectionTitles": [
-          "Sperm Structure and Sertoli Cells"
-        ]
-      },
-      {
-        "page": 7,
-        "status": "explained",
-        "sectionTitles": [
-          "Sperm Structure and Sertoli Cells"
-        ]
-      },
-      {
-        "page": 8,
-        "status": "explained",
-        "sectionTitles": [
-          "Blood-Testis Barrier, Interstitial Tissue, and Intratesticular Ducts"
-        ]
-      },
-      {
-        "page": 9,
-        "status": "explained",
-        "sectionTitles": [
-          "Blood-Testis Barrier, Interstitial Tissue, and Intratesticular Ducts"
-        ]
-      },
-      {
-        "page": 10,
-        "status": "explained",
-        "sectionTitles": [
-          "Blood-Testis Barrier, Interstitial Tissue, and Intratesticular Ducts"
-        ]
-      },
-      {
-        "page": 11,
-        "status": "explained",
-        "sectionTitles": [
-          "Rete Testis and Efferent Ductules"
-        ]
-      },
-      {
-        "page": 12,
-        "status": "explained",
-        "sectionTitles": [
-          "References and Self Assessment"
-        ]
-      },
-      {
-        "page": 13,
-        "status": "explained",
-        "sectionTitles": [
-          "References and Self Assessment"
-        ]
-      }
-    ],
-    "explained": 13,
-    "warned": 0,
-    "missing": 0,
-    "clampedPages": 0,
-    "figureCheck": {
-      "checked": 6,
-      "missingLabels": [
-        4,
-        5,
-        11
-      ]
+  "finishedAt": "2026-12-28T11:30:00Z",
+  "requests": 13,
+  "usage": {
+   "inputTokens": 0,
+   "outputTokens": 0,
+   "thoughtTokens": 0
+  },
+  "note": "written directly from the thirteen slide images, one section per slide"
+ },
+ "sections": [
+  {
+   "title": "الخطة، والأهداف، وأول نظرة على الخصية",
+   "pages": [
+    1
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "النهارده بنبدأ الجهاز التناسلي الذكري، والجزء الأول منه هو ال testis، يعني المكان اللي بيتصنع فيه ال spermatozoa. وكل حاجة جاية بعد كده هتتبني على اللي هنقوله فيه.",
+     "page": 1,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وهنقف على إيه بالظبط في المحاضرة دي؟",
+     "page": 1,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أربع حاجات: التركيب النسيجي لل testis، يعني ال seminiferous tubules وخلايا Leydig، وبعدها تركيب ال sperm، وبعدها القنوات اللي جوه ال testis، وآخر حاجة علاقة ال Sertoli cell بالخلايا الجرثومية اللي جنبها.",
+     "page": 1,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والأربعة دول بيتسألوا في الامتحان؟",
+     "page": 1,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "هما العمود الفقري، وأي سؤال تقريبًا بيرجع لواحد فيهم. والترتيب نفسه مقصود: الأول المصنع، وبعدها المنتج، وبعدها طريق الخروج، وآخر حاجة الخلية اللي بتخدم المصنع كله.",
+     "page": 1,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفي الصورة الكبيرة اللي فوق باين مقطع في ال testis. ال tunica albuginea هي الغلاف السميك اللي على الحافة، وال septa نازلة منها لجوه وقاسمة العضو، وال seminiferous tubules هي الدواير اللي ماليا المقطع.",
+     "page": 1,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والصورة الصغيرة اللي جنبها بتوضح إيه؟",
+     "page": 1,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بتقرب أكتر على tubule واحد. والخلايا الكبيرة اللي بينه وبين ال tubule اللي جنبه هي Leydig cells، ودي اللي هتعرف بعد شوية إنها بتصنع testosterone.",
+     "page": 1,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فمن الأول أعرف إن الخصية فيها tubules وخلايا بينهم؟",
+     "page": 1,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، وده التقسيم اللي هيمشي معانا لآخر المحاضرة: حاجة بتصنع ال sperm جوه ال tubule، وحاجة بتصنع الهرمون في الأنسجة اللي بين ال tubules. ولو مسكت التقسيم ده من دلوقتي، الباقي هيبقى تفاصيل عليه.",
+     "page": 1,
+     "lang": "ar"
     }
+   ],
+   "keyPoints": [
+    "The lecture covers the histology of the testis, the structure of sperm, the intratesticular ducts and the relation of Sertoli cells to adjacent spermatogenic cells.",
+    "The opening micrographs show the tunica albuginea, the septa and the seminiferous tubules, and a single tubule with Leydig cells in the interstitium between tubules."
+   ],
+   "questions": [
+    {
+     "question": "What are the four learning objectives of this lecture?",
+     "answer": "The histology of the testis with its seminiferous tubules and Leydig cells, the structure of sperm, the intratesticular ducts, and the relation of Sertoli cells to the spermatogenic cells beside them.",
+     "page": 1
+    }
+   ],
+   "audio": null,
+   "arabicShare": 0.879,
+   "arabicMeasure": {
+    "arabicWords": 181,
+    "englishWords": 25,
+    "arabicSharePercent": 87.9,
+    "spokenWords": 206
+   }
+  },
+  {
+   "title": "المكونات الأربعة، وغلافا الخصية",
+   "pages": [
+    2
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الجهاز كله أربع مكونات: ال testes وهي ال gonads، ومجموعة قنوات، وغدد exocrine، وال penis. والقنوات والغدد هما اللي بيوصلوا ال sperm ويغذوه في الطريق.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "القنوات بالترتيب إيه؟",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ال ductuli efferentes، وبعدها ال epididymis، وبعدها ال ductus deferens، وبعدها ال ejaculatory duct. والترتيب ده مش حفظ، ده مسار ال sperm من أول ما يطلع من ال testis لحد ما يدخل ال urethra.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والغدد؟",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ال seminal vesicles مزدوجة، يعني اتنين، وال prostate gland واحدة. وفيه كمان ال bulbourethral glands of Cowper، وهما صغيرين وبيصبوا في ال urethra، فبيتحسبوا مع ال penis في نفس المجموعة.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والرسمة اللي في النص بتوريك المسار كله من تحت لفوق: ال testis، ومنه ال efferent ductules، وبعدها ال epididymis مقسم head و body و tail، وبعدها ال ductus deferens طالع، وبيعدي على ال seminal vesicle وال prostate، وبعدها ال ejaculatory duct.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وفيه حاجات صغيرة ملزوقة على ال testis في الرسمة؟",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ال appendix testis وال appendix epididymis. دول بقايا embryonic، مش بيعملوا وظيفة، وبيتشافوا في التشريح بس، ومحدش بيسأل عن شغلهم.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "طيب ال testis نفسه مغلف بإيه؟",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بغلافين. ال tunica vaginalis بره، وهو serous membrane بيسمح للعضو يتحرك في كيسه. وال tunica albuginea تحتيه، وهو غلاف connective tissue قوي بيحافظ على شكل العضو، وهو كمان اللي بيقسّمه لـ lobules.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وال tunica albuginea بتروح فين من جوه؟",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بتطلع منها septa ناحية الداخل، وال septa دي هي اللي هتقسم ال testis لـ lobules، وهنشوف التقسيم ده حالًا.",
+     "page": 2,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "The male reproductive system has four components: the testes, the ducts (ductuli efferentes, epididymis, ductus deferens, ejaculatory duct), the exocrine glands (paired seminal vesicles and single prostate), and the penis with the bulbourethral glands of Cowper.",
+    "The testis is covered by the serous tunica vaginalis and, deep to it, the tough tunica albuginea, whose septa divide the organ.",
+    "The appendix testis and appendix epididymis are embryonic remnants with no function."
+   ],
+   "questions": [
+    {
+     "question": "Which structures form the duct system, in order?",
+     "answer": "Ductuli efferentes, epididymis, ductus deferens and ejaculatory duct, which is the path the sperm takes out of the testis.",
+     "page": 2
+    },
+    {
+     "question": "What separates the two coverings of the testis?",
+     "answer": "The tunica vaginalis is the outer serous membrane that lets the organ move, and the tunica albuginea is the tough inner connective tissue capsule.",
+     "page": 2
+    }
+   ],
+   "audio": null,
+   "arabicShare": 0.731,
+   "arabicMeasure": {
+    "arabicWords": 166,
+    "englishWords": 61,
+    "arabicSharePercent": 73.1,
+    "spokenWords": 227
+   }
+  },
+  {
+   "title": "ال lobules، وال seminiferous tubules، وال germinal epithelium",
+   "pages": [
+    3
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "ال septa اللي طالعة من ال tunica albuginea بتقسم ال testis لحوالي ميتين وخمسين compartment، وكل واحد اسمه lobule، وشكله pyramidal، قاعدته على الغلاف وطرفه للداخل.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وجوه كل lobule فيه إيه؟",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "من واحد لأربعة seminiferous tubules، ودي اللي بيتصنع فيها ال spermatozoa. وكل tubule مش أنبوبة مفتوحة: هو loop ملفوف على نفسه ومقفول، وطرفيه بيروحوا لل rete testis.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والحجم؟",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "قطره من مية وخمسين ل ميتين micrometer، وطوله من تلاتين ل سبعين centimeter. والطول ده مش رقم للذاكرة، هو سبب هندسي: نفس الأنبوبة لما تتلف على نفسها، مساحة السطح بتزيد في حيز صغير.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "ومساحة السطح ليها علاقة بالإنتاج؟",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، ال sperm بيتكون على السطح، فكل centimeter زيادة في الطول معناه خلايا أكتر بتتكون في نفس الوقت. وال testis بيعمل نفس حيلة ال intestine، يلف عشان يكسب مساحة.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وجوه ال tubule تلات حاجات: spermatogenic cells، و Sertoli cells، و basal lamina واضحة تحتها. وال basal lamina دي هي الحد اللي كل الخلايا بتقف عليه.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والشكل اللي في النص بيلخص إيه؟",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بيلخص ال testis وال epididymis مع بعض. ال ductuli efferentes طالعة من ال rete testis، وال epididymis ماشي head و body و tail، وال mediastinum testis هو المنطقة اللي القنوات بتعدي منها للخارج.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وال tubule مبطن بـ stratified epithelium متخصص اسمه germinal epithelium أو spermatogenic epithelium. وخلاياه مرصوصة في أربع ل ثمانية layers بين ال basement membrane وال lumen.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وال layers دي كلها بتقسم؟",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأ، نوعين بس. خلايا spermatogenic بتقسم وبتتطور، وبتتحرك من تحت لفوق. و Sertoli cells كبيرة مش بتقسم، وهي اللي ماسكة الطبقات دي. التقسيم ده هو مفتاح المحاضرة كلها.",
+     "page": 3,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "The septa of the tunica albuginea divide the testis into about two hundred and fifty pyramidal lobules, each holding one to four seminiferous tubules.",
+    "Each tubule is a coiled closed loop, one hundred and fifty to two hundred micrometer in diameter and thirty to seventy centimeter long, with both ends draining to the rete testis.",
+    "The tubule is lined by a germinal, or spermatogenic, epithelium of four to eight layers made of dividing spermatogenic cells and non-dividing Sertoli cells on a basal lamina."
+   ],
+   "questions": [
+    {
+     "question": "Why is the length of a seminiferous tubule important?",
+     "answer": "The long coiled tube packs a large epithelial surface into a small space, and the sperm is formed on that surface, so the length sets the output.",
+     "page": 3
+    },
+    {
+     "question": "Which two cell types make up the germinal epithelium?",
+     "answer": "The dividing cells of the spermatogenic lineage and the large non-dividing Sertoli cells.",
+     "page": 3
+    }
+   ],
+   "audio": null,
+   "arabicShare": 0.772,
+   "arabicMeasure": {
+    "arabicWords": 193,
+    "englishWords": 57,
+    "arabicSharePercent": 77.2,
+    "spokenWords": 250
+   }
+  },
+  {
+   "title": "ال spermatogonia وأنواعها، والجسور السيتوبلازمية",
+   "pages": [
+    4
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "ال spermatogonia هي الخلايا الجرثومية الأولى. بتهاجر لل testis في فترة ال embryogenesis، وبتقعد جوه ال tubules، وبتقسم بال mitosis، يعني بتزيد عددها من غير ما تغير محتواها الوراثي.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وبتقعد فين بالظبط جوه ال tubule؟",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ال stem cells ملزوقة في ال basement membrane. وكل ما الخلية تتقدم في التطور، بتتحرك من ال basal ناحية ال lumen. والحركة دي هي اللي هتفسرلك بعد شوية ليه فيه barrier في نص الطريق.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفيه تلات أنواع: Type A dark، و Type A pale، و Type B. والفرق بينهم مش في الشكل بس، الفرق في الشغل: واحد مخزن، وواحد بيضاعف، وواحد بيدخل القسمة النهائية.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فال Type A dark هو المخزن؟",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه. بيقسم على فترات متباعدة، وكل قسمة بتطلع يا زوج من ال Ad يفضل reserve، يا زوج من ال Ap. يعني الخلية بتختار: تحافظ على نفسها، أو تبدأ خط الإنتاج.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وال Ap بيعمل إيه؟",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بيعمل قسمات mitotic ورا بعضها، فبيزود العدد بسرعة. ولما العدد يكفي، بيتحول لـ Type B، وال Type B هو اللي بيدخل ال meiosis. يعني ال Ap هو مرحلة التضخيم قبل التصنيع.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وفيه حاجة غريبة: الخلايا شكلها متوصلة ببعض؟",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، cytoplasmic bridges. كل الخلايا الطالعة من spermatogonium واحد بتفضل متوصلة بجسور سيتوبلازم، والجسور دي بتخلي تطورها متزامن، لأن المواد بتعدي بينهم. ولو حصلت طفرة في واحدة، الخلايا اللي معاها بتتأثر.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والمقطع الصغير اللي على اليمين فيه حروف؟",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "الحرف L واقف على الخلايا اللي بين ال tubules، ودي Leydig. والحرف T واقف على ال tubules نفسها. والقرب ده مش صدفة، الاتنين بيخدموا نفس العملية، واحد من جوه وواحد من بره.",
+     "page": 4,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Spermatogonia colonise the testis during embryogenesis, lie in the seminiferous tubules and divide by mitosis, moving from the basal side towards the lumen as they mature.",
+    "Type A dark cells are the reserve stem cells dividing at irregular intervals, Type A pale cells multiply by successive mitoses, and Type B cells are the ones that enter meiosis.",
+    "The progeny of one spermatogonium stay joined by cytoplasmic bridges, which keep their development synchronous."
+   ],
+   "questions": [
+    {
+     "question": "What is the role of the Type A dark spermatogonium?",
+     "answer": "It is the reserve stem cell of the seminiferous epithelium, dividing at irregular intervals to give either more reserve cells or Type A pale cells.",
+     "page": 4
+    },
+    {
+     "question": "Why do the cells of one clone mature together?",
+     "answer": "They remain connected by cytoplasmic bridges, so material passes between them and their development stays synchronous.",
+     "page": 4
+    }
+   ],
+   "audio": null,
+   "arabicShare": 0.826,
+   "arabicMeasure": {
+    "arabicWords": 204,
+    "englishWords": 43,
+    "arabicSharePercent": 82.6,
+    "spokenWords": 247
+   }
+  },
+  {
+   "title": "من ال Type B لحد ال spermatid",
+   "pages": [
+    5
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "ال Type B بيكمل قسمات mitotic وبيطلع primary spermatocytes. ودي بتتحرك لل adluminal compartment قبل أول قسمة meiotic، والحركة دي مش تفصيلة، هي شرط للقسمة نفسها.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "ليه بتتحرك قبل ما تقسم؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأن ال meiosis بتعمل تركيبات وراثية جديدة، والجسم لو شافها في الدم هيعتبرها غريبة ويهاجمها. فالقسمة بتحصل في المكان المعزول ورا ال barrier، وال barrier بتتفتح وتتقفل حوالين الخلية وهي بتعدي.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وال primary spermatocyte خلية كبيرة. محتواها من ال DNA مضاعف استعدادًا للقسمة، وبتفضل diploid، وبتعدي prophase طويلة، من عشرة أيام ل أسبوعين.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والطول ده بيسيب أثر في المقطع؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، وهي أهم نقطة عملية. لأنها بتقعد في ال prophase فترة طويلة، فبتتراكم وبتشوفها كتير في أي section. علشان كده ال primary spermatocytes هي أكتر خلية بتشد عينك، وال secondary مش بتشوفها خالص.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وال secondary ليه مش بتتشاف؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأن القسمة التانية بتاخد دقايق. المرحلة قصيرة جدًا، فالخلية بتختفي تقريبًا، وبتطلع spermatids على طول. أي خلية في ال section عددها قليل، اسأل نفسك الأول عن طول مرحلتها.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وال spermatids بتعدي spermiogenesis، ودي مش قسمة، هي إعادة تشكيل: تكوين ال acrosome، وتكثيف النواة واستطالتها، وتكوين ال flagellum، وفقدان معظم السيتوبلازم.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالخلية بتفضل haploid وبتغير شكلها بس؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالظبط. مفيش انقسام، فيه تصنيع وهندسة. وال sperm النهائي فيه head و neck و tail، وال tail بيتقسم middle piece و principal piece و end piece.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وال head شكله pear مسطح. النواة واخدة معظمه وكروماتينها متكثف جدًا، والتلتين اللي قدام مغطيين بـ acrosomal cap، وهو vesicle جاي من Golgi ال spermatid، وفيه إنزيمات: hyaluronidase و neuraminidase و acid phosphatase.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والإنزيمات دي بتعمل إيه بالظبط؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بتفك الغلاف حوالين ال egg. ودي هتلاقيها في السؤال اللي بيسأل: ال acrosome أصله إيه ووظيفته إيه. الأصل Golgi، والوظيفة اختراق.",
+     "page": 5,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Type B spermatogonia divide to give primary spermatocytes, which move to the adluminal compartment before the first meiotic division.",
+    "The primary spermatocyte is diploid with a prophase of ten days to two weeks, so it is the most numerous and most conspicuous germ cell in sections; the secondary spermatocyte divides in minutes and is rarely seen.",
+    "Spermiogenesis reshapes the haploid spermatid: acrosome formation, nuclear condensation and elongation, flagellum development and loss of cytoplasm.",
+    "The sperm head is pear shaped, mostly condensed nucleus, with the anterior two thirds covered by a Golgi-derived acrosomal cap carrying hyaluronidase, neuraminidase and acid phosphatase."
+   ],
+   "questions": [
+    {
+     "question": "Why are primary spermatocytes so numerous in a section?",
+     "answer": "Their first meiotic prophase lasts ten days to two weeks, so they accumulate, while secondary spermatocytes divide within minutes and are rarely seen.",
+     "page": 5
+    },
+    {
+     "question": "What are the four events of spermiogenesis?",
+     "answer": "Formation of the acrosome, condensation and elongation of the nucleus, development of the flagellum, and loss of most of the cytoplasm.",
+     "page": 5
+    }
+   ],
+   "audio": null,
+   "arabicShare": 0.799,
+   "arabicMeasure": {
+    "arabicWords": 215,
+    "englishWords": 54,
+    "arabicSharePercent": 79.9,
+    "spokenWords": 269
+   }
+  },
+  {
+   "title": "ال neck وال middle piece، ومصدر طاقة الحركة",
+   "pages": [
+    6
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الإنزيمات اللي في ال acrosome شغلها محدد: بتحلل ال corona radiata وتهضم ال zona pellucida بتاعة ال secondary oocyte. من غيرها ال sperm بيوصل للبيضة ومش بيدخل، فالإنزيمات دي هي مفتاح الدخول.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وبعد ال head، ال neck بيعمل إيه؟",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ال neck جزء قصير بيوصل ال head بال tail، وفيه بقايا centrioles، وواحد منهم بيعمل ال axoneme. وال axoneme ترتيبه تسعة زائد اتنين، يعني تسعة أزواج microtubules حوالين زوجين في النص، زي ال cilia، ومحاط بحلقات fibrous بتثبته.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وال middle piece هو اللي فيه ال mitochondria؟",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه. فيه ال axoneme، وحواليه تسعة coarse fibers، وحواليهم mitochondria ملفوفة helix. والميتوكوندريا بتحرق fructose وتطلع ATP، وال ATP هو وقود الحركة. من غير الميتوكوندريا ال sperm بيتحرك شوية وبعدها يقف.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وليه fructose مش glucose؟",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأن ال fructose هو السكر اللي ال seminal vesicles بتفرزه في ال semen، فهو المتاح في المكان. الخلية بتستخدم الوقود اللي موجود حوالينها، وده سبب اختياره مش تفصيلة عشوائية.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفي آخر ال middle piece فيه ال annulus، حلقة fibrous بتقفل على ال mitochondria وما تخليهاش تزحلق لل principal piece. لولاها الطاقة هتتوزع غلط على الطول كله.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والحركة نفسها بتحصل إزاي؟",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ال microtubules بتزحلق على بعض، والانزلاق ده بيتحول لحركة whip-like. يعني مش انقباض عضلي، ده انزلاق بروتيني بيستهلك ATP، ونفس الفكرة اللي في ال cilia.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفي الرسمة فيه مقطعين عرضيين جنب بعض: واحد لل middle piece وفيه تسعة outer dense fibers، وواحد لل principal piece وفيه fibrous sheath. قارن الاتنين، والفرق الوحيد الحقيقي هو الميتوكوندريا.",
+     "page": 6,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "The acrosomal enzymes dissociate the corona radiata and digest the zona pellucida of the secondary oocyte.",
+    "The neck is a short segment with centriole remnants that give rise to the nine plus two axoneme.",
+    "The middle piece carries the axoneme, nine coarse fibers and a helix of mitochondria that burn fructose to make ATP; the annulus stops the mitochondria sliding into the principal piece.",
+    "Sliding of microtubules produces the whip-like movement."
+   ],
+   "questions": [
+    {
+     "question": "What is the function of the annulus?",
+     "answer": "It is the fibrous ring at the end of the middle piece that prevents the mitochondria from sliding into the principal piece.",
+     "page": 6
+    },
+    {
+     "question": "Why does the sperm use fructose?",
+     "answer": "Fructose is the sugar secreted by the seminal vesicles into the semen, so it is the fuel available around the sperm.",
+     "page": 6
+    }
+   ],
+   "audio": null,
+   "arabicShare": 0.757,
+   "arabicMeasure": {
+    "arabicWords": 178,
+    "englishWords": 57,
+    "arabicSharePercent": 75.7,
+    "spokenWords": 235
+   }
+  },
+  {
+   "title": "ال principal piece وال end piece، وخلايا Sertoli",
+   "pages": [
+    7
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "ال principal piece هو أطول جزء في ال tail. فيه ال axoneme وتسعة coarse fibers، وحواليهم ribs دائرية بتدعمه، وال ribs دي هي اللي بتخلي الحركة منتظمة مش متلخبطة، زي العضم اللي بيمنع الأنبوبة إنها تتلوي غلط.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وال end piece؟",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "قصير ومدبب، وفيه ال axoneme بس، من غير fibers ولا ribs. وده اللي بيدي نهاية مرنة، فالطرف يتحرك بحرية من غير ما يتكسر.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "طيب ال Sertoli cells دورها إيه؟",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "دي الخلايا اللي بتشيل وتغذي. tall columnar، قاعدتها على ال basal lamina، وطرفها بيوصل لل lumen، وبتلف حوالين الخلايا الجرثومية بامتداداتها. يعني هي الهيكل والغذاء في نفس الوقت.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفي الصغير قبل البلوغ، هي الخلية الغالبة في ال tubule، وفي الرجل الكبير في السن كذلك. لكن وقت الإنتاج الكامل، بتعمل عشرة في المية بس من الخلايا.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "عشرة في المية بس وهي شايلة كل ده؟",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "العدد مش مقياس الشغل. الخلية الواحدة بتغطي مساحة كبيرة بامتداداتها، وبتمسك خلايا كتير في مراحل مختلفة. زي المشرف اللي بيمشي بين صفوف كتير، واحد وبيتابع الكل.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وشكلها irregular، ونواتها oval ومتعامدة على ال basement membrane، وحدودها مش باينة لأن الغشاء بتاعها ملزوق في الخلايا الجرثومية.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وهي بتقسم؟",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأ، مش بتقسم في فترة الإنتاج. وامتداداتها بتلمس بعضها بـ tight junctions، ودي اللي بتعمل ال blood-testis barrier. ولاحظ إن ال barrier دي مش جدار مبني، هي نقط التقاء الخلايا ببعضها.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وفي الشكل فيه خط أحمر في النص؟",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ده مكان ال tight junction بين كل Sertoli cell واللي جنبها. فوقه late spermatids، وتحته spermatogonia و spermatocytes أول مراحل، والفرق في المكان هو اللي بيعمل القسمين.",
+     "page": 7,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "The principal piece carries the axoneme, nine coarse fibers and circular fibrous ribs, and the end piece carries the axoneme only.",
+    "Sertoli cells are tall columnar supporting cells: predominant before puberty and in old age, about ten percent of cells during maximal spermatogenesis, non-dividing, with an oval nucleus perpendicular to the basement membrane.",
+    "Tight junctions between neighbouring Sertoli cells form the blood-testis barrier."
+   ],
+   "questions": [
+    {
+     "question": "Why are Sertoli cells the predominant cell before puberty?",
+     "answer": "Spermatogenesis has not started, so the supporting cells fill the tubule; during maximal spermatogenesis they are only about ten percent of the cells.",
+     "page": 7
+    },
+    {
+     "question": "What forms the blood-testis barrier?",
+     "answer": "The tight junctions between the lateral membranes of neighbouring Sertoli cells.",
+     "page": 7
+    }
+   ],
+   "audio": null,
+   "arabicShare": 0.844,
+   "arabicMeasure": {
+    "arabicWords": 206,
+    "englishWords": 38,
+    "arabicSharePercent": 84.4,
+    "spokenWords": 244
+   }
+  },
+  {
+   "title": "ال blood-testis barrier والقسمين، وشغل Sertoli",
+   "pages": [
+    8
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "ال tight junctions بين ال Sertoli cells بتقسم ال tubule لقسمين. ال basal compartment تحت، فيه ال spermatogonia وأول ال primary spermatocytes. وال adluminal compartment فوق، فيه الباقي من ال spermatocytes وال spermatids.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وليه التقسيم ده مهم؟",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأن ال basal compartment ليه وصول حر لمواد الدم، فالتغذية سهلة. لكن ال adluminal معزول، والمواد لازم تعدي من الخلية نفسها. العزل ده هو اللي بيحمي الخلايا المتقدمة، وبيخلي التغذية شغل الخلية مش شغل الدم.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "بيحميها من إيه؟",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "من جهاز المناعة. الخلايا المتقدمة ظهرت على سطحها بروتينات جديدة من ال meiosis، والمناعة لو شافتها هتعتبرها غريبة وتهاجمها. فال barrier بتخفيها، وده اللي بيمنع autoimmune orchitis.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ودور ال Sertoli مش عزل بس: بتدعم، وبتغذي، وبتشيل المخلفات. ال residual bodies اللي بتتطرح من ال spermatids بتتبلع بال phagocytosis، والخلايا الجرثومية اللي بتفشل في النضوج كذلك.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وبتفرز حاجة؟",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، androgen-binding protein. وده بيربط testosterone و dihydrotestosterone ويحافظ على تركيز عالي منهم جوه ال tubule. والتركيز العالي ده شرط لنضوج ال germ cells، فمن غير البروتين ده الهرمون موجود ومش بيشتغل بكفاءة.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وإفرازه بيتحكم فيه إيه؟",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ال FSH، لأن مستقبلاته على ال Sertoli cells نفسها. يعني ال FSH بيشتغل على الخلية المساعدة، وال testosterone بيشتغل جوه، والاتنين بيكملوا بعض: واحد بيجهز المكان وواحد بيمد المواد.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفي الشكل، الخطوط الحمرا هي ال barrier، والخلايا اللي تحت ال basement membrane هي ال peritubular myoid cells، والخلايا الكبيرة اللي بره جدار ال tubule هي Leydig cells، والأوعية حوالينها. كل حاجة في مكانها لسبب.",
+     "page": 8,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Tight junctions between Sertoli cells divide the tubule into a basal compartment with spermatogonia and the earliest primary spermatocytes, and an adluminal compartment with the later spermatocytes and spermatids.",
+    "The barrier shields advanced germ cells from immune attack, and the basal compartment keeps free access to blood-borne material.",
+    "Sertoli cells phagocytose residual bodies and germ cells that fail to mature, and secrete androgen-binding protein under FSH control to keep a high local androgen concentration."
+   ],
+   "questions": [
+    {
+     "question": "What separates the basal from the adluminal compartment?",
+     "answer": "The tight junctions between neighbouring Sertoli cells, which make up the blood-testis barrier.",
+     "page": 8
+    },
+    {
+     "question": "Why does the tubule need a high local androgen concentration?",
+     "answer": "Androgens drive germ cell maturation, and the androgen-binding protein secreted by Sertoli cells keeps testosterone and dihydrotestosterone concentrated inside the tubule.",
+     "page": 8
+    }
+   ],
+   "audio": null,
+   "arabicShare": 0.798,
+   "arabicMeasure": {
+    "arabicWords": 186,
+    "englishWords": 47,
+    "arabicSharePercent": 79.8,
+    "spokenWords": 233
+   }
+  },
+  {
+   "title": "ال inhibin و anti-Mullerian hormone، والأنسجة البينية",
+   "pages": [
+    9
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "وفيه هرمون تاني بتفرزه ال Sertoli cells: inhibin. وده بيرجع على ال pituitary ويقلل تصنيع ال FSH، يعني feedback سلبي من ال testis نفسه على الغدة اللي بتأمره.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وإيه حكاية anti-Mullerian hormone؟",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "دي بتتفرز في الحياة الجنينية، وشغلها إنها تمنع تكوين الأعضاء الداخلية الأنثوية. من غيرها الجنين الذكر بيطلع له uterus و tubes، وده اللي بيحصل في ال persistent Mullerian duct syndrome.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالخلية دي بتشتغل في مرحلتين مختلفتين خالص؟",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالظبط، جنيني وبالغ. في الجنين شغلها تشكيل، وفي البالغ شغلها تغذية وحماية. ونفس الخلية، وهرمونين مختلفين، ووظيفتين مختلفين، وده سؤال بيتكرر.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وبين ال tubules فيه interstitial tissue: شبكة loose connective tissue فيها fibroblasts و collagen و capillaries من النوع ال fenestrated و lymphatic vessels، و Leydig cells.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وال Leydig هي اللي بتصنع testosterone؟",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه. وهي اللي بتتحكم في كل حاجة شوفتها في المحاضرة تقريبًا: نضوج ال sperm، والغدد الملحقة، والصفات الجنسية. وفي المقطع الصغير، الحرف L واقف على Leydig cells وسط الأنسجة البينية.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والخلايا اللي على حافة ال tubule؟",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "دي myoid cells، يعني myofibroblasts معدلة فيها contractile properties. بتنضغط برفق فتدفع السائل والخلايا ناحية القنوات الخارجة، فالحركة مش بس بال cilia، فيه دفعة عضلية كمان.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "ليه الدفعة دي مهمة؟",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأن ال sperm نفسه مش بيتحرك وهو جوه ال testis. لو مفيش دفع، السائل هيقف، والضغط هيطلع، وال tubules هتتأثر. فالجدار المتحرك جزء من نظام النقل مش زيادة.",
+     "page": 9,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Sertoli cells secrete inhibin, which suppresses FSH synthesis, and anti-Mullerian hormone in fetal life, which suppresses the female internal genital organs.",
+    "The interstitial tissue is a loose connective tissue network of fibroblasts, collagen, fenestrated capillaries, lymphatics and Leydig cells, which synthesise testosterone.",
+    "Myoid cells at the outer margin of the tubule are contractile myofibroblasts that help push fluid and cells towards the exiting ducts."
+   ],
+   "questions": [
+    {
+     "question": "What happens if anti-Mullerian hormone is absent in a male fetus?",
+     "answer": "The Mullerian ducts persist, so the internal female organs, uterus and tubes, develop.",
+     "page": 9
+    },
+    {
+     "question": "Which cell makes testosterone, and where does it sit?",
+     "answer": "The Leydig cell, in the interstitial tissue between the seminiferous tubules.",
+     "page": 9
+    }
+   ],
+   "audio": null,
+   "arabicShare": 0.792,
+   "arabicMeasure": {
+    "arabicWords": 171,
+    "englishWords": 45,
+    "arabicSharePercent": 79.2,
+    "spokenWords": 216
+   }
+  },
+  {
+   "title": "طريق الخروج: ال tubuli recti وال rete testis",
+   "pages": [
+    10
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "ال sperm بيطلع من ال testis عبر سلسلة: tubuli recti، وبعدها rete testis، وبعدها ductuli efferentes، وبعدها epididymis، وبعدها ductus deferens. وكل محطة ليها تبطين مختلف، والتبطين هو اللي بيقولك وظيفتها.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وال tubuli recti دي إيه بالظبط؟",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "هي نهاية ال seminiferous tubule. فيه انتقال مفاجئ لأنبوبة مستقيمة قصيرة، ومبطنة بـ Sertoli cells بس، من غير germ cells جواها. وقرب نهايتها بتضيق، والتبطين بيتحول لـ simple cuboidal epithelium.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "ليه ال Sertoli بس في الأول؟",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأن الوظيفة هنا نقل مش تصنيع. الخلية اللي كانت بتغذي بقت بتعمل lining للأنبوبة، وال germ cells وقفت عند حدها. أول ما التصنيع يخلص، الخلية اللي كانت بتخدمه هي اللي بتقفل المكان.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وبعدها ال rete testis: شبكة قنوات متوصلة ببعضها في ال mediastinum، وسط نسيج connective tissue غني بالأوعية، ومبطنة بـ simple cuboidal أو low columnar epithelium.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والشبكة دي بتعمل إيه؟",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بتجمع كل ال tubules في مسار واحد. تخيل من واحد لأربعة tubules في كل lobule، وميتين وخمسين lobule، كله لازم يتجمع في شبكة واحدة قبل ما يطلع من العضو. الشبكة هي نقطة التجميع.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وفي الصورة اللي في النص، فيه خط فاصل بين منطقتين؟",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، ال transition zone عند بداية الأنبوبة المستقيمة. وال columnar Sertoli cells في الأول، وال cuboidal بعدها، وال lymphatic vessel تحت. والفرق في شكل الخلية هو اللي بيقولك إنت في أي جزء من المسار.",
+     "page": 10,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Sperm leaves the testis through the straight tubules, the rete testis and the efferent ductules, then the epididymis and ductus deferens.",
+    "The straight tubule is the abrupt transition at the end of each seminiferous tubule, lined only by Sertoli cells with no germ cells, and its lining changes to simple cuboidal near its termination.",
+    "The rete testis is a network of interconnecting channels in the mediastinum lined by simple cuboidal or low columnar epithelium."
+   ],
+   "questions": [
+    {
+     "question": "Why is the straight tubule lined by Sertoli cells only?",
+     "answer": "It is a transport segment, not a production one: the germ cells stop at its start and the Sertoli cells remain as the lining.",
+     "page": 10
+    },
+    {
+     "question": "What lines the rete testis?",
+     "answer": "Simple cuboidal or low columnar epithelium.",
+     "page": 10
+    }
+   ],
+   "audio": null,
+   "arabicShare": 0.773,
+   "arabicMeasure": {
+    "arabicWords": 163,
+    "englishWords": 48,
+    "arabicSharePercent": 77.3,
+    "spokenWords": 211
+   }
+  },
+  {
+   "title": "ال rete testis في المقطع، وال ductuli efferentes",
+   "pages": [
+    11
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الصور هنا بتوريك ال rete testis بمستويات تكبير مختلفة. في الأعلى قنوات صغيرة مقطوعة عرضيًا، وفي الوسط مقطع أوسع باين فيه ال vein جانب القنوات، وعلى اليمين قناة مقطوعة طوليًا وال asterisk عليها.",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وإزاي أفرق بينه وبين ال seminiferous tubule في المقطع؟",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ال tubule فيه طبقات خلايا spermatogenic كتير و lumen مليان، أما ال rete فتبطينه سطر واحد رفيع و lumen واسع وفاضي، وحواليه نسيج ليفي وأوعية. الشكل هو اللي بيفرق، مش الحجم.",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وبعده ال ductuli efferentes. في الإنسان دول حوالي عشرة ل اتناشر tubule بتربط ال testis بال epididymis، ومجمعة في bundle واحد.",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "ووظيفتها غير النقل؟",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، فيها نوعين خلايا. خلايا عليها cilia بتدفع ال sperm اللي مالوش حركة، وخلايا من غير cilia بتشرب جزء من السائل اللي ال testis بيفرزه. يعني نقل وتعديل للسائل في نفس الوقت.",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "ولو الشرب ده وقف؟",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "السائل بيزيد، والضغط يرتفع، ويأثر على ال epididymis وال testis. وده اللي بيخلي التوازن ده مهم: كمية السائل اللي بتتكون في ال testis أكبر من اللي محتاجينها، فلازم تتشرب في الطريق.",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وحوالين كل ductus فيه شريط رفيع من smooth muscle بيدعمه ويساعد في المرور. وفي الصورة الصغيرة، ال DE واقف على ال ductuli efferentes، وال SM على ال smooth muscle.",
+     "page": 11,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "The rete testis is a network of wide channels with a single thin epithelial lining and a fibrous vascular stroma, unlike the many-layered seminiferous tubule.",
+    "The ductuli efferentes are about ten to twelve tubules connecting the testis to the epididymis, lined by ciliated cells that propel the non-motile sperm and non-ciliated cells that reabsorb fluid.",
+    "A thin band of smooth muscle surrounds each efferent ductule."
+   ],
+   "questions": [
+    {
+     "question": "What are the two cell types of the efferent ductule epithelium, and what does each do?",
+     "answer": "Ciliated cells propel the non-motile spermatozoa, and non-ciliated cells reabsorb part of the fluid made by the testis.",
+     "page": 11
+    },
+    {
+     "question": "How do you tell the rete testis from a seminiferous tubule in a section?",
+     "answer": "The rete has a single thin epithelial lining, a wide empty lumen and a fibrous vascular wall, while the tubule has many layers of spermatogenic cells and a full lumen.",
+     "page": 11
+    }
+   ],
+   "audio": null,
+   "arabicShare": 0.829,
+   "arabicMeasure": {
+    "arabicWords": 160,
+    "englishWords": 33,
+    "arabicSharePercent": 82.9,
+    "spokenWords": 193
+   }
+  },
+  {
+   "title": "المراجع اللي المحاضرة مبنية عليها",
+   "pages": [
+    12
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "المحاضرة دي مبنية على أربع مراجع: Kaplan Medical USMLE Step One Lecture Notes، و Lippincott Illustrated Reviews Integrated Systems، و First Aid for the Basic Sciences Organ Systems، و Elsevier's Integrated Histology.",
+     "page": 12,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "أذاكر منهم؟",
+     "page": 12,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأ، دول للرجوع. لو رسمة مش واضحة أو تفصيلة محتاجة توسيع، ارجع للمرجع. اللي بيتسأل هو اللي في المحاضرة، والمراجع بتوسع الفهم ومش بتضيف مطلوب.",
+     "page": 12,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "ولو لقيت رقم مختلف في مرجع؟",
+     "page": 12,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "اتبع اللي المحاضرة قالته، لأن الامتحان بيتحط منها. والمرجع يفيدك في الفهم وفي الرسومات، مش في تغيير الأرقام.",
+     "page": 12,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "طيب الشرح ماشي على المحاضرة ولا على مرجع منها؟",
+     "page": 12,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "على المحاضرة. المرجع بس لما أحتاج رسمة أوضح أو تفصيلة ناقصة، ولو حصل اختلاف، المحاضرة هي الأصل اللي بترجع له.",
+     "page": 12,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "The lecture is built on four references: Kaplan Medical USMLE Step One Lecture Notes, Lippincott Illustrated Reviews Integrated Systems, First Aid for the Basic Sciences Organ Systems and Elsevier's Integrated Histology.",
+    "The references are for extra reading and clearer figures, not for extra exam content."
+   ],
+   "questions": [
+    {
+     "question": "Should the reference list be memorised?",
+     "answer": "No. It is there for further reading, and the examinable content is the lecture itself.",
+     "page": 12
+    }
+   ],
+   "audio": null,
+   "arabicShare": 0.795,
+   "arabicMeasure": {
+    "arabicWords": 89,
+    "englishWords": 23,
+    "arabicSharePercent": 79.5,
+    "spokenWords": 112
+   }
+  },
+  {
+   "title": "الأسئلة اللي في آخر المحاضرة",
+   "pages": [
+    13
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "فيه تلات أسئلة اختيار من متعدد، ومفيش مفتاح إجابة مطبوع معاهم، فالإجابات اللي هنقولها هي استنتاج من المحاضرة نفسها، وهقولك سبب كل اختيار.",
+     "page": 13,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "السؤال الأول: ال interstitial cells of Leydig ليهم وظيفة مهمة في إنتاج ال gametes الذكرية، وهما موجودين فين؟ الاختيارات: a interstitial tissue، b seminiferous tubules، c rete testis، d tubuli recti.",
+     "page": 13,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالإجابة؟",
+     "page": 13,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "a، يعني interstitial tissue. لأن Leydig في الأنسجة اللي بين ال tubules، وده اللي بيخليها جنب الأوعية تستقبل ال LH وتصنع testosterone. الباقي كله جوه ال tubule أو في مسار القنوات.",
+     "page": 13,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "السؤال التاني: أي الخصائص دي بتتشاف في ال germinal epithelium بتاع ال testis؟ a إنه بيبطن ال seminiferous tubules وال rete testes، b إنه بيصنع gametes diploid، c إنه معتمد على progesterone، d إنه مدعوم بـ Sertoli cells.",
+     "page": 13,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "b غلط لأن ال gametes بتطلع haploid؟",
+     "page": 13,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه. وال c غلط لأن الاعتماد على testosterone و FSH، وال a غلط لأن ال rete testis تبطينه مختلف ومش من ال germinal epithelium. فالإجابة d، والسبب إن ال Sertoli cells هي اللي بتغذي الخلايا وتمسكها وتدعمها.",
+     "page": 13,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وخلينا نثبت النقطة دي، لأنها بتتلخبط كتير. ال rete testis امتداد لل tubule، لكن تبطينه simple cuboidal أو low columnar، مفيهوش خلايا spermatogenic ولا Sertoli، فمينفعش يتحسب من ال germinal epithelium.",
+     "page": 13,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "السؤال التالت: ال Sertoli cells: a بتقسم وتطلع primary spermatocytes، b بتعمل ال blood testicular barrier، c بتفرز testosterone، d موجودة في ال interstitial tissue.",
+     "page": 13,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "b صح؟",
+     "page": 13,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "b، لأن ال tight junctions بينها هي ال barrier نفسها. و a غلط لأن ال spermatogonia هي اللي بتقسم، و c غلط لأن testosterone من Leydig، و d غلط لنفس السبب، فهي جوه ال tubule مش بينه.",
+     "page": 13,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالتلاتة بيلفوا حوالين نفس الحاجة؟",
+     "page": 13,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، التلاتة بيسألوا عن التقسيم: إيه جوه ال tubule، وإيه في الأنسجة البينية، ومين بيدعم مين. لو مسكت التقسيم ده، التلاتة بيتحلوا من غير حفظ.",
+     "page": 13,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ولو جالك سؤال عن ال Sertoli cells، فكر في تلات حاجات بس: الدعم والتغذية، والحاجز اللي بتعمله، والإفراز بتاعها. أي اختيار بره التلاتة دي يبقى مش شغلها، وممكن تستبعده على طول.",
+     "page": 13,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Question one: Leydig cells are in the interstitial tissue, which puts them beside the vessels that deliver LH.",
+    "Question two: the germinal epithelium is supported by Sertoli cells; it does not line the rete testis, does not make diploid gametes and does not depend on progesterone.",
+    "Question three: Sertoli cells form the blood testicular barrier by their tight junctions; they do not divide, do not secrete testosterone and are not in the interstitium."
+   ],
+   "questions": [
+    {
+     "question": "Where are the interstitial cells of Leydig found?",
+     "answer": "In the interstitial tissue between the seminiferous tubules, which is why they sit next to the vessels that deliver LH.",
+     "page": 13
+    },
+    {
+     "question": "Which feature belongs to the germinal epithelium of the testis?",
+     "answer": "It is supported by Sertoli cells. It does not line the rete testis, it does not produce diploid gametes, and it does not depend on progesterone.",
+     "page": 13
+    },
+    {
+     "question": "Which statement about Sertoli cells is correct?",
+     "answer": "They form the blood testicular barrier through the tight junctions between neighbouring cells.",
+     "page": 13
+    }
+   ],
+   "audio": null,
+   "arabicShare": 0.707,
+   "arabicMeasure": {
+    "arabicWords": 229,
+    "englishWords": 95,
+    "arabicSharePercent": 70.7,
+    "spokenWords": 324
+   }
   }
+ ],
+ "terms": [
+  {
+   "en": "testis",
+   "ar": "الخصية",
+   "simpleDefinition": "The male gonad, where spermatozoa are produced and testosterone is made.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "tunica albuginea",
+   "ar": "الغلالة البيضاء",
+   "simpleDefinition": "The tough connective tissue capsule of the testis, whose septa divide it into lobules.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "seminiferous tubules",
+   "ar": "الأنابيب المنوية",
+   "simpleDefinition": "The coiled closed loops inside each lobule where spermatozoa are produced.",
+   "confidence": "high",
+   "page": 3
+  },
+  {
+   "en": "germinal epithelium",
+   "ar": "الظهارة المنوية",
+   "simpleDefinition": "The stratified epithelium of four to eight layers that lines the tubule.",
+   "confidence": "high",
+   "page": 3
+  },
+  {
+   "en": "spermatogonium",
+   "ar": "الخلية المنوية الأم",
+   "simpleDefinition": "The germ cell that divides by mitosis and starts the spermatogenic line.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "primary spermatocyte",
+   "ar": "الخلية المنوية الأولية",
+   "simpleDefinition": "The diploid cell that enters the first meiotic division after a long prophase.",
+   "confidence": "high",
+   "page": 5
+  },
+  {
+   "en": "spermiogenesis",
+   "ar": "التشكل المنوي",
+   "simpleDefinition": "The reshaping of the haploid spermatid into a spermatozoon.",
+   "confidence": "high",
+   "page": 5
+  },
+  {
+   "en": "acrosome",
+   "ar": "الجسم الطرفي",
+   "simpleDefinition": "The Golgi-derived cap over the front of the sperm head that carries the enzymes of penetration.",
+   "confidence": "high",
+   "page": 6
+  },
+  {
+   "en": "axoneme",
+   "ar": "المحور",
+   "simpleDefinition": "The nine plus two microtubule core of the flagellum.",
+   "confidence": "high",
+   "page": 6
+  },
+  {
+   "en": "annulus",
+   "ar": "الحلقة",
+   "simpleDefinition": "The fibrous ring at the end of the middle piece that keeps the mitochondria in place.",
+   "confidence": "high",
+   "page": 6
+  },
+  {
+   "en": "Sertoli cell",
+   "ar": "خلية سيرتولي",
+   "simpleDefinition": "The tall supporting cell of the tubule that nourishes the germ cells and makes the barrier.",
+   "confidence": "high",
+   "page": 7
+  },
+  {
+   "en": "blood-testis barrier",
+   "ar": "الحاجز الدموي المنوي",
+   "simpleDefinition": "The tight junctions between Sertoli cells that separate the basal from the adluminal compartment.",
+   "confidence": "high",
+   "page": 8
+  },
+  {
+   "en": "Leydig cell",
+   "ar": "خلية ليدج",
+   "simpleDefinition": "The interstitial cell between the tubules that synthesises testosterone.",
+   "confidence": "high",
+   "page": 9
+  },
+  {
+   "en": "tubuli recti",
+   "ar": "الأنابيب المستقيمة",
+   "simpleDefinition": "The short straight segment lined by Sertoli cells only at the end of each tubule.",
+   "confidence": "high",
+   "page": 10
+  },
+  {
+   "en": "rete testis",
+   "ar": "شبكة الخصية",
+   "simpleDefinition": "The network of channels in the mediastinum that collects the tubules.",
+   "confidence": "high",
+   "page": 10
+  },
+  {
+   "en": "ductuli efferentes",
+   "ar": "القنيات الصادقة",
+   "simpleDefinition": "The ten to twelve tubules that connect the testis to the epididymis.",
+   "confidence": "high",
+   "page": 11
+  }
+ ],
+ "warnings": [
+  {
+   "page": 2,
+   "issue": "The sentence on the testis coverings runs 'a serous membrane, the tunica vaginalis and enclosed within a tough connective tissue covering called the tunica albuginea' with no comma before 'and enclosed', so it reads as if the serous membrane were both the tunica vaginalis and enclosed in the albuginea. The narration keeps the two coverings separate."
+  },
+  {
+   "page": 6,
+   "issue": "Slide spelling error: the figure labels its cross-section 'principle piece', while the pointer in the same figure and the text both say 'principal piece'. The narration says principal piece."
+  },
+  {
+   "page": 8,
+   "issue": "Slide typography: the first bullet opens 'Sertoli cells Support, protect, and provide nutrition' with a capital S in the middle of the sentence, and the barrier paragraph reads 'so, protect germ cells' where the sentence needs 'so protecting'. The narration reads both as ordinary sentences."
+  },
+  {
+   "page": 10,
+   "issue": "Two defects in the rete testis paragraph: it closes with an unmatched bracket in 'tissue of the mediastinum).', and 'A simple cuboidal or low columnar epithelium line the channels' needs 'lines'. A stray full stop also sits alone above the figure."
+  },
+  {
+   "page": 11,
+   "issue": "The micrograph labels are bare abbreviations with nothing on the slide to expand them: RT on the rete testis, DE on the ductuli efferentes and SM on the smooth muscle. The narration names each structure in full."
+  }
+ ],
+ "synthesis": {
+  "overview": "The testis is one organ doing two jobs in two compartments. Inside each seminiferous tubule the germ cells climb from the basal lamina to the lumen while Sertoli cells hold, feed and shield them; between the tubules the Leydig cells make testosterone. The lecture follows that climb stage by stage, then follows the sperm out through the straight tubules, the rete testis and the efferent ductules, reading each segment from its lining.",
+  "mindMap": "- Testis\n  - coverings: tunica vaginalis, tunica albuginea\n  - septa, two hundred and fifty lobules\n  - one to four seminiferous tubules per lobule\n- Tubule\n  - germinal epithelium, four to eight layers\n  - spermatogenic cells, Sertoli cells, basal lamina\n- Spermatogenic line\n  - Type A dark reserve, Type A pale multiplying, Type B entering meiosis\n  - primary spermatocyte, long prophase, diploid\n  - secondary spermatocyte, minutes, rarely seen\n  - spermatid, then spermiogenesis\n  - spermatozoon: head, neck, tail\n- Sperm tail\n  - middle piece: mitochondria, annulus\n  - principal piece: fibrous ribs\n  - end piece: axoneme only\n- Sertoli cell\n  - supports, feeds, phagocytoses residual bodies\n  - androgen-binding protein under FSH\n  - inhibin, anti-Mullerian hormone in fetal life\n  - tight junctions make the blood-testis barrier\n- Interstitium\n  - Leydig cells make testosterone\n  - myoid cells push fluid along\n- Exit\n  - tubuli recti, rete testis, ductuli efferentes, epididymis",
+  "glossary": [
+   {
+    "en": "testis",
+    "ar": "الخصية",
+    "simpleDefinition": "The male gonad, where spermatozoa are produced and testosterone is made.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "tunica albuginea",
+    "ar": "الغلالة البيضاء",
+    "simpleDefinition": "The tough capsule of the testis, whose septa divide it into lobules.",
+    "confidence": "high",
+    "pages": [
+     2,
+     3
+    ]
+   },
+   {
+    "en": "germinal epithelium",
+    "ar": "الظهارة المنوية",
+    "simpleDefinition": "The layered epithelium of the tubule, made of germ cells and Sertoli cells.",
+    "confidence": "high",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "en": "spermiogenesis",
+    "ar": "التشكل المنوي",
+    "simpleDefinition": "The reshaping of the spermatid into a spermatozoon without any division.",
+    "confidence": "high",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "en": "blood-testis barrier",
+    "ar": "الحاجز الدموي المنوي",
+    "simpleDefinition": "The tight junctions between Sertoli cells that shield the advanced germ cells.",
+    "confidence": "high",
+    "pages": [
+     7,
+     8
+    ]
+   },
+   {
+    "en": "androgen-binding protein",
+    "ar": "البروتين الرابط للأندروجين",
+    "simpleDefinition": "A Sertoli cell secretion that keeps testosterone concentrated inside the tubule.",
+    "confidence": "high",
+    "pages": [
+     8
+    ]
+   },
+   {
+    "en": "tubuli recti",
+    "ar": "الأنابيب المستقيمة",
+    "simpleDefinition": "The straight terminal segment of each tubule, lined by Sertoli cells only.",
+    "confidence": "high",
+    "pages": [
+     10
+    ]
+   },
+   {
+    "en": "rete testis",
+    "ar": "شبكة الخصية",
+    "simpleDefinition": "The collecting network in the mediastinum, lined by simple cuboidal or low columnar cells.",
+    "confidence": "high",
+    "pages": [
+     10,
+     11
+    ]
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "How many seminiferous tubules are there in one lobule?",
+    "back": "One to four, each a coiled closed loop draining to the rete testis.",
+    "page": 3
+   },
+   {
+    "front": "Which spermatogonium is the reserve stem cell?",
+    "back": "Type A dark, dividing at irregular intervals.",
+    "page": 4
+   },
+   {
+    "front": "Why are secondary spermatocytes rarely seen?",
+    "back": "Their second meiotic division takes minutes.",
+    "page": 5
+   },
+   {
+    "front": "What are the four events of spermiogenesis?",
+    "back": "Acrosome formation, nuclear condensation and elongation, flagellum development, loss of cytoplasm.",
+    "page": 5
+   },
+   {
+    "front": "What does the annulus do?",
+    "back": "It stops the mitochondria of the middle piece sliding into the principal piece.",
+    "page": 6
+   },
+   {
+    "front": "What percentage of tubule cells are Sertoli cells at maximal spermatogenesis?",
+    "back": "About ten percent.",
+    "page": 7
+   },
+   {
+    "front": "What separates the basal from the adluminal compartment?",
+    "back": "The tight junctions between Sertoli cells, the blood-testis barrier.",
+    "page": 8
+   },
+   {
+    "front": "Which hormone from Sertoli cells switches off FSH?",
+    "back": "Inhibin, by negative feedback on the pituitary.",
+    "page": 9
+   },
+   {
+    "front": "What lines the straight tubule?",
+    "back": "Sertoli cells only, with no germ cells, changing to simple cuboidal near its end.",
+    "page": 10
+   },
+   {
+    "front": "What do the non-ciliated cells of the efferent ductules do?",
+    "back": "They reabsorb part of the fluid made by the testis.",
+    "page": 11
+   }
+  ],
+  "mcqs": [
+   {
+    "question": "A section of the testis shows a tubule lined by one layer of cells with no germ cells, narrowing into a cuboidal lining. Which segment is this?",
+    "options": [
+     "Seminiferous tubule",
+     "Straight tubule",
+     "Rete testis",
+     "Efferent ductule"
+    ],
+    "correctIndex": 1,
+    "explanation": "The straight tubule is the abrupt transition at the end of the seminiferous tubule, lined by Sertoli cells only and turning cuboidal as it narrows.",
+    "page": 10
+   },
+   {
+    "question": "A drug blocks the tight junctions between Sertoli cells. Which consequence is most direct?",
+    "options": [
+     "Loss of testosterone synthesis",
+     "Loss of the barrier between basal and adluminal compartments",
+     "Failure of spermiogenesis only",
+     "Loss of cilia in the efferent ductules"
+    ],
+    "correctIndex": 1,
+    "explanation": "The barrier is made of those tight junctions, so the two compartments merge and the advanced germ cells lose their immune shield.",
+    "page": 8
+   },
+   {
+    "question": "Which cell is the most numerous germ cell in a normal histological section of the tubule?",
+    "options": [
+     "Type A dark spermatogonium",
+     "Secondary spermatocyte",
+     "Primary spermatocyte",
+     "Spermatid"
+    ],
+    "correctIndex": 2,
+    "explanation": "The primary spermatocyte spends ten days to two weeks in prophase, so it accumulates, while secondary spermatocytes divide within minutes.",
+    "page": 5
+   },
+   {
+    "question": "Which structure keeps the local androgen concentration high inside the tubule?",
+    "options": [
+     "Inhibin",
+     "Androgen-binding protein",
+     "Anti-Mullerian hormone",
+     "Fructose"
+    ],
+    "correctIndex": 1,
+    "explanation": "Androgen-binding protein, secreted by Sertoli cells under FSH, binds testosterone and dihydrotestosterone and holds them in the tubule.",
+    "page": 8
+   }
+  ],
+  "clinicalCase": {
+   "stem": "A man of thirty two is investigated for infertility. His testes are of normal size, his serum testosterone and FSH are normal, and a testicular biopsy shows seminiferous tubules with germ cells present in the basal compartment but very few spermatids near the lumen, with thickened tubular walls.",
+   "questions": [
+    {
+     "question": "Which part of the tubule is failing most obviously?",
+     "answer": "The adluminal compartment: the germ cells are present at the base but the later stages, spermatids, are scarce, so the fault lies where the advanced cells mature behind the barrier."
+    },
+    {
+     "question": "Why does normal testosterone not exclude a tubular problem?",
+     "answer": "Testosterone comes from the Leydig cells in the interstitium, which can be intact while the tubule itself fails, so the hormone level says nothing about spermatogenesis."
+    }
+   ],
+   "pages": [
+    8,
+    9
+   ],
+   "label": "Infertility with a normal hormone profile"
+  }
+ },
+ "coverage": {
+  "pages": [
+   {
+    "page": 1,
+    "status": "explained",
+    "sectionTitles": [
+     "الخطة، والأهداف، وأول نظرة على الخصية"
+    ]
+   },
+   {
+    "page": 2,
+    "status": "explained",
+    "sectionTitles": [
+     "المكونات الأربعة، وغلافا الخصية"
+    ]
+   },
+   {
+    "page": 3,
+    "status": "explained",
+    "sectionTitles": [
+     "ال lobules، وال seminiferous tubules، وال germinal epithelium"
+    ]
+   },
+   {
+    "page": 4,
+    "status": "explained",
+    "sectionTitles": [
+     "ال spermatogonia وأنواعها، والجسور السيتوبلازمية"
+    ]
+   },
+   {
+    "page": 5,
+    "status": "explained",
+    "sectionTitles": [
+     "من ال Type B لحد ال spermatid"
+    ]
+   },
+   {
+    "page": 6,
+    "status": "explained",
+    "sectionTitles": [
+     "ال neck وال middle piece، ومصدر طاقة الحركة"
+    ]
+   },
+   {
+    "page": 7,
+    "status": "explained",
+    "sectionTitles": [
+     "ال principal piece وال end piece، وخلايا Sertoli"
+    ]
+   },
+   {
+    "page": 8,
+    "status": "explained",
+    "sectionTitles": [
+     "ال blood-testis barrier والقسمين، وشغل Sertoli"
+    ]
+   },
+   {
+    "page": 9,
+    "status": "explained",
+    "sectionTitles": [
+     "ال inhibin و anti-Mullerian hormone، والأنسجة البينية"
+    ]
+   },
+   {
+    "page": 10,
+    "status": "explained",
+    "sectionTitles": [
+     "طريق الخروج: ال tubuli recti وال rete testis"
+    ]
+   },
+   {
+    "page": 11,
+    "status": "explained",
+    "sectionTitles": [
+     "ال rete testis في المقطع، وال ductuli efferentes"
+    ]
+   },
+   {
+    "page": 12,
+    "status": "explained",
+    "sectionTitles": [
+     "المراجع اللي المحاضرة مبنية عليها"
+    ]
+   },
+   {
+    "page": 13,
+    "status": "explained",
+    "sectionTitles": [
+     "الأسئلة اللي في آخر المحاضرة"
+    ]
+   }
+  ],
+  "explained": 13,
+  "warned": 5,
+  "missing": 0,
+  "clampedPages": 0,
+  "figureCheck": {
+   "checked": 9,
+   "missingLabels": []
+  },
+  "arabicGloss": {
+   "turns": 148,
+   "glossedTurns": 148,
+   "inBand": true
+  },
+  "arabicShare": 0.789,
+  "arabicMeasure": {
+   "arabicWords": 2341,
+   "englishWords": 626,
+   "arabicSharePercent": 78.9,
+   "spokenWords": 2967,
+   "estimatedMinutes": 19.8,
+   "method": "token count: Arabic-script words against Latin-script words"
+  }
+ }
 }

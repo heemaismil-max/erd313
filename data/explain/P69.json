@@ -1,842 +1,1383 @@
 {
-  "schemaVersion": "1.0",
-  "lecture": {
-    "id": "P69",
-    "title": "Female sex hormones",
-    "subject": "Pharmacology",
-    "sourceFile": "9 slide images from slides/P69",
-    "sourceKind": "images",
-    "pages": 9,
-    "sha256": "6ccf644ca666ccdd28fa65dfc82c40145a1773d128f9e3444d8cc681c8a6c9bf",
-    "mode": "mastery",
-    "language": "en"
+ "schemaVersion": "2.0",
+ "lecture": {
+  "id": "P69",
+  "title": "Female sex hormones",
+  "subject": "Pharmacology",
+  "sourceFile": "9 slide images from assets/P69",
+  "sourceKind": "images",
+  "pages": 9,
+  "sha256": "6ccf644ca666ccdd28fa65dfc82c40145a1773d128f9e3444d8cc681c8a6c9bf",
+  "mode": "mastery",
+  "format": "dialogue",
+  "language": "en-ar",
+  "doctor": "Dr. Marwa Abdel-Raheim Ahmed",
+  "number": 69
+ },
+ "generated": {
+  "provider": "instinct",
+  "model": "bilingual-writer",
+  "promptVersions": {
+   "explain": "explain.v13.md",
+   "synthesize": "synthesize.v1.md"
   },
-  "generated": {
-    "provider": "gemini",
-    "model": "gemini-3.5-flash-lite",
-    "promptVersions": {
-      "explain": "explain.v6.md",
-      "synthesize": "synthesize.v1.md"
-    },
-    "finishedAt": "2026-12-27T08:44:17.276Z",
-    "requests": 3,
-    "usage": {
-      "inputTokens": 4750,
-      "outputTokens": 3970,
-      "thoughtTokens": 0
-    }
-  },
-  "sections": [
-    {
-      "title": "Introduction to Sex Hormones and Natural & Synthetic Estrogens",
-      "pages": [
-        1
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "Estrogens, [[androgens]], and [[progesterone]] are steroid sex hormones produced primarily by the gonads (ovaries in females, testes in males) using [[cholesterol]] as a common biochemical precursor. These hormones are essential for conception, embryonic maturation, and the development of both primary and secondary sexual characteristics during puberty."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Natural estrogens include [[estradiol]] (E2), which is the most potent estrogen produced by the ovary and the principal circulating estrogen in premenopausal women. [[Estrone]] (E1) serves as both a precursor and a metabolite of estradiol with lesser potency; it is the primary circulating estrogen after [[menopause]], generated mainly from the conversion of [[dehydroepiandrosterone]] in adipose tissue. [[Estriol]] (E3) is another less potent metabolite of estradiol produced in significant amounts by the placenta during pregnancy."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Synthetic estrogens include [[ethinyl estradiol]], [[mestranol]], and [[diethylstilbestrol]]. These compounds undergo less [[first-pass metabolism]] than natural estrogens, making them highly effective when administered orally at significantly lower doses."
-        }
-      ],
-      "keyPoints": [
-        "Sex hormones are synthesized from cholesterol by the gonads and are vital for reproduction and sexual maturation.",
-        "Estradiol (E2) is the most potent natural estrogen in premenopausal women.",
-        "Estrone (E1) is the primary estrogen postmenopause, formed from dehydroepiandrosterone in fat tissue.",
-        "Estriol (E3) is produced in large quantities by the placenta during pregnancy.",
-        "Synthetic estrogens like ethinyl estradiol resist first-pass metabolism, allowing effective oral dosing at lower amounts."
-      ],
-      "questions": [
-        {
-          "question": "Which natural estrogen is the most potent and serves as the principal estrogen in premenopausal women?",
-          "answer": "Estradiol (E2).",
-          "page": 1
-        },
-        {
-          "question": "Where is estrone (E1) mainly generated in postmenopausal women?",
-          "answer": "From the conversion of dehydroepiandrosterone in adipose tissue.",
-          "page": 1
-        }
-      ]
-    },
-    {
-      "title": "Mechanism of Action and Pharmacokinetics of Estrogens",
-      "pages": [
-        2
-      ],
-      "blocks": [
-        {
-          "type": "mechanism",
-          "markdown": "In the genomic mechanism, circulating estrogens dissociate from [[Sex hormone-binding globulin (SHBG)]], cross the cell membrane, and bind to [[estrogen receptor (ER)]] isoforms (alpha and beta) located predominantly in the nucleus, where they are normally stabilized by heat shock proteins like [[Hsp90]]. Hormone binding alters receptor conformation, releases the stabilizing proteins, and causes the receptors to form homodimers or heterodimers (ERalpha-ERalpha, ERbeta-ERbeta, or ERalpha-ERbeta). These dimers bind to specific [[estrogen response elements (EREs)]] on regulatory regions of target genes to modulate transcription and subsequent protein synthesis."
-        },
-        {
-          "type": "mechanism",
-          "markdown": "Non-genomic mechanisms mediate rapid effects—such as granulosa cell calcium uptake and increased uterine blood flow—without immediate gene activation. This occurs through cell-surface estrogen receptors acting via G-protein coupled pathways to mobilize intracellular calcium, stimulate [[adenylate cyclase]] and [[cyclic adenosine monophosphate (cAMP)]] production, activate kinases, open ion channels, and trigger the [[phosphoinositol 3-kinase signaling pathway]]. Additionally, they increase endothelial formation and release of [[nitric oxide]] and [[prostacyclin]], leading to coronary artery dilation."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Pharmacokinetically, natural estrogens and their derivatives are readily absorbed through the gastrointestinal tract, skin, and mucous membranes. Orally administered estradiol undergoes rapid hepatic microsomal first-pass metabolism but remains clinically effective. Alternative routes like transdermal patches, topical gels or sprays, intravaginal preparations, and injections bypass this hepatic degradation."
-        }
-      ],
-      "keyPoints": [
-        "Genomic mechanism involves nuclear estrogen receptors forming dimers and binding to EREs to regulate gene transcription.",
-        "Non-genomic mechanism involves cell-surface receptors activating second messengers, kinases, and endothelial nitric oxide release for rapid vascular effects.",
-        "Orally administered estradiol undergoes hepatic first-pass metabolism, which can be bypassed via transdermal, topical, vaginal, or injectable routes."
-      ],
-      "questions": [
-        {
-          "question": "What protein stabilizes unliganded nuclear estrogen receptors?",
-          "answer": "Heat shock proteins, predominantly Hsp90.",
-          "page": 2
-        },
-        {
-          "question": "How do non-genomic estrogen effects dilate coronary arteries?",
-          "answer": "By increasing the formation and release of nitric oxide and prostacyclin in endothelial cells.",
-          "page": 2
-        }
-      ]
-    },
-    {
-      "title": "Pharmacokinetics (Cont.), Therapeutic Uses, and Estrogen Deficiency",
-      "pages": [
-        3,
-        4
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "In the circulation, estradiol binds strongly to [[alpha 2 globulin (SHBG)]] and with lower affinity to [[albumin]]. Synthetic estrogens like ethinyl estradiol and mestranol are fat-soluble, stored in [[adipose tissue]], slowly released, and exhibit prolonged action and higher potency compared to natural forms. Estradiol is metabolized by the liver into estrone, estriol, and hydroxylated/conjugated metabolites excreted in the bile. Conjugates may be hydrolyzed in the intestine and reabsorbed via [[enterohepatic circulation]]. Small amounts are also excreted in breast milk. In hepatic failure, impaired metabolism raises serum estrogen levels, causing feminization in males or estrogen excess signs in females."
-        },
-        {
-          "type": "clinical",
-          "markdown": "Therapeutic uses of estrogens include: 1) [[Contraception]]: Combined with [[progestins]] via oral, transdermal, or vaginal routes. 2) [[Postmenopausal hormonal therapy (HT)]]: Used at the lowest effective dose for the shortest duration to treat vasomotor symptoms ('hot flashes') and urogenital atrophy (vaginal dryness). For women with an intact uterus, a progestin must be added to prevent [[endometrial carcinoma]] caused by unopposed estrogen; women who have had a [[hysterectomy]] can use estrogen alone. 3) [[Estrogen deficiency]]: Used for primary hypogonadism in young women (ages 11-13) mimicking cyclic patterns with progestins to stimulate secondary sexual characteristics, and for replacement therapy in premature or surgical menopause."
-        },
-        {
-          "type": "clinical",
-          "markdown": "Adverse effects of estrogens include nausea, breast tenderness, increased risk of [[thromboembolic events]], [[myocardial infarction]], stroke, breast cancer, and endometrial cancer (if used without a progestin). Estrogen therapy is also a major cause of postmenopausal uterine bleeding, hyperpigmentation, fluid retention, [[hypertension]], migraine headaches, [[cholestasis]], gallbladder disease, and impaired glycemic hemostasis."
-        }
-      ],
-      "keyPoints": [
-        "Synthetic estrogens are stored in adipose tissue, providing prolonged action and higher potency.",
-        "Hepatic disease impairs estrogen metabolism, leading to elevated hormone levels and clinical signs of toxicity or feminization.",
-        "HT for menopausal symptoms requires adding a progestin in women with an intact uterus to prevent endometrial cancer.",
-        "Major adverse effects include thromboembolism, myocardial infarction, endometrial hyperplasia/cancer, and gall bladder disease."
-      ],
-      "questions": [
-        {
-          "question": "Why must a progestin always be added to estrogen therapy in postmenopausal women with an intact uterus?",
-          "answer": "To reduce the risk of endometrial carcinoma associated with unopposed estrogen.",
-          "page": 4
-        },
-        {
-          "question": "What is the primary indication for postmenopausal hormonal therapy?",
-          "answer": "Menopausal symptoms such as vasomotor instability ('hot flashes') and urogenital atrophy.",
-          "page": 3
-        }
-      ]
-    },
-    {
-      "title": "Contraindications and Selective Estrogen-Receptor Modulators (SERMs)",
-      "pages": [
-        5
-      ],
-      "blocks": [
-        {
-          "type": "clinical",
-          "markdown": "Contraindications for estrogen therapy include estrogen-dependent neoplasms (e.g., carcinoma of the endometrium or breast), undiagnosed genital bleeding, active liver disease, history of [[thromboembolic disorder]], and heavy smoking."
-        },
-        {
-          "type": "explanation",
-          "markdown": "[[Selective estrogen-receptor modulators (SERMs)]] are compounds that display tissue-selective agonist or antagonist activities toward estrogen receptors. This category includes [[tamoxifen]] and [[raloxifene]]."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Tamoxifen exhibits antiestrogenic activity in breast tissue, inhibiting human breast cancer cell proliferation and reducing tumor size. Conversely, it acts as an estrogen agonist in bones (providing an anti-resorptive effect) and endometrial cells (causing proliferation and thickening). It also decreases total cholesterol and [[LDL]], though it does not increase [[HDL]]. Clinically, tamoxifen is used for treating metastatic breast cancer (reducing recurrence by 50% and death by 27% over five years), as adjuvant therapy following mastectomy or radiation, and as prophylactic therapy in high-risk patients. Adverse effects include [[hot flashes]], nausea, increased risk of deep vein thrombosis, [[pulmonary embolism]], and menstrual irregularities."
-        }
-      ],
-      "keyPoints": [
-        "Estrogens are contraindicated in estrogen-dependent cancers, undiagnosed bleeding, liver disease, active thromboembolism, and heavy smoking.",
-        "SERMs like tamoxifen act as tissue-specific agonists or antagonists.",
-        "Tamoxifen is an antiestrogen in the breast (treating and preventing cancer) but an agonist in bone (preventing resorption) and the endometrium (causing thickening).",
-        "Adverse effects of tamoxifen include hot flashes, thromboembolic events (DVT, pulmonary embolism), and endometrial proliferation."
-      ],
-      "questions": [
-        {
-          "question": "What are the primary tissue-specific actions of tamoxifen on the breast versus the bone?",
-          "answer": "Tamoxifen acts as an antagonist in breast tissue (inhibiting cancer cell proliferation) and as an agonist in bone (providing an anti-resorptive effect).",
-          "page": 5
-        },
-        {
-          "question": "What are the key clinical uses of tamoxifen?",
-          "answer": "Treatment of metastatic breast cancer, adjuvant therapy following mastectomy or radiation, and prophylactic therapy in high-risk patients.",
-          "page": 5
-        }
-      ]
-    },
-    {
-      "title": "Raloxifene and Clomiphene",
-      "pages": [
-        6
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "[[Raloxifene]] is a second-generation [[SERM]] (Selective Estrogen Receptor Modulator) related to [[tamoxifen]]. It acts as an estrogen agonist in bone, leading to decreased bone resorption, increased bone density, and decreased vertebral fractures. Unlike estrogen and tamoxifen, raloxifene does not stimulate the growth of the endometrium and therefore does not predispose to endometrial cancer. Additionally, raloxifene lowers serum total cholesterol and LDL. Its clinical uses include prophylactic therapy to reduce breast cancer risk in high-risk patients, and the prevention and treatment of osteoporosis in postmenopausal women (although bisphosphonates are preferred). Adverse effects include hot flashes and leg cramps, as well as an increased risk of deep vein thrombosis ([[DVT]]) and pulmonary embolism ([[PE]]). Women with a past or active history of venous thromboembolic events must not take it. Co-administration with [[cholestyramine]] reduces its absorption and they should not be taken together. Raloxifene also causes a 10% drop in prothrombin time in patients taking [[warfarin]], so prothrombin time must be monitored."
-        },
-        {
-          "type": "explanation",
-          "markdown": "[[Clomiphene]] blocks the feedback inhibitory influence of estrogens on the hypothalamus, causing a surge of gonadotropin releasing hormone ([[GnRH]]) and gonadotropins, which leads to stimulation of ovulation. It is used successfully to treat infertility associated with anovulatory cycles, but is of no value in patients with ovarian or pituitary failure. Adverse effects include headache, nausea, vasomotor flushes, visual disturbances, and ovarian enlargement. Clomiphene increases the risk of multiple births, usually twins."
-        }
-      ],
-      "keyPoints": [
-        "Raloxifene is a second-generation SERM acting as an estrogen agonist in bone and lowering cholesterol.",
-        "Raloxifene does not stimulate the endometrium, avoiding endometrial hyperplasia.",
-        "Raloxifene increases DVT and PE risk and interacts with cholestyramine and warfarin.",
-        "Clomiphene blocks hypothalamic estrogen feedback, surging gonadotropins to induce ovulation.",
-        "Clomiphene is useless in ovarian or pituitary failure and increases the risk of multiple births."
-      ],
-      "questions": [
-        {
-          "question": "Why does raloxifene not cause endometrial hyperplasia unlike tamoxifen?",
-          "answer": "Raloxifene does not act as an estrogen agonist in the endometrium; it does not stimulate endometrial growth.",
-          "page": 6
-        },
-        {
-          "question": "What is the primary mechanism of action of clomiphene?",
-          "answer": "It blocks the feedback inhibitory influence of estrogens on the hypothalamus, leading to a surge of GnRH and gonadotropins.",
-          "page": 6
-        }
-      ]
-    },
-    {
-      "title": "Progestins: Classification and Physiology",
-      "pages": [
-        7
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "[[Progesterone]], the natural progestin, is produced in response to [[LH]] by females (secreted by the corpus luteum primarily during the second half of the menstrual cycle, and by the placenta) and by males (secreted by the testes). It is also synthesized by the adrenal cortex in both sexes. Synthetic [[progestins]] include [[medroxyprogesterone]], [[norethindrone]], [[norethynodrel]], [[norgestrel]], [[levonorgestrel]], [[norgestimate]], and [[drospirenone]]. Most synthetic progestins used in oral contraceptives (like norethindrone, norgestrel, and levonorgestrel) are derived from [[19-nortestosterone]] and possess some androgenic activity because of their structural similarity to testosterone. Medroxyprogesterone acetate is an injectable contraceptive and a common progestin component of postmenopausal hormonal therapy."
-        },
-        {
-          "type": "mechanism",
-          "markdown": "In females, progesterone promotes the development of a secretory endometrium that can accommodate implantation of a newly forming embryo. High levels of progesterone released by the corpus luteum during the luteal phase inhibit gonadotropin production and prevent further ovulation. If conception takes place, progesterone continues to be secreted, maintaining the endometrium. If conception does not occur, the corpus luteum regresses, progesterone release ceases abruptly, and the decline in progesterone stimulates menstruation."
-        }
-      ],
-      "keyPoints": [
-        "Progesterone is produced by the corpus luteum, placenta, testes, and adrenal cortex.",
-        "Synthetic progestins include medroxyprogesterone, norethindrone, levonorgestrel, and others.",
-        "19-nortestosterone derivatives possess androgenic activity due to structural similarity to testosterone.",
-        "Progesterone develops secretory endometrium and inhibits ovulation; its withdrawal causes menstruation."
-      ],
-      "questions": [
-        {
-          "question": "Where is natural progesterone primarily secreted during the second half of the menstrual cycle in females?",
-          "answer": "By the corpus luteum.",
-          "page": 7
-        }
-      ]
-    },
-    {
-      "title": "Progestins: Mechanism, Pharmacokinetics, and Uses",
-      "pages": [
-        8
-      ],
-      "blocks": [
-        {
-          "type": "mechanism",
-          "markdown": "Progestins enter the cell and bind to progesterone receptors. The ligand-receptor complex binds to a progesterone response element ([[PRE]]) as a dimer to activate gene transcription."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Micronized progesterone is rapidly absorbed orally, has a short plasma half-life, is metabolized by the liver, and its metabolites are excreted primarily in the urine. Synthetic progestins are less rapidly metabolized. Oral medroxyprogesterone acetate has a half-life of 16 to 30 hours. When injected intramuscularly or subcutaneously, its half-life reaches 40 to 50 days, providing contraception for approximately 3 months. Other progestins have half-lives of 7 to 30 hours, allowing once-daily dosing."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Therapeutic uses of progestins include menopausal hormone therapy ([[HT]]) in combination with estrogens, contraception (alone or combined), control of heavy menstrual bleeding, treatment of dysmenorrhea, management of endometriosis and infertility, diagnosis of amenorrhea, and stimulation of appetite."
-        },
-        {
-          "type": "explanation",
-          "markdown": "Major adverse effects of progestins include headache, depression, weight gain, and changes in libido. Progestins derived from 19-nortestosterone (norethindrone and levonorgestrel) possess androgenic activity and can cause acne and hirsutism. Less androgenic progestins like [[drospirenone]] may be preferred in women with acne."
-        }
-      ],
-      "keyPoints": [
-        "Progestins bind intracellular receptors and interact with PRE to activate gene transcription as dimers.",
-        "Injectable medroxyprogesterone acetate lasts for approximately 3 months due to a 40-50 day half-life.",
-        "Progestins are used for contraception, hormone therapy, bleeding control, endometriosis, and appetite stimulation.",
-        "19-nortestosterone derivatives cause acne and hirsutism; drospirenone is less androgenic."
-      ],
-      "questions": [
-        {
-          "question": "What accounts for the acne and hirsutism caused by certain progestins?",
-          "answer": "Their derivation from 19-nortestosterone, giving them structural similarity to testosterone and inherent androgenic activity.",
-          "page": 8
-        }
-      ]
-    },
-    {
-      "title": "Anti-progestins",
-      "pages": [
-        9
-      ],
-      "blocks": [
-        {
-          "type": "explanation",
-          "markdown": "[[Mifepristone]] is a progesterone antagonist that blocks both progesterone and glucocorticoid receptors. Its therapeutic uses include: (i) termination of early pregnancy, usually combined with prostaglandins like [[misoprostol]] (a prostaglandin analogue that induces uterine contraction); (ii) treatment of excess adrenal cortical secretion and [[Cushing's syndrome]]; (iii) investigation as an oral contraceptive and emergency contraceptive agent. Major adverse effects include abdominal pain, uterine bleeding, and the possibility of incomplete termination of pregnancy. However, oral or intravaginal administration of misoprostol after a single oral dose of mifepristone effectively terminates gestation."
-        }
-      ],
-      "keyPoints": [
-        "Mifepristone is a progesterone and glucocorticoid receptor antagonist.",
-        "It is used for early pregnancy termination in combination with misoprostol.",
-        "Mifepristone is also used to treat excess adrenal cortical secretion and Cushing's syndrome.",
-        "Adverse effects include abdominal pain, uterine bleeding, and incomplete termination risk."
-      ],
-      "questions": [
-        {
-          "question": "What is the role of misoprostol when given with mifepristone?",
-          "answer": "It is a prostaglandin analogue that induces uterine contraction to effectively terminate gestation following a single oral dose of mifepristone.",
-          "page": 9
-        }
-      ]
-    }
-  ],
-  "terms": [
-    {
-      "en": "Clomiphene",
-      "ar": "كلوميفين",
-      "simpleDefinition": "Estrogen receptor antagonist in the hypothalamus that stimulates ovulation by increasing gonadotropins.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "Estradiol",
-      "ar": "إستراديول",
-      "simpleDefinition": "The most potent natural estrogen produced by the ovaries.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Estriol",
-      "ar": "إستريول",
-      "simpleDefinition": "A weak estrogen produced in large quantities by the placenta during pregnancy.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Estrone",
-      "ar": "إسترون",
-      "simpleDefinition": "A less potent estrogen that is the primary circulating form after menopause.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Ethinyl estradiol",
-      "ar": "إيثينيل إستراديول",
-      "simpleDefinition": "A synthetic estrogen resistant to first-pass metabolism, used in oral contraceptives.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Medroxyprogesterone",
-      "ar": "ميدروكسي بروجسترون",
-      "simpleDefinition": "Synthetic progestin used in oral contraceptives, injections, and hormone therapy.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "Mifepristone",
-      "ar": "ميفبريستون",
-      "simpleDefinition": "Progesterone and glucocorticoid receptor antagonist used for medical termination of pregnancy.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "Misoprostol",
-      "ar": "ميزوبروستول",
-      "simpleDefinition": "Prostaglandin analogue used alongside mifepristone to induce uterine contractions.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "Progesterone",
-      "ar": "بروجسترون",
-      "simpleDefinition": "Natural female sex hormone preparing the endometrium for implantation.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "Raloxifene",
-      "ar": "رالوكسيفين",
-      "simpleDefinition": "Second-generation SERM that acts as an estrogen agonist in bone and lowers cholesterol.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "Selective estrogen-receptor modulators (SERMs)",
-      "ar": "معدلو مستقبلات الإستروجين الانتقائية",
-      "simpleDefinition": "Compounds that act as estrogen agonists in some tissues and antagonists in others.",
-      "confidence": "high",
-      "page": 5
-    },
-    {
-      "en": "Sex hormone-binding globulin (SHBG)",
-      "ar": "الجوبيولين الرابط للهرمونات الجنسية",
-      "simpleDefinition": "A plasma protein that binds circulating sex hormones and transports them.",
-      "confidence": "high",
-      "page": 1
-    },
-    {
-      "en": "Tamoxifen",
-      "ar": "تاموكسيفين",
-      "simpleDefinition": "A SERM used in breast cancer treatment and prevention with antagonist action in the breast and agonist action in bone and uterus.",
-      "confidence": "high",
-      "page": 5
-    }
-  ],
-  "warnings": [
-    {
-      "page": 3,
-      "issue": "The text contains a typographical error ('feminiztin') which has been transcribed faithfully as found in the lecture slide."
-    },
-    {
-      "page": 5,
-      "issue": "The text features unusual hyphenation spacing in contraindications ('with—or at high risk for—carcinoma'), preserved as presented in the lecture."
-    }
-  ],
-  "synthesis": {
-    "overview": "This lecture covers the pharmacology and physiology of female sex hormones, detailing natural and synthetic estrogens and progestins, their mechanisms of action (genomic and non-genomic), pharmacokinetics, and therapeutic applications such as contraception and menopausal hormone therapy. It also discusses selective estrogen-receptor modulators (SERMs) like tamoxifen and raloxifene, ovulation induction with clomiphene, and anti-progestins like mifepristone.",
-    "mindMap": "- Female Sex Hormones\n  - Estrogens\n    - Natural Estrogens\n      - Estradiol (E2): Most potent premenopausal estrogen\n      - Estrone (E1): Primary postmenopausal estrogen from adipose tissue\n      - Estriol (E3): Placental metabolite during pregnancy\n    - Synthetic Estrogens\n      - Ethinyl estradiol, mestranol, diethylstilbestrol\n      - High oral efficacy, lower first-pass degradation\n    - Mechanisms of Action\n      - Genomic: Nuclear ER dimers binding to EREs\n      - Non-genomic: Cell-surface receptors, second messengers, endothelial NO release\n    - Clinical Uses & Adverse Effects\n      - Contraception and Menopausal HT (add progestin if intact uterus)\n      - Risks: Thromboembolism, myocardial infarction, endometrial cancer\n  - Selective Estrogen-Receptor Modulators (SERMs)\n    - Tamoxifen: Breast antagonist, bone/endometrium agonist\n    - Raloxifene: Bone agonist, lowers cholesterol, does not stimulate endometrium\n    - Clomiphene: Hypothalamic estrogen antagonist, induces ovulation\n  - Progestins\n    - Progesterone and synthetic variants (e.g., medroxyprogesterone, levonorgestrel)\n    - 19-nortestosterone derivatives possess androgenic activity\n    - Uses: Endometrial secretory transformation, contraception, HT\n  - Anti-progestins\n    - Mifepristone: Progesterone/glucocorticoid receptor antagonist used with misoprostol for pregnancy termination",
-    "glossary": [
-      {
-        "en": "Estradiol",
-        "ar": "إستراديول",
-        "simpleDefinition": "The most potent natural estrogen produced by the ovaries.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "Estrone",
-        "ar": "إسترون",
-        "simpleDefinition": "A less potent estrogen that is the primary circulating form after menopause.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "Estriol",
-        "ar": "إستريول",
-        "simpleDefinition": "A weak estrogen produced in large quantities by the placenta during pregnancy.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "Ethinyl estradiol",
-        "ar": "إيثينيل إستراديول",
-        "simpleDefinition": "A synthetic estrogen resistant to first-pass metabolism, used in oral contraceptives.",
-        "confidence": "high",
-        "pages": [
-          1
-        ]
-      },
-      {
-        "en": "Sex hormone-binding globulin (SHBG)",
-        "ar": "الجوبيولين الرابط للهرمونات الجنسية",
-        "simpleDefinition": "A plasma protein that binds circulating sex hormones and transports them.",
-        "confidence": "high",
-        "pages": [
-          1,
-          2,
-          3
-        ]
-      },
-      {
-        "en": "Selective estrogen-receptor modulators (SERMs)",
-        "ar": "معدلو مستقبلات الإستروجين الانتقائية",
-        "simpleDefinition": "Compounds that act as estrogen agonists in some tissues and antagonists in others.",
-        "confidence": "high",
-        "pages": [
-          5,
-          6
-        ]
-      },
-      {
-        "en": "Tamoxifen",
-        "ar": "تاموكسيفين",
-        "simpleDefinition": "A SERM used in breast cancer treatment and prevention with antagonist action in the breast and agonist action in bone and uterus.",
-        "confidence": "high",
-        "pages": [
-          5
-        ]
-      },
-      {
-        "en": "Raloxifene",
-        "ar": "رالوكسيفين",
-        "simpleDefinition": "Second-generation SERM that acts as an estrogen agonist in bone and lowers cholesterol.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "Clomiphene",
-        "ar": "كلوميفين",
-        "simpleDefinition": "Estrogen receptor antagonist in the hypothalamus that stimulates ovulation by increasing gonadotropins.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "Progesterone",
-        "ar": "بروجسترون",
-        "simpleDefinition": "Natural female sex hormone preparing the endometrium for implantation.",
-        "confidence": "high",
-        "pages": [
-          7,
-          8
-        ]
-      },
-      {
-        "en": "Medroxyprogesterone",
-        "ar": "ميدروكسي بروجسترون",
-        "simpleDefinition": "Synthetic progestin used in oral contraceptives, injections, and hormone therapy.",
-        "confidence": "high",
-        "pages": [
-          7,
-          8
-        ]
-      },
-      {
-        "en": "Mifepristone",
-        "ar": "ميفبريستون",
-        "simpleDefinition": "Progesterone and glucocorticoid receptor antagonist used for medical termination of pregnancy.",
-        "confidence": "high",
-        "pages": [
-          9
-        ]
-      },
-      {
-        "en": "Misoprostol",
-        "ar": "ميزوبروستول",
-        "simpleDefinition": "Prostaglandin analogue used alongside mifepristone to induce uterine contractions.",
-        "confidence": "high",
-        "pages": [
-          9
-        ]
-      }
-    ],
-    "flashcards": [
-      {
-        "front": "What is the primary natural estrogen in premenopausal women?",
-        "back": "Estradiol (E2).",
-        "page": 1
-      },
-      {
-        "front": "Where is estrone (E1) mainly generated postmenopause?",
-        "back": "From the conversion of dehydroepiandrosterone in adipose tissue.",
-        "page": 1
-      },
-      {
-        "front": "What protein stabilizes unliganded nuclear estrogen receptors in the cell?",
-        "back": "Heat shock proteins, predominantly Hsp90.",
-        "page": 2
-      },
-      {
-        "front": "How do non-genomic estrogen pathways cause rapid coronary artery dilation?",
-        "back": "By increasing the formation and release of nitric oxide and prostacyclin in endothelial cells.",
-        "page": 2
-      },
-      {
-        "front": "Why must a progestin be added to estrogen therapy in postmenopausal women with an intact uterus?",
-        "back": "To prevent endometrial carcinoma caused by unopposed estrogen.",
-        "page": 3
-      },
-      {
-        "front": "What are major contraindications for estrogen therapy?",
-        "back": "Estrogen-dependent neoplasms, undiagnosed genital bleeding, active liver disease, history of thromboembolic disorder, and heavy smoking.",
-        "page": 5
-      },
-      {
-        "front": "What is the tissue-specific profile of tamoxifen in the breast versus bone and endometrium?",
-        "back": "It is an antagonist in breast tissue (inhibiting cancer) but an agonist in bone (preventing resorption) and the endometrium (causing proliferation).",
-        "page": 5
-      },
-      {
-        "front": "How does raloxifene differ from tamoxifen regarding the endometrium?",
-        "back": "Raloxifene does not stimulate the growth of the endometrium and does not cause endometrial cancer.",
-        "page": 6
-      },
-      {
-        "front": "What drug interaction occurs when raloxifene is co-administered with cholestyramine?",
-        "back": "Cholestyramine reduces the absorption of raloxifene; they should not be taken together.",
-        "page": 6
-      },
-      {
-        "front": "What is the primary mechanism of action of clomiphene?",
-        "back": "It blocks the feedback inhibitory influence of estrogens on the hypothalamus, leading to a surge of GnRH and gonadotropins.",
-        "page": 6
-      },
-      {
-        "front": "Where is natural progesterone primarily secreted during the second half of the menstrual cycle?",
-        "back": "By the corpus luteum.",
-        "page": 7
-      },
-      {
-        "front": "Why do progestins derived from 19-nortestosterone often cause acne and hirsutism?",
-        "back": "Because their structural similarity to testosterone gives them inherent androgenic activity.",
-        "page": 8
-      },
-      {
-        "front": "What is the duration of contraception provided by a single intramuscular or subcutaneous injection of medroxyprogesterone acetate?",
-        "back": "Approximately 3 months (due to a 40-50 day half-life).",
-        "page": 8
-      },
-      {
-        "front": "What is the dual receptor antagonism of mifepristone?",
-        "back": "It antagonizes both progesterone and glucocorticoid receptors.",
-        "page": 9
-      },
-      {
-        "front": "What is the function of misoprostol when used with mifepristone?",
-        "back": "It is a prostaglandin analogue that induces uterine contractions to terminate early pregnancy.",
-        "page": 9
-      }
-    ],
-    "mcqs": [
-      {
-        "question": "A 52-year-old postmenopausal woman with an intact uterus requests hormone therapy for severe hot flashes. Which of the following regimens is mandatory to minimize serious adverse uterine effects?",
-        "options": [
-          "Estrogen alone via transdermal patch",
-          "Estrogen combined with a progestin",
-          "Raloxifene monotherapy",
-          "High-dose ethinyl estradiol alone"
-        ],
-        "correctIndex": 1,
-        "explanation": "In women with an intact uterus, estrogen therapy must be combined with a progestin to prevent endometrial carcinoma caused by unopposed estrogen proliferation.",
-        "page": 3
-      },
-      {
-        "question": "A premenopausal woman is treated with tamoxifen for breast cancer adjuvant therapy. Which of the following pharmacological actions does tamoxifen exhibit in bone tissue?",
-        "options": [
-          "Antagonist leading to bone resorption",
-          "Agonist providing an anti-resorptive effect",
-          "Neutral effect with no bone density change",
-          "Direct inhibition of osteocyte apoptosis"
-        ],
-        "correctIndex": 1,
-        "explanation": "Tamoxifen acts as a tissue-specific estrogen antagonist in the breast, but functions as an estrogen agonist in bone, providing an anti-resorptive effect.",
-        "page": 5
-      },
-      {
-        "question": "A patient taking warfarin for a history of deep vein thrombosis is prescribed raloxifene for osteoporosis prevention. What specific monitoring parameter requires caution?",
-        "options": [
-          "Serum potassium levels for hyperkalemia",
-          "Prothrombin time, as raloxifene can cause a 10% drop",
-          "Platelet count due to severe thrombocytopenia",
-          "Direct bilirubin for acute cholestatic jaundice"
-        ],
-        "correctIndex": 1,
-        "explanation": "Raloxifene causes a 10% drop in prothrombin time in patients taking warfarin, necessitating close monitoring.",
-        "page": 6
-      },
-      {
-        "question": "An infertile woman with normal pituitary and ovarian function presents with anovulatory cycles. Which drug should be selected to induce ovulation by blocking hypothalamic estrogen feedback?",
-        "options": [
-          "Mifepristone",
-          "Clomiphene",
-          "Tamoxifen",
-          "Medroxyprogesterone"
-        ],
-        "correctIndex": 1,
-        "explanation": "Clomiphene blocks hypothalamic estrogen feedback, triggering a surge of GnRH and gonadotropins to induce ovulation in anovulatory patients.",
-        "page": 6
-      },
-      {
-        "question": "Which of the following synthetic progestins is derived from 19-nortestosterone and is most likely to exhibit androgenic side effects such as acne and hirsutism?",
-        "options": [
-          "Drospirenone",
-          "Medroxyprogesterone acetate",
-          "Levonorgestrel",
-          "Micronized progesterone"
-        ],
-        "correctIndex": 2,
-        "explanation": "Progestins derived from 19-nortestosterone, such as levonorgestrel and norethindrone, possess inherent androgenic activity due to their structural similarity to testosterone.",
-        "page": 8
-      },
-      {
-        "question": "A patient undergoes medical termination of early pregnancy using mifepristone. Why is misoprostol routinely administered following the mifepristone dose?",
-        "options": [
-          "To neutralize glucocorticoid receptor blockade",
-          "To act as a prostaglandin analogue inducing uterine contractions",
-          "To prevent severe maternal hypotension",
-          "To reverse hepatic first-pass metabolism"
-        ],
-        "correctIndex": 1,
-        "explanation": "Misoprostol is a prostaglandin analogue that induces uterine contractions, facilitating complete gestation termination after mifepristone sensitization.",
-        "page": 9
-      },
-      {
-        "question": "A young female patient with severe acne and a need for contraception is advised to avoid progestins with high androgenic activity. Which progestin would be a more suitable choice?",
-        "options": [
-          "Norethindrone",
-          "Levonorgestrel",
-          "Drospirenone",
-          "Norgestrel"
-        ],
-        "correctIndex": 2,
-        "explanation": "Drospirenone is a less androgenic progestin and is preferred in women who suffer from acne.",
-        "page": 8
-      },
-      {
-        "question": "Which natural estrogen becomes the primary circulating estrogen in postmenopausal women, synthesized mainly from dehydroepiandrosterone in adipose tissue?",
-        "options": [
-          "Estradiol",
-          "Estrone",
-          "Estriol",
-          "Ethinyl estradiol"
-        ],
-        "correctIndex": 1,
-        "explanation": "Estrone (E1) is the primary circulating estrogen after menopause, generated mainly from the conversion of dehydroepiandrosterone in adipose tissue.",
-        "page": 1
-      },
-      {
-        "question": "A patient with severe hepatic failure presents with signs of hormone excess and feminization. What is the underlying pharmacokinetic disruption causing this?",
-        "options": [
-          "Accelerated renal clearance of conjugated metabolites",
-          "Impaired hepatic metabolism of estrogens leading to elevated serum levels",
-          "Increased enterohepatic recirculation blocking bile excretion",
-          "Overproduction of SHBG by failing hepatocytes"
-        ],
-        "correctIndex": 1,
-        "explanation": "In hepatic failure, impaired metabolism raises serum estrogen levels, causing clinical signs of toxicity or feminization.",
-        "page": 3
-      },
-      {
-        "question": "A 68-year-old postmenopausal woman is evaluated for osteoporosis and breast cancer risk reduction. Which SERM decreases vertebral fractures, lowers LDL cholesterol, and does NOT stimulate the endometrium?",
-        "options": [
-          "Tamoxifen",
-          "Raloxifene",
-          "Clomiphene",
-          "Diethylstilbestrol"
-        ],
-        "correctIndex": 1,
-        "explanation": "Raloxifene acts as an estrogen agonist in bone (decreasing resorption and fractures), lowers total cholesterol and LDL, and does not stimulate the endometrium.",
-        "page": 6
-      }
-    ],
-    "clinicalCase": {
-      "stem": "A 58-year-old postmenopausal woman with an intact uterus presents to her physician complaining of severe, disruptive hot flashes and urogenital dryness that are impairing her quality of life. She has a past medical history significant for mild osteoarthritis and dyslipidemia. She has never had surgery. She is considering hormone replacement therapy.",
-      "questions": [
-        {
-          "question": "Why must a progestin be combined with estrogen therapy for this patient?",
-          "answer": "Because she has an intact uterus; adding a progestin is required to prevent endometrial carcinoma associated with unopposed estrogen."
-        },
-        {
-          "question": "If this patient were instead prescribed raloxifene for osteoporosis and breast cancer risk reduction, how would raloxifene affect her endometrium and lipid profile?",
-          "answer": "Raloxifene does not stimulate the growth of the endometrium (avoiding endometrial hyperplasia) and it lowers serum total cholesterol and LDL."
-        },
-        {
-          "question": "What is a major shared adverse effect of both systemic estrogen therapy and raloxifene that must be evaluated before prescribing?",
-          "answer": "An increased risk of thromboembolic events, such as deep vein thrombosis (DVT) and pulmonary embolism (PE)."
-        }
-      ],
-      "pages": [
-        3,
-        4,
-        6
-      ],
-      "label": "AI-generated practice case"
-    }
-  },
-  "coverage": {
-    "pages": [
-      {
-        "page": 1,
-        "status": "explained",
-        "sectionTitles": [
-          "Introduction to Sex Hormones and Natural & Synthetic Estrogens"
-        ]
-      },
-      {
-        "page": 2,
-        "status": "explained",
-        "sectionTitles": [
-          "Mechanism of Action and Pharmacokinetics of Estrogens"
-        ]
-      },
-      {
-        "page": 3,
-        "status": "explained",
-        "sectionTitles": [
-          "Pharmacokinetics (Cont.), Therapeutic Uses, and Estrogen Deficiency"
-        ]
-      },
-      {
-        "page": 4,
-        "status": "explained",
-        "sectionTitles": [
-          "Pharmacokinetics (Cont.), Therapeutic Uses, and Estrogen Deficiency"
-        ]
-      },
-      {
-        "page": 5,
-        "status": "explained",
-        "sectionTitles": [
-          "Contraindications and Selective Estrogen-Receptor Modulators (SERMs)"
-        ]
-      },
-      {
-        "page": 6,
-        "status": "explained",
-        "sectionTitles": [
-          "Raloxifene and Clomiphene"
-        ]
-      },
-      {
-        "page": 7,
-        "status": "explained",
-        "sectionTitles": [
-          "Progestins: Classification and Physiology"
-        ]
-      },
-      {
-        "page": 8,
-        "status": "explained",
-        "sectionTitles": [
-          "Progestins: Mechanism, Pharmacokinetics, and Uses"
-        ]
-      },
-      {
-        "page": 9,
-        "status": "explained",
-        "sectionTitles": [
-          "Anti-progestins"
-        ]
-      }
-    ],
-    "explained": 9,
-    "warned": 0,
-    "missing": 0,
-    "clampedPages": 0,
-    "figureCheck": {
-      "checked": 3,
-      "missingLabels": [
-        2,
-        4,
-        7
-      ]
-    }
+  "finishedAt": "2026-12-28T11:55:00.000Z",
+  "requests": 0,
+  "usage": {
+   "inputTokens": 0,
+   "outputTokens": 0,
+   "thoughtTokens": 0
   }
+ },
+ "terms": [
+  {
+   "en": "estrogen",
+   "ar": "الإستروجين",
+   "simpleDefinition": "Female sex steroid from the gonads, made from cholesterol, responsible for the female phenotype and reproductive tract.",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "estradiol",
+   "ar": "الإستراديول",
+   "simpleDefinition": "The most potent natural oestrogen and the main one in premenopausal women, secreted by the ovary.",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "estrone",
+   "ar": "الإسترون",
+   "simpleDefinition": "Weaker natural oestrogen formed from adrenal precursors in adipose tissue, the main circulating oestrogen after menopause.",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "estriol",
+   "ar": "الإستريول",
+   "simpleDefinition": "The weakest natural oestrogen, produced by the placenta and raised in pregnancy.",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "ethinyl estradiol",
+   "ar": "الإيثينيل إستراديول",
+   "simpleDefinition": "Synthetic oestrogen that resists hepatic first-pass metabolism, so it is orally effective at low doses.",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "oestrogen receptor",
+   "ar": "مستقبل الإستروجين",
+   "simpleDefinition": "Nuclear receptor held by heat shock proteins; on binding hormone it dimerises and regulates gene transcription.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "selective oestrogen receptor modulator",
+   "ar": "معدّل مستقبلات الإستروجين الانتقائي",
+   "simpleDefinition": "Drug that acts as an oestrogen agonist in some tissues and an antagonist in others, such as tamoxifen and raloxifene.",
+   "confidence": "high",
+   "page": 5
+  },
+  {
+   "en": "tamoxifen",
+   "ar": "التاموكسيفين",
+   "simpleDefinition": "SERM that is anti-oestrogenic in breast, oestrogenic on bone and endometrium, used in breast cancer.",
+   "confidence": "high",
+   "page": 5
+  },
+  {
+   "en": "raloxifene",
+   "ar": "الرالوكسيفين",
+   "simpleDefinition": "Second-generation SERM that protects bone without stimulating the endometrium.",
+   "confidence": "high",
+   "page": 6
+  },
+  {
+   "en": "clomiphene",
+   "ar": "الكلوميفين",
+   "simpleDefinition": "Antioestrogen that blocks feedback on the hypothalamus, raising gonadotrophins and inducing ovulation.",
+   "confidence": "high",
+   "page": 6
+  },
+  {
+   "en": "progesterone",
+   "ar": "البروجستيرون",
+   "simpleDefinition": "Natural progestin secreted by the corpus luteum, placenta, testes and adrenal cortex; makes a secretory endometrium.",
+   "confidence": "high",
+   "page": 7
+  },
+  {
+   "en": "progestin",
+   "ar": "البروجستين",
+   "simpleDefinition": "Any drug with progesterone-like action, natural or synthetic, used in contraception and hormonal therapy.",
+   "confidence": "high",
+   "page": 7
+  },
+  {
+   "en": "mifepristone",
+   "ar": "الميفيبريستون",
+   "simpleDefinition": "Progesterone antagonist that also blocks glucocorticoid receptors, used to terminate early pregnancy.",
+   "confidence": "high",
+   "page": 9
+  },
+  {
+   "en": "misoprostol",
+   "ar": "الميزوبروستول",
+   "simpleDefinition": "Prostaglandin analogue that contracts the uterus, combined with mifepristone for termination.",
+   "confidence": "high",
+   "page": 9
+  },
+  {
+   "en": "enterohepatic circulation",
+   "ar": "الدورة الكبدية المعوية",
+   "simpleDefinition": "Biliary conjugates hydrolysed by gut bacteria and reabsorbed, prolonging a drug's action.",
+   "confidence": "high",
+   "page": 3
+  }
+ ],
+ "warnings": [
+  {
+   "page": 2,
+   "issue": "The non-genomic section prints 'Oestrogen can mediates a rapid membrane response'; can mediate is meant."
+  },
+  {
+   "page": 4,
+   "issue": "The hormonal therapy line prints 'The doses of oestrogen used in HT is substantially less'; are substantially less is meant."
+  },
+  {
+   "page": 5,
+   "issue": "The adverse effect list prints 'impaired glycemic hemostasis'; glycaemic homeostasis is meant."
+  },
+  {
+   "page": 8,
+   "issue": "The mechanism line prints 'Progestins, similar to that of the other steroid hormones, enter the cell'; similar to the other steroid hormones is meant."
+  }
+ ],
+ "synthesis": {
+  "overview": "هرمونات الأنوثة من ناحية الدوا: الإستروجينات الطبيعية والصناعية وطريقة عملها الجيني وغير الجيني وحركيتها، والعلاج الهرموني بعد سن اليأس ومخاطره، ومعدّلات مستقبلات الإستروجين الانتقائية tamoxifen و raloxifene و clomiphene، وبعدها البروجستينات الطبيعية والصناعية واستخداماتها، وأخيرًا مضاد البروجستين mifepristone.",
+  "mindMap": "- الإستروجينات\n  - طبيعية: estradiol الأقوى، estrone بعد سن اليأس، estriol في الحمل\n  - صناعية: ethinyl estradiol و mestranol و diethylstilbestrol\n  - العمل: مسار جيني على مستقبلات نووية، ومسار سريع غير جيني\n- الاستخدامات\n  - منع الحمل مع بروجستين\n  - علاج هرموني بعد سن اليأس\n  - نقص الإستروجين في السن الصغيرة\n- المخاطر\n  - جلطات وسرطان ثدي وبطانة\n  - القاعدة: أقل جرعة وأقصر مدة\n- معدّلات المستقبلات الانتقائية\n  - tamoxifen: مضاد في الثدي، إستروجين في العظم والبطانة\n  - raloxifene: عظم بلا تحفيز للبطانة\n  - clomiphene: تنشيط التبويض\n- البروجستينات\n  - طبيعي: البروجستيرون\n  - صناعي: medroxyprogesterone و norgestrel و drospirenone\n  - الاستخدامات: منع حمل، نزيف، عسر طمث، بطانة مهاجرة\n- مضادات البروجستين\n  - mifepristone مع misoprostol لإنهاء الحمل المبكر",
+  "glossary": [
+   {
+    "en": "estradiol",
+    "ar": "الإستراديول",
+    "simpleDefinition": "The most potent natural oestrogen, main before menopause.",
+    "confidence": "high",
+    "pages": [
+     1,
+     2
+    ]
+   },
+   {
+    "en": "selective oestrogen receptor modulator",
+    "ar": "معدّل مستقبلات الإستروجين الانتقائي",
+    "simpleDefinition": "Agonist in one tissue and antagonist in another.",
+    "confidence": "high",
+    "pages": [
+     5,
+     6
+    ]
+   },
+   {
+    "en": "tamoxifen",
+    "ar": "التاموكسيفين",
+    "simpleDefinition": "SERM used in breast cancer; oestrogenic on endometrium.",
+    "confidence": "high",
+    "pages": [
+     5,
+     6
+    ]
+   },
+   {
+    "en": "raloxifene",
+    "ar": "الرالوكسيفين",
+    "simpleDefinition": "SERM for bone and breast risk without endometrial stimulation.",
+    "confidence": "high",
+    "pages": [
+     6
+    ]
+   },
+   {
+    "en": "clomiphene",
+    "ar": "الكلوميفين",
+    "simpleDefinition": "Antioestrogen that induces ovulation.",
+    "confidence": "high",
+    "pages": [
+     6,
+     7
+    ]
+   },
+   {
+    "en": "progestin",
+    "ar": "البروجستين",
+    "simpleDefinition": "Progesterone-like drug used in contraception and hormonal therapy.",
+    "confidence": "high",
+    "pages": [
+     7,
+     8
+    ]
+   },
+   {
+    "en": "mifepristone",
+    "ar": "الميفيبريستون",
+    "simpleDefinition": "Progesterone and glucocorticoid receptor antagonist.",
+    "confidence": "high",
+    "pages": [
+     9
+    ]
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "إيه أقوى إستروجين طبيعي ومين الأساسي بعد سن اليأس؟",
+    "back": "estradiol هو الأقوى والأساسي قبل سن اليأس، و estrone بيبقى الأساسي بعده لأنه بيتكوّن في النسيج الدهني.",
+    "page": 1
+   },
+   {
+    "front": "إزاي الإستروجين بيغيّر نسخ الجينات؟",
+    "back": "بيرتبط بمستقبله النووي بعد تحرره من Hsp90، وبيكوّن ديمر، ويرتبط بـ estrogen response element فينشط النسخ.",
+    "page": 2
+   },
+   {
+    "front": "ليه بنضيف بروجستين للعلاج الهرموني؟",
+    "back": "عشان نقلل خطر سرطان بطانة الرحم الناتج عن إستروجين لوحده، وده لازم لو الرحم موجود.",
+    "page": 4
+   },
+   {
+    "front": "إيه الفرق الأساسي بين tamoxifen و raloxifene على الرحم؟",
+    "back": "tamoxifen بيحفّز بطانة الرحم، و raloxifene مابيحفزهاش ومابيعرضهاش لسرطان البطانة.",
+    "page": 6
+   },
+   {
+    "front": "إزاي clomiphene بينشط التبويض؟",
+    "back": "بيحجب التثبيط الرجعي للإستروجين على الـ hypothalamus، فبيزيد GnRH والهرمونات المنشطة للغدد التناسلية.",
+    "page": 6
+   },
+   {
+    "front": "ليه الحقنة البروجستينية بتدي منع حمل تلات شهور؟",
+    "back": "لأن امتصاصها بطيء وعمر النصف بيوصل من أربعين لخمسين يوم.",
+    "page": 8
+   },
+   {
+    "front": "إيه اللي بيعمله mifepristone في الحمل المبكر؟",
+    "back": "بيقفل مستقبل البروجستيرون فيفك دعم الحمل للبطانة، ومعاه misoprostol اللي بيزوّد انقباض الرحم.",
+    "page": 9
+   }
+  ],
+  "mcqs": [
+   {
+    "question": "ست عنده خمسين سنة، بعد سن اليأس، عايزة علاج لأعراض ضمور مهبلي فقط، ومافيهاش تاريخ جلطات. إيه الأنسب؟",
+    "options": [
+     "إستروجين مهبلي موضعي",
+     "إستروجين جهازي بجرعة عالية",
+     "tamoxifen",
+     "clomiphene"
+    ],
+    "correctIndex": 0,
+    "explanation": "الأعراض الموضعية التناسلية بتتعالج بإستروجين مهبلي موضعي عشان التأثير العام والخطر يبقوا أقل، والجهازي بيتجنب لو الأعراض موضعية بس.",
+    "page": 4,
+    "answer": "إستروجين مهبلي موضعي"
+   },
+   {
+    "question": "ست عالية الخطورة لسرطان الثدي، وعندها هشاشة عظام، ومحتاجة دوا يقلل خطر سرطان الثدي ويحافظ على العظم من غير ما يحفز بطانة الرحم. إيه الأنسب؟",
+    "options": [
+     "raloxifene",
+     "tamoxifen",
+     "إستروجين جهازي",
+     "medroxyprogesterone"
+    ],
+    "correctIndex": 0,
+    "explanation": "raloxifene بيشتغل إستروجين على العظم فيقلل التحلل والكسور، ومابيحفزش بطانة الرحم زي tamoxifen، ومصرح بيه للوقاية في الحالات عالية الخطورة.",
+    "page": 6,
+    "answer": "raloxifene"
+   },
+   {
+    "question": "ست عندها عقم بسبب دورات من غير تبويض، ومبيضها وغدتها النخامية شغالين. إيه الدوا المناسب؟",
+    "options": [
+     "clomiphene",
+     "raloxifene",
+     "mifepristone",
+     "misoprostol"
+    ],
+    "correctIndex": 0,
+    "explanation": "clomiphene بيحجب التثبيط الرجعي للإستروجين على الـ hypothalamus فيزود الهرمونات المنشطة وينشط التبويض، وبينفع في العقم المصحوب بعدم التبويض.",
+    "page": 7,
+    "answer": "clomiphene"
+   },
+   {
+    "question": "مريضة عايزة إنهاء حمل مبكر، والدكتور وصف mifepristone مع misoprostol. إيه دور الـ misoprostol؟",
+    "options": [
+     "يزود انقباض الرحم",
+     "يقفل مستقبل الإستروجين",
+     "يثبط الهرمونات المنشطة",
+     "يقلل امتصاص mifepristone"
+    ],
+    "correctIndex": 0,
+    "explanation": "misoprostol نظير للـ prostaglandin بيعمل انقباض في الرحم، فبيكمل عمل mifepristone ويكون الإنهاء أكفأ.",
+    "page": 9,
+    "answer": "يزود انقباض الرحم"
+   }
+  ],
+  "clinicalCase": {
+   "stem": "ست عندها سبعة وخمسين سنة، بعد سن اليأس، بتشكو من هبّات ساخنة متكررة وجفاف مهبلي، ولسه عندها رحمها، ومافيهاش تاريخ جلطات أو سرطان ثدي.",
+   "questions": [
+    {
+     "question": "إيه الخط الأول للأعراض دي؟",
+     "answer": "علاج هرموني بأقل جرعة فعالة ولأقصر مدة، إستروجين مع بروجستين لأن الرحم موجود."
+    },
+    {
+     "question": "ليه لازم نضيف بروجستين؟",
+     "answer": "لأن الإستروجين لوحده بيعمل فرط تنسج في البطانة وبيرفع خطر سرطان بطانة الرحم."
+    },
+    {
+     "question": "ولو كانت الأعراض مهبلية بس، إيه اللي يتغير؟",
+     "answer": "نستخدم إستروجين مهبلي موضعي بدل الجهازي، عشان نقلل الخطر العام."
+    },
+    {
+     "question": "ولو كانت عالية الخطورة لسرطان الثدي وعندها هشاشة؟",
+     "answer": "raloxifene خيار، لأنه بيحمي العظم ومابيحفزش بطانة الرحم، لكن الـ bisphosphonates لسه الخيار الأول للهشاشة."
+    }
+   ],
+   "pages": [
+    4,
+    5,
+    6
+   ],
+   "label": "حالة تدريبية مولدة"
+  }
+ },
+ "sections": [
+  {
+   "title": "هرمونات الأنوثة والإستروجينات الطبيعية والصناعية",
+   "pages": [
+    1
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "النهارده هنتكلم عن هرمونات الأنوثة من ناحية الدوا، يعني الإستروجين والبروجستين ومضاداتهم، وإزاي بنستخدمهم في العلاج.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ونبدأ من إيه؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "من الأصل: الإستروجين والأندروجين والبروجستيرون هرمونات جنسية بتتفرز من الغدد التناسلية، المبيض في الأنثى والخصية في الذكر، وكلهم بيتصنعوا من الكوليسترول.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والهرمونات دي مهمة للحمل، ولنضج الجنين، ولتكوين الصفات الجنسية الأولية والثانوية في سن البلوغ.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والإستروجين الطبيعي أنواعه إيه؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "تلاتة: estradiol وده الأقوى، و estriol وده الأضعف، و estrone في النص. والفرق بينهم في القوة وفي مصدرهم وفي وقت الحياة اللي بيغلبوا فيه.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "estradiol هو الإستروجين الأساسي قبل سن اليأس، لأنه بيتفرز من المبيض وهو الأقوى تأثيرًا.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبعد سن اليأس؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "estrone بيبقى هو الإستروجين الأساسي في الدم، وبيتكوّن أغلبها من تحول هرمون آخر في النسيج الدهني، وده اللي بيفسّر ليه الست السمينة بيكون عندها إستروجين أعلى بعد سن اليأس.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "و estriol بيزيد في الحمل، لأن المشيمة بتصنعه، وقوته أقل بكتير من الاتنين التانيين.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والصناعي؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ثلاثة مشهورين: ethinyl estradiol و mestranol و diethylstilbestrol. وميزتهم إنهم بيتكسروا في الكبد أقل من الطبيعي، فبيشتغلوا بالفم بجرعات أقل.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والفكرة إن قوة الإستروجين ومصدره هما اللي بيحددوا اختيار الدوا ومنهجه، مش الاسم لوحده.",
+     "page": 1
+    }
+   ],
+   "keyPoints": [
+    "Oestrogens, androgens and progesterone are gonadal steroid hormones made from cholesterol and needed for conception, fetal maturation and pubertal development.",
+    "Natural oestrogens are estradiol, the most potent and the main one before menopause, estrone, the main one after menopause from peripheral conversion, and estriol, the weakest, raised in pregnancy.",
+    "Synthetic oestrogens are ethinyl estradiol, mestranol and diethylstilbestrol; they escape first-pass metabolism better, so they work orally at lower doses."
+   ],
+   "questions": [
+    {
+     "question": "مين أقوى إستروجين طبيعي؟",
+     "answer": "estradiol، وهو الأساسي قبل سن اليأس.",
+     "page": 1
+    },
+    {
+     "question": "ليه بنستخدم الإستروجين الصناعي بجرعة أقل؟",
+     "answer": "لأنه بيتكسر في الكبد أقل من الطبيعي، فبيوصل للدم بكمية أكبر.",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "title": "طريقة عمل الإستروجين: المسار الجيني وغير الجيني",
+   "pages": [
+    2
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الإستروجين في الدم بيبقى مرتبط ببروتين ناقل، وبيتحرر منه عشان يعدي غشاء الخلية ويدخل النواة ويرتبط بمستقبله.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والمستقبل ده فين؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في النواة أساسًا، ومرتبط ببروتينات صدمة حرارية بتثبته، وأهمها Hsp90. ولما الهرمون يرتبط، شكل المستقبل بيتغير، والبروتين المثبت بيتحرر.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبعد كده المركب بيتحوّل لشكل ثنائي، يعني اتنين مع بعض، إما من نفس النوع أو من النوعين، ويرتبط بتسلسل معين في الجينات اسمه estrogen response element.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبعد الارتباط؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بيزود نسخ الجينات اللي بتحتاجها الخلية، والبروتينات اللي بتتترجم من النسخ دي هي اللي بتعمل التأثير، وده المسار الجيني.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفي مسار تاني سريع مابيحتاجش نسخ جينات خالص: تأثيرات بتحصل في دقايق، زي زيادة دخول الكالسيوم لخلايا الحبيبات وزيادة تدفق الدم للرحم.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وإزاي بيحصل تأثير سريع كده؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "فيه مستقبلات للإستروجين على سطح الخلية، والارتباط بيها بيحرك الكالسيوم جوه الخلية، وينشط إنزيم adenylate cyclase، فبيزيد cyclic AMP، وبيتنشط عدد من الإنزيمات وقنوات الأيونات ومسار الـ phosphoinositol.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وكمان بيزود تكوين وإفراز أكسيد النيتريك و prostacyclin في الخلايا الطلائية للأوعية، فبتتوسع الشرايين التاجية.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه الاتنين مهمين؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن بعض الفوايد بتيجي بسرعة قبل أي تغيير في الجينات، زي تحسن تدفق الدم، وبعضها بياخد أيام، زي التغيير في نضج الأنسجة، والاتنين بيخدموا نفس الهرمون.",
+     "page": 2
+    }
+   ],
+   "keyPoints": [
+    "Oestradiol travels bound to SHBG, dissociates, enters the cell and binds nuclear oestrogen receptors held by heat shock proteins such as Hsp90.",
+    "The hormone-receptor complex dimerises and binds oestrogen response elements in gene regulatory regions to drive transcription, which is the genomic effect.",
+    "The non-genomic effect is rapid: surface receptors raise intracellular calcium, activate adenylate cyclase and cyclic AMP, kinases, ion channels and the phosphoinositol pathway.",
+    "Oestrogen also increases nitric oxide and prostacyclin in endothelial cells, dilating coronary arteries."
+   ],
+   "questions": [
+    {
+     "question": "إيه الفرق بين المسار الجيني وغير الجيني؟",
+     "answer": "الجيني بيمشي على نسخ الجينات وبياخد وقت، وغير الجيني سريع وبيشتغل على الكالسيوم والإنزيمات وقنوات الأيونات من غير نسخ.",
+     "page": 2
+    },
+    {
+     "question": "إيه وظيفة Hsp90؟",
+     "answer": "بتثبت مستقبل الإستروجين في النواة، ولما الهرمون يرتبط بيتحرر منها.",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "title": "حركية الإستروجين وطرق إعطائه",
+   "pages": [
+    3
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الإستروجين الطبيعي ومشتقاته بيتشافط كويس من القناة الهضمية والجلد والأغشية المخاطية.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبالفم؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "estradiol بيتكسر بسرعة في الكبد بإنزيماته، وبيتعطّل جزء منه، ومع كده لسه شغال بالفم.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وعشان نقلل تكسير الكبد الأول، بنستخدم طرق تانية: لزقة جلدية، أو مستحضر موضعي جل أو سبراي، أو تحاميل وكريمات وحلقات مهبلية، أو حقن.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ولما بيتحرر في الدم، estradiol بيرتبط بقوة ببروتين ناقل، وبدرجة أقل بالألبومين، وده اللي بيحدد كمية الهرمون الحر اللي بيشتغل.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والصناعي؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الصناعي بيتشافط كويس بالفم، ودهوني، بيتخزن في النسيج الدهني وبيتحرر ببطء، فمفعوله أطول وقوته أعلى من الطبيعي.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والتكسير بيحصل في الكبد وأنسجة تانية، وبيتحول لمشتقات مؤكسدة ومتحدات تطلع في العصارة الصفراوية، لكن البكتيريا في الأمعاء بتفك الاتحاد وترجع الدوا للدم تاني، وده اللي اسمه الدورة الكبدية المعوية.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه الحكاية دي مهمة؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأنها بتفسّر ليه التأثير بيفضل فترة أطول من المتوقع، وليه جزء صغير بيوصل للبن في الرضاعة.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفي مريض الكبد، مستويات الإستروجين في الدم بتزيد لأن التكسير قل، وده بيعمل علامات زيادة إستروجين عند الستات، وتأنيث عند الرجال.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والاستخدامات؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أول استخدام منع الحمل، بتركيبة فيها إستروجين مع بروجستين، عن طريق الفم أو الجلد أو المهبل. وتاني استخدام العلاج الهرموني بعد سن اليأس، لأعراض مثل الهبّات الساخنة وضمور المهبل.",
+     "page": 3
+    }
+   ],
+   "keyPoints": [
+    "Natural oestrogens and their esters are absorbed through gut, skin and mucous membranes; oral estradiol undergoes hepatic first-pass metabolism.",
+    "First-pass loss is reduced by transdermal, topical, intravaginal or injectable routes.",
+    "Synthetic oestrogens are fat soluble, stored in adipose tissue and slowly released, giving longer action and higher potency.",
+    "Conjugates are excreted in bile, hydrolysed by gut bacteria and reabsorbed, the enterohepatic circulation; small amounts pass into breast milk.",
+    "In liver disease oestrogen levels rise from reduced metabolism, giving feminisation in men and signs of excess in women.",
+    "Uses: contraception with a progestin, and postmenopausal hormonal therapy for hot flushes and vaginal atrophy."
+   ],
+   "questions": [
+    {
+     "question": "إزاي بنقلل تكسير الإستروجين في الكبد؟",
+     "answer": "بطرق مابتعديش على الكبد الأول، زي اللزقة الجلدية والمستحضر الموضعي والمهبلي والحقن.",
+     "page": 3
+    },
+    {
+     "question": "ليه مستوى الإستروجين بيزيد في مريض الكبد؟",
+     "answer": "لأن الكبد هو مكان التكسير، فلما يضعف التكسير الهرمون بيتراكم في الدم.",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "title": "العلاج الهرموني وجرعاته ومخاطره",
+   "pages": [
+    4
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في العلاج الهرموني بعد سن اليأس، لو الرحم موجود لازم نضيف بروجستين مع الإستروجين، لأن الإستروجين لوحده بيعمل فرط تنسج في البطانة وبيرفع خطر سرطانه.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ولو الرحم اتشال، الإستروجين لوحده كفاية، لأن مافيش بطانة نخاف عليها.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والجرعة؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "جرعة العلاج الهرموني أقل بكتير من جرعة الإستروجين في منع الحمل، وعشان كده آثاره الجانبية عادة أخف من اللي بتشوفها في حبوب منع الحمل.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لكن العلاج الهرموني مرتبط بزيادة خطر أحداث القلب والأوعية وسرطان الثدي، فالقاعدة إننا نوصفه بأقل جرعة فعالة ولأقصر مدة ممكنة.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ولو الأعراض موضعية بس؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لو المشكلة ضمور مهبلي وأعراض بولية تناسلية بس، بنستخدم إستروجين مهبلي موضعي بدل الجهازي، عشان نقلل الخطر العام.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفي نقص الإستروجين في سن صغيرة، بنحاكي النمط الدوري الطبيعي، ونضيف بروجستين، عشان ننمي الصفات الجنسية الثانوية في بنت عندها قصور في الغدد التناسلية، والعلاج بيكمل بعد ما النمو يخلص.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والحالات التانية؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "العلاج بيستخدم كمان في نقص الإستروجين قبل سن اليأس، سواء بسبب عدم نمو المبيضين، أو يأس مبكر، أو يأس بعد جراحة.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والآثار الجانبية: غثيان وحساسية في الثدي، وزيادة خطر الجلطات وجلطات القلب وسرطان الثدي وبطانة الرحم، وخطر البطانة بيتعادل بإضافة بروجستين، ونزيف رحمي بعد سن اليأس، وفرط تصبغ واحتباس سوائل وارتفاع ضغط.",
+     "page": 4
+    }
+   ],
+   "keyPoints": [
+    "With an intact uterus a progestin is always added to oestrogen to reduce the endometrial carcinoma risk of unopposed oestrogen; after hysterectomy oestrogen alone is used.",
+    "Hormonal therapy doses are much lower than contraceptive doses, so adverse effects are usually milder.",
+    "Hormonal therapy raises cardiovascular risk and breast cancer risk, so it is given at the lowest effective dose for the shortest time.",
+    "Local urogenital symptoms are treated with vaginal rather than systemic oestrogen.",
+    "In primary hypogonadism oestrogen mimics the natural cycle with a progestin from about eleven to thirteen years, and continues after growth is complete.",
+    "Adverse effects: nausea, breast tenderness, thromboembolism, myocardial infarction, breast and endometrial cancer, postmenopausal bleeding, hyperpigmentation, fluid retention and hypertension."
+   ],
+   "questions": [
+    {
+     "question": "ليه بنضيف بروجستين مع الإستروجين لو الرحم موجود؟",
+     "answer": "لأن الإستروجين لوحده بيعمل فرط تنسج في البطانة وبيرفع خطر سرطان بطانة الرحم.",
+     "page": 4
+    },
+    {
+     "question": "إيه القاعدة في مدة العلاج الهرموني؟",
+     "answer": "أقل جرعة فعالة ولأقصر مدة ممكنة، لأن فيه زيادة خطر على القلب والأوعية وسرطان الثدي.",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "title": "المحاذير ومعدّلات مستقبلات الإستروجين",
+   "pages": [
+    5
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "من الآثار الجانبية كمان زيادة تكرار صداع الشقيقة، وارتباط بالركود الصفراوي ومرض المرارة، واضطراب في توازن السكر.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وإمتى ممنوع نستخدمه؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في الأورام المعتمدة على الإستروجين، زي سرطان بطانة الرحم، أو سرطان الثدي أو خطر عالي منه.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وكمان في نزيف تناسلي مجهول السبب، ومرض الكبد، وتاريخ جلطات أو اضطراب في التخثر، ولازم نتجنبه في المدخنين بكثرة.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبعد الإستروجين نفسه، إيه اللي بعده؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "مجموعة اسمها معدّلات مستقبلات الإستروجين الانتقائية، وبتشتغل بطريقة غريبة: بتعمل تأثير إستروجيني في نسيج، ومضاد إستروجين في نسيج تاني، على حسب النسيج نفسه.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وأشهرهم tamoxifen و raloxifene، والفرق بينهم في مكان الشغل والاستخدام.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "tamoxifen بيشتغل مضاد إستروجين في الثدي، فبيمنع تكاثر الخلايا السرطانية وبيقلل حجم الورم، وفي نفس الوقت بيشتغل إستروجين في العظم فيقلل التحلل، وفي بطانة الرحم بيزود التكاثر والتسمك.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وباقي الدهون؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بيقلل الكوليسترول الكلي والكوليسترول الضار، لكنه مابيزودش الكوليسترول المفيد، وده فرق مهم بينه وبين الإستروجين الحقيقي.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "واستخداماته: سرطان الثدي المنتشر، وبعد استئصال الثدي أو الإشعاع كعلاج مساعد، وكعلاج وقائي في الحالات عالية الخطورة.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وفايدته في الأرقام؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "العلاج لمدة خمس سنين بيقلل رجوع المرض بحوالي خمسين في المية، والوفاة بحوالي سبعة وعشرين في المية، وده اللي خلى الدوا أساسي في سرطان الثدي.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وآثاره الجانبية: هبّات ساخنة وغثيان، وزيادة خطر جلطات الأوردة العميقة والانسداد الرئوي، واضطراب في الدورة.",
+     "page": 5
+    }
+   ],
+   "keyPoints": [
+    "Further adverse effects are more frequent migraine, cholestasis, gallbladder disease and impaired glycaemic homeostasis.",
+    "Contraindications: oestrogen-dependent neoplasms such as endometrial or breast carcinoma, undiagnosed genital bleeding, liver disease, a history of thromboembolism, and heavy smoking.",
+    "SERMs act as oestrogen agonists in one tissue and antagonists in another.",
+    "Tamoxifen is anti-oestrogenic in breast, oestrogenic on bone and endometrium, lowers total cholesterol and LDL but not HDL.",
+    "Tamoxifen treats metastatic breast cancer, is adjuvant after surgery or radiotherapy, and is prophylactic in high risk women; five years cuts recurrence by about fifty percent and death by about twenty seven percent.",
+    "Tamoxifen causes hot flushes, nausea, deep vein thrombosis, pulmonary embolism and menstrual irregularity."
+   ],
+   "questions": [
+    {
+     "question": "إزاي بيفرق tamoxifen عن الإستروجين في الدهون؟",
+     "answer": "بيقلل الكوليسترول الكلي والضار، لكنه مابيزودش الكوليسترول المفيد.",
+     "page": 5
+    },
+    {
+     "question": "إيه المحاذير المهمة للإستروجين؟",
+     "answer": "الأورام المعتمدة على الإستروجين، والنزيف التناسلي المجهول، ومرض الكبد، وتاريخ الجلطات، والتدخين بكثرة.",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "title": "raloxifene و clomiphene",
+   "pages": [
+    6
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "من مشاكل tamoxifen إنه بيزود تكاثر بطانة الرحم، واتسجلت حالات فرط تنسج وسرطان في البطانة مع استخدامه، وعشان كده بنحدد مدة العلاج.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والـ raloxifene؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "raloxifene من الجيل التاني من نفس المجموعة، وقريب من tamoxifen في التركيب، لكنه بيختلف في مكان الشغل.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في العظم بيشتغل إستروجين، فبيقلل تحلل العظم وبيزود كثافته، وبيقلل كسور الفقرات.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وفي الرحم؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ودي أهم ميزة: على عكس الإستروجين و tamoxifen، مابيحفزش بطانة الرحم، ومابيعرضهاش لسرطان البطانة، عشان كده آمن على الرحم.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبيقلل الكوليسترول الكلي والضار، فبيتحسن البروفايل الدهني.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "واستخداماته؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وقائي لتقليل خطر سرطان الثدي في الستات عالية الخطورة، ومصرح بيه للوقاية والعلاج من هشاشة العظام بعد سن اليأس، لكن الـ bisphosphonates بتفضل أفضل منه في الهشاشة.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وآثاره: هبّات ساخنة وتقلصات في الساق، وزيادة خطر جلطات الأوردة العميقة والانسداد الرئوي، فنتجنبه لو فيه تاريخ جلطات.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وفيه تفاعلات دوائية؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، الـ cholestyramine بيقلل امتصاصه فمانديهوش مع بعض، ولو المريض بياخد warfarin لازم نراقب لأن raloxifene نزّل زمن الـ prothrombin بحوالي عشرة في المية في دراسة.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبعد المعدّلات الانتقائية، فيه دوا بيشتغل بطريقة غير مباشرة على المبيض: clomiphene.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "إزاي؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بيحجب تأثير الإستروجين المثبط للـ hypothalamus، فالـ hypothalamus مابيحسش بالإستروجين الكافي، فبيزود إفراز الـ GnRH، والهرمونات المنشطة للغدد التناسلية بتزيد، فالمبيض بيتحفز ويطلع بويضة، وده أساس استخدامه في تنشيط التبويض.",
+     "page": 6
+    }
+   ],
+   "keyPoints": [
+    "Tamoxifen can cause endometrial hyperplasia and malignancy, so treatment duration is limited.",
+    "Raloxifene is a second-generation SERM that is oestrogen-agonist on bone, reducing resorption, raising density and reducing vertebral fractures.",
+    "Unlike oestrogen and tamoxifen, raloxifene does not stimulate the endometrium and does not predispose to endometrial cancer.",
+    "Raloxifene lowers total cholesterol and LDL; it is used prophylactically in high-risk women and is approved for osteoporosis, though bisphosphonates are preferred.",
+    "Raloxifene causes hot flushes, leg cramps and venous thromboembolism; cholestyramine reduces its absorption and warfarin needs monitoring.",
+    "Clomiphene blocks oestrogen feedback on the hypothalamus, so GnRH and gonadotrophins surge and ovulation is stimulated."
+   ],
+   "questions": [
+    {
+     "question": "إيه أهم ميزة لـ raloxifene على tamoxifen؟",
+     "answer": "إنه مابيحفزش بطانة الرحم ومابيعرضهاش لسرطان البطانة.",
+     "page": 6
+    },
+    {
+     "question": "إزاي clomiphene بينشط التبويض؟",
+     "answer": "بيحجب التثبيط الرجعي للإستروجين على الـ hypothalamus، فالـ GnRH والهرمونات المنشطة بتزيد والمبيض بيتحفز.",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "title": "استخدامات clomiphene والبروجستينات الطبيعية والصناعية",
+   "pages": [
+    7
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "clomiphene بيتستخدم بنجاح في علاج العقم المصحوب بدورات من غير تبويض.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبينفع في كل حالات العقم؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأ، مالهوش فايدة لو المشكلة في المبيض نفسه أو في الغدة النخامية، لأنه بيعتمد على محور شغال يرد على الإشارة، فلو المحور نفسه عطلان مافيش حاجة تتحفز.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وآثاره الجانبية: صداع وغثيان، وهبّات ساخنة واضطراب في الرؤية وتضخم في المبيض، وبيزود خطر الحمل المتعدد، غالبًا توأم.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وننتقل للتالت من هرمونات الأنوثة: البروجستينات.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "الطبيعي منها؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "البروجستيرون، وبيتفرز استجابة للهرمون المنشط للجسم الأصفر، من الجسم الأصفر في النص التاني من الدورة، ومن المشيمة، وفي الرجال من الخصية، وكمان من قشرة الكظر في الجنسين.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والصناعي أنواع كتير، بعضها شغال بالفم زي medroxyprogesterone و norethindrone و norgestrel و levonorgestrel و norgestimate و drospirenone.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وده ليه فرق؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن البروجستينات الصناعية مختلفة في القوة وفي النشاط الهرموني الجانبي، والفرق ده هو اللي بيحدد أي واحد نختار.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "معظم اللي في حبوب منع الحمل مشتقة من الـ nortestosterone، وشبهها بالتستوستيرون بيخليها عندها نشاط أندروجيني، وده اللي بيعمل حب الشباب والشعر الزائد.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "و medroxyprogesterone acetate بيتاخد حقن كمانع حمل، وبالفم بيدخل في تركيبة العلاج الهرموني بعد سن اليأس.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والبروجستيرون بيعمل إيه في الدورة؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بيحوّل بطانة الرحم لبطانة إفرازية جاهزة لاستقبال الجنين، ومستواه العالي في النص التاني بيثبط إفراز الهرمونات المنشطة، فبيمنع تبويض جديد.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ولو حصل حمل، البروجستيرون بيفضل بيتفرز فبتحافظ البطانة على حالة مناسبة لاستمرار الحمل. ولو ماحصلش حمل، الجسم الأصفر بيضمحل، وإفراز البروجستيرون بيقف فجأة، والنزول المفاجئ ده هو اللي بيبدأ الحيض.",
+     "page": 7
+    }
+   ],
+   "keyPoints": [
+    "Clomiphene treats infertility from anovulatory cycles but is of no value in ovarian or pituitary failure.",
+    "Clomiphene adverse effects: headache, nausea, vasomotor flushes, visual disturbance, ovarian enlargement and multiple pregnancy, usually twins.",
+    "Progesterone is secreted in response to luteinising hormone by the corpus luteum in the luteal phase, by the placenta, by the testes and by the adrenal cortex.",
+    "Synthetic progestins include medroxyprogesterone, norethindrone, norgestrel, levonorgestrel, norgestimate and drospirenone.",
+    "Most progestins in oral contraceptives derive from nortestosterone, so their resemblance to testosterone gives androgenic effects.",
+    "Progesterone makes a secretory endometrium, suppresses gonadotrophins in the luteal phase and prevents further ovulation; its withdrawal starts menstruation."
+   ],
+   "questions": [
+    {
+     "question": "إمتى clomiphene مابينفعش؟",
+     "answer": "في فشل المبيض أو فشل الغدة النخامية، لأن المحور نفسه عطلان.",
+     "page": 7
+    },
+    {
+     "question": "ليه بعض البروجستينات بتعمل حب شباب؟",
+     "answer": "لأنها مشتقة من الـ nortestosterone، وشبهها بالتستوستيرون بيديها نشاط أندروجيني.",
+     "page": 7
+    }
+   ]
+  },
+  {
+   "title": "طريقة عمل البروجستينات وحركيتها واستخداماتها",
+   "pages": [
+    8
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "البروجستينات، زي باقي الهرمونات الستيرويدية، بتدخل الخلية وترتبط بمستقبل البروجستيرون.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبعد الارتباط، المركب بيرتبط بتسلسل في الجينات اسمه progesterone response element، فبينشط نسخ الجينات، والمركب بياخد شكل ثنائي قبل ما يرتبط بالحمض النووي.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبالفم؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "البروجستيرون الطبيعي في مستحضر دقيق الحبيبات بيتشافط بسرعة بالفم، لكن عمر النصف بتاعه في الدم قصير، وبيتكسّر في الكبد، والمشتقات بتطلع في البول أساسًا.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والبروجستينات الصناعية بتتكسر أبطأ، فبتفضل أطول، وده اللي بيخلي الجرعة مرة واحدة في اليوم كفاية.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والفوارق في الأرقام؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "medroxyprogesterone acetate بالفم عمر النصف بتاعه من ستاشر لتلاتين ساعة، ولو اتحقن في العضل أو تحت الجلد بيوصل من أربعين لخمسين يوم، وده اللي بيدي منع حمل لحوالي تلات شهور بالحقنة. وباقي البروجستينات عمر النصف بتاعها من سبعة لتلاتين ساعة.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والاستخدامات: في العلاج الهرموني بعد سن اليأس مع الإستروجين، وفي منع الحمل لوحده أو مع الإستروجين، ولسيطرة على النزيف الرحمي الشديد، وفي علاج عسر الطمث وإدارة بطانة الرحم المهاجرة والعقم، وفي تشخيص انقطاع الطمث، وكمان لتحفيز الشهية.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وتحفيز الشهية ده إزاي؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بيستخدم كأداة لتحسين الشهية والوزن في حالات نقص الوزن، وده استخدام معروف للبروجستينات.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والآثار الجانبية الأساسية: صداع واكتئاب وزيادة في الوزن وتغير في الرغبة الجنسية.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والبروجستينات المشتقة من الـ nortestosterone، زي norethindrone و levonorgestrel، عندها نشاط أندروجيني فبتعمل حب شباب وشعر زائد، والبروجستينات الأقل أندروجينية زي drospirenone بتفضل في الست اللي عندها حب شباب.",
+     "page": 8
+    }
+   ],
+   "keyPoints": [
+    "Progestins enter the cell, bind the progesterone receptor, dimerise and bind progesterone response elements to activate transcription.",
+    "Micronised progesterone is rapidly absorbed orally, has a short half-life, is metabolised in the liver and excreted mainly in urine.",
+    "Synthetic progestins are metabolised more slowly; oral medroxyprogesterone acetate has a half-life of sixteen to thirty hours, and injected it reaches forty to fifty days and gives about three months of contraception.",
+    "Uses: menopausal hormonal therapy with oestrogen, contraception alone or with oestrogen, heavy menstrual bleeding, dysmenorrhoea, endometriosis, infertility, diagnosis of amenorrhoea and appetite stimulation.",
+    "Adverse effects: headache, depression, weight gain and change in libido; androgenic progestins cause acne and hirsutism, so less androgenic ones such as drospirenone suit women with acne."
+   ],
+   "questions": [
+    {
+     "question": "ليه الحقنة بتدي منع حمل لتلات شهور؟",
+     "answer": "لأن امتصاصها من العضل أو تحت الجلد بطيء، فعمر النصف بيوصل من أربعين لخمسين يوم.",
+     "page": 8
+    },
+    {
+     "question": "مين البروجستين الأنسب لست عندها حب شباب؟",
+     "answer": "الأقل نشاطًا أندروجينيًا زي drospirenone.",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "title": "مضادات البروجستين: mifepristone",
+   "pages": [
+    9
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "آخر مجموعة عندنا: مضادات البروجستين، وأهم دوا فيها mifepristone.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "بيشتغل إزاي؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "هو مضاد للبروجستيرون، بيقفل مستقبل البروجستيرون، وكمان بيقفل مستقبل الـ glucocorticoid، وده اللي بيفسّر استخدامه في الحالتين.",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وأول استخدام: إنهاء الحمل المبكر، وبيتستخدم عادة مع الـ prostaglandins زي misoprostol، وهو نظير للـ prostaglandin بيعمل انقباض في الرحم.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وليه بنجمعهم؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لأن mifepristone بيفك دعم البروجستيرون عن البطانة وعن الحمل، والـ misoprostol بيزوّد انقباض الرحم، فالاتنين مع بعض بيكملوا إنهاء الحمل بكفاءة أعلى من كل واحد لوحده.",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وتاني استخدام: علاج زيادة إفراز قشرة الكظر ومتلازمة كوشينج، لأن قفل مستقبل الـ glucocorticoid بيقلل تأثير الكورتيزول الزائد.",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وتالت استخدام لسه تحت البحث: كمانع حمل فموي وكمانع حمل طارئ.",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والآثار الجانبية المهمة: ألم في البطن، ونزيف رحمي، واحتمال إنهاء الحمل يكون ناقص. ولو أعطينا misoprostol بالفم أو في المهبل بعد جرعة فموية واحدة من mifepristone، بيتم إنهاء الحمل بفعالية.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والخلاصة؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "إن فهم مكان الشغل هو اللي بيوجه الاستخدام: مضاد مستقبل بياخد مكان الهرمون، فتظهر النتيجة حسب الهرمون اللي وقفناه والنسيج اللي فيه.",
+     "page": 9
+    }
+   ],
+   "keyPoints": [
+    "Mifepristone is a progesterone antagonist that blocks progesterone and glucocorticoid receptors.",
+    "Uses: termination of early pregnancy with a prostaglandin such as misoprostol, treatment of excess adrenal cortical secretion and Cushing's syndrome, and investigation as an oral and emergency contraceptive.",
+    "Adverse effects are abdominal pain, uterine bleeding and incomplete termination of pregnancy.",
+    "Oral or intravaginal misoprostol after a single oral dose of mifepristone effectively terminates gestation."
+   ],
+   "questions": [
+    {
+     "question": "ليه mifepristone بيتستخدم في متلازمة كوشينج؟",
+     "answer": "لأنه بيقفل مستقبل الـ glucocorticoid، فبيقلل تأثير الكورتيزول الزائد.",
+     "page": 9
+    },
+    {
+     "question": "ليه بنضيف misoprostol مع mifepristone؟",
+     "answer": "لأنه بيزود انقباض الرحم، فالإنهاء بيبقى أكفأ من كل دوا لوحده.",
+     "page": 9
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "pages": [
+   {
+    "page": 1,
+    "status": "explained",
+    "sectionTitles": [
+     "هرمونات الأنوثة والإستروجينات الطبيعية والصناعية"
+    ]
+   },
+   {
+    "page": 2,
+    "status": "explained",
+    "sectionTitles": [
+     "طريقة عمل الإستروجين: المسار الجيني وغير الجيني"
+    ]
+   },
+   {
+    "page": 3,
+    "status": "explained",
+    "sectionTitles": [
+     "حركية الإستروجين وطرق إعطائه"
+    ]
+   },
+   {
+    "page": 4,
+    "status": "explained",
+    "sectionTitles": [
+     "العلاج الهرموني وجرعاته ومخاطره"
+    ]
+   },
+   {
+    "page": 5,
+    "status": "explained",
+    "sectionTitles": [
+     "المحاذير ومعدّلات مستقبلات الإستروجين"
+    ]
+   },
+   {
+    "page": 6,
+    "status": "explained",
+    "sectionTitles": [
+     "raloxifene و clomiphene"
+    ]
+   },
+   {
+    "page": 7,
+    "status": "explained",
+    "sectionTitles": [
+     "استخدامات clomiphene والبروجستينات الطبيعية والصناعية"
+    ]
+   },
+   {
+    "page": 8,
+    "status": "explained",
+    "sectionTitles": [
+     "طريقة عمل البروجستينات وحركيتها واستخداماتها"
+    ]
+   },
+   {
+    "page": 9,
+    "status": "explained",
+    "sectionTitles": [
+     "مضادات البروجستين: mifepristone"
+    ]
+   }
+  ],
+  "explained": 9,
+  "warned": 0,
+  "missing": 0,
+  "clampedPages": 0,
+  "figureCheck": {
+   "checked": 9,
+   "missingLabels": []
+  },
+  "arabicGloss": {
+   "turns": 116,
+   "glossedTurns": 116,
+   "inBand": true,
+   "measuredShare": 0,
+   "band": "70-85 percent Arabic, English terminology only",
+   "note": "measuredShare is filled by the gate run."
+  }
+ }
 }

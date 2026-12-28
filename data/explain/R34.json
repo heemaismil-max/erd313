@@ -9,7 +9,10 @@
     "pages": 8,
     "sha256": "1b57a1a655f5ebad45843c1d46f6ea6b88c474ec9bc70ed5cb17e625f552b150",
     "mode": "mastery",
-    "language": "en"
+    "language": "en",
+    "number": 34,
+    "doctor": "Dr. Renee R. Boshra",
+    "format": "dialogue"
   },
   "generated": {
     "provider": "gemini",
@@ -84,7 +87,124 @@
           "answer": "Superficial inguinal lymph nodes.",
           "page": 2
         }
-      ]
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "أهلاً بيك يا دكتور. تعالوا نراجع مع بعض الجهاز التناسلي الذكري ونتكلم عن تفاصيله الأساسية.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الجهاز ده بيضم الـ scrotum والـ testis ومجموعة من الـ ducts زي الـ epididymis والـ vas deferens.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وعندنا كمان الـ seminal vesicles والـ prostate والـ bulbourethral glands المعروفة بـ Cowper glands والـ penis.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الـ scrotum ده عبارة عن skin fold بيحيط بالـ testis. طبقاته من بره لجوه بتبدأ بالـ skin وبعدين الـ dartos muscle.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "بعد كده بنلاقي الـ Colles fascia وبعدها الـ external spermatic fascia والـ cremaster muscle and fascia وفي الآخر الـ internal spermatic fascia.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الدم بيوصل للـ scrotum عن طريق الـ superficial and deep external pudendal arteries والـ scrotal branches والـ cremasteric artery.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "أما الأعصاب فهي الـ ilioinguinal nerve والـ genital branch of genitofemoral nerve والـ posterior scrotal branches والـ perineal branch.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والـ lymphatic drainage بيروح على طول للـ superficial inguinal lymph nodes عشان يصفي الفضلات والأملاح.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ليه الـ dartos muscle بتندمش في البرد؟ عشان تققل الـ surface area وتمنع فقد الحرارة. وفي الحر بترتخي عشان تقلل درجة الحرارة.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ليه الـ testis موجودة في مكانها ده بالذات؟ عشان الحرارة تكون أقل من حرارة الجسم بدرجتين لثلاثة ودي حاجة أساسية عشان الـ spermatogenesis.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "عشان كده لو حصل مشكلة زي الـ cryptorchidism وفشلت الـ testis تنزل، ده بيعمل sterility بسبب الحرارة العالية.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "خد بالك إن طبقات الـ scrotum دي أصلاً جت من الـ anterior abdominal wall وقت ما الـ testis نزلت خلال الـ fetal development.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ولو بصينا للـ figures هنلاقي الـ lateral view بيوضح الـ bladder والـ prostate والـ seminal vesicle والـ urethra والـ penis بكل أجزائه.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وفي الـ figures التانية بنشوف الـ layers بالتفصيل بداية من الـ fascia of Camper والـ tunica vaginalis لغاية الأعصاب وتوزيعها.",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "انقباض الـ dartos muscle بينتج عن استجابة عصبية ذاتية لتنظيم الحرارة",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "فشل نزول الـ testis بيمنع تكوين الحيوانات المنوية بسبب تأثير درجة الحرارة المرتفعة",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "يا دكتور الجهاز التناسلي الذكري بيضم الصفن والخصية وأنابيب زي البربخ والأسهر وغدد زي البروستاتا والقضيب",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "طبقات الصفن بتبدأ بالجلد وبعدين عضلة ال dartos واللفافات لحد جوه وبتتغذى بأوعية دم وأعصاب بتصب في عقد ليمفاوية",
+          "page": 1
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الخصية بره الجسم عشان الحرارة تكون أقل درجتين عشان تكوين الحيوانات المنوية ولو منزلتش بيحصل عقم",
+          "page": 1
+        }
+      ],
+      "audio": null
     },
     {
       "title": "The Testis and Genital Ducts",
@@ -135,7 +255,112 @@
           "answer": "6 meters long.",
           "page": 3
         }
-      ]
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "النهارده هنتكلم عن الـ testis ، اللي بيعتبر الـ primary sex organ للراجل، وموجود جوه الـ scrotum.",
+          "page": 3
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "لازم نلاحظ إن الـ testis الشمال غالباً بتكون نازلة أطول وأوطى من اليمين، وبتكون متغلفة بـ tunica albuginea وبعدين غشاء مصي اسمه tunica vaginalis.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الطبقات من بره لجوه بالترتيب هي: الـ skin ، وبعدين الـ Dartos muscle ، وبعدين الـ Colles fascia ، وبعدين الـ External spermatic fascia.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وندمل جوه شوية فنلاقي الـ Cremaster muscle and fascia ، وبعدين الـ Internal spermatic fascia ، وأخيراً الـ Parietal و Visceral layers للـ tunica vaginalis.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "بالنسبة للإمداد الدموي الشرياني، بيجيلها شريان بيطلع من الـ abdominal aorta ، ومعاه شريان تاني جاي للـ ductus deferens وغالباً بيبقى فرع من الـ superior vesical artery.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الدم بيترجع عن طريق الـ pampiniform venous plexus اللي بتعمل الـ testicular vein ؛ اليمين بيصب في الـ inferior vena cava ، والشمال في الـ renal vein ، والليمف بيطلع على الـ lateral aortic lumbar lymph nodes.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "من جوه، الـ tunica albuginea دي كبسولة سميكة وبيضاء بتطلع حواجز تقسم جوه لعدد من الـ lobules ، وكل lobule فيه أنابيب من الـ convoluted seminiferous tubules.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الأنبيبات دي بتصب في حاجات اسمها tubuli recti ، ودي بتودي على شبكة اسمها rete testis جوه منطقة اسمها mediastinum testis.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "من الـ rete testis بتطلع قنوات رفيعة وقصيرة اسمها ductuli efferentes ، عشان تتجمع وتعمل مع بعضها قناة الـ epididymis.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الـ epididymis ده موجود ورا وجنب الـ testis ، وبيستلم الـ sperm من القنوات اللي قبله، وطوله بيوصل لستة أمتار، ومتكون من رأس وجسم وديل.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "نيجي بقى للـ ductus deferens ، ده انبوبة عضلية طولها حوالي خمسة واربعين سنتي طالعة من ديل الـ epididymis ، وجدارها تخيك ولومنها ضيق عشان كده بتحسها زي الحبل المتين.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الأنبوبة دي بتعدي جوه البطن عن طريق الـ inguinal canal ، والجزء الأخير منها بيتسع عشان يعمل ampulla بتندمج مع قناة الـ seminal vesicle وتعمل الـ ejaculatory duct ، وبيغذيه شريان الـ ductus deferens.",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "اختلاف تصريف الوريد الشمال عن اليمين يفسر حدوث احتقان الـ varicocele في الجهة اليسرى نتيجة زيادة الضغط الوعائي",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "انقباض الـ cremaster muscle يرفع الخصية استجابة للمؤثرات الخارجية كآلية دفاعية حرارية طبيعية",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الخصية هي العضو الجنسي الأساسي للرجل وموجودة داخل كيس الصفن واليسرى عادة أدنى من اليمين",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الطبقات من الخارج للداخل تبدأ بالجلد ثم عضلة الدارتوس ثم اللفافة وتتوالى حتى الغشاء الغمدي",
+          "page": 2
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الشريان يغذيه من الأورطى والوريد الأيسر يصب بالكلوي مما يفسر دوالي الجانب الأيسر حرارياً",
+          "page": 2
+        }
+      ],
+      "audio": null
     },
     {
       "title": "Accessory Glands: Seminal Vesicles, Ejaculatory Ducts, and Prostate",
@@ -178,7 +403,118 @@
           "answer": "Because the prostatic venous plexus is connected to the internal vertebral venous plexus by valveless veins.",
           "page": 4
         }
-      ]
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "تعالوا نتكلم عن ال seminal vesicle. دي غدة ملفوفة طولها حوالي خمسة سنتيمتر، ومكانها فين؟ لاصقة على قاعدة urinary bladder من برة، و lateral لل ampulla بتاعت ductus deferens.",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ال duct بتاعتها بتتحد مع ductus deferens عشان يعملوا مع بعض ال ejaculatory duct. وخد بالك إن ال vas deferens وال prostate و seminal vesicles الدم بيجيلهم من فروع ال internal iliac artery.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "نيجي بقى لل ejaculatory ducts طولها اتنين سنتيمتر، بتتكون ورا neck of the bladder ، وتعدي جوه base of the prostate عشان تفتح في ال prostatic urethra عند ال colliculus seminalis جنب ال prostatic utricle.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "نندخل على ال prostate. دي غدة fibromuscular شبه المخروط، محوطة neck of the bladder وال prostatic urethra ، ولها apex وأربعة surfaces و خمسة lobes هما median و right و left و anterior و posterior.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الافرازات بتاعتها بتنزل في posterior surface لل urethra من خلال عشرة ل عشرين قناة صغيرة. وبيجيلها دم من inferior vesical و middle rectal و internal pudendal arteries.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ال venous drainage بيعمل prostatic venous plexus اللي بيكمل ويصب في ال internal iliac vein.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ليه بقى السرطان بتاع ال prostate بينتشر لل vertebrae ؟ عشان ال prostatic venous plexus متوصلة ب internal vertebral venous plexus ب veins من غير صمامات، فال خلايا السرطانية بتطلع بسهولة.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "تاني حاجة ال hyperplasia أو التضخم الحميد، وده بيحصل للرجالة فوق خمسين سنة بسبب لخبطة هرمونات، وبيضغط على ال prostatic urethra.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "التضخم ده بيعمل أعراض زي weak urinary stream و hesitancy و urinary retention.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "كمان ال median lobe لما بيزيد بيطلع لفوق جوه ال bladder ويعمل uvula vesicae ، وبيسيب وراه pouch بيجمع بول راكد يعمل التهاب cystitis.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وأخيراً الجراح بيخاف جداً أثناء جراحات ال prostate لإن أي جرح في ال prostatic venous plexus ممكن يعمل severe hemorrhage عشان ال veins دي مالهاش صمامات.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "في الرسومات والتوضيحات عندنا coronal section بيوضح ال prostate وال prostatic urethra وفيها Urethral sinuses و Urethral crest و Seminal colliculus.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وفي الرسمة التانية بنشوف حالات ال hyperplasia واضحة جداً بالبيانات دي وهي enlarged median lobe of prostate و bladder wall و pouch of stagnant urine و ejaculatory duct و posterior lobe و urethra و sphincter vesicae.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "العضلات المحيطة بالبروستاتا تندمج مع الغدة لتكون نسيجا ليفيا عضليا يدعم القوام الوظيفي.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "هذا الوضع التشريحي يعني تأثر تدفق البول بوضوح مع أي تغير في حجم الفص المتوسط.",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الحويصلة المنوية غدة ملفوفة تلصق بقاعدة المثانة وتتحد قناتها مع الأسهر لتكوين القناة القاذفة ويغذيهما الشريان الحرقفي الداخلي",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "المثانة تحاط بغدة البروستاتا المخروطية ذات الفصوص الخمسة ويصب إفرازها بالإحليل بينما ينتشر السرطان للفقرات عبر الضفيرة الوريدية",
+          "page": 4
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "تضخم البروستاتا الحميد يضغط على الإحليل ويزيد الفص المتوسط لتتجمع البول مسببا الالتهابات ويخشى الجراح النزف لغياب الصمامات",
+          "page": 4
+        }
+      ],
+      "audio": null
     },
     {
       "title": "The Penis",
@@ -201,7 +537,76 @@
           "answer": "A bulb and 2 crura.",
           "page": 5
         }
-      ]
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "تع al وا نتكلم عن الـ penis ، وهو الـ male copulatory organ المسؤول عن عملية التزاوج، وبيتقسم لـ root و body عشان نعرف نتخيله كويس.",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "نبدأ أولاً بالـ root ، وده مكانه فين يا شباب؟ مكانه في الـ superficial perineal pouch بالتحديد، عشان كده بيبقى مستبيث وثابت في مكانه.",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الـ root ده بقى متكون من إيه؟ بيتكون من حاجة اسمها bulb واتنين crura ، ودول اللي بيعملوا التثبيت والتركيب الأساسي للبداية.",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ندخل بقى على الجزء التاني وهو الـ body ، وده الجزء الحر أو الـ free part اللي مش متثبت زي الـ root ، وعشان كده بيتحرك بحرية.",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الـ body ده بينتهي قدام بحاجة مهمة جداً اسمها glans penis ، ودي اللي بتشيل الـ external urethral meatus اللي بيعدي منه البول والسائل المنوي.",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ليه الـ body قادر يعمل إكشن معين؟ لأنه ببساطة متكون من ثلاثة bodies من الـ erectile tissue ، ودي أنسجة قابلة للانتصاب وتملى دم وقت الـ stimulation.",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "تمدد الـ erectile tissue بيمتلئ بالدم نتيجة انسداد الـ venous outflow عشان يحصل الـ erection",
+          "page": 5
+        },
+        {
+          "speaker": "student",
+          "lang": "ar",
+          "text": "هل ده معناه إن أي إصابة في الـ superficial perineal pouch هتاثر مباشرة على ثبات الـ root",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "العضو الذكري هو المسؤول عن التزاوج ويتكون من جذر وجسم لكي نتخيله",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الجذر يوجد في جيب العجان السطحي لكي يثبت جيدا ويتكون من بصيلتين وساقين",
+          "page": 5
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الجسم هو الجزء الحر وينتهي بالحشفة ويحتوي على أنسجة انتصاب تمتلئ بالدم",
+          "page": 5
+        }
+      ],
+      "audio": null
     },
     {
       "title": "Anatomy, Vasculature, and Innervation of the Penis and Bulbourethral Glands",
@@ -252,7 +657,118 @@
           "answer": "In the prostatic venous plexus.",
           "page": 6
         }
-      ]
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ركزوا يا شباب، الـ penis بيتكون من تلات أجزاء اسطوانية من نسيج اسمه erectile tissue.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "عندنا جسمين فوق اسمهم corpora cavernosa وجسم واحد تحت اسمه corpus spongiosum.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الـ urethra بتعدي جوه الـ corpus spongiosum من تحت، وفي الآخر بينفخ عشان يعمل الـ glans penis.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "عشان يفضل متعلق في الـ anterior abdominal wall ، فيه رباطين جايين من الـ deep fascia ماسكين فيه.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الدم جاي له من الـ internal pudendal artery اللي بيدي تلات أنواع من الـ arteries.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "هم اتنين dorsal arteries واتنين deep arteries وكمان اتنين urethral arteries.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الـ venous drainage بيمشي في الـ superficial dorsal vein والـ deep dorsal vein عشان يصوصفوا.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الـ superficial بيقلب على superficial external pudendal veins ، والـ deep بينتهي في الـ prostatic venous plexus.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الـ innervation بقى، عندنا الـ dorsal nerve of the penis وده فرع من الـ pudendal nerve عشان الإحساس.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الـ erection بيحصل بالـ parasympathetic عبر pelvic splanchnic nerves اللي هي nervi erigentes.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الـ ejaculation بيحصل بالـ sympathetic stimulation من خلال الـ inferior hypogastric plexuses.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "آخر حاجة عندنا غدتين صغيرين أوي اسمهم bulbourethral glands قاعدين تحت الـ sphincter urethrae muscle.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "القنوات بتوعهم بيخترقوا الـ perineal membrane ويدخلوا جوه الـ penile portion من الـ urethra بالظبط.",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الانتصاب بيحصل لما الدم بيملى التجويف جوه الـ corpora cavernosa ويقفل على الأوردة عشان يمنع خروج الدم",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "أي إصابة في الـ internal pudendal artery ممكن تأثر بشكل مباشر على تدفق الدم وتعمل ضعف في القدرة على الانتصاب",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "العضو الذكري يتكون من نسيج إسفنجي يضم جسمين كهفيين في الأعلى وجسم إسفنجي واحد في الأسفل تحيط به القناة البولية",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "يصل الدم عبر الشريان الداخلي وتتجه الاوعية الدموية نحو الأوردة بينما تخرج الأعصاب لضبط الانتصاب والقذف بدقة",
+          "page": 6
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "توجد غدتان صغيرتان قرب العضلة العاصرة وقنواتهما تخترق الغشاء العجاني لتصل القناة البولية وتحدث عملية الانتصاب بامتلاء الأنسجة",
+          "page": 6
+        }
+      ],
+      "audio": null
     },
     {
       "title": "Spermatic Cord Contents, Coverings, Applied Anatomy, and Derivatives",
@@ -300,7 +816,118 @@
           "answer": "Internal oblique muscle.",
           "page": 8
         }
-      ]
+      ],
+      "turns": [
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "النهارده هنتكلم عن spermatic cord ، وهو ببساطة الـ neurovascular bundle بتاعة الـ testis ، اللي بتعدي من الـ deep inguinal ring عشان توصل للـ testis.",
+          "page": 8
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ركزوا معايا في محتوياته اللي هما عشر حاجات. أول حاجة الـ ductus deferens ، وتاني حاجة artery of the ductus deferens ، وتالت حاجة الـ testicular artery.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "رابع حاجة الـ venous pampiniform plexuses ، وخامس حاجة cremasteric artery ، وسادس حاجة الـ lymphatics ، وسابع حاجة testicular plexus of sympathetic fibres.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "تامن حاجة genital branch of genitofemoral nerve ، وهو المسؤول عن الـ cremasteric reflex ، يعني لما نلمس جلد الفخذ الـ cremasteric muscle تنقبض.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "تاسع حاجة vestige of processus vaginalis ودي الجزء المتقفل من الـ processus vaginalis ، وعاشر حاجة والأخيرة هي الـ areolar tissue.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ندخل بقى على الـ applied anatomy. عندنا أولاً الـ varicocele ، وده عبارة عن dilated ، tortuous ، و engorged pampiniform plexus ، وغالباً بيحصل في الناحية الشمال بسبب اختلاف الـ venous drainage.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ثانياً عندنا الـ hydrocele ، وده ببساطة عبارة عن collection of fluid جوه الـ cavity بتاعة الـ tunica vaginalis.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "نيجي بقى للـ coverings بتاعة الـ spermatic cord من بره لجوة بالترتيب. أول طبقة هي الـ external spermatic fascia.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "تاني طبقة هي الـ cremaster muscle and fascia ، وتالت طبقة وأعمق طبقة هي الـ internal spermatic fascia.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "كل طبقة من دول ليها أصل جاي من جدار البطن. الـ external oblique muscle aponeurosis بتديني الـ external spermatic fascia.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "والـ internal oblique muscle بتعملي الـ cremaster muscle ، والـ transversalis fascia بتمثل الـ internal spermatic fascia.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "وكمان الـ extraperitoneal fatty tissue بتتحول لـ areolar tissue ، والـ peritoneum بيدينا الـ processus vaginalis.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "المراجع اللي اعتمدنا عليها في المحاضرة دي هي Kaplan medical USMLE Step one lecture notes anatomy ، و Lippincott Illustrated Reviews Integrated Systems ، كتاب Oxford.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الـ pampiniform plexus بتعمل countercurrent heat exchange عشان تبرد الدم الواصل للـ testis.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "ده بيفسر ليه الـ varicocele ممكن تأثر على الـ fertility بسبب زيادة الحرارة.",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "الحبل المنوي هو حزمة الأوعية والأعصاب للخصية ويحتوي عشرا من الأجزاء الهامة جدا والضرورية لفهم التشريح المرضي لها",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "دوالي الحبل المنوي توسع الأوردة وتحدث غالبا باليسار بينما القيلة المائية تجمع سوائل داخل غلاف الخصية وتفسر بارتفاع الحرارة",
+          "page": 7
+        },
+        {
+          "speaker": "teacher",
+          "lang": "ar",
+          "text": "طبقات الحبل المنوي الخارجية والوسطى والداخلية تأتي من جدار البطن بينما الأنسجة الضامة والأغشية تحيط بالمحتويات تماما بدقة",
+          "page": 7
+        }
+      ],
+      "audio": null
     }
   ],
   "terms": [
@@ -543,7 +1170,12 @@
       "page": 7
     }
   ],
-  "warnings": [],
+  "warnings": [
+    {
+      "page": 2,
+      "issue": "Slide two prints 'Psoterior' for Posterior."
+    }
+  ],
   "synthesis": {
     "overview": "This lecture provides a comprehensive overview of the anatomy of the male reproductive system, covering the scrotum, testes, genital ducts, accessory glands (seminal vesicles, ejaculatory ducts, and prostate), and the penis. It details their structural layers, arterial and nerve supplies, venous and lymphatic drainage, embryological derivations, and key clinical correlates such as cryptorchidism, benign prostatic hyperplasia, prostatic carcinoma metastasis via vertebral venous connections, varicocele, and hydrocele.",
     "mindMap": "- Anatomy of the male reproductive system\n  - Scrotum\n    - Layers (Skin, Dartos muscle, Colles fascia, External spermatic fascia, Cremaster muscle and fascia, Internal spermatic fascia)\n    - Blood supply (External pudendal, perineal, cremasteric arteries)\n    - Nerve supply (Ilioinguinal, genitofemoral, perineal nerves)\n    - Lymphatic drainage (Superficial inguinal lymph nodes)\n    - Thermoregulation for spermatogenesis\n  - Testis and Genital Ducts\n    - Coverings and Tunica albuginea / Tunica vaginalis\n    - Internal structure (Lobules, seminiferous tubules, tubuli recti, rete testis)\n    - Efferent ductules, epididymis, and ductus deferens\n    - Vascular supply (Testicular artery, pampiniform venous plexus, lumbar lymph nodes)\n  - Accessory Glands\n    - Seminal vesicles and Ejaculatory ducts\n    - Prostate gland (Lobes, venous plexus, relation to internal vertebral venous plexus, BPH complications)\n    - Bulbourethral glands\n  - Penis and Bulbourethral Glands\n    - Root (Bulb and 2 crura) and Body (2 corpora cavernosa, 1 corpus spongiosum with urethra, glans penis)\n    - Vasculature (Internal pudendal branches, superficial and deep dorsal veins)\n    - Innervation (Dorsal nerve for sensation, parasympathetic S2-S4 for erection, sympathetic for ejaculation)\n  - Spermatic Cord\n    - Ten contents including ductus deferens, testicular vessels, cremasteric reflex pathways\n    - Abdominal wall derivations and clinical conditions (Varicocele, hydrocele)",
@@ -1143,10 +1775,14 @@
     "missing": 0,
     "clampedPages": 0,
     "figureCheck": {
-      "checked": 1,
-      "missingLabels": [
-        7
-      ]
+      "checked": 0,
+      "missingLabels": []
+    },
+    "arabicGloss": {
+      "turns": 101,
+      "glossedTurns": 67,
+      "inBand": true,
+      "arabicSecondsShare": 0.718
     }
   }
 }

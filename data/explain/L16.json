@@ -58,6 +58,10 @@
     {
       "page": 2,
       "issue": "Slide 2 prints 'hyperthrodism'; the correct form hyperthyroidism is the one used in this file."
+    },
+    {
+      "page": 3,
+      "issue": "Slide 3 prints 'Unknwon aetiology'; unknown is meant."
     }
   ],
   "sections": [
@@ -299,7 +303,7 @@
         {
           "speaker": "teacher",
           "lang": "ar",
-          "text": "سن خمسة وأربعين لخمسة وستين، والستات أكتر بكتير، النسبة عشرة لواحد. وفيه genetic basis، فلو فيه حالة في العيلة أو مرض autoimmune تاني، الشك بيزيد. والخط اللي السلايد عايزك تقوله بصوت عالي هو progressive destruction لل epithelial cells، واللي بيحل محلها lymphocytes و fibrosis.",
+          "text": "سن خمسة وأربعين لخمسة وستين، والستات أكتر بكتير، النسبة عشرة لواحد. وفيه genetic basis، فلو فيه حالة في العيلة أو مرض autoimmune تاني، الشك بيزيد. والنتيجة progressive destruction لل epithelial cells، واللي بيحل محلها lymphocytes و fibrosis.",
           "page": 1,
           "arabicWords": 35,
           "englishWords": 9,
@@ -1142,7 +1146,7 @@
       }
     ],
     "explained": 4,
-    "warned": 0,
+    "warned": 3,
     "missing": 0,
     "clampedPages": 0,
     "figureCheck": {

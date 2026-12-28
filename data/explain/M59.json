@@ -76,7 +76,7 @@
         },
         {
           "speaker": "student",
-          "text": "فالأكريم ده تشخيص ولا قايمة تفكير؟",
+          "text": "فال acronym ده تشخيص ولا قايمة تفكير؟",
           "page": 2,
           "lang": "ar"
         },
@@ -135,11 +135,7 @@
           "page": 2
         }
       ],
-      "audio": {
-        "file": "M59-s01.mp3",
-        "durationSeconds": 145.2,
-        "bytes": 581229
-      },
+      "audio": null,
       "arabicShare": 0.815,
       "arabicMeasure": {
         "spokenWords": 303,
@@ -287,7 +283,7 @@
         },
         {
           "speaker": "teacher",
-          "text": "أيوه، وده اللي بيخدع الناس. أغلبهم بيولدوا asymptomatic، أو عندهم rhinitis بسيط بس. وبعد كام يوم بيظهر rash ماكولوبابولار منتشر وبيتقشر، ولو الدكتور ما فكرش في العدوى ممكن يقوله حساسية.",
+          "text": "أيوه، وده اللي بيخدع الناس. أغلبهم بيولدوا asymptomatic، أو عندهم rhinitis بسيط بس. وبعد كام يوم بيظهر rash maculopapular منتشر وبيتقشر، ولو الدكتور ما فكرش في العدوى ممكن يقوله حساسية.",
           "page": 4,
           "lang": "ar"
         },
@@ -364,11 +360,7 @@
           "page": 4
         }
       ],
-      "audio": {
-        "file": "M59-s03.mp3",
-        "durationSeconds": 124.3,
-        "bytes": 497709
-      },
+      "audio": null,
       "arabicShare": 0.829,
       "arabicMeasure": {
         "spokenWords": 275,
@@ -1227,117 +1219,6 @@
         "estimatedSeconds": 130.0,
         "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
       }
-    },
-    {
-      "title": "The Timing Table: In Utero Against At Birth",
-      "pages": [
-        10
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الجدول الأخير هو جدول التوقيت، وهو أكتر حاجة بتتسأل في المحاضرة: أنهي ميكروب بيعدي في الرحم وأنهي بيتاخد عند الولادة.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "في الرحم: rubella، و CMV، و HSV-2، و HIV، و parvovirus B19. وعند الولادة: CMV، و HSV-2، و HIV، و HBV.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالتلاتة اللي بيتكرروا ليه؟",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "لأنهم بيمشوا بالطريقين. ال CMV و HSV-2 و HIV ممكن يعدوا عبر المشيمة، وممكن يعدوا أثناء المرور في قناة الولادة. أما rubella و parvovirus فبيمشوا في الرحم، و HBV هو اللي بييجي عند الولادة.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "The table is examples: congenital syphilis is transplacental and not printed.",
-          "page": 10,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده تنبيه مهم. ال Treponema بتعدي المشيمة بكل تأكيد، وهي في المحاضرة دي في خانة Others، بس مش مكتوبة في الجدول. فالجدول أمثلة مش حصر شامل، ولازم تفرق بين الاتنين قبل ما تجاوب.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالخلاصة من المحاضرة كلها إيه؟",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والجدول بيتقرا كمنطق مش كحفظ. الصف الأول بيجمع اللي بيوصل والجنين لسه في الرحم، والصف التاني بيجمع اللي بيواجهه الطفل في قناة الولادة. واللي بيتكرر في الصفين هو اللي بيقدر يعمل الاتنين.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "و HBv مكتوب عند الولادة بس، وده اللي بيفسر إن تطعيمه بيتعمل في أول ساعات العمر. الفيروس بيستغل لحظة الولادة، فالتطعيم لازم يسبقه مش يلحقه.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وآخر حاجة: الجدول أمثلة مش حصر. ال syphilis بتعدي المشيمة ومش مكتوبة، وال toxoplasma مذكورة في ال TORCH ومش في الجدول. فاللي بيحفظ الجدول كقايمة كاملة بيغلط في الامتحان.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Exam point: CMV, HSV-2 and HIV appear in both rows.",
-          "page": 10,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "إن الطريق والتوقيت هما اللي بيحددوا المرض، أكتر من الميكروب نفسه. نفس الميكروب بيعمل مرض مختلف لو عدا في أول الحمل ولا في آخره، ولو عبر المشيمة ولا في قناة الولادة.",
-          "page": 10,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "In utero: rubella, cytomegalovirus, herpes simplex type two, HIV, parvovirus B19.",
-        "At birth: cytomegalovirus, herpes simplex type two, HIV, hepatitis B virus.",
-        "CMV, HSV-2 and HIV appear in both rows because they can be acquired by either route.",
-        "The table is an example set, not a complete list: congenital syphilis is transplacental and is not printed in the in utero row."
-      ],
-      "questions": [
-        {
-          "question": "Which organisms appear in both the in utero and the at birth rows?",
-          "answer": "Cytomegalovirus, herpes simplex type two, and HIV.",
-          "page": 10
-        },
-        {
-          "question": "Which organism in the table is acquired only at birth?",
-          "answer": "Hepatitis B virus.",
-          "page": 10
-        }
-      ],
-      "audio": {
-        "file": "M59-s11.mp3",
-        "durationSeconds": 117.0,
-        "bytes": 468621
-      },
-      "arabicShare": 0.835,
-      "arabicMeasure": {
-        "spokenWords": 255,
-        "arabicSharePercent": 83.5,
-        "estimatedSeconds": 106.2,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
     }
   ],
   "terms": [
@@ -1408,11 +1289,11 @@
   "warnings": [
     {
       "page": 2,
-      "issue": "The lecture title lists TORCH but the slides define the acronym without a Toxoplasma or a Listeria section; both are named inside the O and not taught further, and the narration says so rather than inventing content."
+      "issue": "The lecture title lists TORCH, but the slides never teach Toxoplasma (the T); the O names Listeria, and neither is covered further."
     },
     {
       "page": 10,
-      "issue": "The timing table lists five organisms in utero and four at birth. It is an example set, not a complete list: congenital syphilis is transplacental and does not appear in the in utero row. The narration flags this."
+      "issue": "Slide ten prints 'ELIZA' for ELISA."
     }
   ],
   "synthesis": {
@@ -1641,56 +1522,49 @@
         "page": 4,
         "status": "explained",
         "sectionTitles": [
-          "Congenital Syphilis: What the Newborn Looks Like",
-          "Congenital Syphilis: Diagnosis and Prevention"
+          "Congenital Syphilis: What the Newborn Looks Like"
         ]
       },
       {
         "page": 5,
         "status": "explained",
         "sectionTitles": [
-          "Congenital Syphilis: Diagnosis and Prevention",
-          "Rubella: The Virus and the Timing That Decides Everything"
+          "Congenital Syphilis: Diagnosis and Prevention"
         ]
       },
       {
         "page": 6,
         "status": "explained",
         "sectionTitles": [
-          "Congenital Rubella Syndrome",
-          "Cytomegalovirus: A Herpesvirus That Never Leaves"
+          "Congenital Rubella Syndrome"
         ]
       },
       {
         "page": 7,
         "status": "explained",
         "sectionTitles": [
-          "Cytomegalovirus: A Herpesvirus That Never Leaves",
-          "Cytomegalic Inclusion Disease and Its Diagnosis"
+          "Cytomegalovirus: A Herpesvirus That Never Leaves"
         ]
       },
       {
         "page": 8,
         "status": "explained",
         "sectionTitles": [
-          "Cytomegalic Inclusion Disease and Its Diagnosis",
-          "Herpes Simplex Type Two and Neonatal Herpes"
+          "Cytomegalic Inclusion Disease and Its Diagnosis"
         ]
       },
       {
         "page": 9,
         "status": "explained",
         "sectionTitles": [
-          "Herpes Simplex Type Two and Neonatal Herpes",
-          "HIV: Transmission and the Rule That Trips Everyone"
+          "Herpes Simplex Type Two and Neonatal Herpes"
         ]
       },
       {
         "page": 10,
         "status": "explained",
         "sectionTitles": [
-          "HIV: Transmission and the Rule That Trips Everyone",
-          "The Timing Table: In Utero Against At Birth"
+          "HIV: Transmission and the Rule That Trips Everyone"
         ]
       }
     ],
@@ -1703,9 +1577,10 @@
       "missingLabels": []
     },
     "arabicGloss": {
-      "turns": 145,
-      "glossedTurns": 119,
-      "inBand": true
+      "turns": 133,
+      "glossedTurns": 101,
+      "inBand": true,
+      "arabicSecondsShare": 0.839
     },
     "arabicShare": 0.839,
     "arabicMeasure": {

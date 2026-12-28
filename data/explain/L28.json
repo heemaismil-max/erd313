@@ -51,16 +51,7 @@
       0.84
     ]
   },
-  "warnings": [
-    {
-      "page": 3,
-      "issue": "Slide text writes fasting glucose as '70-110 mg%'; spoken as seventy to one hundred and ten milligrams per hundred millilitres."
-    },
-    {
-      "page": 2,
-      "issue": "The islet diagram labels each cell type with its hormone; the narration names them in the same order."
-    }
-  ],
+  "warnings": [],
   "sections": [
     {
       "title": "The pancreas as a mixed gland and the islet cells",
