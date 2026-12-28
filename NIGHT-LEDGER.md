@@ -602,3 +602,10 @@ The localStorage keys the app uses, read out of the bundle: `erd313.auth`, `erd3
 - The question-level spaced review is `erd313.srs.<uid>`: its own key, outside the progress state, so it is not in `erd313.cache`, not in the backup file and not in the sync. That matches the feature lane's finding and explains why the lecture-level review travels and the question-level one does not.
 - **Not fixed tonight**, and the reason matters: the sync carries `kind`/`key`/`value` events into a server table that validates them, so a new kind is a server-side change, not a client one. Moving `srs` into the progress state would carry it in the backup and in the sync only if the server accepts the new kind — that has to be established against the live project first, and I am not going to guess at it.
 - The mid-session storage failure is fixed (2.11); the load-time case already had its own note.
+
+### Arabic and audio lane, landed
+- The 25 re-recorded sections were installed with `finish_audio.py --apply`, not re-encoded: 674 sections, 674 recordings, 0 missing, 0 orphans, 0 declared-versus-file mismatches, total 483.0 MB — the numbers the lane predicted, including the 2.9% growth from 32 to 64 kbps.
+- The explain-text and explain-tab patches applied cleanly and the build moved to v335 so the changed bundle cannot be served from an old cache.
+- 98 `ar` corrections across 53 lectures applied with `apply_ar_fixes.py`, which refuses rather than overwrites when a string has moved; all 98 matched, so none of my earlier edits had collided.
+- Four sections (B50-s03, B50-s08, R44-s03, R54-s01) have their new text and their new audio objects but not yet their recordings; those four mp3s are still coming. Nothing is broken meanwhile — their old recordings still play — but their declared duration is the new file's.
+- Recorded for him: 103 files stay at 32 kbps deliberately. Re-encoding them would be another lossy generation that cannot restore what the first encode lost; everything recorded from now on is 64 kbps.
