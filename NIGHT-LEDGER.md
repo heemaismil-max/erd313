@@ -564,7 +564,7 @@ Each line is one pass with its own area, its own check and its own verdict. `scr
 - verified: `node --check`; the status function was extracted and called with the flag off (returns the normal synced text) and on (returns the Arabic warning, no "Saved here"), in Node.
 - **not done**: making the existing "Keep your progress" note appear at the moment of failure rather than only at load. The bar carries the instruction instead, which needs no new component.
 | 26 | Storage that fails mid-session | any lecture, signed out | open the console and fill the quota (`for(let i=0;i<200;i++)localStorage.setItem('x'+i,'y'.repeat(500000))`), then make one note | the bar stops saying "Saved here" and shows the Arabic warning naming the backup route |
-| 27 | One rejected change no longer blocks the rest | a signed-in account, a note longer than ~8,000 Arabic characters | save the long note, then tick a lecture | the tick reaches the server (check on a second device) while the long note is held back; nothing else stalls |
+| 27 | One rejected change no longer blocks the rest | a signed-in account, two devices | on device A save a note longer than 4,000 characters by pasting past the cap, then tick a lecture; on device B refresh | the tick is there on B; the long note is held back; the bar offers "امسح 1 تعديل مش بيتحفظ"; tapping it clears the offer and the tick stays |
 
 ### Passes 9, 10, 14, 16 and 19 (second rotation batch)
 | Pass | Area | Found | Changed | Verified |

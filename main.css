@@ -29,3 +29,8 @@
    so the dark fallback is what a student gets. Pointed at the theme variables. */
 [data-theme=dark] .ex-state{color:var(--ds-ink)}
 [data-theme=dark] .ex-fig figcaption,[data-theme=dark] .ex-lead,[data-theme=dark] .ex-lead-ar,[data-theme=dark] .ex-note{color:var(--ds-ink)}
+
+/* Dark mode: html and body kept the light background, so a dark-mode load flashed
+   white and overscroll showed white. The app sets data-theme on the root. */
+html[data-theme=dark],body[data-theme=dark],
+[data-theme=dark] body,[data-theme=dark] html{background:#100d0a;color-scheme:dark}
