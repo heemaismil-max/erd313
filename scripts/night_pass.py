@@ -168,7 +168,7 @@ def p11():
         # western digits are right inside medical notation (46,XY, pH 7.5, 21-hydroxylase);
         # only a pure-Arabic line carrying them is a typography question
         # a percentage and a numbered chemical name are notation, not typography
-        bare = re.sub(r'\d+\s*%', '', re.sub(r'\d+-[\u0600-\u06ff]', '', t))
+        bare = re.sub(r'\d+(?:\s*[-\u2013]\s*\d+)?\s*%', '', re.sub(r'\d+-[\u0600-\u06ff]', '', t))
         if re.search(r'[0-9]', bare) and not re.search(r'[A-Za-z]', bare):
             f.append('%s:%s western digits in a pure-Arabic line' % (s, q['n']))
     report(11, 'Arabic line hygiene', f, '%d Arabic lines' % len(ar))
