@@ -137,7 +137,17 @@ self.addEventListener('fetch', (e) => {
 
   e.respondWith(caches.open(CACHE).then(async (cache) => {
     const hit = await cache.match(e.request);
-    if (hit && (versioned(url) || url.pathname.includes('/data/'))) return hit;
+    if (hit && versioned(url)) return hit;
+    // The question data keeps a stable name, so a data-only deploy used to sit behind the
+    // cached copy until a new worker installed. It is stale-while-revalidate instead: the
+    // student gets the copy at once and the fresh file replaces it in the background, so the
+    // next open has it. Offline still falls back to the cached copy.
+    if (hit && url.pathname.includes('/data/')) {
+      e.waitUntil(fetch(new Request(e.request, { cache: 'no-store' }))
+        .then((res) => (res && res.ok ? cache.put(e.request, res.clone()) : null))
+        .catch(() => {}));
+      return hit;
+    }
     const fresh = fetch(e.request).then((res) => {
       if (res && res.ok) return cache.put(e.request, res.clone()).then(() => res).catch(() => res);
       return res;
