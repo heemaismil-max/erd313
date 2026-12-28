@@ -1,0 +1,171 @@
+#!/usr/bin/env python3
+"""Pre-deploy check of the whole question bank, index and coverage.
+
+    python3 scripts/validate_data.py          # full report, exit 1 on any error
+    python3 scripts/validate_data.py -q       # errors only
+
+Errors are things that are wrong in the data itself: a multiple-choice question
+whose key points outside its options, a written question carrying a key, two
+questions sharing a number, an index.csv or coverage.json that no longer
+describes the lecture files, an unlinked repeat, a figure that is not there.
+
+An MCQ with c = -1 is an error too, unless it is listed in UNKEYED below: a
+question the source paper printed with no usable key, kept on purpose so it can
+be marked by hand.
+"""
+import json
+import os
+import sys
+
+import datamodel as dm
+import provenance as pv
+
+# Questions deliberately left without a key, with the reason. They show up as
+# "mark it yourself" in the app. Anything not listed here is an error.
+UNKEYED = {
+    "Z66:2369": "no key on purpose: the lecture's slide 9 lists the hanging groin as a "
+                "genital complication of bancroftian filariasis, the correction note "
+                "attributes hanging groin to onchocerciasis, and no other printed option "
+                "is a male genital manifestation in the handout; the card states both "
+                "readings and the student marks it",
+}
+
+
+def main(argv):
+    quiet = "-q" in argv
+    errors = []
+    warnings = []
+    bank = dm.load()
+
+    if len(bank) != 70:
+        warnings.append(f"{len(bank)} lecture files found, the block has 70")
+
+    seen_numbers = {}
+    mcq = written = 0
+    unkeyed = []
+    for stem in sorted(bank):
+        obj = bank[stem]
+        qs = obj.get("questions")
+        if not isinstance(qs, list) or not qs:
+            errors.append(f"{stem}: no questions list")
+            continue
+        slides = (obj.get("slideTexts") or {}).get(stem)
+        if slides is None:
+            warnings.append(f"{stem}: no slideTexts for its own lecture")
+        for q in qs:
+            where = f"{stem}:{q.get('n')}"
+            n = q.get("n")
+            if not isinstance(n, str) or not n.strip():
+                errors.append(f"{where}: question number is not a string")
+            elif n in seen_numbers:
+                errors.append(f"{where}: number already used in {seen_numbers[n]}")
+            else:
+                seen_numbers[n] = stem
+            if not isinstance(q.get("p"), str) or q.get("p") != stem:
+                errors.append(f"{where}: lecture code {q.get('p')!r} does not match its file")
+            if not isinstance(q.get("prompt"), str) or not q.get("prompt").strip():
+                errors.append(f"{where}: empty prompt")
+            details = q.get("details")
+            if details is not None and not isinstance(details, list):
+                errors.append(f"{where}: details is not a list")
+            if q.get("ar") is not None and not isinstance(q.get("ar"), str):
+                errors.append(f"{where}: ar is not a string")
+            options = q.get("o")
+            if options is None or not isinstance(options, list):
+                errors.append(f"{where}: options are not a list")
+                continue
+            key = q.get("c")
+            if options:
+                mcq += 1
+                if not isinstance(key, int) or isinstance(key, bool):
+                    errors.append(f"{where}: multiple choice with a non-integer key {key!r}")
+                elif key == -1:
+                    if where in UNKEYED:
+                        unkeyed.append(where)
+                    else:
+                        errors.append(f"{where}: multiple choice with no key (c = -1)")
+                elif not 0 <= key < len(options):
+                    errors.append(f"{where}: key {key} outside 0..{len(options) - 1}")
+                for i, opt in enumerate(options):
+                    if not isinstance(opt, str) or not opt.strip():
+                        errors.append(f"{where}: option {i} is empty")
+                texts = [o.strip().lower() for o in options if isinstance(o, str)]
+                if len(texts) != len(set(texts)):
+                    errors.append(f"{where}: two options read the same")
+                if isinstance(key, int) and 0 <= key < len(options):
+                    if not (options[key] or "").strip():
+                        errors.append(f"{where}: the key points at an empty option")
+            else:
+                written += 1
+                if key != -1:
+                    errors.append(f"{where}: written question with a key (c = {key!r})")
+            img = q.get("img")
+            if img:
+                target = os.path.normpath(os.path.join(dm.ROOT, img.lstrip("./")))
+                if not os.path.exists(target):
+                    errors.append(f"{where}: figure {img} is missing")
+
+    # The index and the coverage file must describe these files, not an older build.
+    index_file = json.load(open(dm.INDEX_PATH, encoding="utf-8"))
+    index_now = dm.build_index(bank)
+    for key in ("total", "lectures", "sets", "bySrc", "byPaper", "counts"):
+        if index_file.get(key) != index_now.get(key):
+            errors.append(f"index.csv: {key} does not match the lecture files")
+    if index_file.get("total") != len(seen_numbers):
+        errors.append(f"index.csv: total {index_file.get('total')} but the files hold {len(seen_numbers)}")
+    if sum(index_now["sets"].values()) != index_now["total"]:
+        errors.append("index: sets do not add up to the total")
+    for src, row in index_now["bySrc"].items():
+        if sum(row.values()) != index_now["sets"][src]:
+            errors.append(f"index: bySrc[{src!r}] does not add up to sets[{src!r}]")
+
+    cov = dm.coverage(bank)
+    try:
+        cov_file = json.load(open(dm.COVERAGE_PATH, encoding="utf-8"))
+        if cov_file.get("totals") != cov["totals"]:
+            errors.append("coverage.json: totals do not match the lecture files")
+    except FileNotFoundError:
+        errors.append("coverage.json is missing (run scripts/build_index.py)")
+
+    # Every repeated prompt inside a lecture must carry its provenance.
+    changed, annotated, group_count = pv.annotate(dm.load())
+    if changed:
+        errors.append(f"{annotated} repeated questions have no provenance (run scripts/provenance.py)")
+
+    counts = dm.counts(bank)
+    totals = cov["totals"]
+
+    if not quiet:
+        print("Block ERD 313 · data validation")
+        print(f"  lectures            {len(bank)}")
+        print(f"  questions           {counts['entries']} entries, {counts['unique']} unique "
+              f"({counts['repeats']} repeats)")
+        print(f"  multiple choice     {mcq}")
+        print(f"  written             {written}")
+        print(f"  repeated prompts    {group_count} groups inside one lecture, all linked")
+        print(f"  explanations        {totals['withExplanation']} have one, "
+              f"{totals['mcqWithoutExplanation']} multiple choice and "
+              f"{totals['writtenWithoutExplanation']} written do not")
+        print(f"  Arabic              {totals['withArabic']} have it, "
+              f"{totals['mcqWithoutArabic']} multiple choice and "
+              f"{totals['writtenWithoutArabic']} written do not")
+        print(f"  sets                {len(index_now['sets'])} labels, {index_now['total']} questions")
+        print(f"  byPaper labels      {len(index_now['byPaper'])}")
+        for where in unkeyed:
+            print(f"  unkeyed on purpose  {where} — {UNKEYED[where]}")
+        for w in warnings:
+            print(f"  warning             {w}")
+
+    if errors:
+        print(f"\n{len(errors)} error(s):")
+        for e in errors[:80]:
+            print(f"  - {e}")
+        if len(errors) > 80:
+            print(f"  ... and {len(errors) - 80} more")
+        return 1
+    print("\nno errors")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

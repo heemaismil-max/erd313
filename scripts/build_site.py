@@ -1,0 +1,119 @@
+#!/usr/bin/env python3
+"""Stamp a build number on the built site and rebuild the service worker's precache list.
+
+The site is shipped as built files, so the build step is this: one version number
+in index.html and in the worker's cache name, and a precache list that is read
+out of the import graph instead of being kept by hand. A chunk that the app
+loads lazily is in the list because main.js imports it, not because someone
+remembered to add it.
+
+    python3 scripts/build_site.py --version 332
+    python3 scripts/build_site.py --check     # is every import precached?
+"""
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+INDEX = os.path.join(ROOT, "index.html")
+SW = os.path.join(ROOT, "sw.js")
+
+# Files the app reads at runtime that no import statement names.
+DATA = ["./data/index.csv", "./data/slimtext.csv", "./data/coverage.json"]
+IMPORT_RE = re.compile(r'(?:from|import)\s*\(?\s*"\./([A-Za-z0-9._-]+\.js)"')
+
+
+def read(path):
+    with open(path, encoding="utf-8") as fh:
+        return fh.read()
+
+
+def write(path, text):
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(text)
+
+
+def chunks_from(entry):
+    """Every JS file reachable from entry by relative import, in a stable order."""
+    seen, queue = [], [entry]
+    while queue:
+        name = queue.pop(0)
+        if name in seen:
+            continue
+        path = os.path.join(ROOT, name)
+        if not os.path.exists(path):
+            raise SystemExit(f"import names a file that is not there: {name}")
+        seen.append(name)
+        for found in IMPORT_RE.findall(read(path)):
+            if found not in seen:
+                queue.append(found)
+    return seen
+
+
+def build(version):
+    index = read(INDEX)
+    if version:
+        index = re.sub(r"main\.css\?v=[A-Za-z0-9._-]+", f"main.css?v={version}", index)
+        index = re.sub(r"main\.js\?v=[A-Za-z0-9._-]+", f"main.js?v={version}", index)
+        write(INDEX, index)
+    current = re.search(r"main\.js\?v=([A-Za-z0-9._-]+)", index)
+    version = version or (current.group(1) if current else None)
+    if not version:
+        raise SystemExit("index.html has no main.js?v= to read the version from")
+
+    chunks = chunks_from("main.js")
+    core = ["./", f"./main.js?v={version}", f"./main.css?v={version}"]
+    core += [f"./{name}" for name in sorted(chunks) if name != "main.js"]
+    core += DATA + ["./manifest.json"]
+    for url in core:
+        if url.startswith("./") and "?" not in url and url != "./":
+            if not os.path.exists(os.path.join(ROOT, url[2:])):
+                raise SystemExit(f"precache lists a file that is not there: {url}")
+
+    sw = read(SW)
+    sw = re.sub(r"const CACHE = '[^']+';", f"const CACHE = 'erd313-v{version}';", sw)
+    core_line = "const CORE = [" + ",".join(f'"{u}"' for u in core) + "];"
+    sw, n = re.subn(r"const CORE = \[[^\]]*\];", core_line.replace("\\", "\\\\"), sw, count=1)
+    if n != 1:
+        raise SystemExit("sw.js has no CORE list to replace")
+    write(SW, sw)
+    print(f"v{version}: {len(core)} precached URLs, {len(chunks)} js files in the import graph")
+    return 0
+
+
+def check():
+    index = read(INDEX)
+    current = re.search(r"main\.js\?v=([A-Za-z0-9._-]+)", index)
+    version = current.group(1) if current else "?"
+    sw = read(SW)
+    cache = re.search(r"const CACHE = '([^']+)'", sw)
+    core = re.search(r"const CORE = \[([^\]]*)\]", sw)
+    problems = []
+    if not cache or cache.group(1) != f"erd313-v{version}":
+        problems.append(f"worker cache {cache.group(1) if cache else '?'} does not match page v{version}")
+    listed = set(re.findall(r'"\./([^"?]+)"', core.group(1))) if core else set()
+    for name in chunks_from("main.js"):
+        if name != "main.js" and name not in listed:
+            problems.append(f"{name} is imported but not precached")
+    for url in DATA:
+        if url[2:] not in listed:
+            problems.append(f"{url} is not precached")
+    for name in listed:
+        if not os.path.exists(os.path.join(ROOT, name)):
+            problems.append(f"{name} is precached but missing")
+    if problems:
+        for p in problems:
+            print(f"  - {p}")
+        return 1
+    print(f"v{version}: every lazy chunk, data file and the worker cache agree")
+    return 0
+
+
+if __name__ == "__main__":
+    args = sys.argv[1:]
+    if "--check" in args:
+        sys.exit(check())
+    version = None
+    if "--version" in args:
+        version = args[args.index("--version") + 1]
+    sys.exit(build(version))
