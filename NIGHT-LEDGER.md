@@ -576,3 +576,10 @@ Each line is one pass with its own area, its own check and its own verdict. `scr
 | 19 | Accounts, secrets, privacy page | clean: no service-role key, the only JWT is the public anon key, no Google sign-in left on the privacy page | privacy page earlier tonight | script |
 
 Pass 11 and 12 (Arabic explanations) and pass 13 (recordings against their text) belong to the Arabic-and-audio lane by the boundary set at 01:12, so they are not mine to run.
+
+### Round 9 — embryology and androgens (last lane)
+6 changes: P48:291's second true distractor replaced with "Increased bone resorption" (key kept at 2, matching P48:3497); E39:2761 and E39:3638 now say "upper two-thirds" as the handout does (keys unchanged); E39:2756 lost its "Next lec" prefix; E39:781's keyed option now says primary oocytes rather than oogonia, the wording the lane asked for on an item that is on the student's keep-list; E38:4339 lost its PDF tail. E39:4343 and E39:4344 were checked and left as they are — their tails are part of the sub-questions, not junk.
+Not done from that lane: E38:993's "needs oestrogen" wording (the lane's proposed sentence was not in my copy), E38:2747 and P48:2828 (both have clean twins at E38:3635 and P48:3945 and need a quarantine decision), and the placement moves.
+
+### Rotation status at 01:18
+Thirteen passes implemented and green: 1-10, 14, 16, 19. Passes 11-13 belong to the Arabic-and-audio lane; 15, 17, 18 and 20 need a browser or are owned elsewhere. `python3 scripts/night_pass.py` re-runs every one of them.
