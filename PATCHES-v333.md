@@ -81,3 +81,24 @@ here.
 scripts/datamodel.py, build_index.py, validate_data.py, provenance.py,
 normalize_written.py, build_site.py. Each has a docstring and a --check mode
 where it makes sense.
+
+## Added after the first port note (brief 3)
+
+16. `chunk-M2LNCUF7.js` bank assembly - `if(f.meta)return;` so the four lecture
+    notices never enter the question list.
+17. `main.js` cram set - `if(D.incomplete)return!1;` so a broken item is never
+    drawn into cram (the exam already filtered on its own `se()`).
+18. `Lecture-ILGSNW5B.js` and `Exam-LCMEHJE7.js` - new module-scope `__ord(q)`:
+    a seeded permutation of option indexes per session (sessionStorage
+    `erd313.seed`). The option buttons are drawn in that order, the click still
+    records the question's own index, and the verdict letter is looked up
+    through the same permutation. Grading logic is untouched.
+19. `Exam-LCMEHJE7.js` lecture chips - `aria-label` now starts with the visible
+    label ("L24: Lecture 24 <title>"), which is what axe's
+    label-content-name-mismatch wants.
+20. `chunk-YTOXJXFQ.js` written card - the no-answer note reads "No model answer
+    yet."
+21. `sw.js` - recordings stream and are never stored on play; `DOWNLOAD_AUDIO`
+    stores one with a storage.estimate room check and oldest-first eviction;
+    `ranged()` and `evictOldest()` added. Cache name unchanged.
+22. `404.html` - absolute paths stamped by `scripts/build_site.py --base`.
