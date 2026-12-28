@@ -1,0 +1,1655 @@
+{
+ "schemaVersion": "2.0",
+ "lecture": {
+  "id": "E39",
+  "title": "Embryology of the female reproductive system",
+  "subject": "Embryology",
+  "sourceFile": "7 slide images from slides/E39",
+  "sourceKind": "images",
+  "pages": 7,
+  "sha256": "2427a014f63e5b0596b55f09b0c9bb6df5ba751bcd5abcf6404fc8df191416c7",
+  "mode": "mastery",
+  "format": "dialogue",
+  "language": "en",
+  "doctor": "Dr. Renee R. Boshra",
+  "number": 39
+ },
+ "generated": {
+  "provider": "instinct",
+  "model": "instinct-narrator",
+  "promptVersions": {
+   "explain": "bilingual.v1.md",
+   "synthesize": "bilingual.v1.md"
+  },
+  "finishedAt": "2026-12-28T19:21:07Z",
+  "requests": 0,
+  "usage": {
+   "inputTokens": 0,
+   "outputTokens": 0,
+   "thoughtTokens": 0
+  }
+ },
+ "sections": [
+  {
+   "title": "Objectives, and what the absence of a Y chromosome starts",
+   "pages": [
+    1
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "المحاضرة 39 اسمها embryology of the female reproductive system، والاسم مكتوب في أول السلايد، وفوق كل صفحة مكتوب Dr. Renée R. Boshra.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وال objectives خمسة: female sex differentiation، و development of the ovary، و development of the female genital duct system، و development of the female external genitalia، و development of the mammary gland.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وأول عنوان في المحاضرة 1. Female sex differentiation، وتحتيه نقطة واحدة كبيرة: In the absence of a Y chromosome، وتحتها تلات نقط صغيرة.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الأولى: ال gonad بيتكوّن ovary. التانية: ال mesonephric ducts بتبدأ تختفي. والتالتة: ال coelomic epithelium اللي lateral لل mesonephros بيعمل invagination على طول كل gonadal ridge، وال invagination دي هي ال paramesonephric duct، أو Müllerian duct.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "استنى، ال invagination دي شكلها إيه؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال coelomic epithelium هو الغطا اللي على ال gonadal ridge، و invagination يعني إنه ينزل لجوه ال mesenchyme اللي تحته كطيّة، والطيّة دي هي بداية ال paramesonephric duct.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وال duct ده بيدي إيه؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "السلايد بيقول إنه differentiates into the vagina, uterus, and uterine tubes، يعني هو اللي بيدّي ال vagina و ال uterus و ال uterine tubes، وال vagina هيتفصّل فيها أكتر في صفحة 5.",
+     "page": 1
+    }
+   ],
+   "keyPoints": [
+    "Without a Y chromosome the gonad becomes an ovary, the mesonephric ducts begin to disappear, and the paramesonephric (Müllerian) duct forms by invagination of the coelomic epithelium lateral to the mesonephros along each gonadal ridge.",
+    "The lecture's five objectives run from female sex differentiation to the mammary gland.",
+    "The slide names the vagina, uterus and uterine tubes as what the paramesonephric duct differentiates into.",
+    "The paramesonephric duct is a fold of coelomic epithelium that sinks into the mesenchyme beside the mesonephros."
+   ],
+   "questions": [
+    {
+     "question": "What are the five objectives of the lecture?",
+     "answer": "Female sex differentiation, development of the ovary, the female genital duct system, the female external genitalia, and the mammary gland.",
+     "page": 1
+    },
+    {
+     "question": "What happens to the mesonephric ducts when there is no Y chromosome?",
+     "answer": "They begin to disappear.",
+     "page": 1
+    },
+    {
+     "question": "From what does the paramesonephric duct form?",
+     "answer": "An invagination of the coelomic epithelium lateral to the mesonephros, along each gonadal ridge.",
+     "page": 1
+    }
+   ],
+   "arabicShare": 0.587,
+   "audio": {
+    "file": "E39-s01.mp3",
+    "durationSeconds": 90.5,
+    "bytes": 724845
+   }
+  },
+  {
+   "title": "Ovary differentiation: cords, oogonia, and the meiotic arrest",
+   "pages": [
+    1
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "العنوان التاني 2. Ovary differentiation، وأول جملة فيه: في غياب ال SRY gene، ال indifferent gonads بتاخد ال female pattern بتاع التكوين.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبعدها أربع نقط. الأولى: ال primary sex cords بتdegenerate، يعني بتضيع. التانية: ال cortical sex cords بتتفتت لطبقة واحدة من ال mesothelial follicular cells حوالين كل germ cell، وبكده بيتكوّن ال primordial follicle.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "يعني ال primordial follicle بيتكوّن في اللحظة دي بالظبط؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، السلايد بيربط الاتنين على طول: طبقة واحدة حوالين ال germ cell معناها primordial follicle، ومفيش تفصيل أكتر من كده في الصفحة.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "التالتة: ال primordial germ cells بتتحول oogonia، وبتعمل mitosis تزود عددها، والسلايد بيقول في حدود 2 million present at birth.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبعدين by week 20 ال oogonia بتعمل arrest في ال diplotene stage بتاع ال meiosis I، وال meiosis II مش بيبدأ غير لما ال egg تتلقح بال sperm.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "يعني الخلية بتقف فين بالظبط؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بتقف في diplotene من ال meiosis I، وده ال arrest اللي السلايد بيقوله، وال meiosis II مستني ال fertilization.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وآخر نقطة: ال mesenchyme بيدي ال connective tissue stroma اللي بتسند ال follicles.",
+     "page": 1
+    }
+   ],
+   "keyPoints": [
+    "Without the SRY gene the indifferent gonads follow the female pattern of differentiation.",
+    "Primary sex cords degenerate; cortical sex cords break into a single layer of mesothelial follicular cells around each germ cell, and that is the primordial follicle.",
+    "Primordial germ cells become oogonia and multiply by mitosis, with about two million present at birth.",
+    "The oocyte arrests at the diplotene stage of meiosis I, and meiosis II does not begin until fertilisation.",
+    "Mesenchyme gives the connective tissue stroma that supports the follicles."
+   ],
+   "questions": [
+    {
+     "question": "What do the cortical sex cords break up into?",
+     "answer": "A single layer of mesothelial follicular cells surrounding each germ cell, forming the primordial follicles.",
+     "page": 1
+    },
+    {
+     "question": "At which stage of meiosis does the oocyte arrest?",
+     "answer": "The diplotene stage of meiosis I.",
+     "page": 1
+    },
+    {
+     "question": "When does meiosis II begin in the female?",
+     "answer": "Only when the egg is fertilised by the sperm.",
+     "page": 1
+    }
+   ],
+   "arabicShare": 0.673,
+   "audio": {
+    "file": "E39-s02.mp3",
+    "durationSeconds": 83.5,
+    "bytes": 668589
+   }
+  },
+  {
+   "title": "Figure 1: the ovary drawn in four stages",
+   "pages": [
+    2
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "صفحة 2 كلها شكل واحد كبير اسمه Figure 1: Development of the ovary، وفيه أربع لوحات A و B و C و D، كل لوحة بتوريك مرحلة.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لوحة A فيها ال posterior abdominal wall، و ال coelomic epithelium، و ال mesonephros، و ال mesonephric tubules، و ال genital ridge، و ال sex cords، و ال primordial sex cells، و ال gut.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وال primordial sex cells دي جاية منين؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الشكل بيوريك مكانها بس، الدواير الحمرا اللي جوّه ال genital ridge، ومش بيقول جاية منين، فمش هنضيف حاجة من برّه الصفحة.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لوحة B فيها ال mesonephric duct، و ال paramesonephric duct، و ال genital ridge، و ال primordial follicle. وخد بالك إن اللافتة مكتوبة papamesonephric duct، والمقصود طبعاً paramesonephric.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ولوحة C فيها ال mesonephric duct، و ال mesovarium، و ال paramesonephric duct، و ال developing ovary.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ولوحة D فيها ال fimbria، و ال mesonephric tubules، و ال developing ovary، و ال gubernaculum، و ال paramesonephric duct، و ال mesonephric duct.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ال fimbria دي على الطرف العلوي لل duct؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، مكتوبة على الطرف العلوي بتاع ال paramesonephric duct، وهي نفس الفتحة اللي صفحة 4 هتسميها ال funnel-shaped opening اللي بيطلع منها ال ostium.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وال gubernaculum في D مرسوم خط بين ال developing ovary والجدار، وده اللي صفحة 3 هتشرحه.",
+     "page": 2
+    }
+   ],
+   "keyPoints": [
+    "Figure 1 draws the developing ovary in four panels: A the gonadal ridge with sex cords and primordial sex cells, B the primordial follicles forming, C the mesovarium and paramesonephric duct, D the fimbria, gubernaculum and the two ducts.",
+    "Panel A also labels the posterior abdominal wall, coelomic epithelium, mesonephros, mesonephric tubules and gut.",
+    "Panel B prints the duct as 'papamesonephric duct'; the intended word is paramesonephric.",
+    "Panel D shows the gubernaculum running between the developing ovary and the body wall."
+   ],
+   "questions": [
+    {
+     "question": "Which labels appear in panel D of Figure 1?",
+     "answer": "The fimbria, mesonephric tubules, developing ovary, gubernaculum, paramesonephric duct and mesonephric duct.",
+     "page": 2
+    },
+    {
+     "question": "What does panel C label between the mesonephric duct and the developing ovary?",
+     "answer": "The mesovarium.",
+     "page": 2
+    },
+    {
+     "question": "Which structure does panel B label inside the genital ridge?",
+     "answer": "The primordial follicle.",
+     "page": 2
+    }
+   ],
+   "arabicShare": 0.743,
+   "audio": {
+    "file": "E39-s03.mp3",
+    "durationSeconds": 89.8,
+    "bytes": 719085
+   }
+  },
+  {
+   "title": "Descent of the ovary and the three segments of the gubernaculum",
+   "pages": [
+    3
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "صفحة 3 عنوانها Descent of the ovary. أول جملة: زي الذكر، عمود ال mesenchyme اللي اسمه gubernaculum بيكون في الأول مقسوم لجزء علوي وجزء سفلي، والجزء السفلي بيوصل الطرف caudal بتاع ال developing ovary بال genital swelling.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبعدين: مع تقدم التكوين، ولما ال Müllerian ducts تتلحم في ال midline، الجزء السفلي من ال gubernaculum بيتعلق بال developing uterus عند مكان التقائه بال uterine tube.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبكده ال gubernaculum بيعمل تلات segments. الأول ovarian suspensory ligament، بيربط ال ovary بال pelvic wall وبيشيل ال ovarian vessels. التاني ovarian round ligament، بيربط ال ovary بال lateral surface بتاعت ال uterus. والتالت uterine round ligament، بيربط ال uterus بال labia majora عن طريق ال inguinal canal، ومكتوب جنبه supplied by the Sampson a.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "يعني ال gubernaculum الواحد بيدي تلات أربطة؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، السلايد بيقول creates a total of three segments وبيعدّهم واحد ورا التاني: اتنين منهم على ال ovary وواحد على ال uterus.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وال Sampson a. دي إيه بالظبط؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "مكتوب supplied by the Sampson a. وخلاص، الصفحة مش بتفصّل أكتر من كده.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بعد كده: ال processus vaginalis بيتكوّن بنفس الطريقة اللي في الذكر، وبكده بيتكوّن inguinal canal عند الأنثى، وال processus بيتقفل by the time of birth.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبعدين: ال ovaries بتنزل لل pelvic brim خلال الشهر التالت، وبعدين بتاخد مكانها النهائي على ال posterior surface بتاعت ال broad ligament، ومعلّقة بال mesovarium.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وآخر سطر وعليه علامة صح: ارتباط ال round ligament بتاعت ال ovary بال uterus هو اللي بيمنع ال extra-abdominal descent بتاع ال ovaries لل labia majora.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والشكل على اليمين اسمه Fig.2: descend of the ovary، وفيه أربع لوحات A و B و C و D، وفي D مكتوب remains of processus vaginalis، و round ligament of ovary، و round ligament of uterus.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وال remains دي هي نفس اللي بتتقفل قبل الولادة؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، اللي السلايد قال عليه obliterated by the time of birth، والشكل بيسمّي اللي بيفضل منه remains of processus vaginalis.",
+     "page": 3
+    }
+   ],
+   "keyPoints": [
+    "The gubernaculum begins as a column of mesenchyme split into upper and lower portions; the lower portion runs from the caudal end of the developing ovary to the genital swelling.",
+    "When the Müllerian ducts fuse in the midline the lower portion attaches to the developing uterus at its junction with the uterine tube.",
+    "The gubernaculum gives three segments: the ovarian suspensory ligament (to the pelvic wall, carrying the ovarian vessels), the ovarian round ligament (to the lateral surface of the uterus) and the uterine round ligament (to the labia majora through the inguinal canal, supplied by the Sampson artery).",
+    "A processus vaginalis and an inguinal canal form as in the male, and the processus is obliterated by birth.",
+    "The ovaries reach the pelvic brim in the third month and settle on the posterior surface of the broad ligament, suspended by the mesovarium.",
+    "The round ligament of the ovary, attaching it to the uterus, prevents the extra-abdominal descent of the ovaries into the labia majora."
+   ],
+   "questions": [
+    {
+     "question": "Which three segments does the gubernaculum create?",
+     "answer": "The ovarian suspensory ligament, the ovarian round ligament and the uterine round ligament.",
+     "page": 3
+    },
+    {
+     "question": "Which ligament carries the ovarian vessels?",
+     "answer": "The ovarian suspensory ligament, which attaches the ovary to the pelvic wall.",
+     "page": 3
+    },
+    {
+     "question": "When do the ovaries reach the pelvic brim?",
+     "answer": "During the third month.",
+     "page": 3
+    },
+    {
+     "question": "What prevents the ovary from descending into the labia majora?",
+     "answer": "The attachment of the round ligament of the ovary to the uterus.",
+     "page": 3
+    }
+   ],
+   "arabicShare": 0.627,
+   "audio": {
+    "file": "E39-s04.mp3",
+    "durationSeconds": 148.7,
+    "bytes": 1190445
+   }
+  },
+  {
+   "title": "Ovarian anomalies: dysgenesis, hypoplasia and imperfect descent",
+   "pages": [
+    4
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "فوق في صفحة 4 شكل اسمه Fig. 3: The descent of the ovary and its relationship to the developing uterine tube and uterus. لوحة A فيها ovary و epoophoron و round ligament of the ovary و round ligament of the uterus و paroophoron، ولوحة B فيها uterine tube و ovary و round ligament of the ovary و round ligament of the uterus و uterus و Gartner's duct.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وتحت الشكل عنوان Ovarian anomalies، وفيه تلات حالات مرقّمة بالترتيب.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الأولى ovarian dysgenesis: فشل كامل في تكوين ال ovary الاتنين، والسلايد بيقول إنها بتتلاقى في Turner's syndrome.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "التانية ovarian hypoplasia: ال ovary تحت التكوين، يعني underdeveloped. ال primordial germ cells بتهاجر ناحية ال undifferentiated gonad، لكن ال follicles مش بتتكوّن، وال gonads مش بتفرز hormones بعد الولادة، فبتسيب ال genitalia في حالة infantile.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "الفرق بين الاتنين إيه بالظبط؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال dysgenesis إن ال ovary نفسها ما اتكوّنتش خالص. أما ال hypoplasia فال ovary موجودة بس ناقصة التكوين، وال germ cells وصلت لل gonad لكن ال follicles مش اتكوّنت، ومفيش hormones بعد الولادة، فال genitalia تفضل infantile.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والتالتة imperfect descent of the ovary: ال ovary ممكن ما تنزلش لل pelvis، أو في حالات نادرة جداً تنسحب downward مع ال round ligament بتاعت ال uterus لل inguinal canal أو لحد ال labium majus.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وده مرتبط بالرباط اللي اتكلمنا عنه في صفحة 3؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، السلايد بيقول إنها بتنسحب with the round ligament of the uterus، وهو نفس الرباط اللي صفحة 3 قالت إنه بيمنع ال extra-abdominal descent في الحالة الطبيعية.",
+     "page": 4
+    }
+   ],
+   "keyPoints": [
+    "Figure 3 relates the descending ovary to the developing uterine tube and uterus and labels the epoophoron, paroophoron, the two round ligaments and Gartner's duct.",
+    "Ovarian dysgenesis is complete failure of both ovaries to develop, found in Turner's syndrome.",
+    "Ovarian hypoplasia: germ cells migrate to the indifferent gonad but follicles do not form, the gonads make no hormones after birth, and the genitalia stay infantile.",
+    "Imperfect descent may leave the ovary outside the pelvis, drawn with the round ligament of the uterus into the inguinal canal, or rarely into the labium majus."
+   ],
+   "questions": [
+    {
+     "question": "In which syndrome is complete failure of both ovaries to develop found?",
+     "answer": "Turner's syndrome.",
+     "page": 4
+    },
+    {
+     "question": "Why do the genitalia stay infantile in ovarian hypoplasia?",
+     "answer": "Follicles do not form, so the gonads produce no hormones after birth.",
+     "page": 4
+    },
+    {
+     "question": "Where may an imperfectly descended ovary be found?",
+     "answer": "It may fail to descend into the pelvis, or be drawn with the round ligament of the uterus into the inguinal canal or even into the labium majus.",
+     "page": 4
+    }
+   ],
+   "arabicShare": 0.584,
+   "audio": {
+    "file": "E39-s05.mp3",
+    "durationSeconds": 98.3,
+    "bytes": 786861
+   }
+  },
+  {
+   "title": "The female duct system: what regresses and what the Müllerian ducts give",
+   "pages": [
+    4
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "تحت ال ovarian anomalies في نفس الصفحة عنوان 3. Development of the female genital duct system، وده الجزء التالت من ال objectives.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أول سطر وعليه علامة صح: ال mesonephric duct بيعمل regress، وال remnants بتاعته عند الأنثى هي ال epoophpron و ال paroophoron و duct of epoophoron اللي هو Gartner's duct. والاسم مكتوب في نفس السطر مرة epoophpron ومرة epoophoron، وفي Fig. 3 مكتوب epoophoron.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبعدين ال paramesonephric ducts. أول نقطة: الفتحات ال funnel-shaped اللي فوق بيعملوا ال ostium عند ال future fimbriated end، يعني ال infundibulum بتاع ال uterine tube، وال ostium ده بيفتح على ال coelomic cavity، اللي هيبقى بعدين ال peritoneal cavity.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "النقطة التانية: ال ducts بتكبر caudally، وبتعدّي فوق ال mesonephric ducts، وبتلتحم caudally في ال midline، وبتضغط على ال urogenital sinus وتعمل small protrusion. وبينفي حاجة واحدة بوضوح: إنها مش بتدخل ال bladder.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "طب ال ostium دي بتفتح على إيه بالظبط؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "على ال coelomic cavity، واللي هيبقى بعدين ال peritoneal cavity، وده مكتوب حرفياً في السلايد.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وال ducts بتعدّي جنب ال bladder؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بتضغط على ال urogenital sinus وتعمل small protrusion، والسلايد بيقول بوضوح إنها do not enter the bladder.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وآخر جزء في الصفحة derivatives of the paramesonephric ducts: ال Fallopian tubes epithelium من الجزء العلوي اللي مش ملتحم، وال Uterus (endometrium) من الجزء السفلي الملتحم.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "يعني ال epithelium بس اللي من ال ducts؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "اللي مكتوب هو Fallopian tubes epithelium و Uterus (endometrium)، والصفحة اللي بعدها هتكمّل ال myometrium و ال perimetrium من حاجة تانية.",
+     "page": 4
+    }
+   ],
+   "keyPoints": [
+    "The mesonephric duct regresses; its female remnants are the epoophoron, the paroophoron and the duct of the epoophoron (Gartner's duct).",
+    "The cranial funnel-shaped openings of the paramesonephric ducts form the ostium at the future fimbriated end (infundibulum) of the uterine tube, opening into the coelomic cavity, the future peritoneal cavity.",
+    "The ducts grow caudally, cross the mesonephric ducts, fuse at the midline, press on the urogenital sinus to form a small protrusion, and do not enter the bladder.",
+    "The Fallopian tube epithelium comes from the upper non-fused portion and the uterus (endometrium) from the lower fused portion."
+   ],
+   "questions": [
+    {
+     "question": "Which remnants of the mesonephric duct remain in the female?",
+     "answer": "The epoophoron, the paroophoron and the duct of the epoophoron (Gartner's duct).",
+     "page": 4
+    },
+    {
+     "question": "Where does the ostium of the uterine tube open?",
+     "answer": "Into the coelomic cavity, the future peritoneal cavity.",
+     "page": 4
+    },
+    {
+     "question": "Do the paramesonephric ducts enter the bladder?",
+     "answer": "No. They press on the urogenital sinus and form a small protrusion, but they do not enter the bladder.",
+     "page": 4
+    },
+    {
+     "question": "Which part of the paramesonephric duct gives the Fallopian tube epithelium?",
+     "answer": "The upper, non-fused portion.",
+     "page": 4
+    }
+   ],
+   "arabicShare": 0.695,
+   "audio": {
+    "file": "E39-s06.mp3",
+    "durationSeconds": 107.3,
+    "bytes": 859245
+   }
+  },
+  {
+   "title": "The uterus, the vagina, the glands, and the fused-duct anomalies",
+   "pages": [
+    5
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "صفحة 5 مكمّلة في ال derivatives. أول سطر رقمه 3: ال upper two-thirds بتاعت ال vaginal epithelium بتيجي من ال lower fused portion بتاعت ال ducts.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبعده: ال uterus بيكوّن طبقة myometrium من ال mesenchyme اللي حواليه، وطبقة غطا من ال peritoneum اسمها perimetrium، أو serosa.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "يعني ال endometrium من ال ducts وال myometrium من ال mesenchyme؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بالظبط زي ما الصفحتين بيقولوا: ال endometrium من ال lower fused portion، وال myometrium من ال surrounding mesenchyme، وال perimetrium هو ال peritoneal covering.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبعدين: ال lower third بتاعت ال vagina بيتكوّن من اتنين outgrowths ملتحمين من جدار ال urogenital sinus اسمهم sinovaginal bulbs، والاتنين بيتلحموا مع ال paramesonephric system ويعملوا ال vaginal plate.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وتحتها نقطة صغيرة: ال vaginal plate بيتعملها canalization ما عدا ال hymen اللي بيفضل.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "فال vagina نصها من هنا ونصها من هنا؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه: ال upper two-thirds بتاعت ال vaginal epithelium من ال paramesonephric ducts، وال lower third من ال sinovaginal bulbs اللي أصلها من ال urogenital sinus.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وآخر نقطة قبل الشكل: ال greater vestibular glands، يعني Bartholin glands، وال lesser، يعني Skene glands، هما endodermal outgrowths من ال urogenital sinus.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والشكل الكبير اسمه Figure 5: Female internal genitalia development، وفيه تلات مراحل: الأول ال paramesonephric duct مع ال lower gubernaculum و ال mesonephric duct و ال urogenital sinus، وبعدين ال paramesonephric duct بيلتحم في ال midline، وبعدين النتيجة: ال Fallopian tube من ال nonfused paramesonephric duct، وال Uterus و ال Vagina من ال fused paramesonephric duct، وال mesonephric duct بيتدهور، يعني degenerates.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وتحتيه عنوان Congenital anomalies of the female genital ducts، وفيه ستة: double uterus، bicornuate uterus، unicornate uterus، septate uterus، uterine atresia، و vaginal atresia.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "و Figure 6: congenital anomalies of female genital ducts بيرسم أربعة منهم: Double uterus، و Bicornuate uterus وفيه لافتة cervical os، و Unicornate uterus، و Septate uterus.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "القائمة ستة والرسم أربعة؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، القائمة فيها ستة أنواع، والرسم بيوضّح أربعة أشكال منهم بس، وال atresia مش مرسومة.",
+     "page": 5
+    }
+   ],
+   "keyPoints": [
+    "The upper two-thirds of the vaginal epithelium comes from the lower fused portion of the paramesonephric ducts.",
+    "The uterus adds a myometrium from the surrounding mesenchyme and a perimetrium (serosa) from the peritoneum.",
+    "The lower third of the vagina comes from the sinovaginal bulbs, outgrowths of the urogenital sinus wall, which fuse with the paramesonephric system to make the vaginal plate; the plate canalizes except for the hymen.",
+    "The greater (Bartholin) and lesser (Skene) vestibular glands are endodermal outgrowths of the urogenital sinus.",
+    "Figure 5 shows the ducts fusing at the midline, with the non-fused part giving the Fallopian tube, the fused part the uterus and vagina, and the mesonephric duct degenerating.",
+    "The slide lists six duct anomalies: double, bicornuate, unicornate and septate uterus, uterine atresia and vaginal atresia; Figure 6 draws four of them."
+   ],
+   "questions": [
+    {
+     "question": "Which part of the vagina comes from the urogenital sinus?",
+     "answer": "The lower third, from the sinovaginal bulbs.",
+     "page": 5
+    },
+    {
+     "question": "What remains when the vaginal plate canalizes?",
+     "answer": "The hymen.",
+     "page": 5
+    },
+    {
+     "question": "From what do the greater and lesser vestibular glands arise?",
+     "answer": "They are endodermal outgrowths of the urogenital sinus.",
+     "page": 5
+    },
+    {
+     "question": "Which four anomalies does Figure 6 draw?",
+     "answer": "Double uterus, bicornuate uterus, unicornate uterus and septate uterus.",
+     "page": 5
+    }
+   ],
+   "arabicShare": 0.629,
+   "audio": {
+    "file": "E39-s07.mp3",
+    "durationSeconds": 156.0,
+    "bytes": 1248621
+   }
+  },
+  {
+   "title": "External genitalia: five swellings that stay apart",
+   "pages": [
+    6
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "صفحة 6 فيها عنوانين. الأول 4. Development of the Female External genitalia، وتحته Under the influence of estrogen، وبعده تلات نقط.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الأولى: ال genital tubercle بيتحول clitoris. وتحتها سهم: الجلد اللي بيغطي ال clitoris مش بيتفتت زي ما بيحصل في تكوين الذكر، فمفيش foreskin equivalent.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "التانية: ال urogenital folds، أو ال urethral folds، بتلتحم partial fusion وتبقى labia minora، وال urogenital sinus بيفضل مفتوح.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "التالتة: ال labioscrotal swellings بتلتحم partial fusion وتبقى labia majora.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "partial fusion دي يعني إيه في الحالتين؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "يعني بيفضلوا مفتوحين ومش ملتحمين خالص زي الذكر، وده اللي بيدّي ال labia minora و ال labia majora، وال urogenital sinus نفسه يفضل open.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "و Figure 7: Female external genitalia development بيوريك التحول: genital tubercle، urogenital sinus، labioscrotal swelling، urogenital folds، وبعدين النتيجة: clitoris، labia minora، urethral orifice، labia majora، و hymen.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وال hymen دي جاية منين؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الشكل هنا بيكتبها على النتيجة بس، والكلام عن أصلها كان في صفحة 5: ال vaginal plate بيعمل canalization ما عدا ال hymen اللي بيفضل.",
+     "page": 6
+    }
+   ],
+   "keyPoints": [
+    "The slide places female external genitalia development under the influence of estrogen.",
+    "The genital tubercle becomes the clitoris, and the skin over it does not break down as in the male, so the slide says there is no foreskin equivalent.",
+    "The urogenital (urethral) folds partially fuse to form the labia minora and the urogenital sinus remains open.",
+    "The labioscrotal swellings partially fuse to form the labia majora.",
+    "Figure 7 follows the four primordia to the clitoris, labia minora, urethral orifice, labia majora and hymen."
+   ],
+   "questions": [
+    {
+     "question": "What does the genital tubercle become in the female?",
+     "answer": "The clitoris.",
+     "page": 6
+    },
+    {
+     "question": "What do the urogenital folds and the labioscrotal swellings form?",
+     "answer": "The urogenital folds partially fuse to form the labia minora, and the labioscrotal swellings partially fuse to form the labia majora.",
+     "page": 6
+    },
+    {
+     "question": "Why is there no foreskin equivalent in the female, according to the slide?",
+     "answer": "Because the skin covering the clitoris does not break down as it does in male development.",
+     "page": 6
+    }
+   ],
+   "arabicShare": 0.642,
+   "audio": {
+    "file": "E39-s08.mp3",
+    "durationSeconds": 83.4,
+    "bytes": 667821
+   }
+  },
+  {
+   "title": "The mammary ridge and the gland that stays",
+   "pages": [
+    6
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "العنوان التاني في صفحة 6: 5. Development of the mammary gland، وفيه خمس نقط.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الأولى: في ال embryo الصغير بيظهر تسمّك خطي في ال ectoderm اسمه milk ridge، وبيمتد من ال axilla بشكل مايل لحد ال inguinal region.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "التانية: في الحيوانات بيتكوّن كذا mammary gland على طول ال ridge دي. أما في الإنسان فال ridge بتختفي ما عدا جزء صغير في ال pectoral region.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "يعني عند الإنسان ال ridge كلها بتختفي ما عدا جزء صغير؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، جزء صغير في ال pectoral region، وده اللي بيتحوّل بعد كده لل gland، والباقي بيختفي.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "التالتة: المنطقة الموضعية دي بتتسمّك، وبتنخفض شوية، وبتطلع منها 15 لـ 20 solid cord بيدخلوا في ال mesenchyme اللي تحتها.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الرابعة: في نفس الوقت ال mesenchyme اللي تحت بيكتر، والتسمّك ال ectodermal المنخفض بيترفع ويكوّن ال nipple.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "يعني ال nipple بيتكوّن من ال ectoderm ولا من ال mesenchyme؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "التسمّك ال ectodermal هو اللي بيترفع، وال mesenchyme اللي تحته هو اللي بيكتر، فالناتج إن المكان المنخفض يطلع لبرّه ويكوّن ال nipple.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والخامسة: في الشهر الخامس ال areola بتتعرف كمنطقة جلدية مصبوغة دايرية حوالين ال nipple اللي هيبقى.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والشكل على اليمين اسمه Figure 8: mammary ridge، أو crest، وفيه لوحتين A و B، واللافتات: Mammary crest و Remains of mammary crest.",
+     "page": 6
+    }
+   ],
+   "keyPoints": [
+    "The milk ridge is a linear thickening of ectoderm running from the axilla obliquely to the inguinal region.",
+    "Animals form several mammary glands along the ridge; in the human the ridge disappears except for a small part in the pectoral region.",
+    "The remaining area thickens, sinks slightly and sends 15 to 20 solid cords into the underlying mesenchyme.",
+    "The mesenchyme proliferates and the depressed ectodermal thickening is raised to form the nipple.",
+    "The areola is recognised in the fifth month as a circular pigmented area around the future nipple.",
+    "Figure 8 labels the mammary crest and its remains."
+   ],
+   "questions": [
+    {
+     "question": "Where does the milk ridge extend?",
+     "answer": "From the axilla obliquely to the inguinal region.",
+     "page": 6
+    },
+    {
+     "question": "How many solid cords does the thickened area send into the mesenchyme?",
+     "answer": "15 to 20.",
+     "page": 6
+    },
+    {
+     "question": "When is the areola recognised?",
+     "answer": "At the fifth month.",
+     "page": 6
+    }
+   ],
+   "arabicShare": 0.775,
+   "audio": {
+    "file": "E39-s09.mp3",
+    "durationSeconds": 98.6,
+    "bytes": 789741
+   }
+  },
+  {
+   "title": "Figure 9 and the anomalies of the breast",
+   "pages": [
+    7
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "صفحة 7 كلها شكل وتعليق. الشكل اسمه Figure 9: Development of the mammary gland، وفيه أربع لوحات بالترتيب من ال ectoderm لحد ال gland.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "اللافتات في الشكل: Epidermis، و Primary mammary bud اللي هو primordium of mammary gland، و Mesenchyme، و Dermis، و Secondary mammary buds، و Mammary pit، و Mammary gland، و Site of depressed nipple، و Areola of breast، و Lactiferous duct.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ال primary mammary bud دي نفس ال 15 لـ 20 cord؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الشكل بيسمي البداية primary mammary bud، وبعدين secondary mammary buds، وده اللي صفحة 6 وصفته إن ال ectoderm بيبعت 15 لـ 20 solid cord في ال mesenchyme.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبعدين بيظهر ال mammary pit، وآخر لوحة فيها Mammary gland و Lactiferous duct و Site of depressed nipple و Areola of breast.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وتحت الشكل عنوان Congenital anomalies of the breast، وفيه خمسة: polythelia، و retracted or inverted nipple، و micromastia، و macromastia، و gynecomastia.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والتفصيل زي ما هو مكتوب: ال polythelia حلمات زيادة وبتيجي على خط ال milk ridge. وال micromastia breast صغير نتيجة قلة التكوين. وال macromastia hypertrophy منتشر في ال breast. وال gynecomastia تكبير في breast الذكر.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ال polythelia مكانها على خط ال milk ridge؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، السلايد بيقول supernumerary nipples occur along with the position of the milk ridge، وده بيرجّعنا لصفحة 6 إن ال ridge بتمتد من ال axilla لل inguinal.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وآخر حاجة في الصفحة References: Kaplan medical USMLE Step 1 Lecture notes anatomy 2021، صفحات 169 لـ 172، و Lippincott Illustrated Reviews: Integrated Systems، 24th edition، صفحات 379 لـ 382، و Oxford، 2nd edition، صفحات 628 و 678 لـ 681.",
+     "page": 7
+    }
+   ],
+   "keyPoints": [
+    "Figure 9 runs from the epidermis and primary mammary bud through the secondary mammary buds and mammary pit to the mammary gland, with the lactiferous duct, areola and the site of the depressed nipple labelled.",
+    "The breast anomalies listed are polythelia, retracted or inverted nipple, micromastia, macromastia and gynecomastia.",
+    "Polythelia places supernumerary nipples along the line of the milk ridge.",
+    "The slide cites Kaplan USMLE Step 1 anatomy 2021, Lippincott Illustrated Reviews: Integrated Systems 24th edition, and Oxford 2nd edition."
+   ],
+   "questions": [
+    {
+     "question": "What does the slide call the primordium of the mammary gland?",
+     "answer": "The primary mammary bud.",
+     "page": 7
+    },
+    {
+     "question": "What is micromastia?",
+     "answer": "A small breast resulting from lack of development.",
+     "page": 7
+    },
+    {
+     "question": "Where do supernumerary nipples of polythelia sit?",
+     "answer": "Along the position of the milk ridge.",
+     "page": 7
+    }
+   ],
+   "arabicShare": 0.578,
+   "audio": {
+    "file": "E39-s10.mp3",
+    "durationSeconds": 111.2,
+    "bytes": 889965
+   }
+  }
+ ],
+ "terms": [
+  {
+   "en": "paramesonephric (Müllerian) duct",
+   "ar": "القناة الباراميزونفريك (موللر)",
+   "simpleDefinition": "An invagination of the coelomic epithelium lateral to the mesonephros; the slide gives it the vagina, uterus and uterine tubes.",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "SRY gene",
+   "ar": "جين SRY",
+   "simpleDefinition": "Sex-determining region Y; without it the indifferent gonad follows the female pattern.",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "cortical sex cords",
+   "ar": "الحبال القشرية",
+   "simpleDefinition": "Break into a single layer of mesothelial follicular cells around each germ cell to form primordial follicles.",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "primary sex cords",
+   "ar": "الحبال الجنسية الأولية",
+   "simpleDefinition": "Cords that degenerate in the female gonad.",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "primordial follicle",
+   "ar": "الجريب البدائي",
+   "simpleDefinition": "A germ cell surrounded by one layer of mesothelial follicular cells.",
+   "confidence": "high",
+   "page": 1
+  },
+  {
+   "en": "gubernaculum",
+   "ar": "المرشد",
+   "simpleDefinition": "A column of mesenchyme split into upper and lower portions that guides the ovary and yields three ligament segments.",
+   "confidence": "high",
+   "page": 3
+  },
+  {
+   "en": "ovarian suspensory ligament",
+   "ar": "الرباط المعلّق للمبيض",
+   "simpleDefinition": "Attaches the ovary to the pelvic wall and carries the ovarian vessels.",
+   "confidence": "high",
+   "page": 3
+  },
+  {
+   "en": "processus vaginalis",
+   "ar": "الناتئ المهبلي",
+   "simpleDefinition": "A peritoneal process that gives the inguinal canal in the female and is obliterated by birth.",
+   "confidence": "high",
+   "page": 3
+  },
+  {
+   "en": "ovarian dysgenesis",
+   "ar": "خلل تخلّق المبيض",
+   "simpleDefinition": "Complete failure of both ovaries to develop, found in Turner's syndrome.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "ovarian hypoplasia",
+   "ar": "نقص تخلّق المبيض",
+   "simpleDefinition": "Underdevelopment of the ovary: germ cells reach the indifferent gonad but follicles do not form.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "epoophoron",
+   "ar": "الإيبوفورون",
+   "simpleDefinition": "A remnant of the mesonephric duct in the female; its duct is Gartner's duct.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "sinovaginal bulbs",
+   "ar": "الجيوب الجيبية المهبلية",
+   "simpleDefinition": "Two fused outgrowths of the urogenital sinus wall that form the lower third of the vagina.",
+   "confidence": "high",
+   "page": 5
+  },
+  {
+   "en": "vaginal plate",
+   "ar": "الصفيحة المهبلية",
+   "simpleDefinition": "Formed where the sinovaginal bulbs fuse with the paramesonephric system; canalizes except for the hymen.",
+   "confidence": "high",
+   "page": 5
+  },
+  {
+   "en": "milk ridge",
+   "ar": "الحرف اللبني",
+   "simpleDefinition": "A linear thickening of ectoderm running from the axilla obliquely to the inguinal region.",
+   "confidence": "high",
+   "page": 6
+  },
+  {
+   "en": "polythelia",
+   "ar": "تعدّد الحلمات",
+   "simpleDefinition": "Supernumerary nipples occurring along the position of the milk ridge.",
+   "confidence": "high",
+   "page": 7
+  }
+ ],
+ "warnings": [
+  {
+   "page": 1,
+   "issue": "Slide one says the paramesonephric duct differentiates into the vagina, uterus and uterine tubes, while slide five gives the ducts only the upper two-thirds of the vaginal epithelium and gives the lower third to the sinovaginal bulbs of the urogenital sinus. Both statements are kept as printed and the later slide carries the detail."
+  },
+  {
+   "page": 1,
+   "issue": "The oogonia sentence mixes two time points: it puts about two million present at birth and then says that by week 20 oogonia arrest at the diplotene stage of meiosis I. The cells that arrest at diplotene are primary oocytes rather than oogonia, and a reader can take the two million as the week-20 count."
+  },
+  {
+   "page": 2,
+   "issue": "Figure 1 panel B prints its label as papamesonephric duct; the duct intended is the paramesonephric duct."
+  },
+  {
+   "page": 4,
+   "issue": "Slide four prints the remnant as epoophpron in the list, then epoophoron in the same line and in Figure 3; the standard spelling is epoophoron."
+  },
+  {
+   "page": 5,
+   "issue": "Figure 6 draws four of the six anomalies listed: double, bicornuate, unicornate and septate uterus. Uterine atresia and vaginal atresia are named but not drawn."
+  },
+  {
+   "page": 6,
+   "issue": "The slide places female external genitalia under the influence of estrogen and does not mention that the absence of androgen is what allows this pathway. The narration keeps the slide's wording."
+  },
+  {
+   "page": 6,
+   "issue": "The slide says there is no foreskin equivalent because the skin covering the clitoris does not break down. The clitoris is covered by a prepuce, the clitoral hood; the point the slide makes is that the skin does not separate from the glans as it does in the male."
+  },
+  {
+   "page": 7,
+   "issue": "Gynecomastia is listed under congenital anomalies of the breast, although enlargement of the male breast is usually acquired rather than congenital."
+  }
+ ],
+ "synthesis": {
+  "overview": "Lecture 39 follows the female reproductive system from the moment sex is settled to the breast. Without a Y chromosome the gonad becomes an ovary, the mesonephric ducts begin to disappear, and the paramesonephric duct forms as an invagination of the coelomic epithelium beside the mesonephros. The ovary differentiates by losing its primary sex cords, breaking its cortical cords into a single follicular layer around each germ cell, and multiplying its oogonia before the oocyte arrests in diplotene. The gubernaculum then anchors the ovary and yields three ligament segments, and the descent it guides is what the three ovarian anomalies disturb. The duct section follows the mesonephric remnant, then the Müllerian course from the funnel-shaped ostium to the fused midline, splits the vagina between the ducts above and the sinovaginal bulbs below, and adds the uterine coats and the vestibular glands. The last two objectives cover the external genitalia, where the swellings stay partly unfused, and the mammary ridge, where one pectoral patch survives to make the gland, the nipple and the areola.",
+  "mindMap": "- No Y: gonad becomes ovary, mesonephric ducts disappear, paramesonephric duct invaginates from coelomic epithelium\n- Ovary: primary sex cords degenerate, cortical cords give primordial follicles, oogonia multiply, arrest at diplotene\n- Gubernaculum: suspensory ligament, ovarian round ligament, uterine round ligament\n- Ovarian anomalies: dysgenesis in Turner, hypoplasia with no follicles, imperfect descent into the canal or labium majus\n- Mesonephric remnants: epoophoron, paroophoron, Gartner's duct\n- Müllerian: ostium opens into the coelomic cavity, ducts cross and fuse at the midline, press the urogenital sinus, never enter the bladder\n- Derivatives: tube epithelium from the upper non-fused part, endometrium from the lower fused part, myometrium from mesenchyme, perimetrium from peritoneum\n- Vagina: upper two-thirds from the ducts, lower third from sinovaginal bulbs, plate canalizes except the hymen\n- Duct anomalies: double, bicornuate, unicornate, septate, uterine atresia, vaginal atresia\n- External genitalia: tubercle to clitoris, urogenital folds to labia minora, labioscrotal swellings to labia majora, sinus stays open\n- Mammary: milk ridge from axilla to inguinal, pectoral patch thickens, 15 to 20 cords, nipple raised, areola at five months\n- Breast anomalies: polythelia, retracted or inverted nipple, micromastia, macromastia, gynecomastia",
+  "glossary": [
+   {
+    "en": "paramesonephric duct",
+    "ar": "القناة الباراميزونفريك",
+    "simpleDefinition": "Coelomic invagination beside the mesonephros; gives tubes, uterus and upper vagina.",
+    "confidence": "high",
+    "pages": [
+     1,
+     4,
+     5
+    ]
+   },
+   {
+    "en": "primordial follicle",
+    "ar": "الجريب البدائي",
+    "simpleDefinition": "Germ cell plus one follicular layer.",
+    "confidence": "high",
+    "pages": [
+     1
+    ]
+   },
+   {
+    "en": "gubernaculum",
+    "ar": "المرشد",
+    "simpleDefinition": "Mesenchymal guide giving three ligament segments.",
+    "confidence": "high",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "en": "mesovarium",
+    "ar": "المساريق المبيضية",
+    "simpleDefinition": "The suspension of the ovary on the broad ligament.",
+    "confidence": "high",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "en": "ovarian dysgenesis",
+    "ar": "خلل تخلّق المبيض",
+    "simpleDefinition": "Both ovaries fail to develop, as in Turner's syndrome.",
+    "confidence": "high",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "en": "Gartner's duct",
+    "ar": "قناة جارتنر",
+    "simpleDefinition": "Duct of the epoophoron, a mesonephric remnant.",
+    "confidence": "high",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "en": "sinovaginal bulbs",
+    "ar": "الجيوب الجيبية المهبلية",
+    "simpleDefinition": "Urogenital sinus outgrowths forming the lower third of the vagina.",
+    "confidence": "high",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "en": "hymen",
+    "ar": "غشاء البكارة",
+    "simpleDefinition": "What remains when the vaginal plate canalizes.",
+    "confidence": "high",
+    "pages": [
+     5,
+     6
+    ]
+   },
+   {
+    "en": "milk ridge",
+    "ar": "الحرف اللبني",
+    "simpleDefinition": "Ectodermal line from axilla to inguinal region.",
+    "confidence": "high",
+    "pages": [
+     6
+    ]
+   },
+   {
+    "en": "polythelia",
+    "ar": "تعدّد الحلمات",
+    "simpleDefinition": "Extra nipples along the milk ridge.",
+    "confidence": "high",
+    "pages": [
+     7
+    ]
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "From what does the paramesonephric duct form?",
+    "back": "An invagination of the coelomic epithelium lateral to the mesonephros, along each gonadal ridge.",
+    "page": 1
+   },
+   {
+    "front": "What happens to the primary sex cords in the female gonad?",
+    "back": "They degenerate.",
+    "page": 1
+   },
+   {
+    "front": "What makes a primordial follicle on this lecture's slide?",
+    "back": "A germ cell surrounded by a single layer of mesothelial follicular cells after the cortical sex cords break up.",
+    "page": 1
+   },
+   {
+    "front": "At which stage does the oocyte arrest, and when does meiosis II start?",
+    "back": "It arrests at diplotene of meiosis I; meiosis II begins only when the egg is fertilised.",
+    "page": 1
+   },
+   {
+    "front": "How many ligament segments does the gubernaculum create?",
+    "back": "Three: the ovarian suspensory, the ovarian round and the uterine round ligaments.",
+    "page": 3
+   },
+   {
+    "front": "When do the ovaries reach the pelvic brim?",
+    "back": "During the third month, later settling on the posterior surface of the broad ligament.",
+    "page": 3
+   },
+   {
+    "front": "What is ovarian hypoplasia?",
+    "back": "Underdevelopment of the ovary: germ cells reach the indifferent gonad but follicles do not form, so no hormones after birth and the genitalia stay infantile.",
+    "page": 4
+   },
+   {
+    "front": "Which mesonephric remnants persist in the female?",
+    "back": "The epoophoron, the paroophoron and the duct of the epoophoron (Gartner's duct).",
+    "page": 4
+   },
+   {
+    "front": "What do the paramesonephric ducts do at their lower end?",
+    "back": "They cross the mesonephric ducts, fuse at the midline, press on the urogenital sinus to form a small protrusion, and do not enter the bladder.",
+    "page": 4
+   },
+   {
+    "front": "What forms the lower third of the vagina?",
+    "back": "The sinovaginal bulbs, outgrowths of the urogenital sinus wall.",
+    "page": 5
+   },
+   {
+    "front": "What does the vaginal plate leave behind when it canalizes?",
+    "back": "The hymen.",
+    "page": 5
+   },
+   {
+    "front": "Which primordium gives the labia majora?",
+    "back": "The labioscrotal swellings, by partial fusion.",
+    "page": 6
+   },
+   {
+    "front": "How many cords does the mammary thickening send into the mesenchyme?",
+    "back": "15 to 20 solid cords.",
+    "page": 6
+   },
+   {
+    "front": "When is the areola recognised?",
+    "back": "At the fifth month, as a circular pigmented area around the future nipple.",
+    "page": 6
+   }
+  ],
+  "mcqs": [
+   {
+    "question": "A 16-year-old with 45,X has no ovaries on imaging. Which ovarian anomaly does the slide describe for this syndrome?",
+    "options": [
+     "Ovarian hypoplasia",
+     "Ovarian dysgenesis",
+     "Imperfect descent of the ovary",
+     "Polythelia"
+    ],
+    "correctIndex": 1,
+    "explanation": "The slide defines ovarian dysgenesis as complete failure of both ovaries to develop and says it is found in Turner's syndrome.",
+    "page": 4
+   },
+   {
+    "question": "Which structure is a remnant of the mesonephric duct in the female?",
+    "options": [
+     "The epoophoron",
+     "The uterine tube",
+     "The vaginal plate",
+     "The sinovaginal bulb"
+    ],
+    "correctIndex": 0,
+    "explanation": "The mesonephric duct regresses and leaves the epoophoron, the paroophoron and the duct of the epoophoron (Gartner's duct).",
+    "page": 4
+   },
+   {
+    "question": "The lower third of the vagina develops from:",
+    "options": [
+     "The upper non-fused paramesonephric duct",
+     "The fused paramesonephric ducts",
+     "The sinovaginal bulbs of the urogenital sinus",
+     "The processus vaginalis"
+    ],
+    "correctIndex": 2,
+    "explanation": "The lower third comes from two fused outgrowths of the urogenital sinus wall, the sinovaginal bulbs, which make the vaginal plate with the paramesonephric system.",
+    "page": 5
+   },
+   {
+    "question": "The myometrium of the uterus develops from:",
+    "options": [
+     "The surrounding mesenchyme",
+     "The fused paramesonephric ducts",
+     "The peritoneum",
+     "The urogenital sinus"
+    ],
+    "correctIndex": 0,
+    "explanation": "The slide gives the myometrium to the surrounding mesenchyme, the endometrium to the fused ducts and the perimetrium to the peritoneal covering.",
+    "page": 5
+   },
+   {
+    "question": "Which ligament carries the ovarian vessels?",
+    "options": [
+     "The ovarian round ligament",
+     "The uterine round ligament",
+     "The ovarian suspensory ligament",
+     "The mesovarium"
+    ],
+    "correctIndex": 2,
+    "explanation": "The ovarian suspensory ligament attaches the ovary to the pelvic wall and carries the ovarian vessels.",
+    "page": 3
+   },
+   {
+    "question": "Where do the supernumerary nipples of polythelia lie?",
+    "options": [
+     "Along the inguinal canal",
+     "Along the milk ridge",
+     "Along the round ligament of the uterus",
+     "Around the urogenital sinus"
+    ],
+    "correctIndex": 1,
+    "explanation": "The slide places them along the position of the milk ridge, which runs from the axilla obliquely to the inguinal region.",
+    "page": 7
+   },
+   {
+    "question": "The ostium of the uterine tube opens into:",
+    "options": [
+     "The bladder",
+     "The urogenital sinus",
+     "The coelomic cavity, the future peritoneal cavity",
+     "The broad ligament"
+    ],
+    "correctIndex": 2,
+    "explanation": "The cranial funnel-shaped openings form the ostium at the future fimbriated end, and the slide says it opens into the coelomic cavity, the future peritoneal cavity.",
+    "page": 4
+   }
+  ],
+  "clinicalCase": {
+   "stem": "A 16-year-old girl is seen for primary amenorrhoea. Pelvic ultrasound finds no ovarian tissue on either side, and her karyotype is 45,X.",
+   "questions": [
+    {
+     "question": "Which ovarian anomaly in this lecture matches the absent ovaries in Turner's syndrome?",
+     "answer": "Ovarian dysgenesis, which the slide defines as complete failure of both ovaries to develop and names Turner's syndrome as its example."
+    },
+    {
+     "question": "Which female duct remnants would you expect to find in this patient?",
+     "answer": "The mesonephric remnants: the epoophoron, the paroophoron and the duct of the epoophoron (Gartner's duct)."
+    },
+    {
+     "question": "The lower third of her vagina still forms. From which structure does it come?",
+     "answer": "From the sinovaginal bulbs, the two fused outgrowths of the urogenital sinus wall."
+    }
+   ]
+  }
+ },
+ "coverage": {
+  "pages": [
+   {
+    "page": 1,
+    "status": "explained",
+    "sectionTitles": [
+     "Objectives, and what the absence of a Y chromosome starts",
+     "Ovary differentiation: cords, oogonia, and the meiotic arrest"
+    ]
+   },
+   {
+    "page": 2,
+    "status": "explained",
+    "sectionTitles": [
+     "Figure 1: the ovary drawn in four stages"
+    ]
+   },
+   {
+    "page": 3,
+    "status": "explained",
+    "sectionTitles": [
+     "Descent of the ovary and the three segments of the gubernaculum"
+    ]
+   },
+   {
+    "page": 4,
+    "status": "explained",
+    "sectionTitles": [
+     "Ovarian anomalies: dysgenesis, hypoplasia and imperfect descent",
+     "The female duct system: what regresses and what the Müllerian ducts give"
+    ]
+   },
+   {
+    "page": 5,
+    "status": "explained",
+    "sectionTitles": [
+     "The uterus, the vagina, the glands, and the fused-duct anomalies"
+    ]
+   },
+   {
+    "page": 6,
+    "status": "explained",
+    "sectionTitles": [
+     "External genitalia: five swellings that stay apart",
+     "The mammary ridge and the gland that stays"
+    ]
+   },
+   {
+    "page": 7,
+    "status": "explained",
+    "sectionTitles": [
+     "Figure 9 and the anomalies of the breast"
+    ]
+   }
+  ],
+  "explained": 7,
+  "warned": 6,
+  "missing": 0,
+  "clampedPages": 0,
+  "figureCheck": {
+   "checked": 6,
+   "missingLabels": []
+  },
+  "arabicGloss": {
+   "turns": 104,
+   "glossedTurns": 104,
+   "arabicTurns": 104,
+   "arabicTokenShare": 0.6,
+   "arabicWordShare": 0.649,
+   "arabicSecondsShare": 0.649,
+   "method": "word share and token share (letter runs containing Arabic script) computed from the turns; seconds estimated from words at the rate fitted to R40, 2.446 words per second",
+   "perSection": [
+    {
+     "section": 1,
+     "title": "Objectives, and what the absence of a Y chromosome starts",
+     "turns": 8,
+     "arabicTurns": 8,
+     "arabicTokenShare": 0.543,
+     "arabicWordShare": 0.586,
+     "arabicSecondsShare": 0.586,
+     "estimatedSeconds": 74.0
+    },
+    {
+     "section": 2,
+     "title": "Ovary differentiation: cords, oogonia, and the meiotic arrest",
+     "turns": 9,
+     "arabicTurns": 9,
+     "arabicTokenShare": 0.647,
+     "arabicWordShare": 0.673,
+     "arabicSecondsShare": 0.673,
+     "estimatedSeconds": 69.9
+    },
+    {
+     "section": 3,
+     "title": "Figure 1: the ovary drawn in four stages",
+     "turns": 10,
+     "arabicTurns": 10,
+     "arabicTokenShare": 0.639,
+     "arabicWordShare": 0.743,
+     "arabicSecondsShare": 0.743,
+     "estimatedSeconds": 84.2
+    },
+    {
+     "section": 4,
+     "title": "Descent of the ovary and the three segments of the gubernaculum",
+     "turns": 13,
+     "arabicTurns": 13,
+     "arabicTokenShare": 0.599,
+     "arabicWordShare": 0.627,
+     "arabicSecondsShare": 0.627,
+     "estimatedSeconds": 125.9
+    },
+    {
+     "section": 5,
+     "title": "Ovarian anomalies: dysgenesis, hypoplasia and imperfect descent",
+     "turns": 9,
+     "arabicTurns": 9,
+     "arabicTokenShare": 0.569,
+     "arabicWordShare": 0.584,
+     "arabicSecondsShare": 0.584,
+     "estimatedSeconds": 99.4
+    },
+    {
+     "section": 6,
+     "title": "The female duct system: what regresses and what the Müllerian ducts give",
+     "turns": 11,
+     "arabicTurns": 11,
+     "arabicTokenShare": 0.636,
+     "arabicWordShare": 0.695,
+     "arabicSecondsShare": 0.695,
+     "estimatedSeconds": 97.7
+    },
+    {
+     "section": 7,
+     "title": "The uterus, the vagina, the glands, and the fused-duct anomalies",
+     "turns": 14,
+     "arabicTurns": 14,
+     "arabicTokenShare": 0.562,
+     "arabicWordShare": 0.629,
+     "arabicSecondsShare": 0.629,
+     "estimatedSeconds": 128.0
+    },
+    {
+     "section": 8,
+     "title": "External genitalia: five swellings that stay apart",
+     "turns": 9,
+     "arabicTurns": 9,
+     "arabicTokenShare": 0.572,
+     "arabicWordShare": 0.642,
+     "arabicSecondsShare": 0.642,
+     "estimatedSeconds": 66.2
+    },
+    {
+     "section": 9,
+     "title": "The mammary ridge and the gland that stays",
+     "turns": 11,
+     "arabicTurns": 11,
+     "arabicTokenShare": 0.766,
+     "arabicWordShare": 0.775,
+     "arabicSecondsShare": 0.775,
+     "estimatedSeconds": 81.8
+    },
+    {
+     "section": 10,
+     "title": "Figure 9 and the anomalies of the breast",
+     "turns": 10,
+     "arabicTurns": 10,
+     "arabicTokenShare": 0.504,
+     "arabicWordShare": 0.578,
+     "arabicSecondsShare": 0.578,
+     "estimatedSeconds": 104.7
+    }
+   ],
+   "estimatedSeconds": 1067.3,
+   "measuredSeconds": 1067.3
+  },
+  "recordedSections": 10,
+  "totalSeconds": 1067.3
+ }
+}

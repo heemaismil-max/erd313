@@ -1,0 +1,1439 @@
+{
+ "schemaVersion": "2.0",
+ "lecture": {
+  "id": "R41",
+  "title": "Female reproductive system II",
+  "subject": "Histology",
+  "sourceFile": "10 slide images from slides/R41",
+  "sourceKind": "images",
+  "pages": 10,
+  "mode": "mastery",
+  "format": "dialogue",
+  "language": "en",
+  "doctor": "Prof. Nashwa Ahmed Mohamed",
+  "number": 41,
+  "sha256": "895e5d17c262b3fe5dcc6852009e29eb02109794e95a70bec9e6b0ab2db651fb"
+ },
+ "generated": {
+  "provider": "instinct",
+  "model": "instinct-narrator",
+  "promptVersions": {
+   "explain": "bilingual.v1.md",
+   "synthesize": "bilingual.v1.md"
+  },
+  "finishedAt": "2026-12-28T19:22:57Z",
+  "requests": 0,
+  "usage": {
+   "inputTokens": 0,
+   "outputTokens": 0,
+   "thoughtTokens": 0
+  }
+ },
+ "sections": [
+  {
+   "title": "The uterus and the cervix: what the lecture asks",
+   "pages": [
+    1
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "المحاضرة دي هي الجزء التاني من ال female reproductive system، ورقمها 41 في البلوك، والجزء ده كله عن ال uterus وال cervix.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وال objectives تلاتة: توصف التركيب الهستولوجي لل uterus، وتحدد طبقات ال endometrium والتغيرات اللي بتحصل فيها خلال ال menstrual cycle، وتسرد أجزاء ال cervix وتوصف تركيبها الهستولوجي.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "فالترتيب اللي المحاضرة ماشية بيه: الرحم وطبقاته، وبعدين ال endometrium في الدورة، وبعدين ال cervix بأجزائه وظهارته.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "فال cervix جزء من الرحم ولا عضو لوحده؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "هو الجزء السفلي من ال uterus نفسه، والمحاضرة بتعامله لوحده في آخرها، وسلايد ال cervix هو اللي هيقول إنه بيختلف هستولوجيًا عن باقي الرحم.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والشكل اللي على السلايد بيرسم ال uterus من الخلف (posterior view) ومعاه مقطع في ال cervix، ومكتوب عليه: fundus of uterus، و body of uterus، و isthmus، و cervix، و internal os، و external os، و cervical canal، و endometrium، و myometrium، و perimetrium، و wall of uterus.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وجنب الرسم مقطع صغير لل endometrium مكتوب عليه functional layer و basal layer و epithelium و uterine glands، وعلى اليمين أجزاء ال oviduct: uterine part و isthmus و ampulla و infundibulum.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والسلايد مكتوب عليه إن المحاضرة من إعداد Prof. Nashwa Ahmed Mohamed، قسم الهستولوجي وبيولوجي الخلية، كلية الطب، جامعة أسيوط، 2022-2023.",
+     "page": 1
+    }
+   ],
+   "keyPoints": [
+    "The lecture covers the histological structure of the uterus, the layers of the endometrium and their changes during the menstrual cycle, and the parts of the cervix with their histological structure.",
+    "It is Female Reproductive System II, lecture 41 of the block, prepared by Prof. Nashwa Ahmed Mohamed, Department of Histology and Cell Biology, Faculty of Medicine, Assuit University, 2022-2023.",
+    "The figure on the first slide is the uterus in posterior view with a section of the cervix, labelled with the fundus of uterus, body of uterus, isthmus, cervix, internal and external os, cervical canal, endometrium, myometrium, perimetrium and wall of uterus, with a small endometrial inset labelled functional layer, basal layer, epithelium and uterine glands, and the oviduct parts uterine part, isthmus, ampulla and infundibulum."
+   ],
+   "questions": [
+    {
+     "question": "What are the three objectives of the lecture?",
+     "answer": "Describe the histological structure of the uterus, identify the layers of the endometrium and their changes during the menstrual cycle, and list the parts of the cervix with their histological structure.",
+     "page": 1
+    }
+   ],
+   "arabicShare": 0.777,
+   "audio": {
+    "file": "R41-s01.mp3",
+    "durationSeconds": 94.5,
+    "bytes": 756525
+   }
+  },
+  {
+   "title": "The uterus: a pear-shaped organ with three layers",
+   "pages": [
+    2
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال uterus شكلها كمثري (pear-shaped)، وبتتكون من fundus، وهو الجزء اللي فوق أماكن دخول ال oviducts.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وتحته ال body (corpus)، وده من نقطة دخول ال oviducts لحد ال internal os، وبعديه تضييق في تجويف الرحم، وبعدين جزء أسطواني سفلي هو ال cervix، اللي تحت ال internal os.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والتضييق اللي في التجويف ده جزء رابع؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "السلايد سردها كده فعلًا: fundus، و body، و تضييق في التجويف، و cervix، وما سمّاش التضييق ده في النص، بس الرسم في أول سلايد مكتوب عليه isthmus، فالاسم موجود في الشكل مش في الكلام.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وحيط ال uterus تخين نسبيًا وفيه 3 طبقات، والطبقة الخارجية حسب الجزء: إما serosa، وهي نسيج ضام و mesothelium، أو adventitia، وهي نسيج ضام بس.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والطبقتين التانيين هما ال myometrium، وهي عضلات ملساء، وال endometrium، وهي ال mucosa بتاعة الرحم.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفي ال body وال fundus بالتحديد، حيط الرحم بيتكون من endometrium و myometrium و perimetrium، والشكل على السلايد مقطع في الحيط وبيوضح التلاتة، ومعاهم وعاء دموي (BV) جوه ال myometrium.",
+     "page": 2
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "يعني الاسم الخارجي ممكن يتغير من جزء للتاني؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، والسلايد قال serosa أو adventitia حسب الجزء، وفي ال body وال fundus الاسم اللي اتقال هو perimetrium، والتفصيل بتاعه جاي على سلايد بعدين.",
+     "page": 2
+    }
+   ],
+   "keyPoints": [
+    "The uterus is pear-shaped: a fundus above the entry of the oviducts, a body (corpus) from the oviduct entry down to the internal os, a narrowing of the uterine cavity that the figure on the first slide labels the isthmus, and a lower cylindrical cervix below the internal os.",
+    "The uterine wall is relatively thick with three layers: an outer serosa (connective tissue and mesothelium) or adventitia (connective tissue) depending on the part, the myometrium of smooth muscle, and the endometrium, the mucosa.",
+    "In the body and fundus the wall is endometrium, myometrium and perimetrium, as the micrograph on the slide shows, with a blood vessel in the myometrium."
+   ],
+   "questions": [
+    {
+     "question": "Which part of the uterus lies above the entry of the oviducts?",
+     "answer": "The fundus.",
+     "page": 2
+    },
+    {
+     "question": "What are the three layers of the uterine wall?",
+     "answer": "An outer serosa or adventitia depending on the part, the myometrium, and the endometrium.",
+     "page": 2
+    }
+   ],
+   "arabicShare": 0.895,
+   "audio": {
+    "file": "R41-s02.mp3",
+    "durationSeconds": 86.0,
+    "bytes": 688749
+   }
+  },
+  {
+   "title": "The endometrium: its epithelium, its glands and its two zones",
+   "pages": [
+    3
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال endometrium، أو ال mucosa، بيتكون من epithelium و lamina propria، وال lamina propria فيها simple tubular glands، وبتتفرع أحيانًا في أجزائها العميقة.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وخلايا ال epithelium مزيج من ciliated و secretory simple columnar cells، إنما ال tubular uterine glands نفسها بتتكون من secretory cells بس.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "يعني ال ciliated cells في السطح بس، مش في الغدد؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بالظبط، السلايد بيقول إن ال epithelium فيه النوعين، والغدد secretory بس، وده فرق مهم تمسكه من الأول.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وال endometrium ليه منطقتين متحدتين المركز (two concentric zones) بيختلفوا في التركيب والوظيفة.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الأولى ال functionalis: طبقة سطحية وظيفية، فيها معظم طول الغدد وكمان ال surface epithelium، وهي الجزء التخين من ال endometrium، وبتتساقط في ال menstruation وبتتعوض كل دورة.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والتانية ال basalis: طبقة قاعدية ملاصقة لل myometrium، وهي الجزء اللي بيفضل بعد ال menstruation، وبعد كده يتكاثر ويوفر epithelium و lamina propria جداد.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وقواعد الغدد الرحمية اللي جوه ال basalis هي مصدر ال stem cells اللي بتقسم وتتنقل عشان تعمل البطانة الظهارية الجديدة.",
+     "page": 3
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "فال functionalis هي اللي بتقع، وال basalis هي اللي بتبنيها من جديد؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، وده اللي يخليك تمسك الفرق بينهم من أول المحاضرة، لأن باقي الكلام عن الدورة كله مبني على الفرق ده.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والصورتين على السلايد: واحدة لسطح ال endometrium وواضح فيها ال simple columnar، وواحدة للغدد ال tubular جوه ال lamina propria.",
+     "page": 3
+    }
+   ],
+   "keyPoints": [
+    "The endometrium is an epithelium over a lamina propria holding simple tubular glands that occasionally branch deeper; the epithelium mixes ciliated and secretory simple columnar cells, while the tubular glands are secretory only.",
+    "The functionalis is the thick superficial zone containing most of the gland length and the surface epithelium; it is sloughed at menstruation and replaced every cycle.",
+    "The basalis lies next to the myometrium, is retained after menstruation, and proliferates to provide a new epithelium and lamina propria; the gland bases in it are the source of the stem cells.",
+    "The two micrographs show the endometrial surface epithelium and the tubular glands in the lamina propria."
+   ],
+   "questions": [
+    {
+     "question": "Which zone of the endometrium is shed at menstruation?",
+     "answer": "The functionalis, the thick superficial zone.",
+     "page": 3
+    },
+    {
+     "question": "What is the source of the new epithelial lining after menstruation?",
+     "answer": "Stem cells at the bases of the uterine glands deep in the basalis, which divide and migrate to form the new lining.",
+     "page": 3
+    }
+   ],
+   "arabicShare": 0.803,
+   "audio": {
+    "file": "R41-s03.mp3",
+    "durationSeconds": 98.5,
+    "bytes": 788589
+   }
+  },
+  {
+   "title": "The cycle inside the endometrium: straight and spiral arteries",
+   "pages": [
+    4
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في ال menstrual cycle، ال functional layer بتتغير تغير كبير، إنما ال basal layer بتفضل شبه ثابتة.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والأوعية الدموية اللي بتغذي ال endometrium ليها دور خاص في سقوط ال functional layer في ال menses.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال arcuate arteries في الطبقات الوسطى من ال myometrium بتبعت مجموعتين أوعية أصغر لل endometrium: ال straight arteries، ودي بتغذي ال basal layer بس.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وال spiral arteries، وهي طويلة وحساسة لل progesterone، وبتوصل أعمق وبتوصل الدم لكل ال functional layer.",
+     "page": 4
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "فلو ال spiral arteries اتقفلت، ال functionalis هي اللي هتتأثر؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، لأنها هي اللي بتغذي ال functional layer، وده بالظبط اللي بيحصل في ال menstrual stage.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في ال follicular stage، خلايا ال epithelium في الغدد بتتكاثر تحت تأثير ال estrogen، وده بيعمل reepithelialization وتجديد لل functionalis، والغدد تبقى مستقيمة وأطول، وال spiral arteries تطول هي كمان.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفي ال luteal stage، الغدد بتوقف تكبير وتبدأ تفرز مواد في تجويف الرحم، وتبقى متوسعة بال material الإفرازي وشكلها متعرج وغير منتظم، وال spiral arteries تبقى أكثر انثناءً (coiled).",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفي ال menstrual stage، الانسحاب المفاجئ لل progesterone بيعمل تأثير كبير: العضلات الملساء الحساسة للهرمون في ال spiral arteries، اللي كانت مرتخية وساكنة تحت تأثير ال progesterone، تبدأ تتقلص بشكل تشنجي.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وده بيقطع الدم عن الطبقة السطحية اللي فوق، فيحصل cell death و necrosis، ولما الدم يرجع يتدفق متقطع، السائل بيفكك الأنسجة الميتة وبتتساقط في تجويف الرحم.",
+     "page": 4
+    }
+   ],
+   "keyPoints": [
+    "The functional layer changes profoundly during the menstrual cycle while the basal layer remains relatively unchanged.",
+    "Arcuate arteries in the middle myometrium send straight arteries that supply only the basal layer, and long progesterone-sensitive spiral arteries that reach the whole functional layer.",
+    "Follicular stage: oestrogen makes the glandular epithelium proliferate, re-epithelialising and renewing the functionalis, with straight taller glands and elongating spiral arteries.",
+    "Luteal stage: the glands stop enlarging and secrete into the uterine lumen, becoming distended and tortuous, and the spiral arteries become more coiled.",
+    "Menstrual stage: sudden progesterone withdrawal makes the hormone-sensitive smooth muscle of the spiral arteries contract spasmodically, cutting the blood supply, so the superficial layer dies and is shed."
+   ],
+   "questions": [
+    {
+     "question": "Which arteries supply only the basal layer of the endometrium?",
+     "answer": "The straight arteries.",
+     "page": 4
+    },
+    {
+     "question": "What makes the functional layer shed at menstruation?",
+     "answer": "Sudden withdrawal of progesterone, which makes the smooth muscle of the spiral arteries contract spasmodically and interrupts the blood supply to the superficial layer.",
+     "page": 4
+    }
+   ],
+   "arabicShare": 0.815,
+   "audio": {
+    "file": "R41-s04.mp3",
+    "durationSeconds": 104.4,
+    "bytes": 836205
+   }
+  },
+  {
+   "title": "Two endometria on the microscope, and the myometrium",
+   "pages": [
+    5
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "السلايد ده فيه صورتين لل endometrium جنب بعض، واحدة في ال proliferative phase وواحدة في ال secretory phase، والمقارنة بينهم هي أهم حاجة فيه.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في صورة ال proliferative phase، الغدد باينة مستقيمة وطويلة، ومكتوب عليها glands، وتحت منها stratum functionalis و stratum basale و myometrium.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفي صورة ال secretory phase، الغدد باينة متعرجة ومتوسعة، وال stroma حوالين الغدد واضح، وده نفس اللي اتكلمنا عنه في ال luteal stage.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "يعني الصورتين بيثبتوا الكلام النظري اللي فات؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بالظبط، وده اللي يخليك تقرا الشريحة صح: شكل الغدد هو اللي بيفرق بين المرحلتين.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبعدين ال myometrium: هو أتخن طبقة في حيط الرحم، وبيتكون من تلات طبقات عضلات ملساء حدودها مش محددة بوضوح (indistinctly defined layers).",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والطبقة الوسطى فيها أعداد كبيرة من الأوعية الدموية الكبيرة (venous plexuses) وال lymphatics، وبتتسمى stratum vasculare، وهي الأتخن، وحزم العضلات فيها متشابكة (interlaced) باتجاه دائري أو حلزوني.",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والصورة تحت بتبين ال myometrium نفسه وحزم العضلات المتشابكة، بس الحروف اللي على الصورة (L و T وحرف صغير تالت) مش مشروحة في نص السلايد، فسجلتها في التحذيرات.",
+     "page": 5
+    }
+   ],
+   "keyPoints": [
+    "Two micrographs compare the endometrium: in the proliferative phase the glands are straight and tall, with the stratum functionalis, the stratum basale and the myometrium labelled; in the secretory phase the glands are tortuous and distended, with a clear stroma.",
+    "The myometrium is the thickest layer of the uterine wall, made of three indistinctly defined layers of smooth muscle.",
+    "Its middle layer carries numerous large blood vessels (venous plexuses) and lymphatics and is called the stratum vasculare; it is the thickest layer, with interlaced bundles running circularly or spirally.",
+    "The myometrium micrograph shows the interlaced smooth muscle bundles."
+   ],
+   "questions": [
+    {
+     "question": "Which feature separates the proliferative from the secretory endometrium on a slide?",
+     "answer": "The glands: straight and tall in the proliferative phase, tortuous and distended with secretion in the secretory phase.",
+     "page": 5
+    },
+    {
+     "question": "What is the stratum vasculare?",
+     "answer": "The thickest middle layer of the myometrium, holding large blood vessels and lymphatics between interlaced smooth muscle bundles.",
+     "page": 5
+    }
+   ],
+   "arabicShare": 0.849,
+   "audio": {
+    "file": "R41-s05.mp3",
+    "durationSeconds": 75.8,
+    "bytes": 607341
+   }
+  },
+  {
+   "title": "Pregnancy, the perimetrium, and the uterus after the menopause",
+   "pages": [
+    6
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "في الحمل، ال myometrium بيمر بفترة نمو واسع، وده بيحصل بتلات حاجات: hyperplasia، يعني زيادة عدد الخلايا العضلية الملساء، و hypertrophy للخلايا، وزيادة إنتاج ال collagen بواسطة الخلايا العضلية.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وال collagen الزيادة دي بتقوي حيط الرحم، وال myometrium المتطور ده بيتقلص بقوة شديدة في ال parturition عشان يطرد الجنين من الرحم.",
+     "page": 6
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وبعد الولادة الرحم بيرجع لحجمه الأول؟",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، بعد الحمل الخلايا العضلية بتصغر وبتعمل apoptosis، وال collagen اللي مش محتاجينه بيتشال، والرحم يرجع تقريبًا لحجمه قبل الحمل.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وال perimetrium: طبقة نسيج ضام خارجية، وبتكون adventitia في بعض المناطق، لكن في الأغلب serosa مغطاة ب mesothelium.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وبعد ال menopause، ال endometrium يبقى رفيع، وبيتكون من ال stratum basalis بس، والغدد قليلة وخاملة (sparse and inactive).",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وال stroma يبقى خلاياه أقل بكتير وبيحتوي على ألياف collagen أكتر من سنين الخصوبة، وال myometrium يبقى atrophic، والرحم يصغر لحوالي نص حجمه السابق.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والصورة تحت بتبين uterus بعد ال menopause، وال endometrium باين رفيع جدًا فوق ال myometrium.",
+     "page": 6
+    }
+   ],
+   "keyPoints": [
+    "In pregnancy the myometrium grows extensively by hyperplasia, cell hypertrophy and increased collagen production by the muscle cells, which strengthens the wall, and it contracts forcefully at parturition.",
+    "After pregnancy the muscle cells shrink and undergo apoptosis with removal of unneeded collagen, and the uterus returns almost to its pre-pregnancy size.",
+    "The perimetrium is an outer connective tissue layer, adventitial in some areas but largely a serosa covered by mesothelium.",
+    "After the menopause the endometrium is thin with only the stratum basalis and sparse inactive glands, the stroma is less cellular with more collagen, the myometrium atrophies, and the uterus shrinks to about half its former size."
+   ],
+   "questions": [
+    {
+     "question": "How does the myometrium grow during pregnancy?",
+     "answer": "By hyperplasia, cell hypertrophy, and increased collagen production by the muscle cells.",
+     "page": 6
+    },
+    {
+     "question": "What does the endometrium consist of after the menopause?",
+     "answer": "Only the stratum basalis, with sparse and inactive glands.",
+     "page": 6
+    }
+   ],
+   "arabicShare": 0.85,
+   "audio": {
+    "file": "R41-s06.mp3",
+    "durationSeconds": 77.5,
+    "bytes": 620781
+   }
+  },
+  {
+   "title": "The cervix: two os, and the endocervical mucosa",
+   "pages": [
+    7
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال cervix هو الجزء السفلي الأسطواني من الرحم، وجزء منه بيبرز جوه ال vagina، وبيختلف هستولوجيًا عن باقي الرحم.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الوصلة بين ال cervix وال body هي ال internal os، وعند النقطة دي طبيعة ال epithelium المبطن وحيط الرحم بيتغيروا.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وتجويف ال cervix بيفتح في تجويف ال vagina عند ال external os، وهناك تاني بيتغير نوع ال epithelium المبطن، والمنطقة دي موقع لكثير من التغيرات الباثولوجية المهمة.",
+     "page": 7
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "فاللي بيتغير هو الظهارة نفسها، مش الشكل بس؟",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، والرسم على السلايد بيوضح ال endocervix وال ectocervix بين ال internal os وال external os، والصورة المجاورة بتبين ال cervical glands وال cervical canal.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وأجزاء ال cervix: أولًا ال endocervical mucosa (ECC)، وهي simple columnar epithelium على lamina propria تخينة، وفيها غدد عنق رحم كبيرة ومتفرعة بتفرز المخاط (cervical glands).",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والمساحة السطحية الكبيرة دي بتعمل مخاط عنق الرحم اللي بيملأ ال endocervical canal، وقبل البلوغ وبعد ال menopause كمية المخاط دي بتقل جدًا.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفي الصورة المجاورة مكتوب كمان nabothian cysts، والاختصارات SCE و SSE وعلامة X مش مشروحة في نص السلايد، فسجلتها في التحذيرات.",
+     "page": 7
+    }
+   ],
+   "keyPoints": [
+    "The cervix is the lower cylindrical part of the uterus, part of it protruding into the vagina, and it differs histologically from the rest of the uterus.",
+    "The junction between the cervix and the uterine body is the internal os, where the nature of the lining epithelium and of the wall changes; the cervical lumen opens into the vagina at the external os, where the epithelium changes again, and that zone is the site of many important pathological changes.",
+    "The endocervical mucosa is a simple columnar epithelium on a thick lamina propria with many large branched mucus-secreting cervical glands; its large surface produces the mucus filling the canal, and the mucus is much reduced before puberty and after the menopause.",
+    "The figure labels the cervical glands, the cervical canal, nabothian cysts and the external os."
+   ],
+   "questions": [
+    {
+     "question": "Where does the lining epithelium change between the uterine body and the cervix?",
+     "answer": "At the internal os, the junction between the cervix and the uterine body.",
+     "page": 7
+    },
+    {
+     "question": "What kind of epithelium lines the endocervical mucosa?",
+     "answer": "A simple columnar epithelium on a thick lamina propria with large branched mucus-secreting glands.",
+     "page": 7
+    }
+   ],
+   "arabicShare": 0.799,
+   "audio": {
+    "file": "R41-s07.mp3",
+    "durationSeconds": 77.0,
+    "bytes": 616941
+   }
+  },
+  {
+   "title": "Endocervix, exocervix, and the transformation zone",
+   "pages": [
+    8
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ال endocervix ماعندهوش spiral arteries، وسُمكه ما بيتغيرش، 2-3 mm، خلال ال ovarian cycle، وما بيتساقطش في ال menstruation.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والمخاط بتاعه بيساهم في ترطيب ال vagina وقت الجماع، وكمان ال mucin بيعمل حاجز واقي بيمنع صعود البكتيريا لتجويف ال endometrium.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وحركة المخاط من قناة عنق الرحم لل vagina بتتسهل بوجود شوية ciliated columnar cells متفرقة بين الخلايا المفرزة للمخاط، وخصوصًا في الطرف العلوي من القناة قريب من الوصلة بال endometrium.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والجزء اللي باين جوه ال vagina نفسه نوعه إيه؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ده ال exocervical mucosa (ECx): non-keratinizing stratified squamous epithelium، ومتواصل مع ظهارة ال vagina، وغني بال glycogen في سن الخصوبة، والمنطقة حوالين ال external os بتبرز شوية في أعلى ال vagina، وبتتغير تغيرات دورية تحت تأثير ال estrogen وال progesterone.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "و transformation zone: الوصلة بين ال squamous epithelium وال mucus-secreting columnar epithelium بتاعة ال endocervix بتحصل في منطقة خارج ال external os بشوية، وبتتحرك حركة بسيطة مع التغيرات الدورية في حجم الرحم.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والحيط العميق لل cervix في الأغلب نسيج ضام كثيف، وفيه عضلات ملساء أقل بكتير من باقي الرحم، وال cervix بيبقى شبه صلب (rigid) في الحمل وبيساعد في تثبيت الجنين.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وقوام المخاط بيتغير دوريًا: وقت ال ovulation الإفراز غزير ومائي وبيسهل حركة ال sperm للرحم، وفي ال luteal phase المخاط يبقى لزج وبيعوق مرور ال sperm، وفي الحمل الغدد تتكاثر وتفرز مخاط شديد اللزوجة بيعمل plug في قناة عنق الرحم.",
+     "page": 8
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والظهارة ال squamous بتتغير إزاي في الدورة؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "السلايد بيقول إنها بتتغير تحت تأثير الهرمونات بس ما يوصفش التغيرات نفسها، فده جزء ناقص في السلايد وسجلته في التحذيرات، وما نضيفش من بره.",
+     "page": 8
+    }
+   ],
+   "keyPoints": [
+    "The endocervix has no spiral arteries, keeps its 2-3 mm thickness through the ovarian cycle, and is not shed at menstruation.",
+    "Its mucin lubricates the vagina during intercourse and acts as a protective barrier against bacterial ascent into the endometrial cavity; scattered ciliated columnar cells, mostly at the upper end of the canal, move the mucus into the vaginal canal.",
+    "The exocervical mucosa is non-keratinizing stratified squamous epithelium continuous with the vagina, rich in glycogen in the sexually mature period, projecting slightly into the upper vagina, and it undergoes cyclical changes under oestrogens and progesterone.",
+    "The transformation zone is the junction of squamous and mucus-secreting columnar epithelium just outside the external os, shifting slightly with cyclical changes in uterine size.",
+    "The deeper cervical wall is mainly dense connective tissue with much less smooth muscle than the rest of the uterus, and the cervix becomes relatively rigid in pregnancy to help retain the fetus.",
+    "Cervical mucus is abundant and watery at ovulation, more viscous in the luteal phase, and a highly viscous plug in pregnancy."
+   ],
+   "questions": [
+    {
+     "question": "Why is the endocervix not shed during menstruation?",
+     "answer": "It has no spiral arteries, its 2-3 mm thickness does not change with the ovarian cycle, and it is not shed at menstruation.",
+     "page": 8
+    },
+    {
+     "question": "Where is the transformation zone?",
+     "answer": "Just outside the external os, where the squamous epithelium meets the mucus-secreting columnar epithelium of the endocervix.",
+     "page": 8
+    }
+   ],
+   "arabicShare": 0.825,
+   "audio": {
+    "file": "R41-s08.mp3",
+    "durationSeconds": 112.9,
+    "bytes": 903981
+   }
+  },
+  {
+   "title": "Cervical effacement, and why the vagina turns acidic",
+   "pages": [
+    9
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "قبل ال parturition بيحصل cervical effacement: النسيج الضام بتاع عنق الرحم بيمر بإعادة تشكيل واسعة و إزالة كبيرة لل collagen، وده بيحصل جزئيًا بواسطة ال macrophages.",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والنتيجة إن ال cervix يبقى طري، وقناة عنق الرحم تتوسع، والولادة تحصل بسهولة أكتر.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والـ pH اللي مكتوب في آخر السلايد؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "قبل البلوغ، pH ال vagina وال cervix قلوي (alkaline)، وبعد كده تكسير ال glycogen البكتيري في الظهارة ال squamous بتاعة ال vagina وال cervix بيعمل بيئة حمضية، وال pH يبقى حوالي 3.",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والصور على السلايد أربع مقاطع هستولوجية لل cervix، جنب رسم بيوضح ال endocervix، وهو simple columnar، و transformation zone، و squamous.",
+     "page": 9
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "فالرسم ده بيلخص اللي فات كله؟",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أيوه، هو خريطة صغيرة لتلات مناطق: عمودي جوه، و squamous بره، ومنطقة التحول بينهم، وده اللي يخليك تعرف تقرأ أي شريحة cervix.",
+     "page": 9
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بس حروف الصور الأربعة نفسها مش مشروحة على السلايد، فسجلت ده في التحذيرات.",
+     "page": 9
+    }
+   ],
+   "keyPoints": [
+    "Before parturition, cervical effacement remodels the cervical connective tissue with significant collagen removal, mediated in part by macrophages, so the cervix softens and the canal dilates.",
+    "Before puberty the pH of the vagina and cervix is alkaline; afterwards bacterial breakdown of glycogen in the squamous epithelium of the vagina and cervix makes it acidic, at about pH 3.",
+    "The figure marks the endocervix as simple columnar, the transformation zone, and the squamous epithelium."
+   ],
+   "questions": [
+    {
+     "question": "What happens to the cervical connective tissue before parturition?",
+     "answer": "It undergoes extensive remodelling with significant collagen removal, partly by macrophages, so the cervix softens and the canal dilates.",
+     "page": 9
+    },
+    {
+     "question": "Why is the vagina acidic after puberty?",
+     "answer": "Bacterial breakdown of glycogen in the squamous epithelium of the vagina and cervix gives an acidic pH of about 3.",
+     "page": 9
+    }
+   ],
+   "arabicShare": 0.858,
+   "audio": {
+    "file": "R41-s09.mp3",
+    "durationSeconds": 60.9,
+    "bytes": 487725
+   }
+  },
+  {
+   "title": "Self assessment: the three printed questions, and the references",
+   "pages": [
+    10
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "السلايد الأخير فيه ال references وتلات أسئلة self assessment، والاجابات مش مطبوعة، فهحلها معاك من اللي اتعلمناه وأقولك السبب.",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "السؤال الأول: إيه الصحيح عن ال transformation zone؟ الإجابة c، إنها موقع مهم لتطور cervical cancer، والسلايد نفسه بيقول إن المنطقة دي موقع لكثير من التغيرات الباثولوجية المهمة، وإنها عند ال external os.",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "و a غلط لأن الوصلة اللي بتتغير فيها الظهارة بين ال endometrium وال endocervix هي ال internal os، وال transformation zone عند ال external os. و b و d ما لهمش سند في السلايد.",
+     "page": 10
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والسؤال التاني عن الغدد؟",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الإجابة d، الأيام 15-28، لأن دي مرحلة ال luteal، والسلايد بيقول إن الغدد فيها بتتوسع بال material الإفرازي وتبقى متعرجة وغير منتظمة، وده أوضح شكلها.",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والسؤال التالت: إيه اللي يميز ال basal layer عن ال functional layer؟ الإجابة b، لأن قواعد الغدد في ال basalis هي مصدر ال stem cells اللي بتعمل البطانة الجديدة بعد ال menstruation.",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "و a غلط لأن ال surface epithelium من ال functionalis، و c غلط لأن ال basalis بتتغذى من ال straight arteries، و d غلط لأن اللي بيتخن ويتساقط دوريًا هي ال functionalis.",
+     "page": 10
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وال references على السلايد: Kaplan USMLE Step 1 Lecture Notes 2020، و Lippincott Illustrated Reviews: Integrated Systems 2015، و First Aid for the Basic Sciences Organ Systems، و Elsevier's Integrated Histology 2007.",
+     "page": 10
+    }
+   ],
+   "keyPoints": [
+    "The last slide lists the references and three printed self-assessment questions with no answer key.",
+    "Question 1: the answer reasoned here is c, that the transformation zone is an important site for cervical cancer, matching the slide's note that the zone at the external os is the site of many important pathological changes.",
+    "Question 2: the answer reasoned here is d, days 15-28, because the luteal phase is when the glands are distended with secretion and tortuous.",
+    "Question 3: the answer reasoned here is b, the basal layer holds the cells that replace the surface epithelium; the functionalis carries the surface epithelium and is supplied by the spiral arteries.",
+    "No answer key is printed on the slide, so these answers are the narration's own, reasoned from the lecture."
+   ],
+   "questions": [
+    {
+     "question": "Why is the answer to the third printed question b?",
+     "answer": "The bases of the uterine glands in the basalis are the source of the stem cells that form the new epithelium after menstruation.",
+     "page": 10
+    },
+    {
+     "question": "Which printed option about the transformation zone is correct?",
+     "answer": "That it is an important site for the development of cervical cancer.",
+     "page": 10
+    }
+   ],
+   "arabicShare": 0.739,
+   "audio": {
+    "file": "R41-s10.mp3",
+    "durationSeconds": 88.8,
+    "bytes": 711405
+   }
+  }
+ ],
+ "terms": [
+  {
+   "en": "uterus",
+   "ar": "الرحم",
+   "simpleDefinition": "The pear-shaped organ of the female reproductive tract.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "fundus",
+   "ar": "قاع الرحم",
+   "simpleDefinition": "The part of the uterus above the entry of the oviducts.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "body (corpus)",
+   "ar": "جسم الرحم",
+   "simpleDefinition": "The part between the oviduct entry and the internal os.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "cervix",
+   "ar": "عنق الرحم",
+   "simpleDefinition": "The lower cylindrical part of the uterus, part of it protruding into the vagina.",
+   "confidence": "high",
+   "page": 7
+  },
+  {
+   "en": "internal os",
+   "ar": "الفوهة الداخلية",
+   "simpleDefinition": "The junction between the cervix and the uterine body.",
+   "confidence": "high",
+   "page": 7
+  },
+  {
+   "en": "external os",
+   "ar": "الفوهة الخارجية",
+   "simpleDefinition": "Where the cervical lumen opens into the vaginal cavity.",
+   "confidence": "high",
+   "page": 7
+  },
+  {
+   "en": "endometrium",
+   "ar": "بطانة الرحم",
+   "simpleDefinition": "The uterine mucosa: an epithelium over a lamina propria with tubular glands.",
+   "confidence": "high",
+   "page": 3
+  },
+  {
+   "en": "stratum functionalis",
+   "ar": "الطبقة الوظيفية",
+   "simpleDefinition": "The thick superficial zone, shed at menstruation and replaced each cycle.",
+   "confidence": "high",
+   "page": 3
+  },
+  {
+   "en": "stratum basalis",
+   "ar": "الطبقة القاعدية",
+   "simpleDefinition": "The basal zone next to the myometrium, retained after menstruation and the source of the new epithelium.",
+   "confidence": "high",
+   "page": 3
+  },
+  {
+   "en": "arcuate arteries",
+   "ar": "الشرايين المقوسة",
+   "simpleDefinition": "Arteries in the middle myometrium that send the endometrial arteries.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "straight arteries",
+   "ar": "الشرايين المستقيمة",
+   "simpleDefinition": "Short arteries supplying only the basal layer.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "spiral arteries",
+   "ar": "الشرايين الحلزونية",
+   "simpleDefinition": "Long progesterone-sensitive arteries supplying the whole functional layer.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "myometrium",
+   "ar": "عضلة الرحم",
+   "simpleDefinition": "The thick smooth muscle layer of the uterine wall.",
+   "confidence": "high",
+   "page": 5
+  },
+  {
+   "en": "stratum vasculare",
+   "ar": "الطبقة الوعائية",
+   "simpleDefinition": "The thickest middle myometrial layer, holding large vessels and lymphatics.",
+   "confidence": "high",
+   "page": 5
+  },
+  {
+   "en": "perimetrium",
+   "ar": "الغلاف المحيط بالرحم",
+   "simpleDefinition": "The outer layer of the uterine wall: adventitia in places, mostly a serosa over mesothelium.",
+   "confidence": "high",
+   "page": 6
+  },
+  {
+   "en": "endocervical mucosa",
+   "ar": "بطانة قناة عنق الرحم",
+   "simpleDefinition": "Simple columnar epithelium on a thick lamina propria with large branched mucus glands.",
+   "confidence": "high",
+   "page": 7
+  },
+  {
+   "en": "exocervical mucosa",
+   "ar": "بطانة الجزء الخارجي من عنق الرحم",
+   "simpleDefinition": "Non-keratinizing stratified squamous epithelium continuous with the vagina.",
+   "confidence": "high",
+   "page": 8
+  },
+  {
+   "en": "transformation zone",
+   "ar": "منطقة التحول",
+   "simpleDefinition": "Where the squamous and mucus-secreting columnar epithelia meet, just outside the external os.",
+   "confidence": "high",
+   "page": 8
+  },
+  {
+   "en": "cervical effacement",
+   "ar": "تلاشي عنق الرحم",
+   "simpleDefinition": "Remodelling of the cervical connective tissue with collagen removal before parturition.",
+   "confidence": "high",
+   "page": 9
+  },
+  {
+   "en": "nabothian cysts",
+   "ar": "أكياس ناباتوثي",
+   "simpleDefinition": "Cysts labelled on the cervical section figure; the slide does not explain them.",
+   "confidence": "low",
+   "page": 7
+  }
+ ],
+ "warnings": [
+  {
+   "page": 2,
+   "issue": "نص السلايد بيسرد تضييق في تجويف الرحم من غير ما يسميه، والاسم isthmus مكتوب على رسم السلايد الأول بس، ونفس الكلمة مستخدمة على نفس الرسم لجزء من ال oviduct، فخد بالك من اللبس."
+  },
+  {
+   "page": 5,
+   "issue": "صورة ال myometrium عليها حروف مش مشروحة في نص السلايد، فما اعتمدتش عليها في الشرح."
+  },
+  {
+   "page": 7,
+   "issue": "الصورة بتستخدم الاختصارات SCE و SSE وعلامة X من غير ما تعرّفهم، والنص بيستخدم ECC لنفس البطانة الداخلية."
+  },
+  {
+   "page": 8,
+   "issue": "السلايد بيقول إن ظهارة ال exocervix بتتغير دوريًا تحت تأثير ال estrogen وال progesterone من غير ما يوصف التغيرات نفسها."
+  },
+  {
+   "page": 9,
+   "issue": "الصور الأربعة لل cervix متسمية A و B و C و D من غير شرح لكل صورة، والشرح هنا اعتمد على الرسم اللي جنبهم."
+  },
+  {
+   "page": 10,
+   "issue": "الأسئلة التلاتة مش مطبوع معاها answer key، والاجابات في الشرح دي استنتاج من السلايدات ومعلّمة كذلك."
+  }
+ ],
+ "synthesis": {
+  "overview": "This lecture takes the uterus layer by layer: the endometrium with its functionalis and basalis, the straight and spiral arteries that decide its fate through the cycle, the myometrium in pregnancy and after the menopause, and then the cervix with its two os, its columnar and squamous epithelia and the transformation zone between them, closing with effacement, the vaginal pH and the three printed questions.",
+  "mindMap": "- Uterus: fundus, body, cervix; serosa or adventitia, myometrium, endometrium\n- Endometrium: ciliated and secretory columnar epithelium over a lamina propria with tubular glands; the glands are secretory only\n- Functionalis shed each cycle; basalis retained, stem cells at the gland bases\n- Arteries: arcuate give straight arteries to the basalis and progesterone-sensitive spiral arteries to the functionalis\n- Follicular stage: oestrogen, re-epithelialisation, straight tall glands, longer spirals\n- Luteal stage: glands distended and tortuous, spirals more coiled\n- Menstrual stage: progesterone withdrawal, spasm of the spiral arteries, necrosis and shedding\n- Myometrium: three indistinct layers; stratum vasculare holds the large vessels and lymphatics\n- Pregnancy: hyperplasia, hypertrophy, collagen; forceful parturition; apoptosis afterwards\n- Menopause: thin endometrium of basalis only, atrophic myometrium, uterus about half its size\n- Cervix: internal os, external os; endocervix simple columnar with mucus glands; exocervix stratified squamous with glycogen; transformation zone just outside the external os\n- Cervical mucus: watery at ovulation, viscous in the luteal phase, a plug in pregnancy\n- Effacement before birth; pH alkaline before puberty and about 3 afterwards",
+  "glossary": [
+   {
+    "en": "stratum vasculare",
+    "ar": "الطبقة الوعائية",
+    "simpleDefinition": "Thickest myometrial layer, with venous plexuses and lymphatics.",
+    "confidence": "high",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "en": "straight arteries",
+    "ar": "الشرايين المستقيمة",
+    "simpleDefinition": "Supply the basal layer only.",
+    "confidence": "high",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "en": "spiral arteries",
+    "ar": "الشرايين الحلزونية",
+    "simpleDefinition": "Progesterone-sensitive arteries to the functional layer.",
+    "confidence": "high",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "en": "transformation zone",
+    "ar": "منطقة التحول",
+    "simpleDefinition": "Squamous meets columnar, just outside the external os.",
+    "confidence": "high",
+    "pages": [
+     8
+    ]
+   },
+   {
+    "en": "cervical effacement",
+    "ar": "تلاشي عنق الرحم",
+    "simpleDefinition": "Collagen removal and softening of the cervix before birth.",
+    "confidence": "high",
+    "pages": [
+     9
+    ]
+   },
+   {
+    "en": "basalis",
+    "ar": "الطبقة القاعدية",
+    "simpleDefinition": "Retained layer that rebuilds the endometrium.",
+    "confidence": "high",
+    "pages": [
+     3
+    ]
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What are the three layers of the uterine wall?",
+    "back": "Serosa or adventitia, myometrium, endometrium.",
+    "page": 2
+   },
+   {
+    "front": "Which cells line the uterine glands?",
+    "back": "Secretory cells only, while the surface epithelium mixes ciliated and secretory cells.",
+    "page": 3
+   },
+   {
+    "front": "Which artery supplies the functional layer?",
+    "back": "The spiral artery, long and progesterone-sensitive.",
+    "page": 4
+   },
+   {
+    "front": "What happens to the myometrium after delivery?",
+    "back": "The muscle cells shrink and undergo apoptosis, unneeded collagen is removed, and the uterus returns almost to its pre-pregnancy size.",
+    "page": 6
+   },
+   {
+    "front": "What lines the exocervix?",
+    "back": "Non-keratinizing stratified squamous epithelium continuous with the vagina, rich in glycogen.",
+    "page": 8
+   },
+   {
+    "front": "How does cervical mucus change at ovulation?",
+    "back": "It becomes abundant and watery, easing sperm movement into the uterus.",
+    "page": 8
+   }
+  ],
+  "mcqs": [
+   {
+    "question": "A section of the uterine wall shows a gland layer that is shed and a deeper layer that stays. Which arteries feed the layer that stays?",
+    "options": [
+     "Spiral arteries",
+     "Straight arteries",
+     "Arcuate arteries",
+     "Ovarian arteries"
+    ],
+    "correctIndex": 1,
+    "explanation": "The straight arteries from the arcuate arteries supply only the basal layer.",
+    "page": 4
+   },
+   {
+    "question": "Which change in the endometrium belongs to the luteal stage?",
+    "options": [
+     "Glands straight and taller",
+     "Re-epithelialisation of the functionalis",
+     "Glands distended and tortuous",
+     "Spasm of the spiral arteries"
+    ],
+    "correctIndex": 2,
+    "explanation": "In the luteal stage the glands stop enlarging, secrete into the lumen and become distended and irregular.",
+    "page": 4
+   },
+   {
+    "question": "Which layer of the myometrium holds the venous plexuses and lymphatics?",
+    "options": [
+     "The outer layer",
+     "The middle layer, the stratum vasculare",
+     "The inner layer",
+     "The perimetrium"
+    ],
+    "correctIndex": 1,
+    "explanation": "The middle layer is the stratum vasculare, the thickest, with large vessels and lymphatics.",
+    "page": 5
+   },
+   {
+    "question": "Where is the transformation zone of the cervix?",
+    "options": [
+     "At the internal os",
+     "In the middle of the endocervical canal",
+     "Just outside the external os",
+     "In the upper vagina"
+    ],
+    "correctIndex": 2,
+    "explanation": "The squamous and columnar epithelia meet in an area just outside the external os.",
+    "page": 8
+   },
+   {
+    "question": "Why does the cervix soften before birth?",
+    "options": [
+     "Its smooth muscle hypertrophies",
+     "Its connective tissue is remodelled and collagen is removed",
+     "Its glands stop secreting mucus",
+     "Its squamous epithelium thickens"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cervical effacement remodels the connective tissue and removes collagen, partly through macrophages.",
+    "page": 9
+   }
+  ],
+  "clinicalCase": {
+   "stem": "A 29-year-old woman has a cervical smear taken at the external os. The report describes atypical cells at the squamocolumnar junction, and colposcopy shows the change in a small area just outside the os.",
+   "questions": [
+    {
+     "question": "Which zone was sampled?",
+     "answer": "The transformation zone, where the squamous epithelium meets the mucus-secreting columnar epithelium of the endocervix."
+    },
+    {
+     "question": "Why is this zone the site of important pathological change?",
+     "answer": "The slide states that the zone around the external os, where the lining epithelium changes, is the site of many important pathological changes."
+    },
+    {
+     "question": "Why does the zone shift with the cycle?",
+     "answer": "It shifts slightly with the cyclical changes in uterine size."
+    },
+    {
+     "question": "Which epithelium covers the ectocervix at this site?",
+     "answer": "Non-keratinizing stratified squamous epithelium, continuous with the vagina and rich in glycogen."
+    }
+   ],
+   "pages": [
+    8,
+    10
+   ],
+   "label": "AI-generated case written for this lecture, not from the slides"
+  }
+ },
+ "coverage": {
+  "pages": [
+   {
+    "page": 1,
+    "status": "explained",
+    "sectionTitles": [
+     "The uterus and the cervix: what the lecture asks"
+    ]
+   },
+   {
+    "page": 2,
+    "status": "explained",
+    "sectionTitles": [
+     "The uterus: a pear-shaped organ with three layers"
+    ]
+   },
+   {
+    "page": 3,
+    "status": "explained",
+    "sectionTitles": [
+     "The endometrium: its epithelium, its glands and its two zones"
+    ]
+   },
+   {
+    "page": 4,
+    "status": "explained",
+    "sectionTitles": [
+     "The cycle inside the endometrium: straight and spiral arteries"
+    ]
+   },
+   {
+    "page": 5,
+    "status": "explained",
+    "sectionTitles": [
+     "Two endometria on the microscope, and the myometrium"
+    ]
+   },
+   {
+    "page": 6,
+    "status": "explained",
+    "sectionTitles": [
+     "Pregnancy, the perimetrium, and the uterus after the menopause"
+    ]
+   },
+   {
+    "page": 7,
+    "status": "explained",
+    "sectionTitles": [
+     "The cervix: two os, and the endocervical mucosa"
+    ]
+   },
+   {
+    "page": 8,
+    "status": "explained",
+    "sectionTitles": [
+     "Endocervix, exocervix, and the transformation zone"
+    ]
+   },
+   {
+    "page": 9,
+    "status": "explained",
+    "sectionTitles": [
+     "Cervical effacement, and why the vagina turns acidic"
+    ]
+   },
+   {
+    "page": 10,
+    "status": "explained",
+    "sectionTitles": [
+     "Self assessment: the three printed questions, and the references"
+    ]
+   }
+  ],
+  "explained": 10,
+  "warned": 0,
+  "missing": 0,
+  "clampedPages": 0,
+  "figureCheck": {
+   "checked": 8,
+   "missingLabels": [
+    "page 5: the myometrium micrograph's letter labels (L, T and a small third letter) are not explained on the slide",
+    "page 7: SCE, SSE and X are used on the cervical section but defined nowhere in the text",
+    "page 9: the four cervical micrographs are lettered A to D with no description of each"
+   ]
+  },
+  "arabicGloss": {
+   "turns": 88,
+   "glossedTurns": 88,
+   "arabicTurns": 88,
+   "arabicTokenShare": 0.767,
+   "arabicWordShare": 0.818,
+   "arabicSecondsShare": 0.818,
+   "inBand": false,
+   "inBandNewShape": true,
+   "method": "word share is the share of whitespace tokens carrying Arabic letters; seconds estimated at 0.42 s per token, calibrated on the 13 sections of R40",
+   "perSection": [
+    {
+     "section": 1,
+     "title": "The uterus and the cervix: what the lecture asks",
+     "turns": 8,
+     "arabicTurns": 8,
+     "arabicTokenShare": 0.695,
+     "arabicWordShare": 0.777,
+     "arabicSecondsShare": 0.777,
+     "estimatedSeconds": 82.7
+    },
+    {
+     "section": 2,
+     "title": "The uterus: a pear-shaped organ with three layers",
+     "turns": 9,
+     "arabicTurns": 9,
+     "arabicTokenShare": 0.811,
+     "arabicWordShare": 0.895,
+     "arabicSecondsShare": 0.895,
+     "estimatedSeconds": 79.8
+    },
+    {
+     "section": 3,
+     "title": "The endometrium: its epithelium, its glands and its two zones",
+     "turns": 11,
+     "arabicTurns": 11,
+     "arabicTokenShare": 0.755,
+     "arabicWordShare": 0.803,
+     "arabicSecondsShare": 0.803,
+     "estimatedSeconds": 87.4
+    },
+    {
+     "section": 4,
+     "title": "The cycle inside the endometrium: straight and spiral arteries",
+     "turns": 10,
+     "arabicTurns": 10,
+     "arabicTokenShare": 0.755,
+     "arabicWordShare": 0.815,
+     "arabicSecondsShare": 0.815,
+     "estimatedSeconds": 90.7
+    },
+    {
+     "section": 5,
+     "title": "Two endometria on the microscope, and the myometrium",
+     "turns": 8,
+     "arabicTurns": 8,
+     "arabicTokenShare": 0.813,
+     "arabicWordShare": 0.849,
+     "arabicSecondsShare": 0.849,
+     "estimatedSeconds": 69.7
+    },
+    {
+     "section": 6,
+     "title": "Pregnancy, the perimetrium, and the uterus after the menopause",
+     "turns": 8,
+     "arabicTurns": 8,
+     "arabicTokenShare": 0.817,
+     "arabicWordShare": 0.85,
+     "arabicSecondsShare": 0.85,
+     "estimatedSeconds": 64.3
+    },
+    {
+     "section": 7,
+     "title": "The cervix: two os, and the endocervical mucosa",
+     "turns": 8,
+     "arabicTurns": 8,
+     "arabicTokenShare": 0.757,
+     "arabicWordShare": 0.799,
+     "arabicSecondsShare": 0.799,
+     "estimatedSeconds": 71.0
+    },
+    {
+     "section": 8,
+     "title": "Endocervix, exocervix, and the transformation zone",
+     "turns": 10,
+     "arabicTurns": 10,
+     "arabicTokenShare": 0.797,
+     "arabicWordShare": 0.825,
+     "arabicSecondsShare": 0.825,
+     "estimatedSeconds": 105.4
+    },
+    {
+     "section": 9,
+     "title": "Cervical effacement, and why the vagina turns acidic",
+     "turns": 8,
+     "arabicTurns": 8,
+     "arabicTokenShare": 0.816,
+     "arabicWordShare": 0.858,
+     "arabicSecondsShare": 0.858,
+     "estimatedSeconds": 59.2
+    },
+    {
+     "section": 10,
+     "title": "Self assessment: the three printed questions, and the references",
+     "turns": 8,
+     "arabicTurns": 8,
+     "arabicTokenShare": 0.682,
+     "arabicWordShare": 0.739,
+     "arabicSecondsShare": 0.739,
+     "estimatedSeconds": 88.6
+    }
+   ],
+   "estimatedSeconds": 876.3,
+   "measuredSeconds": 876.3
+  },
+  "recordedSections": 10,
+  "totalSeconds": 876.3
+ }
+}
