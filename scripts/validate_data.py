@@ -66,9 +66,6 @@ def main(argv):
                 if (q.get("o") or []) and q.get("c") != -1:
                     errors.append(f"{where}: incomplete item still carries a key")
                 skipped += 1
-                if n not in seen_numbers:
-                    seen_numbers[n] = stem
-                continue
             n = q.get("n")
             if not isinstance(n, str) or not n.strip():
                 errors.append(f"{where}: question number is not a string")
