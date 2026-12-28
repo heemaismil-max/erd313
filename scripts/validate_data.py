@@ -45,6 +45,7 @@ def main(argv):
     unkeyed = []
     meta = []
     incomplete = []
+    skipped = 0
     for stem in sorted(bank):
         obj = bank[stem]
         qs = obj.get("questions")
@@ -63,6 +64,8 @@ def main(argv):
                 incomplete.append(where)
                 if (q.get("o") or []) and q.get("c") != -1:
                     errors.append(f"{where}: incomplete item still carries a key")
+                skipped += 1
+                continue
             n = q.get("n")
             if not isinstance(n, str) or not n.strip():
                 errors.append(f"{where}: question number is not a string")

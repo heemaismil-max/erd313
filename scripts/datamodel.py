@@ -46,7 +46,7 @@ def load():
     return bank
 
 
-def questions(bank, include_meta=False):
+def questions(bank, include_meta=False, skip_incomplete=False):
     """Every question in the bank as (lecture id, question).
 
     Questions flagged "meta" are lecture notices that ended up in the paper
@@ -57,6 +57,8 @@ def questions(bank, include_meta=False):
     for stem in bank:
         for q in bank[stem].get("questions") or []:
             if q.get("meta") and not include_meta:
+                continue
+            if q.get("incomplete") and skip_incomplete:
                 continue
             yield stem, q
 
@@ -97,7 +99,7 @@ def build_index(bank):
     page never has to guess them before the questions have finished loading.
     """
     paper_labels = _paper_labels(bank)
-    src_labels = {q.get("src") or "" for _, q in questions(bank)}
+    src_labels = {q.get("src") or "" for _, q in questions(bank, skip_incomplete=True)}
     all_labels = sorted(paper_labels | src_labels)
     lectures = {}
     sets = {}
@@ -105,7 +107,7 @@ def build_index(bank):
     by_paper = {}
     total = 0
     for stem in sorted(bank):
-        qs = [q for q in (bank[stem].get("questions") or []) if not q.get("meta")]
+        qs = [q for q in (bank[stem].get("questions") or []) if not q.get("meta") and not q.get("incomplete")]
         slides = bank[stem].get("slideTexts") or {}
         lectures[stem] = {"n": len(qs), "slides": len(slides.get(stem) or [])}
         total += len(qs)
@@ -130,8 +132,8 @@ def build_index(bank):
     paper_counts = {k: sum(v.values()) for k, v in by_paper.items()}
     paper_order = order(paper_counts)
     numbers = counts(bank)
-    mcq = sum(1 for _, q in questions(bank) if q.get("o"))
-    unmarkable = sum(1 for _, q in questions(bank) if (q.get("o") or []) and (q.get("c", -1) < 0 or q.get("incomplete")))
+    mcq = sum(1 for _, q in questions(bank, skip_incomplete=True) if q.get("o"))
+    unmarkable = sum(1 for _, q in questions(bank, skip_incomplete=True) if (q.get("o") or []) and q.get("c", -1) < 0)
     return {
         "lectures": {k: lectures[k] for k in sorted(lectures)},
         "sets": {k: sets[k] for k in set_order},
@@ -167,7 +169,7 @@ def coverage(bank):
         elif q.get("incomplete"):
             excluded["incomplete"] += 1
     for stem in sorted(bank):
-        qs = [q for q in (bank[stem].get("questions") or []) if not q.get("meta")]
+        qs = [q for q in (bank[stem].get("questions") or []) if not q.get("meta") and not q.get("incomplete")]
         row = {"n": len(qs), "mcq": 0, "written": 0, "noExplanation": 0, "noArabic": 0}
         for q in qs:
             mcq = bool(q.get("o"))
@@ -207,7 +209,7 @@ def groups(bank, within_lecture_only=False):
 def counts(bank):
     total = 0
     unique = set()
-    for _, q in questions(bank):
+    for _, q in questions(bank, skip_incomplete=True):
         total += 1
         key = normalize_prompt(q.get("prompt"))
         if key:
