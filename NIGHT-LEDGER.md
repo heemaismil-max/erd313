@@ -557,3 +557,9 @@ Each line is one pass with its own area, its own check and its own verdict. `scr
 ### Round 7 — written answers copied from their twins
 - 4 answers copied (the audit's Appendix A lists 63 written rows with a twin; 59 already carried an answer after the incoming repair, so only 4 were empty). Each copied answer keeps the target's own source labels and gains one details line naming the twin it came from.
 - verified: re-reading Appendix A against the data shows **0** written rows with a twin still unanswered; `validate_data.py` reports no errors.
+
+### 2.11 chunk-ZRZFNJJI.js — storage that fails mid-session
+- before: every `localStorage` write is wrapped in a bare `catch`, so a session that starts with working storage and then fills the quota kept running from memory while the status bar went on saying "Saved here". The student closed the tab and lost the evening with no sign anything had gone wrong. The "Keep your progress" note that exists covers storage that is unavailable at load, not this.
+- after: `Storage.prototype.setItem` is wrapped once at module load. A failed write sets `window.__erd313StorageFailed` and dispatches `erd313-storage-failed`, then rethrows as before, so no control flow changes. The status line returns a plain Arabic sentence instead of "Saved here" whenever that flag is set, and that sentence names the way out: open the site in a normal tab, sign in, or save a copy from «تقدّمي» before closing.
+- verified: `node --check`; the status function was extracted and called with the flag off (returns the normal synced text) and on (returns the Arabic warning, no "Saved here"), in Node.
+- **not done**: making the existing "Keep your progress" note appear at the moment of failure rather than only at load. The bar carries the instruction instead, which needs no new component.
