@@ -1,1415 +1,1415 @@
 {
-  "schemaVersion": "2.0",
-  "lecture": {
-    "id": "L02",
-    "title": "Endocrine glands and the pituitary",
-    "subject": "Histology",
-    "sourceFile": "rebuilt from the shipped data/explain/L02.json",
-    "sourceKind": "images",
-    "pages": 11,
-    "sha256": "d0abe3f054544446d6dcb54909753053b45530224ab47c41db5494ed246b4b6d",
-    "mode": "mastery",
-    "format": "dialogue",
-    "language": "ar+en",
-    "doctor": "Prof. Manal M. Shehata",
-    "number": 2
+ "schemaVersion": "2.0",
+ "lecture": {
+  "id": "L02",
+  "title": "Endocrine glands and the pituitary",
+  "subject": "Histology",
+  "sourceFile": "rebuilt from the shipped data/explain/L02.json",
+  "sourceKind": "images",
+  "pages": 11,
+  "sha256": "d0abe3f054544446d6dcb54909753053b45530224ab47c41db5494ed246b4b6d",
+  "mode": "mastery",
+  "format": "dialogue",
+  "language": "ar+en",
+  "doctor": "Prof. Manal M. Shehata",
+  "number": 2
+ },
+ "generated": {
+  "provider": "instinct",
+  "model": "narrator-dialogue",
+  "promptVersions": {
+   "explain": "narrator.manual.v3-ar80",
+   "synthesize": "reused from the shipped file"
   },
-  "generated": {
-    "provider": "instinct",
-    "model": "narrator-dialogue",
-    "promptVersions": {
-      "explain": "narrator.manual.v3-ar80",
-      "synthesize": "reused from the shipped file"
-    },
-    "finishedAt": "",
-    "requests": 0,
-    "usage": {
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "thoughtTokens": 0
-    }
-  },
-  "sections": [
-    {
-      "title": "Introduction and Learning Objectives",
-      "pages": [
-        1
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "محاضرة اتنين، ال endocrine glands وال pituitary، وهي محاضرة histology. والسلايد الأولى فيها سبعة أهداف مرقّمة، وخلينا نقولهم بالترتيب: الأول إنك تتعرف على المبادئ العامة والخصائص الأساسية للغدد الصماء. والتاني إنك تحدد أجزاء ال pituitary gland. والتالت إنك توصف التركيب الميكروسكوبي لل anterior pituitary gland. والرابع إنك توصف التركيب الميكروسكوبي لل posterior pituitary gland. والخامس إنك تعرف أهمية ال hypothalamic-hypophyseal tract وال portal system. والسادس إنك تحدد ال diffuse endocrine cells وتعدّد أماكنها. والسابع إنك تحدد ال pineal gland. وسبعة أهداف في محاضرة واحدة معناهم إن كل جزء من المحاضرة له هدف، فمفيش صفحة زيادة.",
-          "page": 1,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "ليه بنبدأ بالمبادئ العامة قبل الغدة نفسها؟",
-          "page": 1,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "لأن ال pituitary مش غدة عادية، هي غدة بتشتغل على غدد تانية. فلو فهمت إزاي الغدة الصماء بتفرز وتوصل هرمونها، تفهم ليه ال pituitary محتاجة نظام نقل خاص، وليه خلاياها مختلفة عن أي غدة تانية. المبادئ الأول، بعدها التفاصيل.",
-          "page": 1,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالمحاضرة بتجمع كام موضوع؟",
-          "page": 1,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "تلاتة: الغدد الصماء كمبدأ، وال pituitary كغدة رئيسية، وال pineal كغدة صغيرة لكنها بتظهر في الامتحان. والربط بينهم إن التلاتة بيفرزوا في الدم مش في قناة، وكلهم بيعتمدوا على الشعيرات المثقبة عشان الهرمون يوصل بسرعة.",
-          "page": 1,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Slide 1 lists seven numbered learning objectives.",
-        "1. Recognise the general principles and major characteristics of endocrine glands.",
-        "2. Identify the parts of the pituitary gland.",
-        "3. Describe the microscopic structure of the anterior pituitary gland.",
-        "4. Describe the microscopic structure of the posterior pituitary gland.",
-        "5. Recognise the importance of the hypothalamic-hypophyseal tract and portal system.",
-        "6. Identify the diffuse endocrine cells and enumerate their sites.",
-        "7. Identify the pineal gland."
-      ],
-      "questions": [
-        {
-          "question": "How many learning objectives are outlined for this lecture?",
-          "answer": "Seven: general principles of endocrine glands, parts of the pituitary, anterior pituitary structure, posterior pituitary structure, hypothalamic-hypophyseal tract and portal system, diffuse endocrine cells, and the pineal gland.",
-          "page": 1
-        }
-      ],
-      "audio": {
-        "file": "L02-s01.mp3",
-        "durationSeconds": 99.8,
-        "bytes": 399789
-      }
-    },
-    {
-      "title": "General Principles and Major Characteristics of Endocrine Glands",
-      "pages": [
-        2,
-        3
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الصفحة دي هي الأساس النظري للمحاضرة كلها، وفيها خمس نقط: أنواع التحكم، وغياب القنوات، وترتيب النسيج، واختلاف التصنيع، والأمثلة. وخدها بالترتيب ده، لأن كل نقطة بتبني على اللي قبلها.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "أنواع التحكم إيه؟",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "تلاتة: endocrine، و paracrine، و autocrine. ال endocrine بيفرز في الدم ويأثر على عضو بعيد. وال paracrine بيفرز ويأثر على خلايا مجاورة من غير ما يدخل الدم. وال autocrine بيأثر على نفس الخلية اللي أفرزت. والفرق بينهم في المسافة مش في الهرمون نفسه.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وليه الغدة الصماء من غير قناة؟",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "لأنها بتفرز في الدم مباشرة، فمحتاجة شعيرات مثقبة، مش قناة. والقناة موجودة في الغدد الخارجية زي ال sweat glands، لأن إفرازها لازم يوصل لسطح. والقاعدة: غدة صماء يعني شعيرات مثقبة، وغدة خارجية يعني قناة. ولو شوفت غدة مفيهاش قناة وفيها شعيرات مثقبة، فهي صماء من غير نقاش.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والترتيب النسيجي؟",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "ال parenchyma بتيجي في صورة cords أو follicles. ال cords زي الحبال اللي خلاياها مصطفة في صفوف بينها شعيرات، زي ال pituitary وال parathyroid. وال follicles زي الكيس اللي خلاياه حوالين تجويف فيه إفراز مخزّن، زي ال thyroid. والشكل ده مش تفصيلة، هو اللي بيقولك إفراز مستمر ولا مخزّن.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "واختلاف التصنيع؟",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "الهرمونات الببتيدية بتتصنع على ال ribosomes وتتخزن في حبيبات، فالخلية بتبان فيها granules. والهرمونات الأمينية زي الكاتيكولامينات بتتصنع من أحماض أمينية وبتتخزن برضه. والستيرويدية بتتصنع على ال smooth endoplasmic reticulum ومش بتتخزن، لأنها دهنية وبتعدي الغشاء، فالخلية بتبان فيها vacuoles مش granules. والقاعدة دي بتخليك تعرف نوع الغدة من شكل الخلية.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وأمثلة الغدد؟",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "غدد صماء كاملة زي ال thyroid وال adrenal وال pituitary، وخلايا صماء متفرقة جوه أعضاء تانية زي خلايا ال DNES في الجهاز الهضمي والرئة. والنوع التاني هو اللي بيتنسى، مع إنه موجود في كل حاجة تقريبًا، وهنشوفه في آخر المحاضرة.",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وإيه الغلطة الشائعة في الصفحة دي؟",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "إن الطالب يفتكر إن كل غدة مفيهاش قناة هي غدة صماء بالمبدأ ده وبس. الصح إن لازم يكون فيها شعيرات مثقبة وترتيب نسيجي مناسب. والغلطة التانية إنه يخلط بين ال paracrine وال autocrine، والفرق إن الأولى بتأثر على جار والثانية على نفسها.",
-          "page": 3,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Endocrine, paracrine, and autocrine control types",
-        "Ductless glands with fenestrated capillaries",
-        "Parenchymal arrangement in cords or follicles",
-        "Synthesis differences between peptide, amine, and steroid hormones",
-        "Examples of ductless glands and isolated endocrine cells"
-      ],
-      "questions": [
-        {
-          "question": "What type of capillaries dominate endocrine glands?",
-          "answer": "Fenestrated capillaries.",
-          "page": 2
-        },
-        {
-          "question": "Are steroid hormones stored in granules before release?",
-          "answer": "No, they are synthesized on demand and not stored.",
-          "page": 3
-        }
-      ],
-      "audio": {
-        "file": "L02-s02.mp3",
-        "durationSeconds": 152.6,
-        "bytes": 610893
-      }
-    },
-    {
-      "title": "The Pituitary Gland: Structure and Pars Distalis",
-      "pages": [
-        4
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الصفحة دي عن ال pituitary: تقسيمها وعلاقاتها. وهي غدة صغيرة بس أعقد غدة في الجسم، لأنها في الحقيقة غدتين في غدة واحدة، أصلهم مختلف ووظيفتهم مختلفة.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "إزاي غدتين في واحدة؟",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "ال adenohypophysis أصلها ظهاري، من نتوء في سقف الفم الجنيني، وبتقسم لتلات أجزاء: pars distalis، و pars tuberalis، و pars intermedia. وال neurohypophysis أصلها عصبي، من تحت ال hypothalamus، وبتقسم ل pars nervosa و infundibulum. فالنص الأول غدة حقيقية بتصنع، والنص التاني امتداد عصبي بيخزن ويفرز.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وال pars intermedia؟",
-          "page": 4,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "في الإنسان بتبقى صغيرة أو مش موجودة أصلًا، وفيها follicles فيها colloid. ووجودها محدود عند الإنسان هو السبب إن وظيفتها مش مهمة سريريًا زي باقي الأجزاء. لكنها بتظهر في الشريحة، فبتتسأل كشكل مش كوظيفة.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والعلاقات التشريحية؟",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "الغدة قاعدة في ال sella turcica فوقها ال diaphragm sellae، وفوقها ال hypothalamus متصل بيها بال infundibulum. وجنبها ال cavernous sinus وال internal carotid، وده مهم سريريًا: أي ورم بيكبر لفوق بيضغط على ال optic chiasma فيعمل مشاكل في الرؤية، ولو كبر للجنب بيأثر على الأعصاب والشرايين اللي في ال cavernous sinus.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالعلاقات دي بتفسر الأعراض؟",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "بالظبط، وده اللي بيفرق بين طالب بيحفظ وطالب بيفهم. المريض بيجيلك شاكي من مشكلة في الإبصار، والسبب ورم في غدة صغيرة في قاعدة المخ. لولا معرفة العلاقات، مش هتوصل للسبب. وده مثال حلو إن التشريح بيشتغل في العيادة مش في الكتاب بس.",
-          "page": 4,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Adenohypophysis components: pars distalis, pars tuberalis, pars intermedia",
-        "Neurohypophysis components: pars nervosa, infundibulum",
-        "Pars intermedia histology and colloid follicles",
-        "Pituitary anatomical relations on the figure"
-      ],
-      "questions": [
-        {
-          "question": "What separates the pars intermedia from the pars distalis?",
-          "answer": "The hypophyseal cleft.",
-          "page": 4
-        },
-        {
-          "question": "Which bone houses the pituitary gland?",
-          "answer": "The sphenoid bone, in the hypophyseal fossa.",
-          "page": 4
-        }
-      ],
-      "audio": {
-        "file": "L02-s03.mp3",
-        "durationSeconds": 97.6,
-        "bytes": 390669
-      }
-    },
-    {
-      "title": "Adenohypophysis Cell Types and Pars Nervosa",
-      "pages": [
-        5
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الصفحة دي عن خلايا ال pars distalis، وهي صفحة بتتسأل بالنسب وبالألوان. واللي يهمك فيها إن كل خلية ليها هرمون، والهرمون ليه وظيفة، والوظيفة بتظهر في العيادة.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "إزاي بنقسم الخلايا؟",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "لقسمين كبار: chromophils، و chromophobes. ال chromophils هي اللي فيها حبيبات وبتتصبغ، وبتتقسم ل acidophils و basophils حسب الصبغة. وال chromophobes مش فيها حبيبات، ودي إما خلايا جذعية أو خلايا أفرزت كل حبيباتها. فالنوع التالت مش نوع مختلف، هو حالة وظيفية.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وال acidophils بتفرز إيه؟",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "somatotrophs اللي بتفرز growth hormone، و lactotrophs اللي بتفرز prolactin. والاتنين acidophils لأن حبيباتهم بتتصبغ بالأصباغ الحامضية. والقاعدة: acidophils يعني هرمونات بروتينية كبيرة، ووظايفها نمو وإفراز لبن.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وإزاي بنفرقهم في الشريحة؟",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "بالصبغة، وبالنسبة، وبالشكل. ال acidophils حبيباتها حمراء أو برتقالية، وال basophils حبيباتها زرقاء أو بنفسجية. وفي ال H and E العادي الشكل بيبان، لكن التفريق الدقيق محتاج صبغات خاصة. ولاحظ إن الاسم نفسه جاي من سلوك الصبغة، مش من الوظيفة، فمتحفظش الاسم على إنه وظيفة.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وليه ده مهم؟",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "لأن الأورام بتاخد اسم الخلية. ورم من ال somatotrophs بيعمل زيادة growth hormone، فبيبان في الطفل كعملقة وفي البالغ كتضخم في الأطراف. وورم من ال lactotrophs بيعمل زيادة prolactin، فبيبان عند الست كغياب دورة وإفراز لبن، وعند الرجل كضعف جنسي. فالشريحة بتشرح المرض.",
-          "page": 5,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Chromophils and chromophobes in pars distalis",
-        "Acidophils and basophils classification",
-        "Somatotrophs producing growth hormone",
-        "Lactotrophs producing prolactin",
-        "H and E histological micrograph features"
-      ],
-      "questions": [
-        {
-          "question": "What hormone do somatotrophs produce?",
-          "answer": "Growth hormone.",
-          "page": 5
-        },
-        {
-          "question": "What percentage of chromophils do acidophils represent?",
-          "answer": "Sixty-five to seventy percent.",
-          "page": 5
-        }
-      ],
-      "audio": {
-        "file": "L02-s04.mp3",
-        "durationSeconds": 101.7,
-        "bytes": 407181
-      }
-    },
-    {
-      "title": "Adenohypophysis Cell Types and Pars Nervosa",
-      "pages": [
-        5,
-        6
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الصفحة دي بتكمل أنواع الخلايا بالنسب، وبعدها تدخل على ال pars nervosa. والنسب مهمة لأنها بتتسأل، لكن الأهم إنها بتشرح مين الخلية الغالبة ومين النادرة.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "النسب إيه؟",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "خد بالك إن في رقمين مختلفين على السلايدين، والفرق بينهم في الأساس اللي بنقيس عليه.  السلايد الخامسة بتقول إن ال acidophils حوالي خمسة وستين لسبعين في المية من ال chromophils، يعني من الخلايا المصبوغة، وال basophils بياخدوا الباقي، يعني حوالي التلاتين لخمسة وتلاتين في المية من ال chromophils.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "لكن الجدول في السلايد السادسة بيعدي على كل خلايا ال pars distalis، مش على ال chromophils بس، فبيقول acidophil cells سبعة وتلاتين في المية و basophil cells حداشر في المية من إجمالي الخلايا، والفرق بيروح لل chromophobes اللي مش بتتصبغ.  فلو السؤال قال of chromophils، إدّي خمسة وستين لسبعين لل acidophils وتلاتين لخمسة وتلاتين لل basophils.  ولو قال of all cells in the pars distalis، إدّي سبعة وتلاتين وحداشر زي ما الجدول بيقول.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وال basophils هي gonadotrophs اللي بتفرز LH و FSH، و thyrotrophs اللي بتفرز TSH، و corticotrophs اللي بتفرز ACTH، فكل خلية ليها هرمونها وكل هرمون ليه وظيفته في الجسم.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وال pars nervosa فيها إيه؟",
-          "page": 6,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "axons غير ميلينية، و Herring bodies، وشعيرات مثقبة، و pituicytes. وملاحظة مهمة: مفيش خلايا بتصنع هرمون في ال pars nervosa. كل الهرمونات اللي فيها جاية من ال hypothalamus عن طريق ال axons، والغدة بتخزنها وتفرزها بس.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فال pars nervosa مش غدة حقيقية.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "بالظبط، وهي نقطة بيتلخبط فيها الطلبة كتير. ال adenohypophysis بتصنع، وال neurohypophysis بتخزن وتفرز. ولو سألوك: فين بتتصنع ال ADH؟ الإجابة في ال hypothalamus، مش في ال pituitary. وال pituitary بتخزنها في ال Herring bodies لحد ما تطلع.",
-          "page": 6,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Basophils make up about 30 to 35 percent of chromophils and stain with basic dyes.",
-        "Basophils include gonadotrophs, thyrotrophs and corticotrophs.",
-        "Acidophils make up about 65 to 70 percent of chromophils and are moderate in size; they contain somatotrophs and lactotrophs.",
-        "The slide 6 table uses a different base: acidophil cells 37 percent and basophil cells 11 percent of all pars distalis cells, the remainder being chromophobes.",
-        "Chromophobes lack granules and represent stem cells or degranulated cells.",
-        "Pars nervosa contains unmyelinated axons, Herring bodies, fenestrated capillaries and pituicytes."
-      ],
-      "questions": [
-        {
-          "question": "What percentage of chromophils do acidophils represent?",
-          "answer": "About sixty five to seventy percent of chromophils; the slide 6 table's thirty seven percent is a share of all pars distalis cells.",
-          "page": 6
-        },
-        {
-          "question": "What hormones are secreted by basophils?",
-          "answer": "LH, FSH, TSH and ACTH.",
-          "page": 6
-        },
-        {
-          "question": "What are chromophobes?",
-          "answer": "Cells lacking granules, representing stem cells or degranulated chromophils.",
-          "page": 6
-        }
-      ],
-      "audio": {
-        "file": "L02-s05.mp3",
-        "durationSeconds": 123.0,
-        "bytes": 492429
-      }
-    },
-    {
-      "title": "Hypothalamic-Hypophyseal Tract and Portal System",
-      "pages": [
-        7
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الصفحة دي عن الاتصال بين ال hypothalamus وال pituitary، وهو أهم فكرة في المحاضرة، لأن من غيره ال pituitary مش هتعرف امتى تفرز. وفيه نظامين مختلفين، مش نظام واحد.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "النظامين إيه؟",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "ال hypothalamic-hypophyseal tract، وده عصبي، بينقل axons من ال hypothalamus لل pars nervosa. وال hypophyseal portal system، وده وعائي، بيوصل ال hypothalamus بال adenohypophysis عن طريق primary و secondary capillary plexuses. واحد للنقل العصبي، وواحد للنقل الهرموني.",
-          "page": 7,
-          "lang": "en"
-        },
-        {
-          "speaker": "student",
-          "text": "ليه نظامين ومش نظام واحد؟",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "لأن النصين مختلفين في الأصل. ال pars nervosa جزء عصبي، فبتتغذى مباشرة بال axons. وال adenohypophysis نسيج ظهاري، فمحتاجة هرمونات توصلها، والهرمونات دي جاية من ال hypothalamus في الدم عن طريق ال portal system. لو النظامين كانوا واحد، كان النص الظهاري هيستقبل axons، وده مش بيحصل.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وال Herring bodies؟",
-          "page": 7,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "انتفاخات في ال axons بتخزن هرمونات ال posterior pituitary. ووجودها بيفسر إن الهرمون بيتخزن في النهاية العصبية مش في خلية غدية. ولو بصيت على شريحة ال pars nervosa، ال Herring bodies هي الكتل الوردية الكبيرة اللي بتشوفها.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وال pituicytes؟",
-          "page": 7,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "خلايا دعم عصبية، زي ال glial cells، موجودة في ال pars nervosa. ووظيفتها دعم ال axons مش إفراز. وده مثال تاني على إن الخلية اللي شكلها كبير مش بالضرورة هي اللي بتشتغل.",
-          "page": 7,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Hypothalamic-hypophyseal tract carries neurosecretory axons to the pars nervosa.",
-        "Herring bodies are axonal swellings storing posterior pituitary hormones.",
-        "Pituicytes are supporting glial cells in the pars nervosa.",
-        "Hypophyseal portal system connects the hypothalamus and adenohypophysis directly via primary and secondary capillary plexuses."
-      ],
-      "questions": [
-        {
-          "question": "What is the function of Herring bodies?",
-          "answer": "They accumulate hormone-containing neurosecretory granules along axons in the pars nervosa.",
-          "page": 7
-        },
-        {
-          "question": "What is the significance of the hypothalamic-hypophyseal portal system?",
-          "answer": "It provides direct vascular communication for releasing and inhibiting factors from the hypothalamus to the anterior pituitary.",
-          "page": 7
-        }
-      ],
-      "audio": {
-        "file": "L02-s06.mp3",
-        "durationSeconds": 93.4,
-        "bytes": 373869
-      }
-    },
-    {
-      "title": "Hypothalamic-Hypophyseal Tract and Portal System",
-      "pages": [
-        7,
-        8
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الصفحة دي بتكمل تفاصيل ال portal system، وبعدها تبدأ في ال pineal gland. والربط إن الاتنين أجزاء من نفس الفكرة: غدد بتشتغل على إيقاع وتحت تحكم.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "ال portal system بيبدأ منين؟",
-          "page": 7,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "ال superior hypophyseal artery بيكوّن primary fenestrated capillary plexus في ال infundibulum. وبعدها hypophyseal portal veins بتوصل ال primary plexus بال secondary capillary plexus في ال pars distalis. والببتيدات المنظمة من ال hypothalamus بتحكم نشاط الخلايا في ال anterior pituitary عن طريق النظام ده.",
-          "page": 7,
-          "lang": "en"
-        },
-        {
-          "speaker": "student",
-          "text": "وليه portal ومش وريد عادي؟",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "لأن الدم بيمر في شبكتين شعريتين متتاليتين قبل ما يرجع. وده معناه إن الهرمون اللي بيتفرز في ال hypothalamus بيوصل للغدة بتركيز عالي، من غير ما يتخفف في الدورة كلها. لو راح للقلب الأول، كان التركيز قل خالص والغدة مش هتستجيب.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وال pineal gland؟",
-          "page": 8,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "تركيب صغير في نص المخ، مغطى بال pia mater، وفيه pinealocytes بتيجي في حبال، وبتفرز melatonin بإيقاع يومي. وال interstitial glial cells حوالي خمسة في المية من خلاياه. وفيه brain sand، وهي كتل من بلورات كالسيوم بتتراكم مع السن.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "ووظيفة ال brain sand إيه؟",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "مالهاش وظيفة معروفة، لكنها مفيدة في التشخيص: بتظهر في الأشعة كعلامة على مكان الغدة، وبتزيد مع السن. وده مثال على حاجة مش وظيفية بس مفيدة عمليًا. وفي الامتحان بتتسأل كعلامة تشريحية مش كوظيفة.",
-          "page": 8,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "The superior hypophyseal artery forms a primary fenestrated capillary plexus in the infundibulum.",
-        "Hypophyseal portal veins connect the primary plexus to the secondary capillary plexus in the pars distalis.",
-        "Hypothalamic regulatory peptides control the secretory activity of endocrine cells in the anterior pituitary via this portal system.",
-        "Pineal gland is a small midline CNS structure covered by pia mater.",
-        "Pinealocytes secrete melatonin in a circadian rhythm.",
-        "Interstitial glial cells represent 5% of pineal cells.",
-        "Brain sand consists of calcium crystal masses that accumulate with age."
-      ],
-      "questions": [
-        {
-          "question": "What type of capillaries form the primary plexus in the infundibulum?",
-          "answer": "Fenestrated capillaries.",
-          "page": 7
-        },
-        {
-          "question": "What is the function of the hypophyseal portal system?",
-          "answer": "To transport hypothalamic regulatory peptides directly to the adenohypophysis.",
-          "page": 7
-        },
-        {
-          "question": "What hormone does the pineal gland secrete and what controls its pattern?",
-          "answer": "Melatonin, secreted with a circadian rhythm.",
-          "page": 8
-        },
-        {
-          "question": "What is brain sand?",
-          "answer": "Masses of calcium crystals found in the pineal gland of older individuals with no known functional effect.",
-          "page": 8
-        }
-      ],
-      "audio": {
-        "file": "L02-s07.mp3",
-        "durationSeconds": 92.4,
-        "bytes": 370221
-      }
-    },
-    {
-      "title": "The Pineal Gland",
-      "pages": [
-        8
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الصفحة دي بتجمع التلات معلومات اللي بتتسأل عن ال pineal في سؤال واحد.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "المعلومات التلاتة؟",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "الأولى: الغدة مغطاة بال pia mater، وال pinealocytes مرتبة في حبال. والتانية: ال pinealocytes بتفرز melatonin بإيقاع يومي. والتالتة: ال brain sand كتل كالسيوم بتزيد مع السن. تلاتة، وخلاص.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والإيقاع اليومي ده إزاي بيشتغل؟",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "الضوء بيوصل للشبكية، والإشارة بتمشي لمراكز في ال hypothalamus، وبعدها لل pineal عن طريق ال sympathetic. فالنهار ال melatonin بيقل، والليل بيزيد. وده يفسر ليه الغدة بتتربط بالنوم، وليه الشغل بالليل بيأثر على الإيقاع.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وفيه حاجة تانية؟",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "واللي عايز تحمله معاك إنها غدة صغيرة بإيقاع، وعلامتها المميزة في الشريحة هي ال brain sand.",
-          "page": 8,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "The pineal gland is covered by pia mater and contains pinealocytes arranged in cords.",
-        "Pinealocytes secrete melatonin in a circadian rhythm.",
-        "Brain sand consists of calcium crystal masses that accumulate in older individuals."
-      ],
-      "questions": [
-        {
-          "question": "What hormone is secreted by pinealocytes?",
-          "answer": "Melatonin.",
-          "page": 8
-        },
-        {
-          "question": "What are the calcium deposits in the pineal gland called?",
-          "answer": "Brain sand or corpora arenacea.",
-          "page": 8
-        }
-      ],
-      "audio": {
-        "file": "L02-s08.mp3",
-        "durationSeconds": 51.9,
-        "bytes": 416109
-      }
-    },
-    {
-      "title": "Diffuse Neuroendocrine System (DNES) Cells",
-      "pages": [
-        9,
-        10
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الصفحة دي عن ال diffuse neuroendocrine system، وهي فكرة بتتلخبط مع الغدد الصماء العادية. والفرق إن الخلايا دي مش مجتمعة في غدة، هي متفرقة جوه أعضاء تانية.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "يعني إيه متفرقة؟",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "يعني خلايا بتفرز هرمونات، لكنها موجودة واحدة واحدة أو في مجموعات صغيرة جوه عضو مش غدة. ووظيفتها إما endocrine أو paracrine. وأشهر مكان ليها هو الجهاز الهضمي، وفيها ال enteroendocrine cells اللي بتفرز في الناحية القاعدية، وبتتصبغ بالفضة فبتتسمى argentaffin positive.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وهرمونات الجهاز الهضمي دي بتعمل إيه؟",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "بتنظم الهضم نفسه: gastrin من ال G cells بيحفز إفراز الحمض، و secretin من ال S cells بينظم إفراز البيكربونات، و cholecystokinin من ال I cells بيحفز إفراز الإنزيمات وحركة المرارة. فكل هرمون بيرجع لخلية معينة، والخلية اسمها بيرجع لحرف، وده اللي بيتسأل.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وفيه أماكن تانية؟",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه: ال respiratory epithelium، وال heart، وال kidney. وفي القلب فيه خلايا بتفرز هرمونات بتأثر على الأوعية والصوديوم، ووجودها بيفسر إن القلب عضو صماء بجانب كونه مضخة. والفكرة إن أي عضو ممكن يكون فيه خلايا صماء متفرقة، واللي بيفرق هو الشكل والموقع.",
-          "page": 10,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "DNES cells are scattered hormone-producing cells with endocrine or paracrine functions.",
-        "Enteroendocrine cells in the gut secrete hormones basally and are argentaffin positive.",
-        "Key gut hormones include gastrin from G cells, secretin from S cells, and cholecystokinin from I cells.",
-        "Other sites for DNES cells include respiratory epithelium, heart, and kidney."
-      ],
-      "questions": [
-        {
-          "question": "What are argentaffin cells?",
-          "answer": "Enteroendocrine cells that are detectable by silver stains.",
-          "page": 9
-        },
-        {
-          "question": "Which cells secrete gastrin, secretin, and cholecystokinin?",
-          "answer": "Gastrin by G cells, secretin by S cells, and cholecystokinin by I cells.",
-          "page": 9
-        }
-      ],
-      "audio": {
-        "file": "L02-s09.mp3",
-        "durationSeconds": 76.7,
-        "bytes": 307149
-      }
-    },
-    {
-      "title": "Self Assessment of Lecture 2",
-      "pages": [
-        11
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "آخر صفحة، أسئلة مراجعة، وفيها تلات أسئلة اختيار من متعدد، وخلينا نحلهم بالترتيب.",
-          "page": 11,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "السؤال الأول: Pituicytes are found in: a- Pars tuberalis. b- Pars distalis. c- Pars nervosa. d- Pars intermedia. الإجابة الصحيحة c، ال pars nervosa، والسبب إن ال pituicytes خلايا دعم عصبية موجودة في ال pars nervosa بس، ومش موجودة في ال pars distalis ولا ال pars tuberalis ولا ال pars intermedia.",
-          "page": 11,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والسؤال التاني؟",
-          "page": 11,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "السؤال التاني: الفراغ في أول الجملة، والاختيارات بتقول: a- Thyrotrophs. b- Somatotrophs. c- Corticotrophs. d- Lactotrophs. والفراغ معناه الخلايا اللي بيكوّنوا حوالي نص ال chromophils في ال pars distalis. الإجابة b، ال somatotrophs، والسبب إن ال somatotrophs حوالي نص ال chromophils في ال pars distalis، وال thyrotrophs وال corticotrophs من ال basophils، وال lactotrophs أقل من كده بكتير.",
-          "page": 11,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والتالت؟",
-          "page": 11,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "السؤال التالت: الفراغ هنا معناه الخلايا اللي هي ال acidophils في ال pars distalis، والاختيارات: a- Thyrotrophs & lactotrophs. b- Thyrotrophs & gonadotrophs. c- Somatotrophs & corticotrophs. d- Somatotrophs & lactotrophs. الإجابة d، ال somatotrophs وال lactotrophs، لأن الاتنين دول اللي حبيباتهم بتتصبغ بالأصباغ الحامضية، وال thyrotrophs وال gonadotrophs من ال basophils، وال corticotrophs كمان basophil.",
-          "page": 11,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والفرق بين ال pituicytes والخلايا التانية؟",
-          "page": 11,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "ال pituicytes بتدعم، ومش بتفرز هرمون. والخلايا اللي بتفرز في ال pituitary نوعين: خلايا ال adenohypophysis اللي بتصنع، وال axons اللي جاية من ال hypothalamus واللي بتخزن في ال pars nervosa. فالخلية اللي شكلها زي الغدية مش دايماً هي المصدر.",
-          "page": 11,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "ولو عايز أراجع المحاضرة كلها؟",
-          "page": 11,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "امشي على الاتصال: ال hypothalamus بيفرز هرمونات، فبتوصل لل adenohypophysis عن طريق ال portal system، فبتفرز هي هرموناتها في الدم. والنص التاني، ال neurohypophysis، بيستقبل axons مباشرة من ال hypothalamus ويخزن هرموناتها في ال Herring bodies. والفكرة اللي بتربط كل ده: غدة صغيرة، ونظامين نقل، وكل واحد ليه أصل مختلف.",
-          "page": 11,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Pituicytes are glial cells found in the pars nervosa.",
-        "Somatotrophs constitute about half of the chromophils in the pars distalis.",
-        "Somatotrophs and lactotrophs are the acidophils of the pars distalis."
-      ],
-      "questions": [
-        {
-          "question": "Where are pituicytes found?",
-          "answer": "In the pars nervosa.",
-          "page": 11
-        },
-        {
-          "question": "Which cell type makes up about half the chromophils of the pars distalis?",
-          "answer": "Somatotrophs.",
-          "page": 11
-        },
-        {
-          "question": "Which pituitary cells are classified as acidophils?",
-          "answer": "Somatotrophs and lactotrophs.",
-          "page": 11
-        }
-      ],
-      "audio": {
-        "file": "L02-s10.mp3",
-        "durationSeconds": 142.1,
-        "bytes": 1137069
-      }
-    }
-  ],
-  "terms": [
-    {
-      "en": "adenohypophysis",
-      "ar": "الغُدَّة النَّخَامِيَّة الأَمامِيَّة",
-      "simpleDefinition": "The anterior glandular lobe of the pituitary gland.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "basophils",
-      "ar": "خلايا قاعدية",
-      "simpleDefinition": "Cells in the adenohypophysis that stain with basic dyes and secrete tropic hormones.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "brain sand",
-      "ar": "رمال المخ",
-      "simpleDefinition": "Calcium deposits that accumulate in the pineal gland with age.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "DNES cells",
-      "ar": "خلايا الجهاز العصبي الصماوي المنتشر",
-      "simpleDefinition": "Scattered hormone-producing cells with endocrine or paracrine roles across multiple organs.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "epiphysis cerebri",
-      "ar": "الجسيم الصنوبري",
-      "simpleDefinition": "Alternative anatomical name for the pineal gland.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "hypophyseal portal system",
-      "ar": "الجهاز البوابي النخامي",
-      "simpleDefinition": "A vascular system connecting the hypothalamus to the anterior pituitary.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "hypothalamic-hypophyseal tract",
-      "ar": "المسار تحت المهادي النخامي",
-      "simpleDefinition": "Bundle of unmyelinated axons running from hypothalamus to posterior pituitary.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "paracrine control",
-      "ar": "التَحَكُّم البَارَاكْرِينِي أو المَحَلّي",
-      "simpleDefinition": "Hormonal action on adjacent cells rather than distant organs.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "pinealocytes",
-      "ar": "الخلايا الصنوبرية",
-      "simpleDefinition": "The main secretory cells of the pineal gland that produce melatonin.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "pituicytes",
-      "ar": "خلايا نخامية عصبية",
-      "simpleDefinition": "Glial cells located in the posterior pituitary.",
-      "confidence": "high",
-      "page": 11
-    },
-    {
-      "en": "somatotrophs",
-      "ar": "خَلايا مُولِّدَة للجِسْم أو السوماتوتروف",
-      "simpleDefinition": "Acidophilic cells in the anterior pituitary that secrete growth hormone.",
-      "confidence": "high",
-      "page": 5
-    }
-  ],
-  "warnings": [],
-  "synthesis": {
-    "overview": "This lecture covers the histology of endocrine glands and the pituitary gland. It discusses the general principles of endocrine signaling, ductless architecture with fenestrated capillaries, and synthesis pathways for peptide, amine, and steroid hormones. It details the anatomical and histological structure of the pituitary gland, contrasting the adenohypophysis (pars distalis, pars tuberalis, pars intermedia) and the neurohypophysis (pars nervosa, infundibulum), including chromophils, chromophobes, acidophils, basophils, pituicytes, and Herring bodies. It also explores the hypothalamic-hypophyseal portal system, the pineal gland and pinealocytes secreting melatonin alongside brain sand, and the diffuse neuroendocrine system (DNES) cells scattered across organs like the gut, heart, and kidney.",
-    "mindMap": "- Endocrine Glands and Pituitary\n - General Principles\n - Definition and communication via hormones\n - Signaling types: Endocrine, Paracrine, Autocrine\n - Structure: Ductless with fenestrated capillaries\n - Parenchymal arrangements: Cords, columns, follicles\n - Hormone types: Peptide, Amine, Steroid synthesis\n - Pituitary Gland\n - Adenohypophysis (Anterior Lobe)\n - Pars distalis (Chromophils: Acidophils, Basophils; Chromophobes)\n - Pars tuberalis\n - Pars intermedia (Colloid-filled follicles, hypophyseal cleft)\n - Neurohypophysis (Posterior Lobe)\n - Pars nervosa (Unmyelinated axons, Herring bodies, Pituicytes)\n - Infundibulum and stalk\n - Hypothalamic-Hypophyseal Portal System\n - Superior hypophyseal artery, primary plexus, portal veins, secondary plexus\n - Pineal Gland\n - Epiphysis cerebri\n - Pinealocytes and Melatonin secretion\n - Interstitial glial cells\n - Brain sand (corpora arenacea)\n - Diffuse Neuroendocrine System (DNES)\n - Enteroendocrine cells (Argentaffin cells)\n - Key examples: Gastrin (G cells), Secretin (S cells), Cholecystokinin (I cells)\n - Other sites: Respiratory epithelium, Heart, Kidney",
-    "glossary": [
-      {
-        "en": "adenohypophysis",
-        "ar": "الغُدَّة النَّخَامِيَّة الأَمامِيَّة",
-        "simpleDefinition": "The anterior glandular lobe of the pituitary gland.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "basophils",
-        "ar": "خلايا قاعدية",
-        "simpleDefinition": "Cells in the adenohypophysis that stain with basic dyes and secrete tropic hormones.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "brain sand",
-        "ar": "رمال المخ",
-        "simpleDefinition": "Calcium deposits that accumulate in the pineal gland with age.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "DNES cells",
-        "ar": "خلايا الجهاز العصبي الصماوي المنتشر",
-        "simpleDefinition": "Scattered hormone-producing cells with endocrine or paracrine roles across multiple organs.",
-        "confidence": "high",
-        "pages": [
-          9,
-          10
-        ]
-      },
-      {
-        "en": "epiphysis cerebri",
-        "ar": "الجسيم الصنوبري",
-        "simpleDefinition": "Alternative anatomical name for the pineal gland.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "hypophyseal portal system",
-        "ar": "الجهاز البوابي النخامي",
-        "simpleDefinition": "A vascular system connecting the hypothalamus to the anterior pituitary.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "hypothalamic-hypophyseal tract",
-        "ar": "المسار تحت المهادي النخامي",
-        "simpleDefinition": "Bundle of unmyelinated axons running from hypothalamus to posterior pituitary.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "paracrine control",
-        "ar": "التَحَكُّم البَارَاكْرِينِي أو المَحَلّي",
-        "simpleDefinition": "Hormonal action on adjacent cells rather than distant organs.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "pinealocytes",
-        "ar": "الخلايا الصنوبرية",
-        "simpleDefinition": "The main secretory cells of the pineal gland that produce melatonin.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "pituicytes",
-        "ar": "خلايا نخامية عصبية",
-        "simpleDefinition": "Glial cells located in the posterior pituitary.",
-        "confidence": "high",
-        "pages": [
-          6,
-          11
-        ]
-      },
-      {
-        "en": "somatotrophs",
-        "ar": "خَلايا مُولِّدَة للجِسْم أو السوماتوتروف",
-        "simpleDefinition": "Acidophilic cells in the anterior pituitary that secrete growth hormone.",
-        "confidence": "high",
-        "pages": [
-          5,
-          6
-        ]
-      }
-    ],
-    "flashcards": [
-      {
-        "front": "What type of capillaries are found in endocrine glands to facilitate hormone entry into circulation?",
-        "back": "Fenestrated capillaries.",
-        "page": 2
-      },
-      {
-        "front": "Are steroid hormones stored in secretory granules before release?",
-        "back": "No, they are synthesized on demand from cholesterol and released immediately.",
-        "page": 3
-      },
-      {
-        "front": "What anatomical feature separates the pars intermedia from the pars distalis?",
-        "back": "The hypophyseal cleft.",
-        "page": 4
-      },
-      {
-        "front": "What are the two main staining categories of cells in the pars distalis?",
-        "back": "Chromophils and chromophobes.",
-        "page": 5
-      },
-      {
-        "front": "What percentage of chromophils do acidophils represent?",
-        "back": "Sixty-five to seventy percent.",
-        "page": 5
-      },
-      {
-        "front": "Which specific adenohypophyseal cells secrete growth hormone?",
-        "back": "Somatotrophs.",
-        "page": 5
-      },
-      {
-        "front": "What hormones are secreted by basophils of the adenohypophysis?",
-        "back": "LH, FSH, TSH, and ACTH.",
-        "page": 6
-      },
-      {
-        "front": "What do chromophobes in the pars distalis represent?",
-        "back": "Stem cells, progenitor cells, or degranulated chromophils lacking secretory granules.",
-        "page": 6
-      },
-      {
-        "front": "What glial-like supporting cells are located in the pars nervosa?",
-        "back": "Pituicytes.",
-        "page": 6
-      },
-      {
-        "front": "What are Herring bodies?",
-        "back": "Axonal swellings along the hypothalamic-hypophyseal tract that accumulate neurosecretory granules.",
-        "page": 7
-      },
-      {
-        "front": "What artery forms the primary capillary plexus of the hypophyseal portal system?",
-        "back": "The superior hypophyseal artery.",
-        "page": 7
-      },
-      {
-        "front": "What is the alternative anatomical name for the pineal gland?",
-        "back": "Epiphysis cerebri.",
-        "page": 8
-      },
-      {
-        "front": "What hormone is secreted by pinealocytes and what pattern does it follow?",
-        "back": "Melatonin, secreted with a circadian rhythm.",
-        "page": 8
-      },
-      {
-        "front": "What are corpora arenacea in the pineal gland commonly known as?",
-        "back": "Brain sand (calcium crystal masses).",
-        "page": 8
-      },
-      {
-        "front": "Why are gut enteroendocrine cells also referred to as argentaffin cells?",
-        "back": "Because they are detectable by silver stains.",
-        "page": 9
-      },
-      {
-        "front": "Which cells in the gastrointestinal tract secrete gastrin?",
-        "back": "G cells.",
-        "page": 9
-      }
-    ],
-    "mcqs": [
-      {
-        "question": "A research group is studying the microvascular architecture of endocrine organs. Which structural feature allows large hormone molecules to pass directly from parenchymal cells into the blood?",
-        "options": [
-          "Continuous tight junctions",
-          "Fenestrated capillaries with pores",
-          "Sinusoidal macrophages",
-          "Lymphatic sinusoids"
-        ],
-        "correctIndex": 1,
-        "explanation": "Endocrine glands contain fenestrated capillaries, which possess pores allowing large hormone molecules to pass efficiently from parenchymal cells into the bloodstream.",
-        "page": 2
-      },
-      {
-        "question": "A pathologist examines an electron micrograph of a hormone-producing cell. The cytoplasm shows abundant smooth endoplasmic reticulum, numerous mitochondria with tubular cristae, and a complete absence of stored secretory granules. This cell most likely produces which type of hormone?",
-        "options": [
-          "Peptide hormone",
-          "Amine hormone",
-          "Steroid hormone",
-          "Glycoprotein hormone"
-        ],
-        "correctIndex": 2,
-        "explanation": "Steroid-secreting cells utilize enzymes in mitochondria and smooth endoplasmic reticulum to synthesize hormones on demand from cholesterol, and they are not stored in granules.",
-        "page": 3
-      },
-      {
-        "question": "During a neurosurgery review, a student is asked about the histological subdivisions of the adenohypophysis. Which of the following correctly lists these components?",
-        "options": [
-          "Pars distalis, pars tuberalis, and pars intermedia",
-          "Pars nervosa, infundibulum, and median eminence",
-          "Pars distalis, pars nervosa, and pars tuberalis",
-          "Pars intermedia, pars nervosa, and hypophyseal cleft"
-        ],
-        "correctIndex": 0,
-        "explanation": "The adenohypophysis is composed of the pars distalis, pars tuberalis, and pars intermedia.",
-        "page": 4
-      },
-      {
-        "question": "A histology slide of the anterior pituitary shows a group of moderate-sized cells comprising about half of the chromophil population, characterized by acidophilic granules. What is the primary function of these cells?",
-        "options": [
-          "Secretion of thyroid-stimulating hormone",
-          "Secretion of growth hormone",
-          "Secretion of adrenocorticotropic hormone",
-          "Secretion of luteinizing hormone"
-        ],
-        "correctIndex": 1,
-        "explanation": "Somatotrophs are acidophils that constitute about half of the chromophils in the human pars distalis and produce growth hormone.",
-        "page": 5
-      },
-      {
-        "question": "In evaluating an H and E section of the adenohypophysis, a population of cells is noted to have weak or absent staining affinity and lacks secretory granules. These cells are best described as:",
-        "options": [
-          "Active lactotrophs",
-          "Mature thyrotrophs",
-          "Stem cells or degranulated chromophils",
-          "Pituicytes"
-        ],
-        "correctIndex": 2,
-        "explanation": "Chromophobes lack strong staining affinity and secretory granules, representing stem cells, progenitor cells, or degranulated chromophils.",
-        "page": 6
-      },
-      {
-        "question": "A student identifies unmyelinated axons, modified glial cells, and axonal swellings filled with neurosecretory granules in a histological sample of the pituitary. Where was this sample taken from?",
-        "options": [
-          "Pars distalis",
-          "Pars tuberalis",
-          "Pars nervosa",
-          "Pars intermedia"
-        ],
-        "correctIndex": 2,
-        "explanation": "The pars nervosa contains neural tissue including unmyelinated axons, Herring bodies, fenestrated capillaries, and pituicytes.",
-        "page": 6
-      },
-      {
-        "question": "What is the precise vascular pathway taken by releasing factors traveling from the hypothalamus to regulate the anterior pituitary?",
-        "options": [
-          "Inferior hypophyseal artery directly to the posterior pituitary",
-          "Superior hypophyseal artery to primary plexus, portal veins, to secondary plexus",
-          "Direct cardiac output through systemic capillaries",
-          "Hepatic portal system directly to the adenohypophysis"
-        ],
-        "correctIndex": 1,
-        "explanation": "The superior hypophyseal artery forms a primary capillary plexus in the infundibulum, and hypophyseal portal veins carry blood down to the secondary plexus in the anterior pituitary.",
-        "page": 7
-      },
-      {
-        "question": "A brain MRI of an elderly patient reveals radiopaque circular structures in the midline pineal region. Histologically, these are composed of calcium crystal masses. What is their functional impact?",
-        "options": [
-          "They cause hypersecretion of melatonin",
-          "They block the hypothalamic-hypophyseal tract",
-          "They have no apparent effect on gland function",
-          "They induce pinealocyte apoptosis"
-        ],
-        "correctIndex": 2,
-        "explanation": "Brain sand consists of calcium crystals that accumulate with age and have no apparent effect on gland function.",
-        "page": 8
-      },
-      {
-        "question": "During a gastrointestinal histology review, enteroendocrine cells in the gut epithelium are discussed. Which specific cell type is responsible for secreting gastrin?",
-        "options": [
-          "S cells",
-          "I cells",
-          "G cells",
-          "Pituicytes"
-        ],
-        "correctIndex": 2,
-        "explanation": "Gastrin is secreted by G cells located in the pylorus.",
-        "page": 9
-      },
-      {
-        "question": "A neuroendocrine tumor is suspected of disrupting the vascular connection between the hypothalamus and the anterior pituitary. Which vessels are primarily involved in this portal system?",
-        "options": [
-          "Hypophyseal portal veins",
-          "Inferior hypophyseal veins",
-          "Dural venous sinuses",
-          "Internal carotid arteries"
-        ],
-        "correctIndex": 0,
-        "explanation": "Hypophyseal portal veins carry blood from the primary plexus in the infundibulum down to the secondary plexus in the anterior pituitary.",
-        "page": 7
-      }
-    ],
-    "clinicalCase": {
-      "stem": "A 45-year-old man presents with progressive visual field disturbances and signs of hypopituitarism, including fatigue and decreased libido. Imaging reveals a pituitary macroadenoma located in the hypophyseal fossa of the sphenoid bone, compressing the pituitary stalk and blocking the hypophyseal portal system. Biopsy and histological evaluation of adjacent unaffected anterior pituitary tissue demonstrate a mixed population of hormone-secreting cells and supporting elements.",
-      "questions": [
-        {
-          "question": "What type of capillaries normally ensure rapid hormone uptake into the bloodstream within the unaffected anterior pituitary gland?",
-          "answer": "Fenestrated capillaries."
-        },
-        {
-          "question": "If the tumor compresses the superior hypophyseal artery network, which specific capillary plexus and portal vessels are immediately affected before reaching the anterior pituitary?",
-          "answer": "The primary plexus of fenestrated capillaries in the infundibulum and the hypophyseal portal veins."
-        },
-        {
-          "question": "If histological staining reveals an abundance of acidophilic cells constituting about half of the chromophils in the pars distalis, which specific hormone-producing cell type is predominantly represented?",
-          "answer": "Somatotrophs (producing growth hormone)."
-        }
-      ],
-      "pages": [
-        2,
-        4,
-        5,
-        7
-      ],
-      "label": "AI-generated practice case"
-    }
-  },
-  "coverage": {
-    "pages": [
-      {
-        "page": 1,
-        "status": "explained",
-        "sectionTitles": [
-          "Introduction and Learning Objectives"
-        ]
-      },
-      {
-        "page": 2,
-        "status": "explained",
-        "sectionTitles": [
-          "General Principles and Major Characteristics of Endocrine Glands"
-        ]
-      },
-      {
-        "page": 3,
-        "status": "explained",
-        "sectionTitles": [
-          "General Principles and Major Characteristics of Endocrine Glands"
-        ]
-      },
-      {
-        "page": 4,
-        "status": "explained",
-        "sectionTitles": [
-          "The Pituitary Gland: Structure and Pars Distalis"
-        ]
-      },
-      {
-        "page": 5,
-        "status": "explained",
-        "sectionTitles": [
-          "Adenohypophysis Cell Types and Pars Nervosa"
-        ]
-      },
-      {
-        "page": 6,
-        "status": "explained",
-        "sectionTitles": [
-          "Adenohypophysis Cell Types and Pars Nervosa"
-        ]
-      },
-      {
-        "page": 7,
-        "status": "explained",
-        "sectionTitles": [
-          "Hypothalamic-Hypophyseal Tract and Portal System"
-        ]
-      },
-      {
-        "page": 8,
-        "status": "explained",
-        "sectionTitles": [
-          "Hypothalamic-Hypophyseal Tract and Portal System",
-          "The Pineal Gland"
-        ]
-      },
-      {
-        "page": 9,
-        "status": "explained",
-        "sectionTitles": [
-          "Diffuse Neuroendocrine System (DNES) Cells"
-        ]
-      },
-      {
-        "page": 10,
-        "status": "explained",
-        "sectionTitles": [
-          "Diffuse Neuroendocrine System (DNES) Cells"
-        ]
-      },
-      {
-        "page": 11,
-        "status": "explained",
-        "sectionTitles": [
-          "Self Assessment of Lecture 2"
-        ]
-      }
-    ],
-    "explained": 11,
-    "warned": 0,
-    "missing": 0,
-    "clampedPages": 0,
-    "figureCheck": {
-      "checked": 11,
-      "missingLabels": []
-    },
-    "arabicGloss": {
-      "turns": 87,
-      "glossedTurns": 0,
-      "inBand": false
-    }
+  "finishedAt": "",
+  "requests": 0,
+  "usage": {
+   "inputTokens": 0,
+   "outputTokens": 0,
+   "thoughtTokens": 0
   }
+ },
+ "sections": [
+  {
+   "title": "Introduction and Learning Objectives",
+   "pages": [
+    1
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "محاضرة اتنين، ال endocrine glands وال pituitary، وهي محاضرة histology. والسلايد الأولى فيها سبعة أهداف مرقّمة، وخلينا نقولهم بالترتيب: الأول إنك تتعرف على المبادئ العامة والخصائص الأساسية للغدد الصماء. والتاني إنك تحدد أجزاء ال pituitary gland. والتالت إنك توصف التركيب الميكروسكوبي لل anterior pituitary gland. والرابع إنك توصف التركيب الميكروسكوبي لل posterior pituitary gland. والخامس إنك تعرف أهمية ال hypothalamic-hypophyseal tract وال portal system. والسادس إنك تحدد ال diffuse endocrine cells وتعدّد أماكنها. والسابع إنك تحدد ال pineal gland. وسبعة أهداف في محاضرة واحدة معناهم إن كل جزء من المحاضرة له هدف، فمفيش صفحة زيادة.",
+     "page": 1,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "ليه بنبدأ بالمبادئ العامة قبل الغدة نفسها؟",
+     "page": 1,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأن ال pituitary مش غدة عادية، هي غدة بتشتغل على غدد تانية. فلو فهمت إزاي الغدة الصماء بتفرز وتوصل هرمونها، تفهم ليه ال pituitary محتاجة نظام نقل خاص، وليه خلاياها مختلفة عن أي غدة تانية. المبادئ الأول، بعدها التفاصيل.",
+     "page": 1,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالمحاضرة بتجمع كام موضوع؟",
+     "page": 1,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "تلاتة: الغدد الصماء كمبدأ، وال pituitary كغدة رئيسية، وال pineal كغدة صغيرة لكنها بتظهر في الامتحان. والربط بينهم إن التلاتة بيفرزوا في الدم مش في قناة، وكلهم بيعتمدوا على الشعيرات المثقبة عشان الهرمون يوصل بسرعة.",
+     "page": 1,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Slide 1 lists seven numbered learning objectives.",
+    "1. Recognise the general principles and major characteristics of endocrine glands.",
+    "2. Identify the parts of the pituitary gland.",
+    "3. Describe the microscopic structure of the anterior pituitary gland.",
+    "4. Describe the microscopic structure of the posterior pituitary gland.",
+    "5. Recognise the importance of the hypothalamic-hypophyseal tract and portal system.",
+    "6. Identify the diffuse endocrine cells and enumerate their sites.",
+    "7. Identify the pineal gland."
+   ],
+   "questions": [
+    {
+     "question": "How many learning objectives are outlined for this lecture?",
+     "answer": "Seven: general principles of endocrine glands, parts of the pituitary, anterior pituitary structure, posterior pituitary structure, hypothalamic-hypophyseal tract and portal system, diffuse endocrine cells, and the pineal gland.",
+     "page": 1
+    }
+   ],
+   "audio": {
+    "file": "L02-s01.mp3",
+    "durationSeconds": 99.8,
+    "bytes": 399789
+   }
+  },
+  {
+   "title": "General Principles and Major Characteristics of Endocrine Glands",
+   "pages": [
+    2,
+    3
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الصفحة دي هي الأساس النظري للمحاضرة كلها، وفيها خمس نقط: أنواع التحكم، وغياب القنوات، وترتيب النسيج، واختلاف التصنيع، والأمثلة. وخدها بالترتيب ده، لأن كل نقطة بتبني على اللي قبلها.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "أنواع التحكم إيه؟",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "تلاتة: endocrine، و paracrine، و autocrine. ال endocrine بيفرز في الدم ويأثر على عضو بعيد. وال paracrine بيفرز ويأثر على خلايا مجاورة من غير ما يدخل الدم. وال autocrine بيأثر على نفس الخلية اللي أفرزت. والفرق بينهم في المسافة مش في الهرمون نفسه.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وليه الغدة الصماء من غير قناة؟",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأنها بتفرز في الدم مباشرة، فمحتاجة شعيرات مثقبة، مش قناة. والقناة موجودة في الغدد الخارجية زي ال sweat glands، لأن إفرازها لازم يوصل لسطح. والقاعدة: غدة صماء يعني شعيرات مثقبة، وغدة خارجية يعني قناة. ولو شوفت غدة مفيهاش قناة وفيها شعيرات مثقبة، فهي صماء من غير نقاش.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والترتيب النسيجي؟",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ال parenchyma بتيجي في صورة cords أو follicles. ال cords زي الحبال اللي خلاياها مصطفة في صفوف بينها شعيرات، زي ال pituitary وال parathyroid. وال follicles زي الكيس اللي خلاياه حوالين تجويف فيه إفراز مخزّن، زي ال thyroid. والشكل ده مش تفصيلة، هو اللي بيقولك إفراز مستمر ولا مخزّن.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "واختلاف التصنيع؟",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "الهرمونات الببتيدية بتتصنع على ال ribosomes وتتخزن في حبيبات، فالخلية بتبان فيها granules. والهرمونات الأمينية زي الكاتيكولامينات بتتصنع من أحماض أمينية وبتتخزن برضه. والستيرويدية بتتصنع على ال smooth endoplasmic reticulum ومش بتتخزن، لأنها دهنية وبتعدي الغشاء، فالخلية بتبان فيها vacuoles مش granules. والقاعدة دي بتخليك تعرف نوع الغدة من شكل الخلية.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وأمثلة الغدد؟",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "غدد صماء كاملة زي ال thyroid وال adrenal وال pituitary، وخلايا صماء متفرقة جوه أعضاء تانية زي خلايا ال DNES في الجهاز الهضمي والرئة. والنوع التاني هو اللي بيتنسى، مع إنه موجود في كل حاجة تقريبًا، وهنشوفه في آخر المحاضرة.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وإيه الغلطة الشائعة في الصفحة دي؟",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "إن الطالب يفتكر إن كل غدة مفيهاش قناة هي غدة صماء بالمبدأ ده وبس. الصح إن لازم يكون فيها شعيرات مثقبة وترتيب نسيجي مناسب. والغلطة التانية إنه يخلط بين ال paracrine وال autocrine، والفرق إن الأولى بتأثر على جار والثانية على نفسها.",
+     "page": 3,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Endocrine, paracrine, and autocrine control types",
+    "Ductless glands with fenestrated capillaries",
+    "Parenchymal arrangement in cords or follicles",
+    "Synthesis differences between peptide, amine, and steroid hormones",
+    "Examples of ductless glands and isolated endocrine cells"
+   ],
+   "questions": [
+    {
+     "question": "What type of capillaries dominate endocrine glands?",
+     "answer": "Fenestrated capillaries.",
+     "page": 2
+    },
+    {
+     "question": "Are steroid hormones stored in granules before release?",
+     "answer": "No, they are synthesized on demand and not stored.",
+     "page": 3
+    }
+   ],
+   "audio": {
+    "file": "L02-s02.mp3",
+    "durationSeconds": 152.6,
+    "bytes": 610893
+   }
+  },
+  {
+   "title": "The Pituitary Gland: Structure and Pars Distalis",
+   "pages": [
+    4
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الصفحة دي عن ال pituitary: تقسيمها وعلاقاتها. وهي غدة صغيرة بس أعقد غدة في الجسم، لأنها في الحقيقة غدتين في غدة واحدة، أصلهم مختلف ووظيفتهم مختلفة.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "إزاي غدتين في واحدة؟",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ال adenohypophysis أصلها ظهاري، من نتوء في سقف الفم الجنيني، وبتقسم لتلات أجزاء: pars distalis، و pars tuberalis، و pars intermedia. وال neurohypophysis أصلها عصبي، من تحت ال hypothalamus، وبتقسم ل pars nervosa و infundibulum. فالنص الأول غدة حقيقية بتصنع، والنص التاني امتداد عصبي بيخزن ويفرز.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وال pars intermedia؟",
+     "page": 4,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "في الإنسان بتبقى صغيرة أو مش موجودة أصلًا، وفيها follicles فيها colloid. ووجودها محدود عند الإنسان هو السبب إن وظيفتها مش مهمة سريريًا زي باقي الأجزاء. لكنها بتظهر في الشريحة، فبتتسأل كشكل مش كوظيفة.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والعلاقات التشريحية؟",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "الغدة قاعدة في ال sella turcica فوقها ال diaphragm sellae، وفوقها ال hypothalamus متصل بيها بال infundibulum. وجنبها ال cavernous sinus وال internal carotid، وده مهم سريريًا: أي ورم بيكبر لفوق بيضغط على ال optic chiasma فيعمل مشاكل في الرؤية، ولو كبر للجنب بيأثر على الأعصاب والشرايين اللي في ال cavernous sinus.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالعلاقات دي بتفسر الأعراض؟",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالظبط، وده اللي بيفرق بين طالب بيحفظ وطالب بيفهم. المريض بيجيلك شاكي من مشكلة في الإبصار، والسبب ورم في غدة صغيرة في قاعدة المخ. لولا معرفة العلاقات، مش هتوصل للسبب. وده مثال حلو إن التشريح بيشتغل في العيادة مش في الكتاب بس.",
+     "page": 4,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Adenohypophysis components: pars distalis, pars tuberalis, pars intermedia",
+    "Neurohypophysis components: pars nervosa, infundibulum",
+    "Pars intermedia histology and colloid follicles",
+    "Pituitary anatomical relations on the figure"
+   ],
+   "questions": [
+    {
+     "question": "What separates the pars intermedia from the pars distalis?",
+     "answer": "The hypophyseal cleft.",
+     "page": 4
+    },
+    {
+     "question": "Which bone houses the pituitary gland?",
+     "answer": "The sphenoid bone, in the hypophyseal fossa.",
+     "page": 4
+    }
+   ],
+   "audio": {
+    "file": "L02-s03.mp3",
+    "durationSeconds": 97.6,
+    "bytes": 390669
+   }
+  },
+  {
+   "title": "Cell Types of the Pars Distalis: Chromophils, Acidophils and Basophils",
+   "pages": [
+    5
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الصفحة دي عن خلايا ال pars distalis، وهي صفحة بتتسأل بالنسب وبالألوان. واللي يهمك فيها إن كل خلية ليها هرمون، والهرمون ليه وظيفة، والوظيفة بتظهر في العيادة.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "إزاي بنقسم الخلايا؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لقسمين كبار: chromophils، و chromophobes. ال chromophils هي اللي فيها حبيبات وبتتصبغ، وبتتقسم ل acidophils و basophils حسب الصبغة. وال chromophobes مش فيها حبيبات، ودي إما خلايا جذعية أو خلايا أفرزت كل حبيباتها. فالنوع التالت مش نوع مختلف، هو حالة وظيفية.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وال acidophils بتفرز إيه؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "somatotrophs اللي بتفرز growth hormone، و lactotrophs اللي بتفرز prolactin. والاتنين acidophils لأن حبيباتهم بتتصبغ بالأصباغ الحامضية. والقاعدة: acidophils يعني هرمونات بروتينية كبيرة، ووظايفها نمو وإفراز لبن.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وإزاي بنفرقهم في الشريحة؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالصبغة، وبالنسبة، وبالشكل. ال acidophils حبيباتها حمراء أو برتقالية، وال basophils حبيباتها زرقاء أو بنفسجية. وفي ال H and E العادي الشكل بيبان، لكن التفريق الدقيق محتاج صبغات خاصة. ولاحظ إن الاسم نفسه جاي من سلوك الصبغة، مش من الوظيفة، فمتحفظش الاسم على إنه وظيفة.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وليه ده مهم؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأن الأورام بتاخد اسم الخلية. ورم من ال somatotrophs بيعمل زيادة growth hormone، فبيبان في الطفل كعملقة وفي البالغ كتضخم في الأطراف. وورم من ال lactotrophs بيعمل زيادة prolactin، فبيبان عند الست كغياب دورة وإفراز لبن، وعند الرجل كضعف جنسي. فالشريحة بتشرح المرض.",
+     "page": 5,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Chromophils and chromophobes in pars distalis",
+    "Acidophils and basophils classification",
+    "Somatotrophs producing growth hormone",
+    "Lactotrophs producing prolactin",
+    "H and E histological micrograph features"
+   ],
+   "questions": [
+    {
+     "question": "What hormone do somatotrophs produce?",
+     "answer": "Growth hormone.",
+     "page": 5
+    },
+    {
+     "question": "What percentage of chromophils do acidophils represent?",
+     "answer": "Sixty-five to seventy percent.",
+     "page": 5
+    }
+   ],
+   "audio": {
+    "file": "L02-s04.mp3",
+    "durationSeconds": 101.7,
+    "bytes": 407181
+   }
+  },
+  {
+   "title": "Cell Percentages, Basophils and the Pars Nervosa",
+   "pages": [
+    5,
+    6
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الصفحة دي بتكمل أنواع الخلايا بالنسب، وبعدها تدخل على ال pars nervosa. والنسب مهمة لأنها بتتسأل، لكن الأهم إنها بتشرح مين الخلية الغالبة ومين النادرة.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "النسب إيه؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "خد بالك إن في رقمين مختلفين على السلايدين، والفرق بينهم في الأساس اللي بنقيس عليه.  السلايد الخامسة بتقول إن ال acidophils حوالي خمسة وستين لسبعين في المية من ال chromophils، يعني من الخلايا المصبوغة، وال basophils بياخدوا الباقي، يعني حوالي التلاتين لخمسة وتلاتين في المية من ال chromophils.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لكن الجدول في السلايد السادسة بيعدي على كل خلايا ال pars distalis، مش على ال chromophils بس، فبيقول acidophil cells سبعة وتلاتين في المية و basophil cells حداشر في المية من إجمالي الخلايا، والفرق بيروح لل chromophobes اللي مش بتتصبغ.  فلو السؤال قال of chromophils، إدّي خمسة وستين لسبعين لل acidophils وتلاتين لخمسة وتلاتين لل basophils.  ولو قال of all cells in the pars distalis، إدّي سبعة وتلاتين وحداشر زي ما الجدول بيقول.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وال basophils هي gonadotrophs اللي بتفرز LH و FSH، و thyrotrophs اللي بتفرز TSH، و corticotrophs اللي بتفرز ACTH، فكل خلية ليها هرمونها وكل هرمون ليه وظيفته في الجسم.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وال pars nervosa فيها إيه؟",
+     "page": 6,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "axons غير ميلينية، و Herring bodies، وشعيرات مثقبة، و pituicytes. وملاحظة مهمة: مفيش خلايا بتصنع هرمون في ال pars nervosa. كل الهرمونات اللي فيها جاية من ال hypothalamus عن طريق ال axons، والغدة بتخزنها وتفرزها بس.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فال pars nervosa مش غدة حقيقية.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالظبط، وهي نقطة بيتلخبط فيها الطلبة كتير. ال adenohypophysis بتصنع، وال neurohypophysis بتخزن وتفرز. ولو سألوك: فين بتتصنع ال ADH؟ الإجابة في ال hypothalamus، مش في ال pituitary. وال pituitary بتخزنها في ال Herring bodies لحد ما تطلع.",
+     "page": 6,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Basophils make up about 30 to 35 percent of chromophils and stain with basic dyes.",
+    "Basophils include gonadotrophs, thyrotrophs and corticotrophs.",
+    "Acidophils make up about 65 to 70 percent of chromophils and are moderate in size; they contain somatotrophs and lactotrophs.",
+    "The slide 6 table uses a different base: acidophil cells 37 percent and basophil cells 11 percent of all pars distalis cells, the remainder being chromophobes.",
+    "Chromophobes lack granules and represent stem cells or degranulated cells.",
+    "Pars nervosa contains unmyelinated axons, Herring bodies, fenestrated capillaries and pituicytes."
+   ],
+   "questions": [
+    {
+     "question": "What percentage of chromophils do acidophils represent?",
+     "answer": "About sixty five to seventy percent of chromophils; the slide 6 table's thirty seven percent is a share of all pars distalis cells.",
+     "page": 6
+    },
+    {
+     "question": "What hormones are secreted by basophils?",
+     "answer": "LH, FSH, TSH and ACTH.",
+     "page": 6
+    },
+    {
+     "question": "What are chromophobes?",
+     "answer": "Cells lacking granules, representing stem cells or degranulated chromophils.",
+     "page": 6
+    }
+   ],
+   "audio": {
+    "file": "L02-s05.mp3",
+    "durationSeconds": 123.0,
+    "bytes": 492429
+   }
+  },
+  {
+   "title": "The Two Hypothalamic-Pituitary Links: Tract, Herring Bodies and Pituicytes",
+   "pages": [
+    7
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الصفحة دي عن الاتصال بين ال hypothalamus وال pituitary، وهو أهم فكرة في المحاضرة، لأن من غيره ال pituitary مش هتعرف امتى تفرز. وفيه نظامين مختلفين، مش نظام واحد.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "النظامين إيه؟",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ال hypothalamic-hypophyseal tract، وده عصبي، بينقل axons من ال hypothalamus لل pars nervosa. وال hypophyseal portal system، وده وعائي، بيوصل ال hypothalamus بال adenohypophysis عن طريق primary و secondary capillary plexuses. واحد للنقل العصبي، وواحد للنقل الهرموني.",
+     "page": 7,
+     "lang": "en"
+    },
+    {
+     "speaker": "student",
+     "text": "ليه نظامين ومش نظام واحد؟",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأن النصين مختلفين في الأصل. ال pars nervosa جزء عصبي، فبتتغذى مباشرة بال axons. وال adenohypophysis نسيج ظهاري، فمحتاجة هرمونات توصلها، والهرمونات دي جاية من ال hypothalamus في الدم عن طريق ال portal system. لو النظامين كانوا واحد، كان النص الظهاري هيستقبل axons، وده مش بيحصل.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وال Herring bodies؟",
+     "page": 7,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "انتفاخات في ال axons بتخزن هرمونات ال posterior pituitary. ووجودها بيفسر إن الهرمون بيتخزن في النهاية العصبية مش في خلية غدية. ولو بصيت على شريحة ال pars nervosa، ال Herring bodies هي الكتل الوردية الكبيرة اللي بتشوفها.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وال pituicytes؟",
+     "page": 7,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "خلايا دعم عصبية، زي ال glial cells، موجودة في ال pars nervosa. ووظيفتها دعم ال axons مش إفراز. وده مثال تاني على إن الخلية اللي شكلها كبير مش بالضرورة هي اللي بتشتغل.",
+     "page": 7,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Hypothalamic-hypophyseal tract carries neurosecretory axons to the pars nervosa.",
+    "Herring bodies are axonal swellings storing posterior pituitary hormones.",
+    "Pituicytes are supporting glial cells in the pars nervosa.",
+    "Hypophyseal portal system connects the hypothalamus and adenohypophysis directly via primary and secondary capillary plexuses."
+   ],
+   "questions": [
+    {
+     "question": "What is the function of Herring bodies?",
+     "answer": "They accumulate hormone-containing neurosecretory granules along axons in the pars nervosa.",
+     "page": 7
+    },
+    {
+     "question": "What is the significance of the hypothalamic-hypophyseal portal system?",
+     "answer": "It provides direct vascular communication for releasing and inhibiting factors from the hypothalamus to the anterior pituitary.",
+     "page": 7
+    }
+   ],
+   "audio": {
+    "file": "L02-s06.mp3",
+    "durationSeconds": 93.4,
+    "bytes": 373869
+   }
+  },
+  {
+   "title": "The Hypophyseal Portal System and the Pineal Gland",
+   "pages": [
+    7,
+    8
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الصفحة دي بتكمل تفاصيل ال portal system، وبعدها تبدأ في ال pineal gland. والربط إن الاتنين أجزاء من نفس الفكرة: غدد بتشتغل على إيقاع وتحت تحكم.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "ال portal system بيبدأ منين؟",
+     "page": 7,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ال superior hypophyseal artery بيكوّن primary fenestrated capillary plexus في ال infundibulum. وبعدها hypophyseal portal veins بتوصل ال primary plexus بال secondary capillary plexus في ال pars distalis. والببتيدات المنظمة من ال hypothalamus بتحكم نشاط الخلايا في ال anterior pituitary عن طريق النظام ده.",
+     "page": 7,
+     "lang": "en"
+    },
+    {
+     "speaker": "student",
+     "text": "وليه portal ومش وريد عادي؟",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأن الدم بيمر في شبكتين شعريتين متتاليتين قبل ما يرجع. وده معناه إن الهرمون اللي بيتفرز في ال hypothalamus بيوصل للغدة بتركيز عالي، من غير ما يتخفف في الدورة كلها. لو راح للقلب الأول، كان التركيز قل خالص والغدة مش هتستجيب.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وال pineal gland؟",
+     "page": 8,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "تركيب صغير في نص المخ، مغطى بال pia mater، وفيه pinealocytes بتيجي في حبال، وبتفرز melatonin بإيقاع يومي. وال interstitial glial cells حوالي خمسة في المية من خلاياه. وفيه brain sand، وهي كتل من بلورات كالسيوم بتتراكم مع السن.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "ووظيفة ال brain sand إيه؟",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "مالهاش وظيفة معروفة، لكنها مفيدة في التشخيص: بتظهر في الأشعة كعلامة على مكان الغدة، وبتزيد مع السن. وده مثال على حاجة مش وظيفية بس مفيدة عمليًا. وفي الامتحان بتتسأل كعلامة تشريحية مش كوظيفة.",
+     "page": 8,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "The superior hypophyseal artery forms a primary fenestrated capillary plexus in the infundibulum.",
+    "Hypophyseal portal veins connect the primary plexus to the secondary capillary plexus in the pars distalis.",
+    "Hypothalamic regulatory peptides control the secretory activity of endocrine cells in the anterior pituitary via this portal system.",
+    "Pineal gland is a small midline CNS structure covered by pia mater.",
+    "Pinealocytes secrete melatonin in a circadian rhythm.",
+    "Interstitial glial cells represent 5% of pineal cells.",
+    "Brain sand consists of calcium crystal masses that accumulate with age."
+   ],
+   "questions": [
+    {
+     "question": "What type of capillaries form the primary plexus in the infundibulum?",
+     "answer": "Fenestrated capillaries.",
+     "page": 7
+    },
+    {
+     "question": "What is the function of the hypophyseal portal system?",
+     "answer": "To transport hypothalamic regulatory peptides directly to the adenohypophysis.",
+     "page": 7
+    },
+    {
+     "question": "What hormone does the pineal gland secrete and what controls its pattern?",
+     "answer": "Melatonin, secreted with a circadian rhythm.",
+     "page": 8
+    },
+    {
+     "question": "What is brain sand?",
+     "answer": "Masses of calcium crystals found in the pineal gland of older individuals with no known functional effect.",
+     "page": 8
+    }
+   ],
+   "audio": {
+    "file": "L02-s07.mp3",
+    "durationSeconds": 92.4,
+    "bytes": 370221
+   }
+  },
+  {
+   "title": "The Pineal Gland",
+   "pages": [
+    8
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الصفحة دي بتجمع التلات معلومات اللي بتتسأل عن ال pineal في سؤال واحد.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "المعلومات التلاتة؟",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "الأولى: الغدة مغطاة بال pia mater، وال pinealocytes مرتبة في حبال. والتانية: ال pinealocytes بتفرز melatonin بإيقاع يومي. والتالتة: ال brain sand كتل كالسيوم بتزيد مع السن. تلاتة، وخلاص.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والإيقاع اليومي ده إزاي بيشتغل؟",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "الضوء بيوصل للشبكية، والإشارة بتمشي لمراكز في ال hypothalamus، وبعدها لل pineal عن طريق ال sympathetic. فالنهار ال melatonin بيقل، والليل بيزيد. وده يفسر ليه الغدة بتتربط بالنوم، وليه الشغل بالليل بيأثر على الإيقاع.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وفيه حاجة تانية؟",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "واللي عايز تحمله معاك إنها غدة صغيرة بإيقاع، وعلامتها المميزة في الشريحة هي ال brain sand.",
+     "page": 8,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "The pineal gland is covered by pia mater and contains pinealocytes arranged in cords.",
+    "Pinealocytes secrete melatonin in a circadian rhythm.",
+    "Brain sand consists of calcium crystal masses that accumulate in older individuals."
+   ],
+   "questions": [
+    {
+     "question": "What hormone is secreted by pinealocytes?",
+     "answer": "Melatonin.",
+     "page": 8
+    },
+    {
+     "question": "What are the calcium deposits in the pineal gland called?",
+     "answer": "Brain sand or corpora arenacea.",
+     "page": 8
+    }
+   ],
+   "audio": {
+    "file": "L02-s08.mp3",
+    "durationSeconds": 51.9,
+    "bytes": 416109
+   }
+  },
+  {
+   "title": "Diffuse Neuroendocrine System (DNES) Cells",
+   "pages": [
+    9,
+    10
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الصفحة دي عن ال diffuse neuroendocrine system، وهي فكرة بتتلخبط مع الغدد الصماء العادية. والفرق إن الخلايا دي مش مجتمعة في غدة، هي متفرقة جوه أعضاء تانية.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "يعني إيه متفرقة؟",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "يعني خلايا بتفرز هرمونات، لكنها موجودة واحدة واحدة أو في مجموعات صغيرة جوه عضو مش غدة. ووظيفتها إما endocrine أو paracrine. وأشهر مكان ليها هو الجهاز الهضمي، وفيها ال enteroendocrine cells اللي بتفرز في الناحية القاعدية، وبتتصبغ بالفضة فبتتسمى argentaffin positive.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وهرمونات الجهاز الهضمي دي بتعمل إيه؟",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بتنظم الهضم نفسه: gastrin من ال G cells بيحفز إفراز الحمض، و secretin من ال S cells بينظم إفراز البيكربونات، و cholecystokinin من ال I cells بيحفز إفراز الإنزيمات وحركة المرارة. فكل هرمون بيرجع لخلية معينة، والخلية اسمها بيرجع لحرف، وده اللي بيتسأل.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "وفيه أماكن تانية؟",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه: ال respiratory epithelium، وال heart، وال kidney. وفي القلب فيه خلايا بتفرز هرمونات بتأثر على الأوعية والصوديوم، ووجودها بيفسر إن القلب عضو صماء بجانب كونه مضخة. والفكرة إن أي عضو ممكن يكون فيه خلايا صماء متفرقة، واللي بيفرق هو الشكل والموقع.",
+     "page": 10,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "DNES cells are scattered hormone-producing cells with endocrine or paracrine functions.",
+    "Enteroendocrine cells in the gut secrete hormones basally and are argentaffin positive.",
+    "Key gut hormones include gastrin from G cells, secretin from S cells, and cholecystokinin from I cells.",
+    "Other sites for DNES cells include respiratory epithelium, heart, and kidney."
+   ],
+   "questions": [
+    {
+     "question": "What are argentaffin cells?",
+     "answer": "Enteroendocrine cells that are detectable by silver stains.",
+     "page": 9
+    },
+    {
+     "question": "Which cells secrete gastrin, secretin, and cholecystokinin?",
+     "answer": "Gastrin by G cells, secretin by S cells, and cholecystokinin by I cells.",
+     "page": 9
+    }
+   ],
+   "audio": {
+    "file": "L02-s09.mp3",
+    "durationSeconds": 76.7,
+    "bytes": 307149
+   }
+  },
+  {
+   "title": "Self Assessment of Lecture 2",
+   "pages": [
+    11
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "آخر صفحة، أسئلة مراجعة، وفيها تلات أسئلة اختيار من متعدد، وخلينا نحلهم بالترتيب.",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "السؤال الأول: Pituicytes are found in: a- Pars tuberalis. b- Pars distalis. c- Pars nervosa. d- Pars intermedia. الإجابة الصحيحة c، ال pars nervosa، والسبب إن ال pituicytes خلايا دعم عصبية موجودة في ال pars nervosa بس، ومش موجودة في ال pars distalis ولا ال pars tuberalis ولا ال pars intermedia.",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والسؤال التاني؟",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "السؤال التاني: الفراغ في أول الجملة، والاختيارات بتقول: a- Thyrotrophs. b- Somatotrophs. c- Corticotrophs. d- Lactotrophs. والفراغ معناه الخلايا اللي بيكوّنوا حوالي نص ال chromophils في ال pars distalis. الإجابة b، ال somatotrophs، والسبب إن ال somatotrophs حوالي نص ال chromophils في ال pars distalis، وال thyrotrophs وال corticotrophs من ال basophils، وال lactotrophs أقل من كده بكتير.",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والتالت؟",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "السؤال التالت: الفراغ هنا معناه الخلايا اللي هي ال acidophils في ال pars distalis، والاختيارات: a- Thyrotrophs و lactotrophs. b- Thyrotrophs و gonadotrophs. c- Somatotrophs و corticotrophs. d- Somatotrophs و lactotrophs. الإجابة d، ال somatotrophs وال lactotrophs، لأن الاتنين دول اللي حبيباتهم بتتصبغ بالأصباغ الحامضية، وال thyrotrophs وال gonadotrophs من ال basophils، وال corticotrophs كمان basophil.",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والفرق بين ال pituicytes والخلايا التانية؟",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ال pituicytes بتدعم، ومش بتفرز هرمون. والخلايا اللي بتفرز في ال pituitary نوعين: خلايا ال adenohypophysis اللي بتصنع، وال axons اللي جاية من ال hypothalamus واللي بتخزن في ال pars nervosa. فالخلية اللي شكلها زي الغدية مش دايماً هي المصدر.",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "ولو عايز أراجع المحاضرة كلها؟",
+     "page": 11,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "امشي على الاتصال: ال hypothalamus بيفرز هرمونات، فبتوصل لل adenohypophysis عن طريق ال portal system، فبتفرز هي هرموناتها في الدم. والنص التاني، ال neurohypophysis، بيستقبل axons مباشرة من ال hypothalamus ويخزن هرموناتها في ال Herring bodies. والفكرة اللي بتربط كل ده: غدة صغيرة، ونظامين نقل، وكل واحد ليه أصل مختلف.",
+     "page": 11,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Pituicytes are glial cells found in the pars nervosa.",
+    "Somatotrophs constitute about half of the chromophils in the pars distalis.",
+    "Somatotrophs and lactotrophs are the acidophils of the pars distalis."
+   ],
+   "questions": [
+    {
+     "question": "Where are pituicytes found?",
+     "answer": "In the pars nervosa.",
+     "page": 11
+    },
+    {
+     "question": "Which cell type makes up about half the chromophils of the pars distalis?",
+     "answer": "Somatotrophs.",
+     "page": 11
+    },
+    {
+     "question": "Which pituitary cells are classified as acidophils?",
+     "answer": "Somatotrophs and lactotrophs.",
+     "page": 11
+    }
+   ],
+   "audio": {
+    "file": "L02-s10.mp3",
+    "durationSeconds": 149.2,
+    "bytes": 1194669
+   }
+  }
+ ],
+ "terms": [
+  {
+   "en": "adenohypophysis",
+   "ar": "الغُدَّة النَّخَامِيَّة الأَمامِيَّة",
+   "simpleDefinition": "The anterior glandular lobe of the pituitary gland.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "basophils",
+   "ar": "خلايا قاعدية",
+   "simpleDefinition": "Cells in the adenohypophysis that stain with basic dyes and secrete tropic hormones.",
+   "confidence": "high",
+   "page": 6
+  },
+  {
+   "en": "brain sand",
+   "ar": "رمال المخ",
+   "simpleDefinition": "Calcium deposits that accumulate in the pineal gland with age.",
+   "confidence": "high",
+   "page": 8
+  },
+  {
+   "en": "DNES cells",
+   "ar": "خلايا الجهاز العصبي الصماوي المنتشر",
+   "simpleDefinition": "Scattered hormone-producing cells with endocrine or paracrine roles across multiple organs.",
+   "confidence": "high",
+   "page": 9
+  },
+  {
+   "en": "epiphysis cerebri",
+   "ar": "الجسيم الصنوبري",
+   "simpleDefinition": "Alternative anatomical name for the pineal gland.",
+   "confidence": "high",
+   "page": 8
+  },
+  {
+   "en": "hypophyseal portal system",
+   "ar": "الجهاز البوابي النخامي",
+   "simpleDefinition": "A vascular system connecting the hypothalamus to the anterior pituitary.",
+   "confidence": "high",
+   "page": 7
+  },
+  {
+   "en": "hypothalamic-hypophyseal tract",
+   "ar": "المسار تحت المهادي النخامي",
+   "simpleDefinition": "Bundle of unmyelinated axons running from hypothalamus to posterior pituitary.",
+   "confidence": "high",
+   "page": 7
+  },
+  {
+   "en": "paracrine control",
+   "ar": "التَحَكُّم البَارَاكْرِينِي أو المَحَلّي",
+   "simpleDefinition": "Hormonal action on adjacent cells rather than distant organs.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "pinealocytes",
+   "ar": "الخلايا الصنوبرية",
+   "simpleDefinition": "The main secretory cells of the pineal gland that produce melatonin.",
+   "confidence": "high",
+   "page": 8
+  },
+  {
+   "en": "pituicytes",
+   "ar": "خلايا نخامية عصبية",
+   "simpleDefinition": "Glial cells located in the posterior pituitary.",
+   "confidence": "high",
+   "page": 11
+  },
+  {
+   "en": "somatotrophs",
+   "ar": "خَلايا مُولِّدَة للجِسْم أو السوماتوتروف",
+   "simpleDefinition": "Acidophilic cells in the anterior pituitary that secrete growth hormone.",
+   "confidence": "high",
+   "page": 5
+  }
+ ],
+ "warnings": [],
+ "synthesis": {
+  "overview": "This lecture covers the histology of endocrine glands and the pituitary gland. It discusses the general principles of endocrine signaling, ductless architecture with fenestrated capillaries, and synthesis pathways for peptide, amine, and steroid hormones. It details the anatomical and histological structure of the pituitary gland, contrasting the adenohypophysis (pars distalis, pars tuberalis, pars intermedia) and the neurohypophysis (pars nervosa, infundibulum), including chromophils, chromophobes, acidophils, basophils, pituicytes, and Herring bodies. It also explores the hypothalamic-hypophyseal portal system, the pineal gland and pinealocytes secreting melatonin alongside brain sand, and the diffuse neuroendocrine system (DNES) cells scattered across organs like the gut, heart, and kidney.",
+  "mindMap": "- Endocrine Glands and Pituitary\n - General Principles\n - Definition and communication via hormones\n - Signaling types: Endocrine, Paracrine, Autocrine\n - Structure: Ductless with fenestrated capillaries\n - Parenchymal arrangements: Cords, columns, follicles\n - Hormone types: Peptide, Amine, Steroid synthesis\n - Pituitary Gland\n - Adenohypophysis (Anterior Lobe)\n - Pars distalis (Chromophils: Acidophils, Basophils; Chromophobes)\n - Pars tuberalis\n - Pars intermedia (Colloid-filled follicles, hypophyseal cleft)\n - Neurohypophysis (Posterior Lobe)\n - Pars nervosa (Unmyelinated axons, Herring bodies, Pituicytes)\n - Infundibulum and stalk\n - Hypothalamic-Hypophyseal Portal System\n - Superior hypophyseal artery, primary plexus, portal veins, secondary plexus\n - Pineal Gland\n - Epiphysis cerebri\n - Pinealocytes and Melatonin secretion\n - Interstitial glial cells\n - Brain sand (corpora arenacea)\n - Diffuse Neuroendocrine System (DNES)\n - Enteroendocrine cells (Argentaffin cells)\n - Key examples: Gastrin (G cells), Secretin (S cells), Cholecystokinin (I cells)\n - Other sites: Respiratory epithelium, Heart, Kidney",
+  "glossary": [
+   {
+    "en": "adenohypophysis",
+    "ar": "الغُدَّة النَّخَامِيَّة الأَمامِيَّة",
+    "simpleDefinition": "The anterior glandular lobe of the pituitary gland.",
+    "confidence": "high",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "en": "basophils",
+    "ar": "خلايا قاعدية",
+    "simpleDefinition": "Cells in the adenohypophysis that stain with basic dyes and secrete tropic hormones.",
+    "confidence": "high",
+    "pages": [
+     6
+    ]
+   },
+   {
+    "en": "brain sand",
+    "ar": "رمال المخ",
+    "simpleDefinition": "Calcium deposits that accumulate in the pineal gland with age.",
+    "confidence": "high",
+    "pages": [
+     8
+    ]
+   },
+   {
+    "en": "DNES cells",
+    "ar": "خلايا الجهاز العصبي الصماوي المنتشر",
+    "simpleDefinition": "Scattered hormone-producing cells with endocrine or paracrine roles across multiple organs.",
+    "confidence": "high",
+    "pages": [
+     9,
+     10
+    ]
+   },
+   {
+    "en": "epiphysis cerebri",
+    "ar": "الجسيم الصنوبري",
+    "simpleDefinition": "Alternative anatomical name for the pineal gland.",
+    "confidence": "high",
+    "pages": [
+     8
+    ]
+   },
+   {
+    "en": "hypophyseal portal system",
+    "ar": "الجهاز البوابي النخامي",
+    "simpleDefinition": "A vascular system connecting the hypothalamus to the anterior pituitary.",
+    "confidence": "high",
+    "pages": [
+     7
+    ]
+   },
+   {
+    "en": "hypothalamic-hypophyseal tract",
+    "ar": "المسار تحت المهادي النخامي",
+    "simpleDefinition": "Bundle of unmyelinated axons running from hypothalamus to posterior pituitary.",
+    "confidence": "high",
+    "pages": [
+     7
+    ]
+   },
+   {
+    "en": "paracrine control",
+    "ar": "التَحَكُّم البَارَاكْرِينِي أو المَحَلّي",
+    "simpleDefinition": "Hormonal action on adjacent cells rather than distant organs.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "pinealocytes",
+    "ar": "الخلايا الصنوبرية",
+    "simpleDefinition": "The main secretory cells of the pineal gland that produce melatonin.",
+    "confidence": "high",
+    "pages": [
+     8
+    ]
+   },
+   {
+    "en": "pituicytes",
+    "ar": "خلايا نخامية عصبية",
+    "simpleDefinition": "Glial cells located in the posterior pituitary.",
+    "confidence": "high",
+    "pages": [
+     6,
+     11
+    ]
+   },
+   {
+    "en": "somatotrophs",
+    "ar": "خَلايا مُولِّدَة للجِسْم أو السوماتوتروف",
+    "simpleDefinition": "Acidophilic cells in the anterior pituitary that secrete growth hormone.",
+    "confidence": "high",
+    "pages": [
+     5,
+     6
+    ]
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What type of capillaries are found in endocrine glands to facilitate hormone entry into circulation?",
+    "back": "Fenestrated capillaries.",
+    "page": 2
+   },
+   {
+    "front": "Are steroid hormones stored in secretory granules before release?",
+    "back": "No, they are synthesized on demand from cholesterol and released immediately.",
+    "page": 3
+   },
+   {
+    "front": "What anatomical feature separates the pars intermedia from the pars distalis?",
+    "back": "The hypophyseal cleft.",
+    "page": 4
+   },
+   {
+    "front": "What are the two main staining categories of cells in the pars distalis?",
+    "back": "Chromophils and chromophobes.",
+    "page": 5
+   },
+   {
+    "front": "What percentage of chromophils do acidophils represent?",
+    "back": "Sixty-five to seventy percent.",
+    "page": 5
+   },
+   {
+    "front": "Which specific adenohypophyseal cells secrete growth hormone?",
+    "back": "Somatotrophs.",
+    "page": 5
+   },
+   {
+    "front": "What hormones are secreted by basophils of the adenohypophysis?",
+    "back": "LH, FSH, TSH, and ACTH.",
+    "page": 6
+   },
+   {
+    "front": "What do chromophobes in the pars distalis represent?",
+    "back": "Stem cells, progenitor cells, or degranulated chromophils lacking secretory granules.",
+    "page": 6
+   },
+   {
+    "front": "What glial-like supporting cells are located in the pars nervosa?",
+    "back": "Pituicytes.",
+    "page": 6
+   },
+   {
+    "front": "What are Herring bodies?",
+    "back": "Axonal swellings along the hypothalamic-hypophyseal tract that accumulate neurosecretory granules.",
+    "page": 7
+   },
+   {
+    "front": "What artery forms the primary capillary plexus of the hypophyseal portal system?",
+    "back": "The superior hypophyseal artery.",
+    "page": 7
+   },
+   {
+    "front": "What is the alternative anatomical name for the pineal gland?",
+    "back": "Epiphysis cerebri.",
+    "page": 8
+   },
+   {
+    "front": "What hormone is secreted by pinealocytes and what pattern does it follow?",
+    "back": "Melatonin, secreted with a circadian rhythm.",
+    "page": 8
+   },
+   {
+    "front": "What are corpora arenacea in the pineal gland commonly known as?",
+    "back": "Brain sand (calcium crystal masses).",
+    "page": 8
+   },
+   {
+    "front": "Why are gut enteroendocrine cells also referred to as argentaffin cells?",
+    "back": "Because they are detectable by silver stains.",
+    "page": 9
+   },
+   {
+    "front": "Which cells in the gastrointestinal tract secrete gastrin?",
+    "back": "G cells.",
+    "page": 9
+   }
+  ],
+  "mcqs": [
+   {
+    "question": "A research group is studying the microvascular architecture of endocrine organs. Which structural feature allows large hormone molecules to pass directly from parenchymal cells into the blood?",
+    "options": [
+     "Continuous tight junctions",
+     "Fenestrated capillaries with pores",
+     "Sinusoidal macrophages",
+     "Lymphatic sinusoids"
+    ],
+    "correctIndex": 1,
+    "explanation": "Endocrine glands contain fenestrated capillaries, which possess pores allowing large hormone molecules to pass efficiently from parenchymal cells into the bloodstream.",
+    "page": 2
+   },
+   {
+    "question": "A pathologist examines an electron micrograph of a hormone-producing cell. The cytoplasm shows abundant smooth endoplasmic reticulum, numerous mitochondria with tubular cristae, and a complete absence of stored secretory granules. This cell most likely produces which type of hormone?",
+    "options": [
+     "Peptide hormone",
+     "Amine hormone",
+     "Steroid hormone",
+     "Glycoprotein hormone"
+    ],
+    "correctIndex": 2,
+    "explanation": "Steroid-secreting cells utilize enzymes in mitochondria and smooth endoplasmic reticulum to synthesize hormones on demand from cholesterol, and they are not stored in granules.",
+    "page": 3
+   },
+   {
+    "question": "During a neurosurgery review, a student is asked about the histological subdivisions of the adenohypophysis. Which of the following correctly lists these components?",
+    "options": [
+     "Pars distalis, pars tuberalis, and pars intermedia",
+     "Pars nervosa, infundibulum, and median eminence",
+     "Pars distalis, pars nervosa, and pars tuberalis",
+     "Pars intermedia, pars nervosa, and hypophyseal cleft"
+    ],
+    "correctIndex": 0,
+    "explanation": "The adenohypophysis is composed of the pars distalis, pars tuberalis, and pars intermedia.",
+    "page": 4
+   },
+   {
+    "question": "A histology slide of the anterior pituitary shows a group of moderate-sized cells comprising about half of the chromophil population, characterized by acidophilic granules. What is the primary function of these cells?",
+    "options": [
+     "Secretion of thyroid-stimulating hormone",
+     "Secretion of growth hormone",
+     "Secretion of adrenocorticotropic hormone",
+     "Secretion of luteinizing hormone"
+    ],
+    "correctIndex": 1,
+    "explanation": "Somatotrophs are acidophils that constitute about half of the chromophils in the human pars distalis and produce growth hormone.",
+    "page": 5
+   },
+   {
+    "question": "In evaluating an H and E section of the adenohypophysis, a population of cells is noted to have weak or absent staining affinity and lacks secretory granules. These cells are best described as:",
+    "options": [
+     "Active lactotrophs",
+     "Mature thyrotrophs",
+     "Stem cells or degranulated chromophils",
+     "Pituicytes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chromophobes lack strong staining affinity and secretory granules, representing stem cells, progenitor cells, or degranulated chromophils.",
+    "page": 6
+   },
+   {
+    "question": "A student identifies unmyelinated axons, modified glial cells, and axonal swellings filled with neurosecretory granules in a histological sample of the pituitary. Where was this sample taken from?",
+    "options": [
+     "Pars distalis",
+     "Pars tuberalis",
+     "Pars nervosa",
+     "Pars intermedia"
+    ],
+    "correctIndex": 2,
+    "explanation": "The pars nervosa contains neural tissue including unmyelinated axons, Herring bodies, fenestrated capillaries, and pituicytes.",
+    "page": 6
+   },
+   {
+    "question": "What is the precise vascular pathway taken by releasing factors traveling from the hypothalamus to regulate the anterior pituitary?",
+    "options": [
+     "Inferior hypophyseal artery directly to the posterior pituitary",
+     "Superior hypophyseal artery to primary plexus, portal veins, to secondary plexus",
+     "Direct cardiac output through systemic capillaries",
+     "Hepatic portal system directly to the adenohypophysis"
+    ],
+    "correctIndex": 1,
+    "explanation": "The superior hypophyseal artery forms a primary capillary plexus in the infundibulum, and hypophyseal portal veins carry blood down to the secondary plexus in the anterior pituitary.",
+    "page": 7
+   },
+   {
+    "question": "A brain MRI of an elderly patient reveals radiopaque circular structures in the midline pineal region. Histologically, these are composed of calcium crystal masses. What is their functional impact?",
+    "options": [
+     "They cause hypersecretion of melatonin",
+     "They block the hypothalamic-hypophyseal tract",
+     "They have no apparent effect on gland function",
+     "They induce pinealocyte apoptosis"
+    ],
+    "correctIndex": 2,
+    "explanation": "Brain sand consists of calcium crystals that accumulate with age and have no apparent effect on gland function.",
+    "page": 8
+   },
+   {
+    "question": "During a gastrointestinal histology review, enteroendocrine cells in the gut epithelium are discussed. Which specific cell type is responsible for secreting gastrin?",
+    "options": [
+     "S cells",
+     "I cells",
+     "G cells",
+     "Pituicytes"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gastrin is secreted by G cells located in the pylorus.",
+    "page": 9
+   },
+   {
+    "question": "A neuroendocrine tumor is suspected of disrupting the vascular connection between the hypothalamus and the anterior pituitary. Which vessels are primarily involved in this portal system?",
+    "options": [
+     "Hypophyseal portal veins",
+     "Inferior hypophyseal veins",
+     "Dural venous sinuses",
+     "Internal carotid arteries"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hypophyseal portal veins carry blood from the primary plexus in the infundibulum down to the secondary plexus in the anterior pituitary.",
+    "page": 7
+   }
+  ],
+  "clinicalCase": {
+   "stem": "A 45-year-old man presents with progressive visual field disturbances and signs of hypopituitarism, including fatigue and decreased libido. Imaging reveals a pituitary macroadenoma located in the hypophyseal fossa of the sphenoid bone, compressing the pituitary stalk and blocking the hypophyseal portal system. Biopsy and histological evaluation of adjacent unaffected anterior pituitary tissue demonstrate a mixed population of hormone-secreting cells and supporting elements.",
+   "questions": [
+    {
+     "question": "What type of capillaries normally ensure rapid hormone uptake into the bloodstream within the unaffected anterior pituitary gland?",
+     "answer": "Fenestrated capillaries."
+    },
+    {
+     "question": "If the tumor compresses the superior hypophyseal artery network, which specific capillary plexus and portal vessels are immediately affected before reaching the anterior pituitary?",
+     "answer": "The primary plexus of fenestrated capillaries in the infundibulum and the hypophyseal portal veins."
+    },
+    {
+     "question": "If histological staining reveals an abundance of acidophilic cells constituting about half of the chromophils in the pars distalis, which specific hormone-producing cell type is predominantly represented?",
+     "answer": "Somatotrophs (producing growth hormone)."
+    }
+   ],
+   "pages": [
+    2,
+    4,
+    5,
+    7
+   ],
+   "label": "AI-generated practice case"
+  }
+ },
+ "coverage": {
+  "pages": [
+   {
+    "page": 1,
+    "status": "explained",
+    "sectionTitles": [
+     "Introduction and Learning Objectives"
+    ]
+   },
+   {
+    "page": 2,
+    "status": "explained",
+    "sectionTitles": [
+     "General Principles and Major Characteristics of Endocrine Glands"
+    ]
+   },
+   {
+    "page": 3,
+    "status": "explained",
+    "sectionTitles": [
+     "General Principles and Major Characteristics of Endocrine Glands"
+    ]
+   },
+   {
+    "page": 4,
+    "status": "explained",
+    "sectionTitles": [
+     "The Pituitary Gland: Structure and Pars Distalis"
+    ]
+   },
+   {
+    "page": 5,
+    "status": "explained",
+    "sectionTitles": [
+     "Cell Types of the Pars Distalis: Chromophils, Acidophils and Basophils"
+    ]
+   },
+   {
+    "page": 6,
+    "status": "explained",
+    "sectionTitles": [
+     "Cell Percentages, Basophils and the Pars Nervosa"
+    ]
+   },
+   {
+    "page": 7,
+    "status": "explained",
+    "sectionTitles": [
+     "The Two Hypothalamic-Pituitary Links: Tract, Herring Bodies and Pituicytes"
+    ]
+   },
+   {
+    "page": 8,
+    "status": "explained",
+    "sectionTitles": [
+     "The Hypophyseal Portal System and the Pineal Gland",
+     "The Pineal Gland"
+    ]
+   },
+   {
+    "page": 9,
+    "status": "explained",
+    "sectionTitles": [
+     "Diffuse Neuroendocrine System (DNES) Cells"
+    ]
+   },
+   {
+    "page": 10,
+    "status": "explained",
+    "sectionTitles": [
+     "Diffuse Neuroendocrine System (DNES) Cells"
+    ]
+   },
+   {
+    "page": 11,
+    "status": "explained",
+    "sectionTitles": [
+     "Self Assessment of Lecture 2"
+    ]
+   }
+  ],
+  "explained": 11,
+  "warned": 0,
+  "missing": 0,
+  "clampedPages": 0,
+  "figureCheck": {
+   "checked": 11,
+   "missingLabels": []
+  },
+  "arabicGloss": {
+   "turns": 87,
+   "glossedTurns": 0,
+   "inBand": false
+  }
+ }
 }

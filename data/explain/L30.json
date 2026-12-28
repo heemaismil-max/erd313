@@ -220,13 +220,13 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 3,
-     "text": "ال sulphonylurea drugs بتمنع ال ATP-dependent K+ channels، فال channel بيفضل مقفول والخلية تفضل depolarized، وبكده ال insulin بيزيد إفرازه. يعني الدوا بيعمل نفس خطوة ال ATP من غير ما ال glucose يعلى أصلاً."
+     "text": "ال sulphonylurea drugs بتمنع ال ATP-dependent potassium channels، فال channel بيفضل مقفول والخلية تفضل depolarized، وبكده ال insulin بيزيد إفرازه. يعني الدوا بيعمل نفس خطوة ال ATP من غير ما ال glucose يعلى أصلاً."
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 3,
-     "text": "وال figure تحت بتجمع الدورة كلها في شكل واحد: glucose و amino acids بيدخلوا الخلية، وال glycolysis وال TCA cycle وال oxidative phosphorylation بيرفعوا ال ATP، وال ATP بيقفل ال K+ channel، وال Ca2+ بيدخل، وال insulin بيطلع بـ fusion و exocytosis. وخد بالك إن ال epinephrine مرسوم عليها علامة سالب، يعني بتعاكس الإفراز."
+     "text": "وال figure تحت بتجمع الدورة كلها في شكل واحد: glucose و amino acids بيدخلوا الخلية، وال glycolysis وال TCA cycle وال oxidative phosphorylation بيرفعوا ال ATP، وال ATP بيقفل ال potassium channel، وال calcium بيدخل، وال insulin بيطلع بـ fusion و exocytosis. وخد بالك إن ال epinephrine مرسوم عليها علامة سالب، يعني بتعاكس الإفراز."
     },
     {
      "speaker": "student",
@@ -279,8 +279,8 @@
    ],
    "audio": {
     "file": "L30-s03.mp3",
-    "durationSeconds": 102.8,
-    "bytes": 823341
+    "durationSeconds": 112.6,
+    "bytes": 901869
    }
   },
   {
@@ -424,7 +424,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 5,
-     "text": "السلايد بيقول بصراحة إن mechanism of release مش مفهوم كويس، وبيضيف إن ال A cells عندها ATP-sensitive K+ channels، والجملة بعد كده ناقصة في السلايد، فمنكملهاش من عندنا."
+     "text": "السلايد بيقول بصراحة إن mechanism of release مش مفهوم كويس، وبيضيف إن ال A cells عندها ATP-sensitive potassium channels، والجملة بعد كده ناقصة في السلايد، فمنكملهاش من عندنا."
     },
     {
      "speaker": "teacher",
@@ -459,8 +459,8 @@
    ],
    "audio": {
     "file": "L30-s05.mp3",
-    "durationSeconds": 100.3,
-    "bytes": 803181
+    "durationSeconds": 113.3,
+    "bytes": 906861
    }
   },
   {
