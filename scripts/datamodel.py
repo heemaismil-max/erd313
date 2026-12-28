@@ -132,14 +132,16 @@ def build_index(bank):
     paper_counts = {k: sum(v.values()) for k, v in by_paper.items()}
     paper_order = order(paper_counts)
     numbers = counts(bank)
-    mcq = sum(1 for _, q in questions(bank, skip_incomplete=True) if q.get("o"))
-    unmarkable = sum(1 for _, q in questions(bank, skip_incomplete=True) if (q.get("o") or []) and q.get("c", -1) < 0)
+    mcq = sum(1 for _, q in questions(bank) if q.get("o"))
+    unmarkable = sum(1 for _, q in questions(bank) if (q.get("o") or []) and q.get("c", -1) < 0)
+    incomplete = sum(1 for _, q in questions(bank) if q.get("incomplete"))
+    gradable = numbers["entries"] - incomplete
     return {
         "lectures": {k: lectures[k] for k in sorted(lectures)},
         "sets": {k: sets[k] for k in set_order},
         "bySrc": {k: {lec: by_src[k][lec] for lec in sorted(by_src[k])} for k in set_order},
         "byPaper": {k: {lec: by_paper[k][lec] for lec in sorted(by_paper[k])} for k in paper_order},
-        "total": total,
+        "total": numbers["entries"],
         "counts": {
             "entries": numbers["entries"],
             "unique": numbers["unique"],
@@ -147,6 +149,8 @@ def build_index(bank):
             "mcq": mcq,
             "written": numbers["entries"] - mcq,
             "unmarkable": unmarkable,
+            "incomplete": incomplete,
+            "gradable": gradable,
         },
     }
 
@@ -169,7 +173,7 @@ def coverage(bank):
         elif q.get("incomplete"):
             excluded["incomplete"] += 1
     for stem in sorted(bank):
-        qs = [q for q in (bank[stem].get("questions") or []) if not q.get("meta") and not q.get("incomplete")]
+        qs = [q for q in (bank[stem].get("questions") or []) if not q.get("meta")]
         row = {"n": len(qs), "mcq": 0, "written": 0, "noExplanation": 0, "noArabic": 0}
         for q in qs:
             mcq = bool(q.get("o"))
@@ -209,7 +213,7 @@ def groups(bank, within_lecture_only=False):
 def counts(bank):
     total = 0
     unique = set()
-    for _, q in questions(bank, skip_incomplete=True):
+    for _, q in questions(bank):
         total += 1
         key = normalize_prompt(q.get("prompt"))
         if key:

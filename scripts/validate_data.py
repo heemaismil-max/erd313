@@ -57,6 +57,7 @@ def main(argv):
             warnings.append(f"{stem}: no slideTexts for its own lecture")
         for q in qs:
             where = f"{stem}:{q.get('n')}"
+            n = q.get("n")
             if q.get("meta"):
                 meta.append(where)
                 continue
@@ -65,6 +66,8 @@ def main(argv):
                 if (q.get("o") or []) and q.get("c") != -1:
                     errors.append(f"{where}: incomplete item still carries a key")
                 skipped += 1
+                if n not in seen_numbers:
+                    seen_numbers[n] = stem
                 continue
             n = q.get("n")
             if not isinstance(n, str) or not n.strip():
@@ -127,8 +130,9 @@ def main(argv):
             errors.append(f"index.csv: {key} does not match the lecture files")
     if index_file.get("total") != len(seen_numbers):
         errors.append(f"index.csv: total {index_file.get('total')} but the files hold {len(seen_numbers)}")
-    if sum(index_now["sets"].values()) != index_now["total"]:
-        errors.append("index: sets do not add up to the total")
+    gradable = index_now["total"] - index_now["counts"]["incomplete"]
+    if sum(index_now["sets"].values()) != gradable:
+        errors.append(f"index: sets add up to {sum(index_now['sets'].values())}, the gradable bank is {gradable}")
     for src, row in index_now["bySrc"].items():
         if sum(row.values()) != index_now["sets"][src]:
             errors.append(f"index: bySrc[{src!r}] does not add up to sets[{src!r}]")
