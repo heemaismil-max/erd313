@@ -17,6 +17,11 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INDEX = os.path.join(ROOT, "index.html")
 SW = os.path.join(ROOT, "sw.js")
+NOT_FOUND = os.path.join(ROOT, "404.html")
+# GitHub Pages serves a project site under /<repo>/. 404.html has to name that
+# path absolutely (a relative one breaks on a deep link), so the path lives here
+# and is stamped into the file: renaming the repo is one flag and a rebuild.
+BASE = "/erd313"
 
 # Files the app reads at runtime that no import statement names.
 DATA = ["./data/index.csv", "./data/slimtext.csv", "./data/coverage.json"]
@@ -81,6 +86,19 @@ def build(version):
     return 0
 
 
+def stamp_base(base):
+    """Point 404.html's absolute paths at the repository's own path."""
+    text = read(NOT_FOUND)
+    found = set(re.findall(r'="(/[A-Za-z0-9._-]+)/', text))
+    if not found:
+        raise SystemExit("404.html has no absolute base path to stamp")
+    for old in found:
+        text = text.replace(f'="{old}/', f'="{base}/')
+    write(NOT_FOUND, text)
+    print(f"404.html stamped with base {base} (was {', '.join(sorted(found))})")
+    return 0
+
+
 def check():
     index = read(INDEX)
     current = re.search(r"main\.js\?v=([A-Za-z0-9._-]+)", index)
@@ -113,6 +131,8 @@ if __name__ == "__main__":
     args = sys.argv[1:]
     if "--check" in args:
         sys.exit(check())
+    if "--base" in args:
+        sys.exit(stamp_base(args[args.index("--base") + 1]))
     version = None
     if "--version" in args:
         version = args[args.index("--version") + 1]

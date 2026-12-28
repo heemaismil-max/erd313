@@ -18,6 +18,59 @@ const CORE = ["./","./main.js?v=333","./main.css?v=333","./AccountPage-FN46SI3C.
 // are one-time secrets, and a cached copy of one is a link that has already been used.
 const AUTH_PARAMS = ['code', 'error', 'error_code', 'error_description', 'token_hash', 'type', 'access_token', 'refresh_token'];
 
+
+/** Answer a media request from a stored full copy, honouring the Range header. */
+async function ranged(full, request) {
+  const type = full.headers.get('content-type') || 'audio/mp4';
+  const range = request.headers.get('range');
+  const m = range && /^bytes=(\d*)-(\d*)$/.exec(range.trim());
+  if (!m) return full;
+  const body = await full.clone().arrayBuffer();
+  const size = body.byteLength;
+  const start = m[1] ? Number(m[1]) : 0;
+  const end = m[2] ? Math.min(Number(m[2]), size - 1) : size - 1;
+  if (start >= size || start > end) return new Response(null, { status: 416, headers: { 'content-range': `bytes */${size}` } });
+  return new Response(body.slice(start, end + 1), {
+    status: 206,
+    headers: {
+      'content-type': type, 'accept-ranges': 'bytes',
+      'content-range': `bytes ${start}-${end}/${size}`,
+      'content-length': String(end - start + 1),
+    },
+  });
+}
+
+/** Keep one recording for offline, if the origin has room for it. */
+async function downloadAudio(href) {
+  const url = new URL(href, self.registration.scope);
+  if (!url.pathname.includes('/data/explain/audio/')) return;
+  const cache = await caches.open(AUDIO);
+  if (await cache.match(url.href, { ignoreVary: true })) return;
+  let estimate = null;
+  try { estimate = await navigator.storage.estimate(); } catch (err) {}
+  const res = await fetch(new Request(url.href, { credentials: 'same-origin' })).catch(() => null);
+  if (!res || !res.ok) return;
+  const size = Number(res.headers.get('content-length') || 0);
+  if (estimate && estimate.quota && typeof estimate.usage === 'number' && size) {
+    const free = estimate.quota - estimate.usage;
+    if (free < size * 1.2) await evictOldest(cache, size * 1.2 - free);
+  }
+  await cache.put(url.href, res.clone()).catch(() => {});
+}
+
+/** Oldest recordings first, which is the order Cache keys come back in. */
+async function evictOldest(cache, needBytes) {
+  const keys = await cache.keys();
+  let freed = 0;
+  for (const request of keys) {
+    const stored = await cache.match(request, { ignoreVary: true });
+    const length = stored ? Number(stored.headers.get('content-length') || 0) : 0;
+    await cache.delete(request);
+    freed += length;
+    if (freed >= needBytes) break;
+  }
+}
+
 self.addEventListener('install', (e) => {
   // The new worker waits. Swapping the bundle out from under an open page is how a form submits into
   // a page that no longer exists; the page shows an update bar, and the bar sends SKIP_WAITING when
@@ -28,6 +81,8 @@ self.addEventListener('install', (e) => {
 
 self.addEventListener('message', (e) => {
   if (e.data === 'SKIP_WAITING' || (e.data && e.data.type === 'SKIP_WAITING')) self.skipWaiting();
+  // The only way a recording is stored: the reader asked to keep this one.
+  if (e.data && e.data.type === 'DOWNLOAD_AUDIO' && e.data.url) e.waitUntil(downloadAudio(e.data.url));
 });
 
 self.addEventListener('activate', (e) => {
@@ -51,34 +106,18 @@ self.addEventListener('fetch', (e) => {
   // asks with a Range header; a partial answer cannot be stored usefully, so the file is fetched
   // whole the first time and the slices are cut from the stored copy afterwards. The URL carries the
   // recording's own size, so a re-recorded file is a different URL and finds an empty slot by itself.
+  // A lecture recording. Playback streams straight from the network and is never
+  // stored: 467 MB of recordings will not fit an iPhone's origin quota, and a
+  // cache.put that fails there fails silently, so every play re-downloaded the
+  // file anyway. What is in the cache is what the reader asked for by name (the
+  // page sends DOWNLOAD_AUDIO for a lecture he wants offline), and that copy is
+  // served with real byte ranges so the player can still seek.
   if (url.pathname.includes('/data/explain/audio/')) {
     e.respondWith((async () => {
       const cache = await caches.open(AUDIO);
-      let full = await cache.match(e.request, { ignoreVary: true });
-      if (!full) {
-        const plain = new Request(e.request.url, { method: 'GET', credentials: 'same-origin' });
-        const res = await fetch(plain).catch(() => null);
-        if (!res || !res.ok) return res || Response.error();
-        e.waitUntil(cache.put(e.request, res.clone()).catch(() => {}));
-        full = res;
-      }
-      const type = full.headers.get('content-type') || 'audio/mp4';
-      const range = e.request.headers.get('range');
-      const m = range && /^bytes=(\d*)-(\d*)$/.exec(range.trim());
-      if (!m) return full;
-      const body = await full.clone().arrayBuffer();
-      const size = body.byteLength;
-      const start = m[1] ? Number(m[1]) : 0;
-      const end = m[2] ? Math.min(Number(m[2]), size - 1) : size - 1;
-      if (start >= size || start > end) return new Response(null, { status: 416, headers: { 'content-range': `bytes */${size}` } });
-      return new Response(body.slice(start, end + 1), {
-        status: 206,
-        headers: {
-          'content-type': type, 'accept-ranges': 'bytes',
-          'content-range': `bytes ${start}-${end}/${size}`,
-          'content-length': String(end - start + 1),
-        },
-      });
+      const hit = await cache.match(e.request, { ignoreVary: true });
+      if (!hit) return fetch(e.request);
+      return ranged(hit, e.request);
     })());
     return;
   }
