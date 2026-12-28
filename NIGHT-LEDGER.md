@@ -583,3 +583,9 @@ Not done from that lane: E38:993's "needs oestrogen" wording (the lane's propose
 
 ### Rotation status at 01:18
 Thirteen passes implemented and green: 1-10, 14, 16, 19. Passes 11-13 belong to the Arabic-and-audio lane; 15, 17, 18 and 20 need a browser or are owned elsewhere. `python3 scripts/night_pass.py` re-runs every one of them.
+
+### Sync block, finished as far as it goes without a browser
+- **Note cap**: the notes textarea now carries `maxLength: 4000` and says so in its placeholder and its accessible name. 4,000 characters is at most 16,000 UTF-8 bytes (4 bytes per character worst case), under the server's 16,372, so no note can be rejected whatever script he writes it in.
+- **Discard control**: the status bar shows "امسح N تعديل مش بيتحفظ" whenever the engine holds quarantined events, and it calls `discardQuarantined()`. Without it he could see that something was stuck but not clear it.
+- **Still not done**: the ink payload cap. Slide drawings are capped by stroke count, not by bytes, so a heavily annotated slide can still exceed the limit — but it is now quarantined rather than blocking the account, and he can discard it.
+- Checklist lines 26 and 27 cover the storage warning and the quarantine; add 28 for the note cap: type more than 4,000 characters into My notes and the field must stop accepting at 4,000 and say so.
