@@ -54,7 +54,7 @@ def main(argv):
                 if new != prompt:
                     changes.append(f"{where} spelling: {re.search(pattern, prompt).group(0)} -> {replacement}")
                     prompt = new
-        for field in ("name", "ar", "term"):
+        for field in ("name", "ar", "term", "correction", "sourceNote", "alertText"):
             value = q.get(field)
             if isinstance(value, str):
                 new = value
@@ -64,9 +64,23 @@ def main(argv):
                     changes.append(f"{where} {field} spelling fixed")
                     q[field] = new
         cleaned = clean_prompt(prompt)
-        if cleaned != prompt:
-            changes.append(f"{where} prompt cleaned: {prompt[:60]!r} -> {cleaned[:60]!r}")
+        if cleaned != (q.get("prompt") or ""):
+            if cleaned != prompt:
+                changes.append(f"{where} prompt cleaned: {prompt[:60]!r} -> {cleaned[:60]!r}")
             q["prompt"] = cleaned
+        for field in ("details", "items", "papers"):
+            value = q.get(field)
+            if isinstance(value, list):
+                fixed = [re.sub(pat, rep, v) if isinstance(v, str) else v for v in value for pat, rep in SPELLINGS] if False else value
+                new_list = []
+                for v in value:
+                    if isinstance(v, str):
+                        for pat, rep in SPELLINGS:
+                            v = re.sub(pat, rep, v)
+                    new_list.append(v)
+                if new_list != value:
+                    changes.append(f"{where} {field} spelling fixed")
+                    q[field] = new_list
         options = q.get("o") or []
         for i, opt in enumerate(options):
             new = opt

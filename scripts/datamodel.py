@@ -116,10 +116,9 @@ def build_index(bank):
             by_src[src][stem] = by_src[src].get(stem, 0) + 1
             papers = q.get("papers") or []
             for label in all_labels:
-                # Set totals are the primary source only. Where a question also
-                # appeared is provenance (its papers list), reported per question,
-                # never folded back into a set total.
-                if label == src:
+                # One rule, the same one the app's set page uses: a question belongs
+                # to a label when the label is one of its papers or its own source.
+                if label == src or label in papers:
                     by_paper.setdefault(label, {})
                     by_paper[label][stem] = by_paper[label].get(stem, 0) + 1
 
