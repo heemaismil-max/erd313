@@ -41,7 +41,7 @@
         html += '<div class="tafri-body">';
         d.blocks.forEach(function (b, i) {
           var cls = unread[i] ? ' class="tafri-unread"' : "";
-          if (b.kind === "heading") html += "<h3" + cls + ">" + esc(b.text) + "</h3>";
+          if (b.kind === "heading") html += '<h3 dir="rtl"' + cls + ">" + esc(b.text) + "</h3>";
           else html += "<p" + cls + ">" + esc(b.text) + "</p>";
         });
         html += "</div>";
