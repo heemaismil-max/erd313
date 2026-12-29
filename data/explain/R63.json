@@ -375,11 +375,12 @@
     }
    ],
    "audio": {
-     "file": "R63-s01.mp3",
-     "sha": "5d0f2871ac9d",
-     "durationSeconds": 72.2,
-     "bytes": 577965
-   }
+    "file": "R63-s01.mp3",
+    "sha": "5d0f2871ac9d",
+    "durationSeconds": 72.2,
+    "bytes": 577965
+   },
+   "arabicShare": 1.0
   },
   {
    "title": "العنقودية المائية: تعريفها وأنواعها ونشأتها",
@@ -481,11 +482,12 @@
     }
    ],
    "audio": {
-     "file": "R63-s02.mp3",
-     "sha": "703519c5b07b",
-     "durationSeconds": 88.9,
-     "bytes": 711981
-   }
+    "file": "R63-s02.mp3",
+    "sha": "703519c5b07b",
+    "durationSeconds": 88.9,
+    "bytes": 711981
+   },
+   "arabicShare": 0.994
   },
   {
    "title": "الشكل العياني والمجهري ومضاعفات العنقودية",
@@ -573,11 +575,12 @@
     }
    ],
    "audio": {
-     "file": "R63-s03.mp3",
-     "sha": "afb1c7d43e98",
-     "durationSeconds": 65.7,
-     "bytes": 526509
-   }
+    "file": "R63-s03.mp3",
+    "sha": "afb1c7d43e98",
+    "durationSeconds": 65.7,
+    "bytes": 526509
+   },
+   "arabicShare": 0.9919
   },
   {
    "title": "المقارنة بين العنقودية الكاملة والجزئية",
@@ -601,7 +604,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "الكاملة ثنائية، إما مجموعتين من الأب أو واحدة من كل أب، والجزئية ثلاثية، غالبًا اتنين من الأب وواحدة من الأم.",
+     "text": "الكاملة ثنائية، وليها نمطين: 46,XX من تضاعف حيوان منوي واحد بعد ما المجموعة الأمومية بتضيع، أو 46,XY من تلقيح حيوانين منويين، وفي الحالتين المجموعتين من الأب. والجزئية ثلاثية، غالبًا اتنين من الأب وواحدة من الأم.",
      "page": 4
     },
     {
@@ -670,12 +673,8 @@
      "page": 4
     }
    ],
-   "audio": {
-     "file": "R63-s04.mp3",
-     "sha": "992eb6b980d1",
-     "durationSeconds": 73.6,
-     "bytes": 589101
-   }
+   "audio": null,
+   "arabicShare": 0.9822
   },
   {
    "title": "المجهر في العنقودية الجزئية والكاملة",
@@ -752,11 +751,12 @@
     }
    ],
    "audio": {
-     "file": "R63-s05.mp3",
-     "sha": "1cc537b9eee4",
-     "durationSeconds": 60.7,
-     "bytes": 486189
-   }
+    "file": "R63-s05.mp3",
+    "sha": "1cc537b9eee4",
+    "durationSeconds": 60.7,
+    "bytes": 486189
+   },
+   "arabicShare": 1.0
   },
   {
    "title": "العنقودية الغازية و choriocarcinoma",
@@ -857,11 +857,12 @@
     }
    ],
    "audio": {
-     "file": "R63-s06.mp3",
-     "sha": "bb87b71a847b",
-     "durationSeconds": 77.1,
-     "bytes": 617709
-   }
+    "file": "R63-s06.mp3",
+    "sha": "bb87b71a847b",
+    "durationSeconds": 77.1,
+    "bytes": 617709
+   },
+   "arabicShare": 0.9867
   },
   {
    "title": "انتشار choriocarcinoma ومضاعفاته",
@@ -955,11 +956,12 @@
     }
    ],
    "audio": {
-     "file": "R63-s07.mp3",
-     "sha": "23a3eabb5c09",
-     "durationSeconds": 70.0,
-     "bytes": 560301
-   }
+    "file": "R63-s07.mp3",
+    "sha": "23a3eabb5c09",
+    "durationSeconds": 70.0,
+    "bytes": 560301
+   },
+   "arabicShare": 0.9568
   },
   {
    "title": "المقارنة بين أمراض الأرومة الغاذية",
@@ -1041,11 +1043,12 @@
     }
    ],
    "audio": {
-     "file": "R63-s08.mp3",
-     "sha": "2b3e5788bab9",
-     "durationSeconds": 59.2,
-     "bytes": 474285
-   }
+    "file": "R63-s08.mp3",
+    "sha": "2b3e5788bab9",
+    "durationSeconds": 59.2,
+    "bytes": 474285
+   },
+   "arabicShare": 0.9694
   },
   {
    "title": "النزيف الرحمي غير الطبيعي وأسبابه",
@@ -1128,11 +1131,12 @@
     }
    ],
    "audio": {
-     "file": "R63-s09.mp3",
-     "sha": "28a4c10f7124",
-     "durationSeconds": 66.2,
-     "bytes": 529965
-   }
+    "file": "R63-s09.mp3",
+    "sha": "28a4c10f7124",
+    "durationSeconds": 66.2,
+    "bytes": 529965
+   },
+   "arabicShare": 0.993
   },
   {
    "title": "الأسباب الموضعية والنزيف الخلل الوظيفي",
@@ -1220,11 +1224,12 @@
     }
    ],
    "audio": {
-     "file": "R63-s10.mp3",
-     "sha": "b39cf15c341a",
-     "durationSeconds": 72.3,
-     "bytes": 579309
-   }
+    "file": "R63-s10.mp3",
+    "sha": "b39cf15c341a",
+    "durationSeconds": 72.3,
+    "bytes": 579309
+   },
+   "arabicShare": 0.9926
   },
   {
    "title": "أسباب النزيف الخلل الوظيفي وبطانة الرحم",
@@ -1312,11 +1317,12 @@
     }
    ],
    "audio": {
-     "file": "R63-s11.mp3",
-     "sha": "85dbcab16e3a",
-     "durationSeconds": 68.1,
-     "bytes": 545325
-   }
+    "file": "R63-s11.mp3",
+    "sha": "85dbcab16e3a",
+    "durationSeconds": 68.1,
+    "bytes": 545325
+   },
+   "arabicShare": 1.0
   },
   {
    "title": "ضمور بطانة الرحم والمرجع",
@@ -1404,11 +1410,12 @@
     }
    ],
    "audio": {
-     "file": "R63-s12.mp3",
-     "sha": "e5d56f82a9e2",
-     "durationSeconds": 66.0,
-     "bytes": 528429
-   }
+    "file": "R63-s12.mp3",
+    "sha": "e5d56f82a9e2",
+    "durationSeconds": 66.0,
+    "bytes": 528429
+   },
+   "arabicShare": 0.9926
   }
  ],
  "coverage": {

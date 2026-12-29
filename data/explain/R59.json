@@ -387,7 +387,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "المطلوب منك أربع حاجات: تعرف أنواع الالتهابات اللي بتيجي في الفرج والمهبل وعنق الرحم وبطانة الرحم والأنابيب، وتصنّف أورام الفرج والمهبل وعنق الرحم، وتوصف الشكل العياني والشكل تحت المجهر لسرطان الخلايا الحرشفية في عنق الرحم، وتعرف آثاره.",
+     "text": "المطلوب منك أربع حاجات: تعرف أنواع الالتهابات اللي بتيجي في الفرج والمهبل وعنق الرحم وبطانة الرحم والأنابيب، وتصنّف أورام الفرج والمهبل وعنق الرحم، وتوصف الشكل العياني والشكل تحت المجهر لسرطان الخلايا الحرشفية في عنق الرحم، وتعرف آثاره. والسلايد كاتبة ملاحظة مهمة تحت الأهداف: كل الأشكال في المحاضرة دي داخلة في الامتحان.",
      "page": 1
     },
     {
@@ -463,12 +463,8 @@
      "page": 1
     }
    ],
-   "audio": {
-     "file": "R59-s01.mp3",
-     "sha": "79e401a4d25b",
-     "durationSeconds": 104.0,
-     "bytes": 832749
-   }
+   "audio": null,
+   "arabicShare": 0.9406
   },
   {
    "title": "التهاب عنق الرحم وعلاماته المرضية",
@@ -576,11 +572,12 @@
     }
    ],
    "audio": {
-     "file": "R59-s02.mp3",
-     "sha": "a13b19ba202b",
-     "durationSeconds": 101.2,
-     "bytes": 810285
-   }
+    "file": "R59-s02.mp3",
+    "sha": "a13b19ba202b",
+    "durationSeconds": 101.2,
+    "bytes": 810285
+   },
+   "arabicShare": 0.936
   },
   {
    "title": "التآكل العنقي وأشكاله المرضية",
@@ -676,11 +673,12 @@
     }
    ],
    "audio": {
-     "file": "R59-s03.mp3",
-     "sha": "d2382ddc4aec",
-     "durationSeconds": 88.3,
-     "bytes": 706989
-   }
+    "file": "R59-s03.mp3",
+    "sha": "d2382ddc4aec",
+    "durationSeconds": 88.3,
+    "bytes": 706989
+   },
+   "arabicShare": 0.9837
   },
   {
    "title": "التهاب بطانة الرحم وحمى النفاس",
@@ -794,11 +792,12 @@
     }
    ],
    "audio": {
-     "file": "R59-s04.mp3",
-     "sha": "67690504b18c",
-     "durationSeconds": 96.3,
-     "bytes": 771309
-   }
+    "file": "R59-s04.mp3",
+    "sha": "67690504b18c",
+    "durationSeconds": 96.3,
+    "bytes": 771309
+   },
+   "arabicShare": 0.9333
   },
   {
    "title": "النسيج المرضي لحمى النفاس ومضاعفاتها",
@@ -892,11 +891,12 @@
     }
    ],
    "audio": {
-     "file": "R59-s05.mp3",
-     "sha": "32f6ae8c45c0",
-     "durationSeconds": 82.6,
-     "bytes": 661485
-   }
+    "file": "R59-s05.mp3",
+    "sha": "32f6ae8c45c0",
+    "durationSeconds": 82.6,
+    "bytes": 661485
+   },
+   "arabicShare": 0.9143
   },
   {
    "title": "الالتهاب السيلاني وإصاباته ومضاعفاته",
@@ -996,11 +996,12 @@
     }
    ],
    "audio": {
-     "file": "R59-s06.mp3",
-     "sha": "ce2ffbfab279",
-     "durationSeconds": 81.0,
-     "bytes": 648621
-   }
+    "file": "R59-s06.mp3",
+    "sha": "ce2ffbfab279",
+    "durationSeconds": 81.0,
+    "bytes": 648621
+   },
+   "arabicShare": 0.9706
   },
   {
    "title": "التهاب الأنابيب ومضاعفات الالتهاب المزمن",
@@ -1107,11 +1108,12 @@
     }
    ],
    "audio": {
-     "file": "R59-s07.mp3",
-     "sha": "4528a4e326c1",
-     "durationSeconds": 81.2,
-     "bytes": 650349
-   }
+    "file": "R59-s07.mp3",
+    "sha": "4528a4e326c1",
+    "durationSeconds": 81.2,
+    "bytes": 650349
+   },
+   "arabicShare": 0.9728
   },
   {
    "title": "أورام الفرج الحميدة والورم اللقمي",
@@ -1218,11 +1220,12 @@
     }
    ],
    "audio": {
-     "file": "R59-s08.mp3",
-     "sha": "2323bd10180b",
-     "durationSeconds": 82.4,
-     "bytes": 659565
-   }
+    "file": "R59-s08.mp3",
+    "sha": "2323bd10180b",
+    "durationSeconds": 82.4,
+    "bytes": 659565
+   },
+   "arabicShare": 0.9053
   },
   {
    "title": "أورام الفرج الخبيثة والورم العضلي الجنيني",
@@ -1322,11 +1325,12 @@
     }
    ],
    "audio": {
-     "file": "R59-s09.mp3",
-     "sha": "758222658f76",
-     "durationSeconds": 76.9,
-     "bytes": 615981
-   }
+    "file": "R59-s09.mp3",
+    "sha": "758222658f76",
+    "durationSeconds": 76.9,
+    "bytes": 615981
+   },
+   "arabicShare": 0.9367
   },
   {
    "title": "شكل الورم العنقودي تحت المجهر وأورام المهبل الحميدة",
@@ -1338,7 +1342,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "الورم العضلي المخطط الجنيني تحت المجهر بيدي صورة مميزة: خلايا صغيرة مستديرة، وبعضها شكله زي مضرب التنس.",
+     "text": "الورم العضلي المخطط الجنيني تحت المجهر بيدي صورة مميزة: خلايا صغيرة مستديرة، وبعضها خلية طويلة مستدقة أو ليها ذيل رفيع، ودي اللي بتتسمى strap cells أو tadpole cells.",
      "page": 10
     },
     {
@@ -1425,12 +1429,8 @@
      "page": 10
     }
    ],
-   "audio": {
-     "file": "R59-s10.mp3",
-     "sha": "2b6c72e5626b",
-     "durationSeconds": 78.2,
-     "bytes": 625965
-   }
+   "audio": null,
+   "arabicShare": 0.908
   },
   {
    "title": "التهاب الغدد المهبلية وأورام المهبل الخبيثة",
@@ -1484,7 +1484,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والأورام الخبيثة في المهبل نوعين: ظهارية ونسيج ضام. الظهارية فيها squamous cell carcinoma و clear cell carcinoma، والتانية فيها sarcoma botryoides و leiomyoma.",
+     "text": "والأورام الخبيثة في المهبل نوعين: ظهارية ونسيج ضام. الظهارية فيها squamous cell carcinoma و clear cell carcinoma، والتانية السلايد كاتبة تحتها sarcoma botryoides و leiomyoma، والجزء ده غلط في السلايد نفسها: leiomyoma ورم حميد زي ما اتكتب في الشريحة اللي قبلها، والورم الخبيث من النسيج الضام في المهبل هو leiomyosarcoma. يعني احفظ اللي السلايد كاتبة للامتحان، واعرف إن الصح إن leiomyoma حميد.",
      "page": 11
     },
     {
@@ -1530,12 +1530,8 @@
      "page": 11
     }
    ],
-   "audio": {
-     "file": "R59-s11.mp3",
-     "sha": "c2c8f2204fd2",
-     "durationSeconds": 86.0,
-     "bytes": 688365
-   }
+   "audio": null,
+   "arabicShare": 0.9104
   },
   {
    "title": "أورام عنق الرحم وأسباب سرطان العنق",
@@ -1630,11 +1626,12 @@
     }
    ],
    "audio": {
-     "file": "R59-s12.mp3",
-     "sha": "532050994f00",
-     "durationSeconds": 84.4,
-     "bytes": 675501
-   }
+    "file": "R59-s12.mp3",
+    "sha": "532050994f00",
+    "durationSeconds": 84.4,
+    "bytes": 675501
+   },
+   "arabicShare": 0.9032
   },
   {
    "title": "الشكل العياني والتنسج الورمي داخل الظهارة",
@@ -1741,11 +1738,12 @@
     }
    ],
    "audio": {
-     "file": "R59-s13.mp3",
-     "sha": "9aad53438580",
-     "durationSeconds": 95.4,
-     "bytes": 763629
-   }
+    "file": "R59-s13.mp3",
+    "sha": "9aad53438580",
+    "durationSeconds": 95.4,
+    "bytes": 763629
+   },
+   "arabicShare": 0.908
   },
   {
    "title": "التنسج الورمي والسرطان الدقيق الغزو والغازي",
@@ -1839,11 +1837,12 @@
     }
    ],
    "audio": {
-     "file": "R59-s14.mp3",
-     "sha": "fc495a33d3a6",
-     "durationSeconds": 81.2,
-     "bytes": 649965
-   }
+    "file": "R59-s14.mp3",
+    "sha": "fc495a33d3a6",
+    "durationSeconds": 81.2,
+    "bytes": 649965
+   },
+   "arabicShare": 0.9461
   },
   {
    "title": "سرطان الغدد العنقي ومضاعفات سرطان العنق",
@@ -1949,11 +1948,12 @@
     }
    ],
    "audio": {
-     "file": "R59-s15.mp3",
-     "sha": "6a04481b695a",
-     "durationSeconds": 92.9,
-     "bytes": 743469
-   }
+    "file": "R59-s15.mp3",
+    "sha": "6a04481b695a",
+    "durationSeconds": 92.9,
+    "bytes": 743469
+   },
+   "arabicShare": 0.9837
   }
  ],
  "coverage": {
