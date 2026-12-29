@@ -649,3 +649,6 @@ After:
 - The arithmetic, written out: the files hold 4,558 rows; 4 of those are lecture-notice cards, which are not questions, leaving 4,554; of those 41 are held out (21 source-incomplete, 20 merged prompts), leaving 4,513 practisable. `data/index.csv` carries `entries 4554`, `incomplete 41`, `gradable 4513`, and its per-lecture counts sum to 4,513.
 - Proof for two lectures: L15 holds 85 rows, holds out 2631 and 2634, and its index entry says 83. R61 holds 70 rows, holds out 2915, and its index entry says 69.
 - verified: the header was executed in Node against the real index and its 4,513 compared to the sum of the per-lecture counts — equal. `validate_data.py` clean, regression 0 failed.
+
+### Pass 22 (re-verification, 04:00)
+Every scripted pass and the whole regression suite re-run against the tree as it stands after rounds 11 and 12 and the count change: 15 passes green, 40 regression checks 0 failed, `validate_data.py` no errors. Nothing regressed and nothing new was found, which is the expected result of a pass that exists to catch exactly that.
