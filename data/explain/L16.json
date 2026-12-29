@@ -259,7 +259,7 @@
     {
      "speaker": "teacher",
      "lang": "en",
-     "text": "هجوم مناعي من الجسم على نفسه. immune system بيعتبر خلايا thyroid حاجة غريبة، فبيطلع antibodies ضدها، زي anti TSH receptor antibodies و anti thyroglobulin antibodies.",
+     "text": "هجوم مناعي من الجسم على نفسه. immune system بيعتبر خلايا thyroid حاجة غريبة، فبيطلع antibodies ضدها. والسلايد بتحط من الأمثلة anti TSH receptor antibodies، وده غلط في Hashimoto: anti-TSH receptor هو بتاع Graves. اللي بيتقاس فعلا في Hashimoto هو anti thyroid peroxidase و anti thyroglobulin، ودول اللي بيطلعوا positive. فاحفظ للامتحان إن السلايد ذكرت anti-TSH receptor، واعرف إن الصح anti-TPO و anti-Tg.",
      "page": 1,
      "arabicWords": 16,
      "englishWords": 11,
@@ -268,7 +268,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والنتيجة إن epithelial cells بتتدمر بالتدريج، ومكانها بيتملي lymphocytes و fibrosis. يعني gland بتفضل في مكانها وبنفس الشكل، لكن شغلها بيقل سنة ورا سنة لحد ما تقف.",
+     "text": "والنتيجة إن epithelial cells بتتدمر بالتدريج، ومكانها بيتملي lymphocytes و fibrosis. فالغدة بتتضخم وتبقى صلبة، وشغلها بيقل سنة ورا سنة لحد ما تقف، وفي المراحل المتأخرة ممكن تضمر.",
      "page": 1,
      "arabicWords": 24,
      "englishWords": 5,
@@ -371,13 +371,8 @@
      "page": 1
     }
    ],
-   "audio": {
-    "file": "L16-s02.mp3",
-    "sha": "54673e01b3bc",
-    "durationSeconds": 171.2,
-    "bytes": 1370349
-   },
-   "arabicShare": 0.7668,
+   "audio": null,
+   "arabicShare": 0.7692,
    "estSeconds": 141.3
   },
   {
