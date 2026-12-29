@@ -1,17 +1,5 @@
 {
  "note": "Cumulative queue of sections whose TEXT changed and therefore need recording. The parent records; this file is what they work from. One entry per lecture and section, with the reason. Remove an entry only when the parent confirms the take is in.",
  "updated": "2026-12-29",
- "sections": [
-  {
-   "lecture": "L07",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "reason": "review batch b3 applied: W1 inserted a turn in section 2, W2/K1/K2/K3/K4 changed turn text, W3/W4 changed the two-voice shape; every section's text or shape changed"
-  }
- ]
+ "sections": []
 }
