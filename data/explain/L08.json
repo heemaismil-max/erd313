@@ -39,13 +39,13 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "المحاضرة دي في أمراض الغدة النخامية، وفيها هدفين: إنك تعرف متلازمات النخامية الخلفية، وتوصف ورم القحف البلعومي.",
+     "text": "المحاضرة دي في أمراض الغدة النخامية، وفيها هدفين: إنك تعرف متلازمات pituitary الخلفية، وتوصف craniopharyngioma.",
      "page": 1,
      "lang": "ar"
     },
     {
      "speaker": "teacher",
-     "text": "متلازمات النخامية الخلفية المهمة سريريًا كلها بتدور حوالين الهرمون المانع لإدرار البول، اللي بنسميه ADH، يا إما نقص في إفرازه يا إما زيادة.",
+     "text": "متلازمات pituitary الخلفية المهمة سريريًا كلها بتدور حوالين الهرمون المانع لإدرار البول، اللي بنسميه ADH، يا إما نقص في إفرازه يا إما زيادة.",
      "page": 1,
      "lang": "ar"
     },
@@ -69,7 +69,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "بالظبط، وده اسمه السكري الكاذب المركزي. سببه إن إفراز ADH من النخامية الخلفية غايب أو قليل، فالكلى مش واخدة الأمر إنها ترجّع الماء.",
+     "text": "بالظبط، وده اسمه السكري الكاذب المركزي. سببه إن إفراز ADH من pituitary الخلفية غايب أو قليل، فالكلى مش واخدة الأمر إنها ترجّع الماء.",
      "page": 1,
      "lang": "ar"
     },
@@ -122,12 +122,8 @@
      "page": 1
     }
    ],
-   "audio": {
-    "file": "L08-s01.mp3",
-    "sha": "90bca3f4fd7e",
-    "durationSeconds": 96.4,
-    "bytes": 771885
-   }
+   "audio": null,
+   "arabicShare": 0.9756
   },
   {
    "title": "Nephrogenic diabetes insipidus and SIADH",
@@ -186,7 +182,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "إن كل الطرق دي بتصب في نفس النقطة. الأدوية زي carbamazepine و amitriptyline و morphine، وكمان الـ SSRIs، اللي هي مثبطات إعادة امتصاص serotonin، وإصابة المخ الأولية زي التهاب السحايا والنزيف تحت العنكبوتية، والعدوى زي الالتهاب الرئوي وخراج المخ، والورم الخبيث زي سرطان الرئة صغير الخلايا. كلهم في الآخر بيزوّدوا إفراز vasopressin.",
+     "text": "وفيه نقطة تجمع كل ده: مهما اختلف السبب، النهاية واحدة، إن إفراز vasopressin بيزيد. فال ADH هو المشترك، والسبب هو اللي بيتغير.",
      "page": 2,
      "lang": "ar"
     },
@@ -221,12 +217,8 @@
      "page": 2
     }
    ],
-   "audio": {
-    "file": "L08-s02.mp3",
-    "sha": "1b82c82163e5",
-    "durationSeconds": 118.7,
-    "bytes": 950061
-   }
+   "audio": null,
+   "arabicShare": 0.9615
   },
   {
    "title": "Craniopharyngioma: origin, age distribution and the adamantinomatous type",
@@ -237,7 +229,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "الجزء التاني من المحاضرة هو ورم القحف البلعومي. ورم حميد أصله بقايا كيس راتكه من الأديم الظاهر للفم، ومكانه عادة فوق السرج التركي، وممكن ينزل لتحت ويهد النخامية.",
+     "text": "الجزء التاني من المحاضرة هو craniopharyngioma. ورم حميد أصله بقايا Rathke pouch من الأديم الظاهر للفم، ومكانه عادة فوق السرج التركي، وممكن ينزل لتحت ويهد pituitary.",
      "page": 3,
      "lang": "ar"
     },
@@ -249,13 +241,13 @@
     },
     {
      "speaker": "teacher",
-     "text": "لحد ما يوصل للنخامية ويهدها، وده اللي يفسّر ليه الورم حميد في نسجه لكن خطير في مكانه. وقربه من التصالب البصري وتحت المهاد هو اللي بيعمل أغلب الأعراض.",
+     "text": "لحد ما يوصل للنخامية ويهدها، وده اللي يفسّر ليه الورم حميد في نسجه لكن خطير في مكانه. وقربه من optic chiasm و hypothalamus هو اللي بيعمل أغلب الأعراض.",
      "page": 3,
      "lang": "ar"
     },
     {
      "speaker": "teacher",
-     "text": "وتوزيعه العمري ذو قمتين. قمة في الأطفال من خمسة لخمستاشر سنة، وفيهم هو أشهر سبب لقصور النخامية. وقمة تانية في الكبار فوق خمسة وستين سنة.",
+     "text": "وتوزيعه العمري ذو قمتين. قمة في الأطفال من خمسة لخمستاشر سنة، وفيهم هو أشهر سبب ل hypopituitarism. وقمة تانية في الكبار فوق خمسة وستين سنة.",
      "page": 3,
      "lang": "ar"
     },
@@ -279,7 +271,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "بيشبه المنشوري المينائي بتاع الفك، وده سبب اسمه. بيتكوّن من أعشاش من ظهارة حرشفية مطبقة متقرنة، ومعاها تراص قاعدي للخلايا اللي بيبطّن الكيس، وخلايا نجمية سائبة في المركز.",
+     "text": "بيشبه المنشوري المينائي بتاع الفك، وده سبب اسمه. بيتكوّن من أعشاش من stratified squamous epithelium متقرنة، ومعاها تراص قاعدي للخلايا اللي بيبطّن الكيس، وخلايا نجمية سائبة في المركز.",
      "page": 3,
      "lang": "ar"
     },
@@ -314,12 +306,8 @@
      "page": 3
     }
    ],
-   "audio": {
-    "file": "L08-s03.mp3",
-    "sha": "13bbf60400b3",
-    "durationSeconds": 84.6,
-    "bytes": 677421
-   }
+   "audio": null,
+   "arabicShare": 0.933
   },
   {
    "title": "Microscopy of the adamantinomatous type and the papillary type",
@@ -330,7 +318,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "لو حطيت النوع ده تحت الميكروسكوب، بتلاقي تلات حاجات مع بعض: ظهارة حرشفية مطبقة متقرنة على السطح، وخلايا قاعدية متراصة تحتها، وخلايا سائبة في المركز.",
+     "text": "لو حطيت النوع ده تحت الميكروسكوب، بتلاقي تلات حاجات مع بعض: keratinized stratified squamous epithelium على السطح، وخلايا قاعدية متراصة تحتها، وخلايا سائبة في المركز.",
      "page": 4,
      "lang": "ar"
     },
@@ -407,12 +395,8 @@
      "page": 4
     }
    ],
-   "audio": {
-    "file": "L08-s04.mp3",
-    "sha": "bb581286f881",
-    "durationSeconds": 67.7,
-    "bytes": 541869
-   }
+   "audio": null,
+   "arabicShare": 0.972
   },
   {
    "title": "Clinical effects of craniopharyngioma",
@@ -423,7 +407,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "الحلمات في النوع الحليمي تحت الميكروسكوب: الظهارة الحرشفية المطبقة على السطح، والنواة الليفية الوعائية جواها. والاتنين هما اللي بيميزوا النوع ده عن الأول.",
+     "text": "الحلمات في النوع الحليمي تحت الميكروسكوب: الظهارة الحرشفية المطبقة على السطح، و fibrovascular core جواها. والاتنين هما اللي بيميزوا النوع ده عن الأول.",
      "page": 5,
      "lang": "ar"
     },
@@ -441,7 +425,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "التاني: تأثير على الأعصاب اللي جوه الجيب الكهفي. وأهمها العصب القحفي السادس، فبيحصل شلل في العصب المبعد، والمريض بيلاقي صعوبة في تحريك العين للجنب.",
+     "text": "التاني: تأثير على الأعصاب اللي جوه cavernous sinus. وأهمها العصب القحفي السادس، فبيحصل شلل في العصب المبعد، والمريض بيلاقي صعوبة في تحريك العين للجنب.",
      "page": 5,
      "lang": "ar"
     },
@@ -477,7 +461,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "إن الورم حميد في نسجه لكن خطير في مكانه، لأن مكانه بين التصالب البصري وتحت المهاد والنخامية، وكل عرض من الأربعة بيرجع لمكان واحد من التلاتة دول.",
+     "text": "إن الورم حميد في نسجه لكن خطير في مكانه، لأن مكانه بين optic chiasm و hypothalamus والنخامية، وكل عرض من الأربعة بيرجع لمكان واحد من التلاتة دول.",
      "page": 5,
      "lang": "ar"
     }
@@ -500,12 +484,8 @@
      "page": 5
     }
    ],
-   "audio": {
-    "file": "L08-s05.mp3",
-    "sha": "16f43babb487",
-    "durationSeconds": 77.9,
-    "bytes": 623469
-   }
+   "audio": null,
+   "arabicShare": 0.9588
   }
  ],
  "terms": [
@@ -570,161 +550,161 @@
    "ar": "مرض السكري الكاذب الكلوي المنشأ",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "Syndrome of inappropriate ADH secretion",
    "ar": "متلازمة إفراز الهرمون المضاد لإدرار البول غير الملائم",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "SIADH",
    "ar": "متلازمة إفراز الهرمون المضاد لإدرار البول غير الملائم",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "paraneoplastic syndrome",
    "ar": "متلازمة مصاحبة للورم",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "meningitis",
    "ar": "التهاب السحايا",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "encephalitis",
    "ar": "التهاب الدماغ",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "brain hemorrhage",
    "ar": "نزيف الدماغ",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "Carbamazepine",
    "ar": "كاربابامازيبين",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "vasopressin",
    "ar": "فازوبريسين",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "SSRIs",
-   "ar": "مسببات امتصاص السيروتونين الانتقائية",
+   "ar": "مثبطات إعادة امتصاص السيروتونين الانتقائية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "pneumonia",
    "ar": "التهاب رئوي",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "oliguria",
    "ar": "قلة البول",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "hyponatremia",
    "ar": "نقص صوديوم الدم",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "craniopharyngioma",
    "ar": "ورم القحف البلعومي",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "hypopituitarism",
    "ar": "قصور النخامية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "adamantinomatous craniopharyngioma",
    "ar": "ورم القحف البلعومي المنشوري المينائي",
    "simpleDefinition": "",
    "confidence": "low",
-   "page": 1
+   "page": 3
   },
   {
    "en": "adamantinoma",
    "ar": "الورم المنشوري المينائي",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "squamous epithelium",
    "ar": "ظهارة حرشفية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "papillary craniopharyngioma",
    "ar": "ورم القحف البلعومي الحليمي",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "optic chiasm",
    "ar": "تصالب بصري",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "cavernous sinus",
    "ar": "الجيب الكهفي",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 5
   },
   {
    "en": "abducens nerve palsy",
    "ar": "شلل العصب المبعد",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 5
   },
   {
    "en": "hypothalamic syndrome",
    "ar": "متلازمة تحت المهاد",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 5
   }
  ],
  "warnings": [],
