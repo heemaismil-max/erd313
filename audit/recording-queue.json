@@ -24,7 +24,7 @@
    "sections": [
     1
    ],
-   "reason": "B50 second accuracy audit: the corrected turns and keys are in sections 1"
+   "reason": "B50 Microsoft batch g2: stale against the batch text"
   },
   {
    "lecture": "E38",
@@ -385,36 +385,7 @@
     7,
     8
    ],
-   "reason": "R51 second accuracy audit: the corrected turns and keys are in sections 7, 8"
-  },
-  {
-   "lecture": "R52",
-   "sections": [
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    11
-   ],
-   "reason": "article-prefix pass: the Arabic article was taken off the English terms"
-  },
-  {
-   "lecture": "R53",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-   ],
-   "reason": "article-prefix pass: the Arabic article was taken off the English terms"
+   "reason": "R51 Microsoft batch g2: stale against the batch text"
   },
   {
    "lecture": "R54",
