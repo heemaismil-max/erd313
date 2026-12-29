@@ -149,7 +149,12 @@
      "page": 2
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L13-s01.mp3",
+    "sha": "3ecbecf422ee",
+    "durationSeconds": 158.7,
+    "bytes": 635085
+   },
    "arabicShare": 0.9124,
    "arabicMeasure": {
     "spokenWords": 356,
@@ -269,7 +274,12 @@
      "page": 4
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L13-s02.mp3",
+    "sha": "c1949a8c9716",
+    "durationSeconds": 162.5,
+    "bytes": 650637
+   },
    "arabicShare": 0.9205,
    "arabicMeasure": {
     "spokenWords": 349,
@@ -376,7 +386,12 @@
      "page": 4
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L13-s03.mp3",
+    "sha": "3bdb22147412",
+    "durationSeconds": 148.3,
+    "bytes": 593517
+   },
    "arabicShare": 0.9529,
    "arabicMeasure": {
     "spokenWords": 311,
@@ -478,7 +493,12 @@
      "page": 5
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L13-s04.mp3",
+    "sha": "7cf97935893c",
+    "durationSeconds": 123.9,
+    "bytes": 496077
+   },
    "arabicShare": 0.8866,
    "arabicMeasure": {
     "spokenWords": 266,
@@ -586,7 +606,12 @@
      "page": 6
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L13-s05.mp3",
+    "sha": "739b85f83d93",
+    "durationSeconds": 149.0,
+    "bytes": 596589
+   },
    "arabicShare": 0.9458,
    "arabicMeasure": {
     "spokenWords": 315,
@@ -694,7 +719,12 @@
      "page": 7
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L13-s06.mp3",
+    "sha": "592d14167b40",
+    "durationSeconds": 152.8,
+    "bytes": 611661
+   },
    "arabicShare": 0.9038,
    "arabicMeasure": {
     "spokenWords": 310,
@@ -808,7 +838,12 @@
      "page": 8
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L13-s07.mp3",
+    "sha": "fa1d8723dcff",
+    "durationSeconds": 147.8,
+    "bytes": 591693
+   },
    "arabicShare": 0.919,
    "arabicMeasure": {
     "spokenWords": 307,
@@ -916,7 +951,12 @@
      "page": 9
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L13-s08.mp3",
+    "sha": "4cc75de9689f",
+    "durationSeconds": 141.2,
+    "bytes": 565485
+   },
    "arabicShare": 0.9055,
    "arabicMeasure": {
     "spokenWords": 292,
@@ -1030,7 +1070,12 @@
      "page": 10
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L13-s09.mp3",
+    "sha": "6e315b6e9a51",
+    "durationSeconds": 157.1,
+    "bytes": 628653
+   },
    "arabicShare": 0.9724,
    "arabicMeasure": {
     "spokenWords": 325,

@@ -97,7 +97,12 @@
      "page": 1
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L11-s01.mp3",
+    "sha": "0e0180b2784a",
+    "durationSeconds": 50.0,
+    "bytes": 200397
+   },
    "blocks": [],
    "arabicShare": 0.8817
   },
@@ -175,7 +180,12 @@
      "page": 2
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L11-s02.mp3",
+    "sha": "8bcbee51ec9c",
+    "durationSeconds": 53.4,
+    "bytes": 214125
+   },
    "blocks": [],
    "arabicShare": 0.8119
   },
@@ -283,7 +293,12 @@
      "page": 3
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L11-s03.mp3",
+    "sha": "c10b4c725e25",
+    "durationSeconds": 110.9,
+    "bytes": 444141
+   },
    "blocks": [],
    "arabicShare": 0.7175
   },
@@ -355,7 +370,12 @@
      "page": 4
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L11-s04.mp3",
+    "sha": "3fdd8484676a",
+    "durationSeconds": 45.5,
+    "bytes": 182541
+   },
    "blocks": [],
    "arabicShare": 0.7614
   },
@@ -457,7 +477,12 @@
      "page": 5
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L11-s05.mp3",
+    "sha": "e07dc1fd654e",
+    "durationSeconds": 69.4,
+    "bytes": 277869
+   },
    "blocks": [],
    "arabicShare": 0.7597
   },
@@ -534,7 +559,12 @@
      "page": 6
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L11-s06.mp3",
+    "sha": "18040c93827b",
+    "durationSeconds": 70.3,
+    "bytes": 281613
+   },
    "blocks": [],
    "arabicShare": 0.771
   },
@@ -599,7 +629,12 @@
      "page": 7
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L11-s07.mp3",
+    "sha": "8969f6750431",
+    "durationSeconds": 48.9,
+    "bytes": 196077
+   },
    "blocks": [],
    "arabicShare": 0.7158
   },
@@ -658,7 +693,12 @@
      "page": 8
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L11-s08.mp3",
+    "sha": "19ece398874b",
+    "durationSeconds": 48.5,
+    "bytes": 194541
+   },
    "blocks": [],
    "arabicShare": 0.8265
   }

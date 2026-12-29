@@ -99,9 +99,9 @@
    ],
    "audio": {
     "file": "L12-s01.mp3",
-    "sha": "a45e784a3531",
-    "durationSeconds": 82.3,
-    "bytes": 329613
+    "sha": "ba0694009758",
+    "durationSeconds": 81.7,
+    "bytes": 327117
    },
    "arabicShare": 0.8671
   },
@@ -179,7 +179,12 @@
      "page": 2
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L12-s02.mp3",
+    "sha": "a355c95c4134",
+    "durationSeconds": 91.0,
+    "bytes": 364557
+   },
    "arabicShare": 0.9017
   },
   {
@@ -259,9 +264,9 @@
    ],
    "audio": {
     "file": "L12-s03.mp3",
-    "sha": "f6a824acb042",
-    "durationSeconds": 116.9,
-    "bytes": 936045
+    "sha": "5841efbbebc7",
+    "durationSeconds": 118.7,
+    "bytes": 475341
    },
    "arabicShare": 0.9782
   },
@@ -334,9 +339,9 @@
    ],
    "audio": {
     "file": "L12-s04.mp3",
-    "sha": "0ef86a8cba3e",
-    "durationSeconds": 85.1,
-    "bytes": 681069
+    "sha": "9d0ee88b6108",
+    "durationSeconds": 85.5,
+    "bytes": 342381
    },
    "arabicShare": 0.8935
   },
@@ -414,7 +419,12 @@
      "page": 5
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L12-s05.mp3",
+    "sha": "d4d5019f1040",
+    "durationSeconds": 82.5,
+    "bytes": 330573
+   },
    "arabicShare": 0.882
   },
   {
@@ -523,9 +533,9 @@
    ],
    "audio": {
     "file": "L12-s06.mp3",
-    "sha": "c8218f5cbaee",
-    "durationSeconds": 125.0,
-    "bytes": 1000941
+    "sha": "bef23d619c18",
+    "durationSeconds": 135.0,
+    "bytes": 540621
    },
    "arabicShare": 0.9805
   },
@@ -640,7 +650,12 @@
      "page": 8
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L12-s07.mp3",
+    "sha": "14937a64f028",
+    "durationSeconds": 127.7,
+    "bytes": 511245
+   },
    "arabicShare": 0.8996
   },
   {
@@ -762,9 +777,9 @@
    ],
    "audio": {
     "file": "L12-s08.mp3",
-    "sha": "17b824cf9d13",
-    "durationSeconds": 131.4,
-    "bytes": 525933
+    "sha": "e51f1c6d5bf1",
+    "durationSeconds": 138.5,
+    "bytes": 554349
    },
    "arabicShare": 0.8889
   },
@@ -818,9 +833,9 @@
    ],
    "audio": {
     "file": "L12-s09.mp3",
-    "sha": "df91dfc69817",
-    "durationSeconds": 28.3,
-    "bytes": 227181
+    "sha": "131cd1ad2a12",
+    "durationSeconds": 34.0,
+    "bytes": 136461
    },
    "arabicShare": 0.9322
   }

@@ -20,21 +20,6 @@
    "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted; plus the article-prefix pass"
   },
   {
-   "lecture": "B46",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-   ],
-   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted; plus the warnings-page sweep (build talk removed from the narration); plus the article-prefix pass"
-  },
-  {
    "lecture": "B50",
    "sections": [
     1
@@ -109,38 +94,7 @@
    "sections": [
     5
    ],
-   "reason": "L10 accuracy audit: the corrected turns are in sections 5, so those takes are stale"
-  },
-  {
-   "lecture": "L11",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-   ],
-   "reason": "L11 frozen: review items W1/W2/K1/K2/K3 applied and the whole lecture rewritten as two voices with the Arabic share lifted; the old eight takes no longer match the text, so the audio was detached until it is re-recorded"
-  },
-  {
-   "lecture": "L12",
-   "sections": [
-    2,
-    5,
-    7
-   ],
-   "reason": "L12 frozen: sexual function added to the functions list, the cabbage and cauliflower goitrogen mechanism added, the cold-intolerance repeat replaced by one closing summary, and section 7 no longer jumps back to slide 7 at the end"
-  },
-  {
-   "lecture": "L13",
-   "sections": [
-    1,
-    7
-   ],
-   "reason": "L13 frozen: the article is off the English terms in sections 1 and 7 (وال intracellular, وال extracellular, وال calcitonin)"
+   "reason": "L10 Microsoft batch: sections stale against the batch text, held for a re-take"
   },
   {
    "lecture": "L15",
@@ -428,23 +382,6 @@
    "reason": "article-prefix pass: the Arabic article was taken off the English terms"
   },
   {
-   "lecture": "P48",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11
-   ],
-   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted; plus the article-prefix pass"
-  },
-  {
    "lecture": "R34",
    "sections": [
     1,
@@ -572,38 +509,6 @@
     3
    ],
    "reason": "R45 second accuracy audit: the corrected turns and keys are in sections 3"
-  },
-  {
-   "lecture": "R47",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-   ],
-   "reason": "build-talk sweep: turns that told the student a note was recorded on the warnings page were rewritten to say the substance instead; plus the article-prefix pass"
-  },
-  {
-   "lecture": "R48",
-   "sections": [
-    2,
-    3,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    13,
-    14
-   ],
-   "reason": "article-prefix pass: the Arabic article was taken off the English terms"
   },
   {
    "lecture": "R51",
