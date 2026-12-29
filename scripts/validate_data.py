@@ -294,6 +294,14 @@ def main(argv):
         elif _deck.group(1) != _head.group(1):
             errors.append(f"lecture header counts {_head.group(1)}.length but the deck counts {_deck.group(1)}.length")
 
+    # generated artifacts must match the data they are generated from
+    _cov_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "coverage.json")
+    if os.path.exists(_cov_path):
+        _cov = json.load(open(_cov_path, encoding="utf-8"))
+        _ar_now = sum(1 for _stem in bank for _q in bank[_stem].get("questions", []) if isinstance(_q, dict) and str(_q.get("ar") or "").strip())
+        if _cov.get("totals", {}).get("withArabic") != _ar_now:
+            errors.append(f"coverage.json is stale: it says {_cov.get('totals', {}).get('withArabic')} with Arabic, the data has {_ar_now} (run scripts/build_index.py)")
+
     if not quiet:
         print(f"  recordings         {_pointers} pointers, every sha matching its file")
         print(f"  cross-references   {_refs} dupOf/simOf pointers, {_missing_refs} missing")
