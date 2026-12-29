@@ -266,7 +266,7 @@
    ]
   },
   "E38": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -285,68 +285,79 @@
     {
      "section": 1,
      "file": "E38-s01.mp3",
-     "sha": "d22f6843e6bf",
-     "durationSeconds": 58.4
+     "sha": "d44ad4812746",
+     "durationSeconds": 53.2,
+     "bytes": 213261
     },
     {
      "section": 2,
      "file": "E38-s02.mp3",
-     "sha": "94501804ff49",
-     "durationSeconds": 63.8
+     "sha": "dfc5d37c1cb2",
+     "durationSeconds": 63.9,
+     "bytes": 255981
     },
     {
      "section": 3,
      "file": "E38-s03.mp3",
-     "sha": "18084c0744a7",
-     "durationSeconds": 107.2
+     "sha": "6645bb884846",
+     "durationSeconds": 112.0,
+     "bytes": 448269
     },
     {
      "section": 4,
      "file": "E38-s04.mp3",
-     "sha": "cef972dfc9c4",
-     "durationSeconds": 115.3
+     "sha": "1225c4a9c1c8",
+     "durationSeconds": 125.7,
+     "bytes": 503181
     },
     {
      "section": 5,
      "file": "E38-s05.mp3",
-     "sha": "d74a66354d3d",
-     "durationSeconds": 76.7
+     "sha": "c5067a778fbb",
+     "durationSeconds": 77.8,
+     "bytes": 311661
     },
     {
      "section": 6,
      "file": "E38-s06.mp3",
-     "sha": "3bb5335c55a0",
-     "durationSeconds": 133.5
+     "sha": "fb6ed8a41cef",
+     "durationSeconds": 143.0,
+     "bytes": 572301
     },
     {
      "section": 7,
      "file": "E38-s07.mp3",
-     "sha": "3174165062e6",
-     "durationSeconds": 138.6
+     "sha": "3e8f5fc4502b",
+     "durationSeconds": 143.4,
+     "bytes": 573933
     },
     {
      "section": 8,
      "file": "E38-s08.mp3",
-     "sha": "dd2df3f93398",
-     "durationSeconds": 105.4
+     "sha": "838642b44548",
+     "durationSeconds": 111.5,
+     "bytes": 446541
     },
     {
      "section": 9,
      "file": "E38-s09.mp3",
-     "sha": "319e1f116f55",
-     "durationSeconds": 99.2
+     "sha": "9b98d1de363b",
+     "durationSeconds": 102.3,
+     "bytes": 409581
     },
     {
      "section": 10,
      "file": "E38-s10.mp3",
-     "sha": "e19f7822851c",
-     "durationSeconds": 106.8
+     "sha": "6bcfa199ecf2",
+     "durationSeconds": 116.6,
+     "bytes": 466701
     },
     {
      "section": 11,
      "file": "E38-s11.mp3",
-     "sha": "86682485ba16",
-     "durationSeconds": 41.8
+     "sha": "fcf37975acab",
+     "durationSeconds": 40.9,
+     "bytes": 164013
     }
    ]
   },
