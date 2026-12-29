@@ -678,3 +678,11 @@ Ran against `python3 -m http.server` serving the working copy. 11 checklist line
 - L07:1014 "True or false: a pituitary adenoma is usually a benign tumour." Key: True. Clicking True gives that option `opt is-right` and dims the other; clicking False gives it `opt is-wrong` and the panel reads "Not quite". A correct answer marks correct, a wrong one marks wrong.
 - For this item the app renders A False, B True, the reverse of the stored order [True, False]. Grading follows the option content, so the right answer still gets the mark; only the displayed order differs. Left as is.
 - L04:1216 "Which gland can be classified as an endocrine and an exocrine gland" Key: index 0, Pancreas. Options render in stored order: A Pancreas, B Both b and d, C Pituitary, D Thyroid, E Parathyroid. Clicking A Pancreas gives `opt is-right` and dims the rest. The right letter gets the mark with the stored order intact.
+
+## 13. Known limitation: offline audio is keyed on byte size
+
+The player asks for a recording as `data/explain/audio/<file>?h=<bytes>`, where `h` is the recording's own size in bytes taken from the explain entry's `audio.bytes` (ExplainTab, both builders; `ke()` reads `bytes`, with `pe()` as a fallback that never fires today because all 674 audio objects carry a positive `bytes`). The service worker's audio branch keys its cache on that whole URL (`cache.match(e.request, {ignoreVary:true})`, and `downloadAudio` stores under `url.href`), so a re-recorded file whose size changes gets a new URL and an empty slot. Playback that was never downloaded always goes to the network. Old entries are only space, never a wrong answer, and `evictOldest` clears them when storage is tight.
+
+The hole: a re-recording that comes out with exactly the same byte count as the file it replaces keeps the same URL, so a downloaded copy would be served stale until evicted. Decided on 2026-12-29 with the publisher: keep the size key for this release, because the 674 recordings are final, a same-size re-record is the only way it bites, and rewriting every audio object to carry a content hash is more risk than the hole is worth now.
+
+Fix if it ever bites: key the URL on something that changes with every take - a content hash in the file name, or a hash field on the audio object used by `ke()` instead of `bytes`.
