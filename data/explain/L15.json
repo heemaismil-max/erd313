@@ -41,70 +41,88 @@
    ],
    "turns": [
     {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "يعني إيه goitre بالظبط؟",
+     "page": 1
+    },
+    {
      "speaker": "teacher",
-     "text": "بص يا سيدي، goitre هي مجرد تضخم في thyroid gland ، ركز إننا بنستبعد inflammation و neoplasm عشان نحدد إننا في منطقة non-toxic. الفكرة إن الغدة بتكبر ك compensatory mechanism عشان تحاول تحافظ على euthyroid state ، وده سؤال امتحان عشان تفرق بينها وبين malignancy.",
-     "page": 1,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "goitre هي مجرد تضخم في thyroid gland، وبنستبعد عنها inflammation و neoplasm عشان نبقى في منطقة non-toxic. الغدة بتكبر ك compensatory mechanism عشان تعوّض نقص معين.",
+     "page": 1
     },
     {
      "speaker": "student",
-     "text": "بالظبط، كبرت عشان ت compensate نقص معين. أنواعها بتتقسم حسب pathology ل diffuse و multinodular. خلي بالك، الفرق بينهم مش بس في الشكل، ده كمان في clinical course و risk بتاع transformation ل toxic state ، وده اللي بنركز عليه في history.",
-     "page": 1,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "وأنواعها بتتقسم إزاي؟",
+     "page": 1
     },
     {
      "speaker": "teacher",
-     "text": "مقسمة لنوعين أساسيين. simple goitre وتكون non-toxic ، و toxic goitre اللي ممكن تكون primary وتتعرف باسم Graves disease ، أو secondary وتتعرف باسم toxic nodular goitre.",
-     "page": 1,
-     "lang": "en"
+     "lang": "ar",
+     "text": "حسب pathology ل diffuse و multinodular، والفرق بينهم مش بس في الشكل، ده كمان في clinical course وفي risk transformation.",
+     "page": 1
     },
     {
      "speaker": "student",
-     "text": "simple goitre هي تضخم غير ورمي وغير التهابي، والسبب الأساسي هو iodine deficiency. الفكرة إن الغدة بتحاول ت trap أي ذرة يود موجودة، فبيحصل hypertrophy لل follicular cells. الامتحان بيحب يسألك ليه الغدة بتكبر رغم إن hormone level في الأول بيكون normal.",
-     "page": 1,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "و simple goitre هي إيه؟",
+     "page": 1
     },
     {
      "speaker": "teacher",
-     "text": "بالظبط، iodine deficiency سواء absolute أو relative بيخلي الغدة مش عارفة تصنع T3 و T4. في puberty أو pregnancy ، demand بيزيد فجأة، وده relative deficiency. الغلطة اللي الطلبة بتقع فيها هي نسيان إن physiological demand ده ممكن يخلي الغدة تكبر مؤقتاً ك adaptive response.",
-     "page": 1,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "تضخم غير ورمي وغير التهابي، والسبب الأساسي iodine deficiency. الغدة بتحاول ت trap أي ذرة يود موجودة، فبيحصل hypertrophy لل follicular cells.",
+     "page": 1
     },
     {
      "speaker": "student",
-     "text": "الميكانزم ده هو feedback loop بتاع HPT axis. لما thyroid hormones تقل، pituitary بتفهم إن فيه نقص، فبتطلع TSH بزيادة. TSH ده مش بس بيحفز iodine uptake ، ده كمان بيعمل trophic effect على thyroid cells ، وده اللي بيخلي الغدة تكبر وتتضخم مع الوقت.",
-     "page": 1,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "وإزاي iodine deficiency يعمل كده؟",
+     "page": 1
     },
     {
      "speaker": "teacher",
-     "text": "زي ما وضحت، TSH بيعمل hyperplasia و hypertrophy. الغلطة هنا إن الطلبة بتفتكر إن الغدة بتكبر عشان TSH نفسه هو اللي بيعمل goitre ، الحقيقة هو محفز لنمو الخلايا عشان تعوض النقص. ده pathognomonic mechanism اللي بيفسر ليه TSH بيكون high و T3 and T4 بيكونوا low أو low-normal.",
-     "page": 1,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "سواء absolute أو relative، الغدة مش بتعرف تصنع T3 و T4. وفي puberty أو pregnancy demand بيزيد فجأة، وده relative deficiency.",
+     "page": 1
     },
     {
      "speaker": "student",
-     "text": "طبعاً، بنقسمها ل diffuse colloid goiter في البداية، وبعدين ممكن تتحول ل multinodular goiter مع الوقت. التقسيمة دي مهمة جداً لأن clinical presentation بيختلف، و complication زي pressure symptoms بتظهر أكتر في multinodular.",
-     "page": 1,
-     "lang": "en"
+     "lang": "ar",
+     "text": "و TSH بيدخل في الحكاية إزاي؟",
+     "page": 1
     },
     {
      "speaker": "teacher",
-     "text": "diffuse colloid goiter هي المرحلة الأولى. لو لحقنا المريض وعوضنا iodine ، الغدة بتعمل involution و colloid اللي اتجمع ده بيقل و follicles بترجع لحجمها. الامتحان بيحب يربط بين iodine intake و histological appearance ، فخلي بالك من stage دي.",
-     "page": 1,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "ده feedback loop بتاع HPT axis. لما thyroid hormones تقل، pituitary بتفهم إن فيه نقص فبتطلع TSH بزيادة، و TSH مش بس بيحفز iodine uptake، ده كمان بيعمل trophic effect و hyperplasia و hypertrophy. والغلطة إن الطلبة بتفتكر إن TSH نفسه هو اللي بيعمل goitre، والحقيقة إنه محفز لنمو الخلايا عشان تعوّض النقص.",
+     "page": 1
     },
     {
      "speaker": "student",
-     "text": "gross appearance بيكون الغدة متضخمة بشكل uniform وناعمة. تحت microscope ، بتشوف follicles واسعة ومليانة colloid و epithelium بيكون flattened. ده بيحصل نتيجة over-distension بال colloid ، وده الفرق الجوهري اللي بنشوفه عشان نشخص simple diffuse goiter ونفرقها عن toxic.",
-     "page": 1,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "و diffuse colloid goiter بيبدأ إمتى؟",
+     "page": 1
     },
     {
      "speaker": "teacher",
-     "text": "بالعين المجردة gross بتكون diffuse symmetrical enlargement يعني الغدة متضخمة بالتساوي من الناحيتين، ومقطعها cut section بيكون brownish مع وجود cystic spaces مليانة مادة gelatinous colloid material.",
-     "page": 1,
-     "lang": "en"
+     "lang": "ar",
+     "text": "هي المرحلة الأولى. ولو لحقنا المريض وعوضنا iodine، الغدة بتعمل involution و follicles بتتمدد بال colloid اللي بيزيد، و epithelium بيبقى flattened، وده اللي بيعمل الشكل المميز لل diffuse colloid goitre.",
+     "page": 1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وشكلها بالعين المجردة وتحت الميكروسكوب؟",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "gross بتكون diffuse symmetrical enlargement، يعني متضخمة بالتساوي من الناحيتين، ومقطعها cut section brownish مع cystic spaces مليانة مادة gelatinous. وتحت الميكروسكوب follicles واسعة ومليانة colloid و epithelium flattened نتيجة over-distension.",
+     "page": 1
     }
    ],
    "keyPoints": [
@@ -126,12 +144,8 @@
     }
    ],
    "blocks": [],
-   "audio": {
-    "file": "L15-s01.mp3",
-    "sha": "c6ec39f9eb97",
-    "durationSeconds": 206.6,
-    "bytes": 826893
-   }
+   "audio": null,
+   "arabicShare": 0.6975
   },
   {
    "title": "Nodular Colloid Goitre and Hyperthyroidism",
@@ -141,81 +155,81 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "نكمل كلامنا تحت الميكروسكوب microscopic لل diffuse colloid goiter هنلاقي فيها markedly enlarged variable sized follicles distended with deeply stained colloid وتكون متبطنة ب flat epithelium.",
-     "page": 2,
-     "lang": "en"
+     "lang": "ar",
+     "text": "نكمل microscopic لل diffuse colloid goiter: follicles كبيرة ومختلفة الحجم، متمددة ب colloid متصبغ غامق، ومتبطنة ب flat epithelium.",
+     "page": 2
     },
     {
      "speaker": "student",
-     "text": "ده النوع الأول من التضخم البسيط الغدة الدرقية، إمال النوع التاني الخطير من simple goitre اللي بيظهر عند المرضى عادة اسمه إيه يا شباب عشان نبقى فاهمين الفرق كويس؟ ركزوا معايا، simple goitre كان diffuse ، لكن النوع التاني ده بيقلب معانا ب nodular pattern وده اللي بيخلينا نقلق من malignancy أو toxic changes ، فالميكانيزم هنا بيتحول من مجرد استجابة ل TSH لعملية نمو عشوائي في الغدة، وده سؤال امتحانات مشهور عشان تفرقوا في clinical picture بين diffuse و nodular.",
-     "page": 2,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "وبعد كده بيتحول لإيه؟",
+     "page": 2
     },
     {
      "speaker": "teacher",
-     "text": "النوع التاني هو nodular colloid goiter أو multinodular goiter وده مرض مزمن بيحصل بسبب دورات hyperplasia و involution نتيجة تكرار نقص اليود وتصحيحه، الميكانيزم هنا هو uneven response في follicles ، حتة تكبر وحتة لا، فبيحصل encapsulation ب fibrous bands. سريرياً، المريض بيجي ب neck swelling غير منتظم، وده بيخدعنا في physical examination ويخلينا نشك في thyroid neoplasm ، والخطأ الشائع هنا إن الطالب يفتكرها دايماً toxic ، وهي غالباً بتكون euthyroid في البداية.",
-     "page": 2,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "النوع التاني هو nodular colloid goiter أو multinodular goiter، وده مرض مزمن بيحصل بسبب دورات hyperplasia و involution نتيجة تكرار نقص اليود وتصحيحه، والميكانيزم هنا uneven response بين فصوص الغدة.",
+     "page": 2
     },
     {
      "speaker": "student",
-     "text": "بص يا سيدي، بالعين المجردة الغدة بتبقى enlarged و multinodular ، و cut section بيبين cysts مليانة colloid براق، ده hallmark بتاعها. تحت الميكروسكوب، الحويصلات بتبقى مختلفة الأحجام، فيه follicles كبيرة جداً مليانة colloid وفيه مناطق تانية ضامرة. الربط هنا إن fibrous septa هي اللي بتعمل nodules اللي بنحسها بالإيد، والامتحان بيحب يسألك عن gross appearance عشان تفرقها عن adenoma اللي بتكون single و encapsulated.",
-     "page": 2,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "وشكلها بالعين المجردة؟",
+     "page": 2
     },
     {
      "speaker": "teacher",
-     "text": "بالعين المجردة بتكون asymmetrical enlargement مش متساوية، والسطح الخارجي فيه nodules بأحجام مختلفة بينهم fibrous tissue. ومقطعها cut section تلاقي nodules بعضها firm greyish pink والبعض تاني gelatinous cystic و brownish ، وممكن نلاقي مناطق فيها hemorrhage وتكلسات calcifications.",
-     "page": 2,
-     "lang": "en"
+     "lang": "ar",
+     "text": "asymmetrical enlargement، مش متساوية، والسطح الخارجي فيه nodules بأحجام مختلفة بينهم fibrous tissue، ومقطعها cut section nodules بعضها firm greyish pink، وفيه cysts مليانة colloid براق، وده hallmark بتاعها.",
+     "page": 2
     },
     {
      "speaker": "student",
-     "text": "تحت الميكروسكوب، بنشوف follicles متبطنة ب flattened epithelium نتيجة ضغط colloid المتراكم، وده دليل على involution. بنشوف كمان مناطق فيها hemorrhage أو calcification بسبب chronic nature. الميكانيزم هنا هو focal ischemia اللي بيحصل جوه nodules الكبيرة. الطالب بيغلط ويفتكر epithelium نشيط، لكن الحقيقة إن colloid الكتير ده بيضغط على الخلايا ويخليها خاملة، وده نقطة جوهرية في histopathology.",
-     "page": 2,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "وتحت الميكروسكوب؟",
+     "page": 2
     },
     {
      "speaker": "teacher",
-     "text": "بنلاقي multiple nodules مفصولة ب fibrous tissue ، و follicles بأحجام مختلفة بعضها مليان colloid والتانية متبطنة ب tall columnar cells وفيها colloid قليل.",
-     "page": 2,
-     "lang": "en"
+     "lang": "ar",
+     "text": "multiple nodules مفصولة ب fibrous tissue، و follicles بأحجام مختلفة، بعضها مليان colloid والتانية متبطنة ب tall columnar cells وفيها colloid قليل، وفيه مناطق hemorrhage أو calcification بسبب chronic nodularity.",
+     "page": 2
     },
     {
      "speaker": "student",
-     "text": "المضاعفات هنا مش بس شكل، دي ممكن تعمل pressure symptoms ، يعني المريض يشتكي من dysphagia أو dyspnea لو goiter نزلت retrosternal. الأخطر بقى هو secondary thyrotoxicosis لو واحدة من nodules بدأت تفرز هرمون لوحدها بعيد عن TSH control. دي نقطة امتحان مهمة: Plummer's disease بيجي من MNG. لازم نتدخل جراحياً لو فيه suspicion of malignancy أو لو airway بقت compromised ، وده الفرق الجوهري بين المتابعة والقرار الجراحي.",
-     "page": 2,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "والمضاعفات؟",
+     "page": 2
     },
     {
      "speaker": "teacher",
-     "text": "بسبب حجمها الكبير بتعمل pressure symptoms. بتضغط على trachea وتعمل dyspnea ، وعلى esophagus وتعمل dysphagia ، وتضغط على neck veins وتعمل congestion في الرأس، وعلى recurrent laryngeal nerve وتعمل hoarseness of voice. غير طبعا المشكلتين التانيين وهما cosmetic deformity وانها تتحول ل secondary toxic goiter.",
-     "page": 2,
-     "lang": "en"
+     "lang": "ar",
+     "text": "بسبب حجمها الكبير بتعمل pressure symptoms: بتضغط على trachea فتعمل dyspnea، وعلى esophagus فتعمل dysphagia، وعلى neck veins فتعمل congestion في الرأس، وعلى recurrent laryngeal nerve. والأخطر secondary thyrotoxicosis لو واحدة من nodules بقت hyperfunctioning.",
+     "page": 2
     },
     {
      "speaker": "student",
-     "text": "ننتقل لل hyperthyroidism ، وده عكس goiter اللي لسه قايلينه. هنا الغدة مش بس متضخمة، دي بقت hyperfunctioning. الميكانيزم هو زيادة T3 و T4 اللي بيعملوا metabolic storm في الجسم. بنربط ده بال simple goitre إن MNG ممكن يقلب ب toxic state. في الامتحان، لازم تفرق بين primary hyperthyroidism و secondary ، والخطأ الشائع إن الطالب يربط hyperthyroidism دايماً بوجود تضخم كبير، مع إن الغدة ممكن تكون صغيرة في Graves' disease.",
-     "page": 2,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "ننتقل لل hyperthyroidism؟",
+     "page": 2
     },
     {
      "speaker": "teacher",
-     "text": "هو hyperfunction مستمر مع زيادة في free T3 و T4 ، وده بيعمل hypermetabolic state. الميكانيزم هو زيادة sympathetic activity ، فالمريض تلاقيه عنده tachycardia ، tremors ، و heat intolerance. سريرياً، المريض بيفقد وزن رغم شهيته المفتوحة لأن basal metabolic rate عالي جداً. ده بيأثر على cardiac output وممكن يدخل المريض في atrial fibrillation. الامتحان بيركز على clinical presentation ، والخطأ الشائع إن الطالب ينسى sympathetic overactivity كسبب للأعراض.",
-     "page": 2,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "هو hyperfunction مستمر مع زيادة في free T3 و T4، وده بيعمل hypermetabolic state، والميكانيزم زيادة sympathetic activity، فالمريض عنده tachycardia و tremors و heat intolerance.",
+     "page": 2
     },
     {
      "speaker": "student",
-     "text": "أسباب hyperthyroidism كتير، أشهرها Graves' disease وده autoimmune ، أو toxic multinodular goiter اللي لسه شارحينه، أو toxic adenoma. الميكانيزم في Graves هو TSH receptor antibodies اللي بتعمل stimulation مستمر للغدة. المريض بيجي ب palpitations و weight loss ، وده بيخلينا نطلب TSH و free T4 فوراً. الامتحان بيحب يربط بين etiology و physical signs زي exophthalmos في Graves ، والخطأ الشائع هو عدم التمييز بين أسباب hyperthyroidism المختلفة.",
-     "page": 2,
-     "lang": "en"
+     "lang": "ar",
+     "text": "وأسبابه؟",
+     "page": 2
     },
     {
      "speaker": "teacher",
-     "text": "خمس أسباب أساسية: Graves disease كأول نوع وأهمهم، وتاني نوع toxic nodular goiter ، وتالت نوع toxic thyroid adenoma ، ورابع نوع thyroiditis لما يحصل spilling للهرمونات المتخزنة، وخامس نوع هو TSH-secreting pituitary tumors.",
-     "page": 2,
-     "lang": "en"
+     "lang": "ar",
+     "text": "خمس أسباب أساسية: Graves disease كأول نوع وأهمهم، وتاني toxic nodular goiter، وتالت toxic thyroid adenoma، ورابع thyroiditis لما يحصل spilling للهرمونات المتخزنة، وخامس الأسباب الخارجية زي iodine الزيادة.",
+     "page": 2
     }
    ],
    "keyPoints": [
@@ -237,12 +251,8 @@
     }
    ],
    "blocks": [],
-   "audio": {
-    "file": "L15-s02.mp3",
-    "sha": "edefb127b52c",
-    "durationSeconds": 351.6,
-    "bytes": 1407021
-   }
+   "audio": null,
+   "arabicShare": 0.6604
   },
   {
    "title": "Graves Disease",
@@ -252,106 +262,112 @@
    ],
    "turns": [
     {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ندخل على Graves disease؟",
+     "page": 3
+    },
+    {
      "speaker": "teacher",
-     "text": "ندخل بقى على أهم مرض فيهم وهو Graves disease أو primary toxic goiter اللي لازم نفهمه كويس جداً ونركز فيه عشان بيجيلنا كتير في MCQ والفخ بتاعه دايما في auto-immune origin بتاع hyperthyroidism ، ده مرض شائع بيتميز بزيادة إنتاج هرمونات الغدة عن النورمال بسبب خلل مناعي، وبيظهر أكتر في سن العشرين للاربعين، وبيبقى في الستات أكثر بكتير من الرجالة، وده بيلخبط الطلاب مع Hashimoto's في cases.",
-     "page": 3,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "هي أهم مرض فيهم، اسمها كمان primary toxic goiter، والفخ بتاعها في MCQ إن أصلها autoimmune.",
+     "page": 3
     },
     {
      "speaker": "student",
-     "text": "إيه هي بقى الأعراض الإكلينيكية الكتيرة والمتنوعة اللي بتظهر على المريض وتخليه يشتكي للدكتور في العيادة وتستدعي تدخل سريع، عشان دي بتمثل clinical hook اللي بتجيلك في السكشن وبتكشف عن المريض من باب العيادة بس.",
-     "page": 3,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "والأعراض الإكلينيكية؟",
+     "page": 3
     },
     {
      "speaker": "teacher",
-     "text": "المريض بيجيله أعراض hyperthyroidism كاملة بسبب زيادة الحرق ومعدل الايض في الجسم كله وزيادة sympathetic activity: tachycardia ، وعصبية nervousness واضحة جداً، وتعرق excessive sweating شديد، وعدم تحمل الحرارة heat intolerance ، وعلامات tremors في الإيد، مع diarrhea ونقص وزن ملحوظ في وجود شهية كويسة جداً، والغلطة الشائعة إن الطالب بيفتكر إن نقص الوزن معاه فقدان شهية.",
-     "page": 3,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "المريض بيجيله أعراض hyperthyroidism كاملة: tachycardia، وعصبية nervousness، وتعرق excessive sweating، وفقدان وزن مع شهية مفتوحة.",
+     "page": 3
     },
     {
      "speaker": "student",
-     "text": "وفيه علامات تانية مميزة وظاهرة جداً في الكشف زي جحوظ العينين المعروف مثلاً بشكل واضح ولازم ناخد بالنا منها عشان دي بتتسأل بالنص في OSPE وتعتبر علامة فارقة لل Graves disease عن أي toxic goiter تانية.",
-     "page": 3,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "وفيه علامات مميزة في الكشف؟",
+     "page": 3
     },
     {
      "speaker": "teacher",
-     "text": "بظبط، بيحصل diffuse goiter ، وحاجة اسمها ophthalmopathy أو exophthalmos وهي جحوظ العين اللي في صورة رقم واحد، وده بسبب تجمع extracellular matrix components وتحديداً mucopolysaccharides مع oedema و infiltration بال lymphocytes ورا العين.",
-     "page": 3,
-     "lang": "en"
+     "lang": "ar",
+     "text": "أيوه: diffuse goiter، و ophthalmopathy أو exophthalmos، وهي جحوظ العين اللي في صورة رقم واحد، وسببها تجمع extracellular matrix components وتحديداً mucopolysaccharides.",
+     "page": 3
     },
     {
      "speaker": "student",
-     "text": "وهل فيه مشاكل تانية في الجلد وتغيرات مرضية ومورفولوجية بتظهر مع المرض ده ولا لأ ولازم نفحصها، زي pretibial myxedema اللي بيحصل بسبب ترسيب mucopolysaccharides ودي تركة امتحان بتيجي كتير.",
-     "page": 3,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "والجلد؟",
+     "page": 3
     },
     {
      "speaker": "teacher",
-     "text": "أيوة، dermopathy أو اللي بتسمي pretibial myxedema ، ودي بتتميز بتخنج الجلد بسبب تراكم extracellular matrix components و lymphocytes.",
-     "page": 3,
-     "lang": "en"
+     "lang": "ar",
+     "text": "dermopathy، وبتتسمى pretibial myxedema، وبتتميز بتخنج الجلد بسبب تراكم extracellular matrix components و lymphocytes.",
+     "page": 3
     },
     {
      "speaker": "student",
-     "text": "إيه هو بقى سبب المرض ده بالظبط من الناحية الطبية أو الباثوجينيسيس pathogenesis المسؤولة عنه وتطورات الخلوية والمناعية، وهنا لازم نفتكر إن mechanism مبنية على نوع type II hypersensitivity reaction.",
-     "page": 3,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "و pathogenesis؟",
+     "page": 3
     },
     {
      "speaker": "teacher",
-     "text": "السبب autoimmune مناعي بالكامل وموثق علمياً. الجسم بيطلع auto-antibodies غلط تمسك في TSH receptors وتفصلها وتحفزها باستمرار كأنها TSH الحقيقي بالضبط وتخليه يشتغل زيادة عن اللزوم وده بيعمل continuous stimulation للغدة، وأهم أجسام مضادة هنا هي Thyroid-stimulating immunoglobulin وتختصر ب TSI ، والفخ هنا إننا نتلخبط بينها وبين anti-TPO اللي بتظهر في Hashimoto's.",
-     "page": 3,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "autoimmune بالكامل: الجسم بيطلع auto-antibodies تمسك في TSH receptors وتفصلها وتحفزها باستمرار كأنها TSH، فتشتغل زيادة عن اللزوم.",
+     "page": 3
     },
     {
      "speaker": "student",
-     "text": "شكل الغدة بالعين المجردة مورفولوجي بيكون عامل إزاي وتكبر بالشكل الملحوظ ده ليه يا دكاترة وايه تفاصيل شكلها الخارجي، والغدة بتكون diffuse و symmetrical enlargement عشان التنبيه المناعي واصل لكل الخلايا بالتساوي.",
-     "page": 3,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "وشكل الغدة؟",
+     "page": 3
     },
     {
      "speaker": "teacher",
-     "text": "الغدة بتكون symmetrically enlarged ، و smooth و soft و capsule بتاعتها سليمة، ومقطعها cut section بيكون reddish وفلشي fleshy.",
-     "page": 3,
-     "lang": "en"
+     "lang": "ar",
+     "text": "symmetrically enlarged، و smooth و soft، و capsule بتاعتها سليمة، ومقطعها cut section reddish وفلشي fleshy.",
+     "page": 3
     },
     {
      "speaker": "student",
-     "text": "وتحت الميكروسكوب في الصورة رقم اتنين نقدر نشوف إيه بالتحديد جوه الأنسجة والخلايا المفحوصة وازاي الخلايا بتتغير، وبنشوف columnar cells بتعبر عن hyperactivity و hyperfunction الحاصل في الغدة.",
-     "page": 3,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "وتحت الميكروسكوب في الصورة رقم اتنين؟",
+     "page": 3
     },
     {
      "speaker": "teacher",
-     "text": "بنشوف marked diffuse epithelial hyperplasia ، و follicles لازقة في بعضها متبطنة ب columnar cells وفيها papillae formation من غير fibrovascular cores.",
-     "page": 4,
-     "lang": "en"
+     "lang": "ar",
+     "text": "marked diffuse epithelial hyperplasia، و follicles لازقة في بعضها متبطنة ب columnar cells وفيها papillae formation من غير fibrovascular cores.",
+     "page": 3
     },
     {
      "speaker": "student",
-     "text": "و colloid اللي جوه والستروما المحيطة بيه أخبارهم إيه وبيحصل فيهم إيه اثناء المرض وازاي بياثروا على الوظيفة، و colloid بيحصله depletion وبيبقى باهت وفيه scalloping margins ودي علامة مميزة جداً تحت الميكروسكوب بيحبوا يجيبوها في spot diagnosis.",
-     "page": 4,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "و colloid والستروما؟",
+     "page": 3
     },
     {
      "speaker": "teacher",
+     "lang": "ar",
      "text": "colloid بيكون قليل وفاتح وفيه scalloped margins أو vacuolated من الأطراف، والستروما فيها increased vascularity مع ليمفاويات وفيها germinal centers.",
-     "page": 4,
-     "lang": "en"
+     "page": 3
     },
     {
      "speaker": "student",
-     "text": "وبالنسبة لل toxic nodular goiter ؟",
-     "page": 4,
-     "lang": "en"
+     "lang": "ar",
+     "text": "وبالنسبة لل toxic nodular goiter؟",
+     "page": 4
     },
     {
      "speaker": "teacher",
-     "text": "دي بتكون ثانوية لل nodular goiter القديمة، وأكثر حدوثاً في كبار السن خصوصاً الستات الكبار في العائلات، ودي بتتوصف ك toxic multinodular goiter أو Plummer disease. شكلها nodules مش مؤلمة خالص بتعمل patchy uptake في thyroid scan ، و exophthalmos مش بيكون موجود خالص وده الفرق الجوهري بينها وبين Graves ، لكن أعراض القلب والأوعية الدموية زي atrial fibrillation بتكون شائعة جداً وخطيرة في الكبار.",
-     "page": 4,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "دي ثانوية لل nodular goiter القديمة، وأكثر حدوثاً في كبار السن، وبتتوصف ك toxic multinodular goiter أو Plummer disease، وشكلها nodules مش diffuse.",
+     "page": 4
     }
    ],
    "keyPoints": [
@@ -373,12 +389,8 @@
     }
    ],
    "blocks": [],
-   "audio": {
-    "file": "L15-s03.mp3",
-    "sha": "96bd03898520",
-    "durationSeconds": 273.7,
-    "bytes": 2190381
-   }
+   "audio": null,
+   "arabicShare": 0.7026
   },
   {
    "title": "Hypothyroidism, Cretinism, and Myxedema",
@@ -389,57 +401,57 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "نروح دلوقتي لموضوع hypothyroidism. ده عكس hyperthyroidism تماماً، نقص في إفراز الهرمونات بيقلل basal metabolic rate ، وبيعمل cretinism في الأطفال و myxedema في الكبار، وامتحانياً بيحبوا يقارنوا بينهم، والغلطة الشهيرة إننا نتلخبط في edema نوعها إيه.",
-     "page": 4,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "نروح ل hypothyroidism. ده عكس hyperthyroidism تماماً: نقص في إفراز الهرمونات بيقلل basal metabolic rate، وبيعمل cretinism في الأطفال و myxedema في الكبار.",
+     "page": 4
     },
     {
      "speaker": "student",
-     "text": "إيه هو سبب مرض cretinism في الأطفال؟ وعشان نفهم الميكانيزم ونعرف إن هرمونات الغدة أساسية لتطور central nervous system والعظام، وغيابها بيعمل تأخر عقلي دائم لو مالحقناهوش بدري كحالة إكلينيكية حرجة جداً.",
-     "page": 4,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "وسبب cretinism في الأطفال؟",
+     "page": 4
     },
     {
      "speaker": "teacher",
-     "text": "السبب نقص اليود أثناء الحمل في المناطق الوبائية، أو aplasia أو hypoplasia في الغدة، والامتحان بيركز على congenital iodine deficiency كسبب رئيسي، والغلطة إننا نفتكر إن التخلف العقلي ممكن يرجع طبيعي بعد العلاج لو اتأخرنا.",
-     "page": 4,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "نقص اليود أثناء الحمل في المناطق الوبائية، أو aplasia أو hypoplasia في الغدة. والامتحان بيركز على congenital iodine deficiency كسبب رئيسي، والغلطة إننا نفتكر إن التخلف العقلي بيحصل بعد الولادة بس.",
+     "page": 4
     },
     {
      "speaker": "student",
-     "text": "وأهم الأعراض الإكلينيكية لل cretinism إيه؟ طفل قصير القامة dwarfism مع تخلف عقلي mental retardation و macroglossia و protruding umbilicus ، ودي علامات امتحان كلاسيكية بتفرق المرض عن أي تأخر نمو تاني.",
-     "page": 5,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "وأهم أعراضه؟",
+     "page": 4
     },
     {
      "speaker": "teacher",
-     "text": "بيعمل تأخر عقلي وجسدي physical and mental retardation ، وقصر قامة مع ذراعين قصار dwarfism with short arms ، ولسان كبير بارز enlarged protruding tongue ، وبطن بارزة protruding abdomen.",
-     "page": 5,
-     "lang": "en"
+     "lang": "ar",
+     "text": "تأخر عقلي وجسدي physical and mental retardation، وقصر قامة مع ذراعين قصار dwarfism with short arms، ولسان كبير بارز enlarged protruding tongue، وبطن بارزة protruding abdomen.",
+     "page": 5
     },
     {
      "speaker": "student",
-     "text": "نيجي لل myxedema في البالغين، أسبابها إيه؟ غالباً autoimmune زي Hashimoto thyroiditis أو بعد جراحة استئصال، والميكانيزم إن نقص الهرمونات بيقلل حرق الجسم ويثبط الوظائف الحيوية تدريجياً لحد myxedematous coma الخطيرة.",
-     "page": 5,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "نيجي لل myxedema في البالغين؟",
+     "page": 5
     },
     {
      "speaker": "teacher",
-     "text": "أسبابها تشمل thyroiditis وأهمها Hashimotos thyroiditis ، أو بعد استئصال الغدة جراحياً surgical removal ، أو العلاج باليود المشع radioactive iodine وأدوية مضادة للغدة antithyroid drugs.",
-     "page": 5,
-     "lang": "en"
+     "lang": "ar",
+     "text": "أسبابها thyroiditis وأهمها Hashimoto thyroiditis، أو بعد استئصال الغدة جراحياً surgical removal، أو العلاج باليود المشع radioactive iodine، أو أدوية مضادة للغدة antithyroid drugs.",
+     "page": 5
     },
     {
      "speaker": "student",
-     "text": "وما هي أعراض myxedema الإكلينيكية؟ بتأثر على كل أجهزة الجسم ببطء، والعيان بيجيلنا ب lethargy و weight gain مع أن الشهية قليلة، وده ربط مباشر ببطء metabolism اللي درسناه في أول المحاضرة.",
-     "page": 5,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "وأعراضها الإكلينيكية؟",
+     "page": 5
     },
     {
      "speaker": "teacher",
-     "text": "الجلد بيبقى خشن وجاف rough and dry مع nonpitting edema في الوجه والأطراف بسبب تجمع mucopolysaccharides في الأنسجة. كمان بيحصل cold intolerance ، و bradycardia ، وبطء وخمول apathy ، ونقص شهية وإمساك، وزيادة تصلب الشرايين بسبب ارتفاع الكوليسترول، ونيجي للتحاليل نلاقي هرمونات الغدة قليلة و TSH عالي جدا.",
-     "page": 5,
-     "lang": "ar"
+     "lang": "ar",
+     "text": "بتأثر على كل أجهزة الجسم ببطء: lethargy، و weight gain مع إن الشهية قليلة، والجلد خشن وجاف rough and dry مع nonpitting edema في الوجه والأطراف بسبب تجمع mucopolysaccharides، وكمان cold intolerance و bradycardia و apathy.",
+     "page": 5
     }
    ],
    "keyPoints": [
@@ -461,12 +473,8 @@
     }
    ],
    "blocks": [],
-   "audio": {
-    "file": "L15-s04.mp3",
-    "sha": "5ee06e2fb471",
-    "durationSeconds": 150.4,
-    "bytes": 1203885
-   }
+   "audio": null,
+   "arabicShare": 0.7386
   }
  ],
  "terms": [
