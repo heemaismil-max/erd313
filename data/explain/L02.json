@@ -41,7 +41,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "محاضرة اتنين، endocrine glands و pituitary، وهي محاضرة histology. والسلايد التالتة فيها سبعة أهداف مرقّمة، وخلينا نقولهم بالترتيب: الأول إنك تتعرف على المبادئ العامة والخصائص الأساسية للغدد الصماء. والتاني إنك تحدد أجزاء pituitary gland. والتالت إنك توصف التركيب الميكروسكوبي لل anterior pituitary gland. والرابع إنك توصف التركيب الميكروسكوبي لل posterior pituitary gland. والخامس إنك تعرف أهمية hypothalamic-hypophyseal tract و portal system. والسادس إنك تحدد diffuse endocrine cells وتعدّد أماكنها. والسابع إنك تحدد pineal gland.",
+     "text": "محاضرة اتنين، endocrine glands و pituitary، وهي محاضرة histology. والسلايد التالتة فيها الأهداف: a1 و a2 و a3 تحت knowledge and understanding، وبعدهم B مهارات ذهنية و C مهارات عملية.",
      "page": 2,
      "lang": "ar",
      "arabicWords": 81,
@@ -57,7 +57,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وسبعة أهداف في محاضرة واحدة معناهم إن كل جزء من المحاضرة له هدف، ومفيش جزء بيتشرح من غير ما يكون له هدف.",
+     "text": "الأهداف الخمسة دي معناها إن كل جزء من المحاضرة له هدف، ومفيش جزء بيتشرح من غير ما يكون له هدف.",
      "page": 2
     },
     {
@@ -109,8 +109,8 @@
    ],
    "questions": [
     {
-     "question": "How many learning objectives are outlined for this lecture?",
-     "answer": "Seven: general principles of endocrine glands, parts of the pituitary, anterior pituitary structure, posterior pituitary structure, hypothalamic-hypophyseal tract and portal system, diffuse endocrine cells, and the pineal gland.",
+     "question": "How many objectives does the slide list?",
+     "answer": "Five items: a1, a2 and a3 under knowledge and understanding, then B intellectual skills and C practical skills.",
      "page": 1
     }
    ],
@@ -252,19 +252,19 @@
     "Endocrine, paracrine, and autocrine control types",
     "Ductless glands with fenestrated capillaries",
     "Parenchymal arrangement in cords or follicles",
-    "Synthesis differences between peptide, amine, and steroid hormones",
+    "Synthesis differences between protein, peptide and steroid hormones (the slide's three classes; no amine class in this handout)",
     "Examples of ductless glands and isolated endocrine cells"
    ],
    "questions": [
     {
      "question": "What type of capillaries dominate endocrine glands?",
      "answer": "Fenestrated capillaries.",
-     "page": 2
+     "page": 8
     },
     {
      "question": "Are steroid hormones stored in granules before release?",
      "answer": "No, they are synthesized on demand and not stored.",
-     "page": 3
+     "page": 11
     }
    ],
    "audio": null,
@@ -524,12 +524,12 @@
     {
      "question": "What separates the pars intermedia from the pars distalis?",
      "answer": "The hypophyseal cleft.",
-     "page": 4
+     "page": 25
     },
     {
      "question": "Which bone houses the pituitary gland?",
      "answer": "The sphenoid bone, in the hypophyseal fossa.",
-     "page": 4
+     "page": 13
     }
    ],
    "audio": null,
@@ -640,12 +640,12 @@
     {
      "question": "What hormone do somatotrophs produce?",
      "answer": "Growth hormone.",
-     "page": 5
+     "page": 21
     },
     {
      "question": "What percentage of chromophils do acidophils represent?",
-     "answer": "Sixty-five to seventy percent.",
-     "page": 5
+     "answer": "About 77 percent: 37 of the 48 chromophils in the slide's table (37/48). The 65 to 70 percent figure belongs to a different source and does not match the slide.",
+     "page": 18
     }
    ],
    "audio": null,
@@ -1166,12 +1166,12 @@
     {
      "question": "What hormone is secreted by pinealocytes?",
      "answer": "Melatonin.",
-     "page": 8
+     "page": 35
     },
     {
      "question": "What are the calcium deposits in the pineal gland called?",
      "answer": "Brain sand or corpora arenacea.",
-     "page": 8
+     "page": 36
     }
    ],
    "audio": null,
@@ -1263,12 +1263,12 @@
     {
      "question": "What are argentaffin cells?",
      "answer": "Enteroendocrine cells that are detectable by silver stains.",
-     "page": 9
+     "page": 39
     },
     {
      "question": "Which cells secrete gastrin, secretin, and cholecystokinin?",
      "answer": "Gastrin by G cells, secretin by S cells, and cholecystokinin by I cells.",
-     "page": 9
+     "page": 41
     }
    ],
    "audio": null,

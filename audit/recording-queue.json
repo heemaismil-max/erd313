@@ -37,18 +37,9 @@
   {
    "lecture": "B50",
    "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
+    1
    ],
-   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted; plus the warnings-page sweep (build talk removed from the narration); plus the article-prefix pass"
+   "reason": "B50 second accuracy audit: the corrected turns and keys are in sections 1"
   },
   {
    "lecture": "E38",
@@ -102,27 +93,16 @@
   {
    "lecture": "L01",
    "sections": [
-    1,
-    2,
-    3
+    1
    ],
-   "reason": "L01 frozen: review items W1/K1/K2/K3 applied and a student turn added to the four-teacher-turn stretch; the three takes no longer match, so their audio was detached. Sections 4 and 5 untouched, their takes stand"
+   "reason": "L01 accuracy audit: the corrected turns are in sections 1, so those takes are stale"
   },
   {
    "lecture": "L02",
    "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
+    1
    ],
-   "reason": "L02 frozen: review items W1-W5 and K1-K9 applied and the empty section dropped; every take predates both this pass and the article pass, so all ten were detached and the timing file removed until it is recorded again"
+   "reason": "L02 accuracy audit: the corrected turns are in sections 1, so those takes are stale"
   },
   {
    "lecture": "L03",
@@ -166,21 +146,16 @@
   {
    "lecture": "L06",
    "sections": [
-    3,
-    4
+    3
    ],
-   "reason": "L06 frozen: the volume pathway no longer routed through the osmoreceptors, the specific gravity 1001-1004 now said, the SIADH causes line no longer sends the student to slide 2, and the 54 glossary pages remapped with two spellings fixed; only sections 3 and 4 changed"
+   "reason": "L06 accuracy audit: the corrected turns are in sections 3, so those takes are stale"
   },
   {
    "lecture": "L07",
    "sections": [
-    1,
-    2,
-    3,
-    4,
-    5
+    2
    ],
-   "reason": "article-prefix pass: the Arabic article was taken off the English terms"
+   "reason": "L07 accuracy audit: the corrected turns are in sections 2, so those takes are stale"
   },
   {
    "lecture": "L08",
@@ -196,13 +171,9 @@
   {
    "lecture": "L10",
    "sections": [
-    1,
-    2,
-    3,
-    4,
     5
    ],
-   "reason": "article-prefix pass: the Arabic article was taken off the English terms"
+   "reason": "L10 accuracy audit: the corrected turns are in sections 5, so those takes are stale"
   },
   {
    "lecture": "L11",
@@ -238,12 +209,9 @@
   {
    "lecture": "L15",
    "sections": [
-    1,
-    2,
-    3,
-    4
+    2
    ],
-   "reason": "L15 frozen: the two roles were swapped - the student was delivering the lecture and the teacher replying بظبط - so the lecture is rebuilt as student questions with the content in the teacher voice; the involution direction corrected, the Graves small-gland claim removed, pages assigned"
+   "reason": "L15 accuracy audit: the corrected turns are in sections 2, so those takes are stale"
   },
   {
    "lecture": "L16",
@@ -628,20 +596,9 @@
   {
    "lecture": "R37",
    "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
+    4
    ],
-   "reason": "article-prefix pass: the Arabic article was taken off the English terms"
+   "reason": "R37 second accuracy audit: the corrected turns and keys are in sections 4"
   },
   {
    "lecture": "R40",
@@ -698,19 +655,9 @@
    "lecture": "R43",
    "sections": [
     1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
+    4
    ],
-   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted; plus the article-prefix pass"
+   "reason": "R43 second accuracy audit: the corrected turns and keys are in sections 1, 4"
   },
   {
    "lecture": "R44",
@@ -727,20 +674,9 @@
   {
    "lecture": "R45",
    "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
+    3
    ],
-   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted; plus the article-prefix pass"
+   "reason": "R45 second accuracy audit: the corrected turns and keys are in sections 3"
   },
   {
    "lecture": "R47",
@@ -777,17 +713,10 @@
   {
    "lecture": "R51",
    "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
     7,
-    8,
-    9
+    8
    ],
-   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted; plus the warnings-page sweep (build talk removed from the narration); plus the article-prefix pass"
+   "reason": "R51 second accuracy audit: the corrected turns and keys are in sections 7, 8"
   },
   {
    "lecture": "R52",

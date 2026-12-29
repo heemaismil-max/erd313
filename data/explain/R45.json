@@ -285,7 +285,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "بيبدأ من spermatogonium، ومكتوب جنبه 2n واتنين وعشرين زوج من الكروموزومات، وبعد mitosis بيبقى primary spermatocyte، وده كمان 2n، لسه الأزواج كاملة.",
+     "text": "بيبدأ من spermatogonium، ومكتوب جنبه 2n وتلاتة وعشرين زوج من الكروموزومات (46 كروموزوم)، وبعد mitosis بيبقى primary spermatocyte، وده كمان 2n، لسه الأزواج كاملة.",
      "page": 3
     },
     {
@@ -390,12 +390,7 @@
      "page": 3
     }
    ],
-   "audio": {
-    "file": "R45-s03.mp3",
-    "sha": "4952a97ea9c6",
-    "durationSeconds": 144.6,
-    "bytes": 1157421
-   },
+   "audio": null,
    "arabicShare": 0.8837,
    "arabicMeasure": {
     "spokenWords": 276,

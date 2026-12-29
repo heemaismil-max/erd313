@@ -1229,7 +1229,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والتأثيرين دول مع بعض بيخلّوا plasma transduction يحصل جوه الجريب، وده بيساهم في follicular swelling.",
+     "text": "والتأثيرين دول مع بعض بيخلّوا تسرّب بلازما (transudation) يحصل جوه الجريب، وده بيساهم في follicular swelling.",
      "page": 7
     },
     {
@@ -1278,7 +1278,7 @@
    "keyPoints": [
     "Plasmin degrades the granulosa cells and the basal lamina in the stigma, the site of follicle rupture.",
     "The theca externa releases proteolytic enzymes, collagenase among them, that dissolve the follicular wall and weaken the stigma.",
-    "Follicular hyperemia and prostaglandin secretion, a vasodilator effect, cause plasma transduction into the follicle and follicular swelling.",
+    "Follicular hyperemia and prostaglandin secretion, a vasodilator effect, cause plasma transudation into the follicle and follicular swelling.",
     "Swelling together with degeneration of the stigma produces follicular rupture and discharge of the ovum.",
     "Figure 2 draws the whole ovarian cycle in one ovary, from primordial and preantral follicles through the antral and preovulatory follicle to ovulation, the corpus luteum and a degenerating corpus luteum."
    ],
@@ -1295,7 +1295,7 @@
     },
     {
      "question": "How do prostaglandins help rupture the follicle?",
-     "answer": "As vasodilators, with the new vessel growth they cause plasma transduction into the follicle and follicular swelling.",
+     "answer": "As vasodilators, with the new vessel growth they cause plasma transudation into the follicle and follicular swelling.",
      "page": 7
     },
     {
@@ -1304,12 +1304,7 @@
      "page": 7
     }
    ],
-   "audio": {
-    "file": "R51-s07.mp3",
-    "sha": "28b16c507842",
-    "durationSeconds": 134.9,
-    "bytes": 1080045
-   }
+   "audio": null
   },
   {
    "title": "مخطط آلية التبويض، والطور الأصفر: من الجسم الدموي للـ corpus luteum",
@@ -1339,7 +1334,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والمسار اليمين: Follicular hyperemia and prostaglandin secretion، وبعدها Plasma transduction into follicle، وبعدها Follicle swelling.",
+     "text": "والمسار اليمين: Follicular hyperemia and prostaglandin secretion، وبعدها تسرّب بلازما (transudation) into follicle، وبعدها Follicle swelling.",
      "page": 8
     },
     {
@@ -1392,7 +1387,7 @@
     }
    ],
    "keyPoints": [
-    "Figure 3 puts luteinizing hormone at the top, passing through the follicular steroid hormones, progesterone, to two branches: collagenase weakening the wall and degenerating the stigma, and hyperemia with prostaglandin secretion causing plasma transduction and swelling.",
+    "Figure 3 puts luteinizing hormone at the top, passing through the follicular steroid hormones, progesterone, to two branches: collagenase weakening the wall and degenerating the stigma, and hyperemia with prostaglandin secretion causing plasma transudation and swelling.",
     "The two branches converge on follicle rupture and evagination of the ovum.",
     "The ruptured follicle fills with blood and becomes the corpus hemorrhagicum.",
     "Within a few hours of ovulation the remaining granulosa cells proliferate, enlarge and fill with yellowish lipid as lutein cells, which is luteinization, and the whole mass is the corpus luteum.",
@@ -1425,12 +1420,7 @@
      "page": 8
     }
    ],
-   "audio": {
-    "file": "R51-s08.mp3",
-    "sha": "b500b3bebce9",
-    "durationSeconds": 125.6,
-    "bytes": 1005741
-   }
+   "audio": null
   },
   {
    "title": "مصير الجسم الأصفر، وسبع وظايف للـ granulosa cells",

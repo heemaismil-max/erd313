@@ -117,7 +117,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "والقاعدة اللي تمشي بيها في أي سؤال: اسم العضو مش هو اللي يحدد نوعه، اللي يحدده هو إيه اللي بيفرزه وفين بيصبه. فلو بيفرز في الدم مباشرة يبقى صماء، ولو ليه قناة أو وظيفة تانية يبقى مختلطة، ولو مش غدة أصلاً يبقى من النوع التالت.",
+     "text": "والقاعدة اللي تمشي بيها في أي سؤال: اسم العضو مش هو اللي يحدد نوعه، اللي يحدده هو إيه اللي بيفرزه وفين بيصبه. فلو بيفرز في الدم مباشرة يبقى صماء، ولو ليه قناة بس يبقى exocrine، ولو ليه وظيفة endocrine ووظيفة تانية معاها يبقى mixed، ولو مش غدة أصلاً يبقى من النوع التالت.",
      "page": 1,
      "lang": "ar"
     }
@@ -252,7 +252,12 @@
    ],
    "arabicShare": 0.7489,
    "estSeconds": 95.4,
-   "audio": null
+   "audio": {
+    "file": "L01-s02.mp3",
+    "sha": "6095444f45fa",
+    "durationSeconds": 100.7,
+    "bytes": 403341
+   }
   },
   {
    "title": "Pituitary clinical notes, blood supply and dual control",
@@ -352,7 +357,12 @@
    ],
    "arabicShare": 0.7177,
    "estSeconds": 111.7,
-   "audio": null
+   "audio": {
+    "file": "L01-s03.mp3",
+    "sha": "71ca53e84ccb",
+    "durationSeconds": 121.4,
+    "bytes": 486189
+   }
   },
   {
    "title": "Development of the pituitary gland",
@@ -437,9 +447,9 @@
    "estSeconds": 71.7,
    "audio": {
     "file": "L01-s04.mp3",
-    "sha": "b78bddc5bf94",
-    "durationSeconds": 76.1,
-    "bytes": 609069
+    "sha": "b463d5e01aec",
+    "durationSeconds": 80.4,
+    "bytes": 322029
    }
   },
   {
@@ -518,9 +528,9 @@
    "estSeconds": 65.0,
    "audio": {
     "file": "L01-s05.mp3",
-    "sha": "059ea9464c9f",
-    "durationSeconds": 71.9,
-    "bytes": 575469
+    "sha": "746bb1e40fd0",
+    "durationSeconds": 58.2,
+    "bytes": 233229
    }
   }
  ],

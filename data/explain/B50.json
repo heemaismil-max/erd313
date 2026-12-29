@@ -64,7 +64,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "أيوه، CNS neurons في hypothalamus بتنبه posterior pituitary تفرز oxytocin، و oxytocin بيعمل relaxation لل uterine smooth muscle وبيدخل في lactation.",
+     "text": "أيوه، CNS neurons في hypothalamus بتنبه posterior pituitary تفرز oxytocin، و oxytocin بيحفز انقباض العضلة الملساء في الرحم، وبيحفز خلايا myoepithelial في الثدي على قذف اللبن (milk ejection). والكلمة اللي على السلايد (relaxation) غلط، لأن oxytocin بيقبض مش بيرخي.",
      "page": 1
     },
     {
@@ -112,17 +112,12 @@
     },
     {
      "question": "What does oxytocin do in the slide's wording?",
-     "answer": "It causes uterine smooth muscle relaxation and takes part in lactation.",
+     "answer": "It stimulates uterine smooth muscle contraction and causes milk ejection from the breast.",
      "page": 1
     }
    ],
    "arabicShare": 0.6729,
-   "audio": {
-    "file": "B50-s01.mp3",
-    "sha": "f2e78f5a0454",
-    "durationSeconds": 99.9,
-    "bytes": 799725
-   }
+   "audio": null
   },
   {
    "title": "Five steroid groups, and the two primary sex steroids",
