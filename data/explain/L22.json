@@ -210,9 +210,9 @@
    ],
    "audio": {
     "file": "L22-s01.mp3",
-    "sha": "87622c33c3ac",
-    "durationSeconds": 166.1,
-    "bytes": 664749
+    "sha": "9ad2089553fd",
+    "durationSeconds": 174.3,
+    "bytes": 697677
    },
    "arabicShare": 0.8225,
    "estSeconds": 154.8
@@ -359,9 +359,9 @@
    ],
    "audio": {
     "file": "L22-s02.mp3",
-    "sha": "8cf89ed634dd",
-    "durationSeconds": 148.3,
-    "bytes": 593613
+    "sha": "8ecb1d60224f",
+    "durationSeconds": 158.2,
+    "bytes": 633165
    },
    "arabicShare": 0.7812,
    "estSeconds": 149.9
@@ -525,7 +525,12 @@
      "page": 4
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L22-s03.mp3",
+    "sha": "d3e98607b649",
+    "durationSeconds": 184.6,
+    "bytes": 738861
+   },
    "arabicShare": 0.8016,
    "estSeconds": 162.1
   },
@@ -708,9 +713,9 @@
    ],
    "audio": {
     "file": "L22-s04.mp3",
-    "sha": "2d4634e55c66",
-    "durationSeconds": 167.4,
-    "bytes": 670221
+    "sha": "47cbc545a1af",
+    "durationSeconds": 174.9,
+    "bytes": 699981
    },
    "arabicShare": 0.7544,
    "estSeconds": 159.4
@@ -856,9 +861,9 @@
    ],
    "audio": {
     "file": "L22-s05.mp3",
-    "sha": "0331c5955414",
-    "durationSeconds": 137.1,
-    "bytes": 548781
+    "sha": "95d6421d799a",
+    "durationSeconds": 152.0,
+    "bytes": 608589
    },
    "arabicShare": 0.8306,
    "estSeconds": 139.5
