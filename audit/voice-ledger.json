@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:43+02:00",
+ "updated": "2026-12-29T21:44+02:00",
  "note": "L01 was wired by me from the parent's Gemini takes on 2026-12-29; every other lecture's audio is written by the recorder task agents with edge-tts (ar-SA-HamedNeural lecturer, ar-SA-ZariyahNeural student). Gemini replaces edge-tts lecture by lecture as the parent records. \"stale\" lists sections whose text changed after their take was made.",
  "lectures": {
   "A01": {
@@ -675,6 +675,7 @@
    "sections": [
     1,
     2,
+    4,
     5,
     6
    ],
@@ -685,26 +686,32 @@
     {
      "section": 1,
      "file": "L06-s01.mp3",
-     "sha": "ec8b1470d24f",
-     "durationSeconds": 77.3
+     "sha": "42d29e50a932",
+     "durationSeconds": 78.2
     },
     {
      "section": 2,
      "file": "L06-s02.mp3",
-     "sha": "3c90b89ef89e",
-     "durationSeconds": 135.2
+     "sha": "43089ed5246a",
+     "durationSeconds": 143.6
+    },
+    {
+     "section": 4,
+     "file": "L06-s04.mp3",
+     "sha": "6d23e98a1ae4",
+     "durationSeconds": 122.6
     },
     {
      "section": 5,
      "file": "L06-s05.mp3",
-     "sha": "f503df7ebc50",
-     "durationSeconds": 107.2
+     "sha": "c5004fc8b750",
+     "durationSeconds": 113.6
     },
     {
      "section": 6,
      "file": "L06-s06.mp3",
-     "sha": "34f2f3abd488",
-     "durationSeconds": 86.7
+     "sha": "c1dda341afd5",
+     "durationSeconds": 89.1
     }
    ]
   },
@@ -1935,64 +1942,55 @@
     7,
     8
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "P01-s01.mp3",
-     "sha": "798a8d3dd42e",
-     "durationSeconds": 169.2
+     "sha": "4cceda45b50f",
+     "durationSeconds": 174.7
     },
     {
      "section": 2,
      "file": "P01-s02.mp3",
-     "sha": "4d74d9f07a25",
-     "durationSeconds": 128.3
+     "sha": "accd26f20181",
+     "durationSeconds": 129.6
     },
     {
      "section": 3,
      "file": "P01-s03.mp3",
-     "sha": "7a92bc40ce41",
-     "durationSeconds": 109.3
+     "sha": "da63fa659813",
+     "durationSeconds": 115.0
     },
     {
      "section": 4,
      "file": "P01-s04.mp3",
-     "sha": "4dda406a7e06",
-     "durationSeconds": 144.3
+     "sha": "7fe833c32bd7",
+     "durationSeconds": 136.0
     },
     {
      "section": 5,
      "file": "P01-s05.mp3",
-     "sha": "f2050ae0d901",
-     "durationSeconds": 103.9
+     "sha": "fd47f2517856",
+     "durationSeconds": 105.5
     },
     {
      "section": 6,
      "file": "P01-s06.mp3",
-     "sha": "eae6d8ab4c99",
-     "durationSeconds": 165.2
+     "sha": "26d400c41159",
+     "durationSeconds": 158.9
     },
     {
      "section": 7,
      "file": "P01-s07.mp3",
-     "sha": "09ee2c75e572",
-     "durationSeconds": 108.0
+     "sha": "658771382933",
+     "durationSeconds": 105.6
     },
     {
      "section": 8,
      "file": "P01-s08.mp3",
-     "sha": "9c6adfe9f559",
-     "durationSeconds": 51.8
+     "sha": "0b8151edd3d8",
+     "durationSeconds": 24.1
     }
    ]
   },
@@ -5252,6 +5250,49 @@
      "file": "L04-s09.mp3",
      "sha": "11c48bc909da",
      "durationSeconds": 76.3
+    }
+   ]
+  },
+  "L08": {
+   "voice": "edge-tts",
+   "sections": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "stale": [],
+   "files": [
+    {
+     "section": 1,
+     "file": "L08-s01.mp3",
+     "sha": "44c7a414dfd4",
+     "durationSeconds": 106.4
+    },
+    {
+     "section": 2,
+     "file": "L08-s02.mp3",
+     "sha": "ee9b53a8c85e",
+     "durationSeconds": 102.9
+    },
+    {
+     "section": 3,
+     "file": "L08-s03.mp3",
+     "sha": "02e856fc509a",
+     "durationSeconds": 93.1
+    },
+    {
+     "section": 4,
+     "file": "L08-s04.mp3",
+     "sha": "4d74e4760c1c",
+     "durationSeconds": 75.4
+    },
+    {
+     "section": 5,
+     "file": "L08-s05.mp3",
+     "sha": "6599335d5c2e",
+     "durationSeconds": 88.1
     }
    ]
   }

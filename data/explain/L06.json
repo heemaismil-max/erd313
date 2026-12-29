@@ -38,9 +38,9 @@
    "blocks": [],
    "audio": {
     "file": "L06-s01.mp3",
-    "sha": "ec8b1470d24f",
-    "durationSeconds": 77.3,
-    "bytes": 618669
+    "sha": "42d29e50a932",
+    "durationSeconds": 78.2,
+    "bytes": 313197
    },
    "turns": [
     {
@@ -126,9 +126,9 @@
    "blocks": [],
    "audio": {
     "file": "L06-s02.mp3",
-    "sha": "3c90b89ef89e",
-    "durationSeconds": 135.2,
-    "bytes": 1082541
+    "sha": "43089ed5246a",
+    "durationSeconds": 143.6,
+    "bytes": 574701
    },
    "turns": [
     {
@@ -342,7 +342,12 @@
     4
    ],
    "blocks": [],
-   "audio": null,
+   "audio": {
+    "file": "L06-s04.mp3",
+    "sha": "6d23e98a1ae4",
+    "durationSeconds": 122.6,
+    "bytes": 490893
+   },
    "turns": [
     {
      "speaker": "teacher",
@@ -450,9 +455,9 @@
    "blocks": [],
    "audio": {
     "file": "L06-s05.mp3",
-    "sha": "f503df7ebc50",
-    "durationSeconds": 107.2,
-    "bytes": 857901
+    "sha": "c5004fc8b750",
+    "durationSeconds": 113.6,
+    "bytes": 454797
    },
    "turns": [
     {
@@ -569,9 +574,9 @@
    "blocks": [],
    "audio": {
     "file": "L06-s06.mp3",
-    "sha": "34f2f3abd488",
-    "durationSeconds": 86.7,
-    "bytes": 694125
+    "sha": "c1dda341afd5",
+    "durationSeconds": 89.1,
+    "bytes": 356973
    },
    "turns": [
     {

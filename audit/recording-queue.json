@@ -95,7 +95,7 @@
    "sections": [
     3
    ],
-   "reason": "L06 accuracy audit: the corrected turns are in sections 3, so those takes are stale"
+   "reason": "L06 Microsoft batch g2: these sections were stale against the batch text and are held for a re-take"
   },
   {
    "lecture": "L07",
@@ -103,17 +103,6 @@
     2
    ],
    "reason": "L07 accuracy audit: the corrected turns are in sections 2, so those takes are stale"
-  },
-  {
-   "lecture": "L08",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "reason": "L08 frozen: the SSRIs gloss corrected to inhibitors, the four cause groups no longer recited twice, the 31 glossary pages distributed, and the structures said in English (craniopharyngioma, sella turcica, optic chiasm, hypothalamus, pituitary, cavernous sinus, abducens, stratified squamous epithelium, fibrovascular core); all five sections changed"
   },
   {
    "lecture": "L10",
@@ -350,20 +339,6 @@
     5
    ],
    "reason": "page order: the summary turn now sits on the last slide it ran on; plus the article-prefix pass"
-  },
-  {
-   "lecture": "P01",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-   ],
-   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted; plus the article-prefix pass"
   },
   {
    "lecture": "P02",

@@ -122,7 +122,12 @@
      "page": 1
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L08-s01.mp3",
+    "sha": "44c7a414dfd4",
+    "durationSeconds": 106.4,
+    "bytes": 425901
+   },
    "arabicShare": 0.9756
   },
   {
@@ -217,7 +222,12 @@
      "page": 2
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L08-s02.mp3",
+    "sha": "ee9b53a8c85e",
+    "durationSeconds": 102.9,
+    "bytes": 411981
+   },
    "arabicShare": 0.9615
   },
   {
@@ -306,7 +316,12 @@
      "page": 3
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L08-s03.mp3",
+    "sha": "02e856fc509a",
+    "durationSeconds": 93.1,
+    "bytes": 372717
+   },
    "arabicShare": 0.933
   },
   {
@@ -395,7 +410,12 @@
      "page": 4
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L08-s04.mp3",
+    "sha": "4d74e4760c1c",
+    "durationSeconds": 75.4,
+    "bytes": 302253
+   },
    "arabicShare": 0.972
   },
   {
@@ -484,7 +504,12 @@
      "page": 5
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L08-s05.mp3",
+    "sha": "6599335d5c2e",
+    "durationSeconds": 88.1,
+    "bytes": 352845
+   },
    "arabicShare": 0.9588
   }
  ],
