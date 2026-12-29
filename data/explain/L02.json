@@ -267,7 +267,12 @@
      "page": 11
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L02-s02.mp3",
+    "sha": "2bee66466cf3",
+    "durationSeconds": 168.6,
+    "bytes": 674637
+   },
    "arabicShare": 0.9278,
    "estSeconds": 134.0
   },
@@ -416,7 +421,12 @@
      "page": 11
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L02-s03.mp3",
+    "sha": "d73311332954",
+    "durationSeconds": 139.2,
+    "bytes": 557229
+   },
    "arabicShare": 0.7778,
    "estSeconds": 102.1
   },
@@ -532,7 +542,12 @@
      "page": 13
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L02-s04.mp3",
+    "sha": "72f48b13badb",
+    "durationSeconds": 104.2,
+    "bytes": 417069
+   },
    "arabicShare": 0.8882,
    "estSeconds": 88.8
   },
@@ -648,7 +663,12 @@
      "page": 18
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L02-s05.mp3",
+    "sha": "927dede351d7",
+    "durationSeconds": 131.7,
+    "bytes": 527373
+   },
    "arabicShare": 0.8788,
    "estSeconds": 82.0
   },
@@ -779,7 +799,12 @@
      "page": 23
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L02-s06.mp3",
+    "sha": "78f27dfe936e",
+    "durationSeconds": 124.8,
+    "bytes": 499533
+   },
    "arabicShare": 0.7897,
    "estSeconds": 108.0
   },
@@ -948,7 +973,12 @@
      "page": 29
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L02-s07.mp3",
+    "sha": "490a287b83a5",
+    "durationSeconds": 161.6,
+    "bytes": 646797
+   },
    "arabicShare": 0.8105,
    "estSeconds": 115.0
   },
@@ -1079,7 +1109,12 @@
      "page": 33
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L02-s08.mp3",
+    "sha": "0dae38671504",
+    "durationSeconds": 122.3,
+    "bytes": 489741
+   },
    "arabicShare": 0.7677,
    "estSeconds": 90.3
   },
@@ -1174,7 +1209,12 @@
      "page": 36
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L02-s09.mp3",
+    "sha": "d6c9cd35c3ed",
+    "durationSeconds": 56.0,
+    "bytes": 224397
+   },
    "arabicShare": 0.9136,
    "estSeconds": 42.5
   },
@@ -1271,7 +1311,12 @@
      "page": 41
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L02-s10.mp3",
+    "sha": "0c4a888e8586",
+    "durationSeconds": 108.3,
+    "bytes": 433677
+   },
    "arabicShare": 0.8475,
    "estSeconds": 68.6
   }

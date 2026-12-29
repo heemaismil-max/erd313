@@ -95,35 +95,7 @@
    "sections": [
     1
    ],
-   "reason": "L02 accuracy audit: the corrected turns are in sections 1, so those takes are stale"
-  },
-  {
-   "lecture": "L03",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "reason": "L03 frozen: review items W1-W7 and K1-K5 applied; all seven texts changed, so all seven takes were detached"
-  },
-  {
-   "lecture": "L04",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-   ],
-   "reason": "L04 terminology build: the gland and structure names are now said in English (endocrine system, endocrine gland, endocrinology, pituitary, anterior and posterior pituitary, hypothalamus, thyroid gland, parathyroid gland, adrenal gland, adrenal cortex, adrenal medulla, pancreas, pancreatic islets, ovary, testis, placenta, adipose tissue, mammary gland, chemical messenger); all nine sections changed, so all nine takes are detached"
+   "reason": "L02 edge-tts batch: section 1 stale, its turns 1 and 3 were corrected in audit batch 447 after this batch was generated"
   },
   {
    "lecture": "L05",
@@ -264,7 +236,7 @@
    "sections": [
     2
    ],
-   "reason": "L25 frozen: the adenoma weight contradiction is now resolved in the slide-claim shape (the slide keeps its numbers, the turn says they cannot both be right and which one is), and the ten section titles are in Arabic with the tumour names in English"
+   "reason": "L25 third audit: section 2 turn 11 corrected, the slide correction no longer mis-states the carcinoma weight"
   },
   {
    "lecture": "L28",

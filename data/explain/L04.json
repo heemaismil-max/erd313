@@ -127,7 +127,12 @@
      "page": 1
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L04-s01.mp3",
+    "sha": "a4d1715d0445",
+    "durationSeconds": 154.2,
+    "bytes": 617421
+   },
    "arabicShare": 0.9579
   },
   {
@@ -216,7 +221,12 @@
      "page": 2
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L04-s02.mp3",
+    "sha": "41824e436972",
+    "durationSeconds": 125.8,
+    "bytes": 503853
+   },
    "arabicShare": 0.9471
   },
   {
@@ -317,7 +327,12 @@
      "page": 3
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L04-s03.mp3",
+    "sha": "71772234606c",
+    "durationSeconds": 131.7,
+    "bytes": 527181
+   },
    "arabicShare": 0.8119
   },
   {
@@ -412,7 +427,12 @@
      "page": 4
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L04-s04.mp3",
+    "sha": "7242420018d5",
+    "durationSeconds": 133.1,
+    "bytes": 532941
+   },
    "arabicShare": 0.9182
   },
   {
@@ -500,7 +520,12 @@
      "page": 5
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L04-s05.mp3",
+    "sha": "99c1feee897b",
+    "durationSeconds": 120.2,
+    "bytes": 481485
+   },
    "arabicShare": 0.9609
   },
   {
@@ -601,7 +626,12 @@
      "page": 6
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L04-s06.mp3",
+    "sha": "ab866b9a05bd",
+    "durationSeconds": 121.2,
+    "bytes": 485229
+   },
    "arabicShare": 0.9362
   },
   {
@@ -696,7 +726,12 @@
      "page": 7
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L04-s07.mp3",
+    "sha": "1407e2e9605e",
+    "durationSeconds": 128.6,
+    "bytes": 514797
+   },
    "arabicShare": 0.9803
   },
   {
@@ -797,7 +832,12 @@
      "page": 8
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L04-s08.mp3",
+    "sha": "176ec0fbafa6",
+    "durationSeconds": 117.5,
+    "bytes": 470349
+   },
    "arabicShare": 0.9111
   },
   {
@@ -885,7 +925,12 @@
      "page": 9
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L04-s09.mp3",
+    "sha": "8105b8c895fd",
+    "durationSeconds": 90.9,
+    "bytes": 364077
+   },
    "arabicShare": 0.9638
   }
  ],
