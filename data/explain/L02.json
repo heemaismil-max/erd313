@@ -41,12 +41,24 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "محاضرة اتنين، endocrine glands و pituitary، وهي محاضرة histology. والسلايد التالتة فيها سبعة أهداف مرقّمة، وخلينا نقولهم بالترتيب: الأول إنك تتعرف على المبادئ العامة والخصائص الأساسية للغدد الصماء. والتاني إنك تحدد أجزاء pituitary gland. والتالت إنك توصف التركيب الميكروسكوبي لل anterior pituitary gland. والرابع إنك توصف التركيب الميكروسكوبي لل posterior pituitary gland. والخامس إنك تعرف أهمية hypothalamic-hypophyseal tract و portal system. والسادس إنك تحدد diffuse endocrine cells وتعدّد أماكنها. والسابع إنك تحدد pineal gland. وسبعة أهداف في محاضرة واحدة معناهم إن كل جزء من المحاضرة له هدف، ومفيش جزء بيتشرح من غير ما يكون له هدف.",
+     "text": "محاضرة اتنين، endocrine glands و pituitary، وهي محاضرة histology. والسلايد التالتة فيها سبعة أهداف مرقّمة، وخلينا نقولهم بالترتيب: الأول إنك تتعرف على المبادئ العامة والخصائص الأساسية للغدد الصماء. والتاني إنك تحدد أجزاء pituitary gland. والتالت إنك توصف التركيب الميكروسكوبي لل anterior pituitary gland. والرابع إنك توصف التركيب الميكروسكوبي لل posterior pituitary gland. والخامس إنك تعرف أهمية hypothalamic-hypophyseal tract و portal system. والسادس إنك تحدد diffuse endocrine cells وتعدّد أماكنها. والسابع إنك تحدد pineal gland.",
      "page": 2,
      "lang": "ar",
      "arabicWords": 81,
      "englishWords": 20,
      "estSeconds": 42.1
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "سبعة أهداف في محاضرة واحدة؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وسبعة أهداف في محاضرة واحدة معناهم إن كل جزء من المحاضرة له هدف، ومفيش جزء بيتشرح من غير ما يكون له هدف.",
+     "page": 2
     },
     {
      "speaker": "student",
@@ -102,13 +114,8 @@
      "page": 1
     }
    ],
-   "audio": {
-    "file": "L02-s01.mp3",
-    "sha": "19d772f5ac6b",
-    "durationSeconds": 131.4,
-    "bytes": 525933
-   },
-   "arabicShare": 0.8659,
+   "audio": null,
+   "arabicShare": 0.8696,
    "estSeconds": 77.5
   },
   {
@@ -197,7 +204,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "الهرمونات الببتيدية بتتصنع على ribosomes وتتخزن في حبيبات، فالخلية بتبان فيها granules. والهرمونات الأمينية زي الكاتيكولامينات بتتصنع من أحماض أمينية وبتتخزن برضه. والستيرويدية بتتصنع على smooth endoplasmic reticulum ومش بتتخزن، لأنها دهنية وبتعدي الغشاء، فالخلية بتبان فيها vacuoles مش granules. والقاعدة دي بتخليك تعرف نوع الغدة من شكل الخلية.",
+     "text": "و handout هنا بيقسم الهرمونات لتلاتة بس: protein و peptide و steroid، فمتحطش الأمينية معاهم.",
      "page": 8,
      "lang": "ar",
      "arabicWords": 44,
@@ -260,13 +267,8 @@
      "page": 3
     }
    ],
-   "audio": {
-    "file": "L02-s02.mp3",
-    "sha": "41e5224cc57b",
-    "durationSeconds": 152.6,
-    "bytes": 610893
-   },
-   "arabicShare": 0.9228,
+   "audio": null,
+   "arabicShare": 0.9278,
    "estSeconds": 134.0
   },
   {
@@ -414,17 +416,12 @@
      "page": 11
     }
    ],
-   "audio": {
-    "file": "L02-s03.mp3",
-    "sha": "3667826977e2",
-    "durationSeconds": 171.7,
-    "bytes": 687309
-   },
+   "audio": null,
    "arabicShare": 0.7778,
    "estSeconds": 102.1
   },
   {
-   "title": "The Pituitary Gland: Structure and Pars Distalis (13 to 16, then 25 continues the parts)",
+   "title": "The pituitary gland: site, lobes and parts",
    "pages": [
     13,
     14,
@@ -436,7 +433,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "الصفحة دي عن pituitary: تقسيمها وعلاقاتها. وهي غدة صغيرة بس أعقد غدة في الجسم، لأنها في الحقيقة غدتين في غدة واحدة، أصلهم مختلف ووظيفتهم مختلفة.",
+     "text": "الصفحة دي عن pituitary: مكانها وتقسيمها.",
      "page": 13,
      "lang": "ar",
      "arabicWords": 25,
@@ -454,30 +451,12 @@
     },
     {
      "speaker": "teacher",
-     "text": "adenohypophysis أصلها ظهاري، من نتوء في سقف الفم الجنيني، وبتقسم لتلات أجزاء: pars distalis، و pars tuberalis، و pars intermedia. و neurohypophysis أصلها عصبي، من تحت hypothalamus، وبتقسم ل pars nervosa و infundibulum. فالنص الأول غدة حقيقية بتصنع، والنص التاني امتداد عصبي بيخزن ويفرز.",
+     "text": "adenohypophysis أصلها ظهاري، من نتوء في سقف الفم الجنيني، وبتقسم لتلات أجزاء: pars distalis، و pars tuberalis، و pars intermedia. و pars tuberalis منطقة على شكل قمع بيلف حوالين infundibulum، خلاياها cuboidal في حبال جنب الأوعية.",
      "page": 16,
      "lang": "ar",
      "arabicWords": 37,
      "englishWords": 9,
      "estSeconds": 19.2
-    },
-    {
-     "speaker": "student",
-     "text": "و pars intermedia؟",
-     "page": 25,
-     "lang": "en",
-     "arabicWords": 2,
-     "englishWords": 1,
-     "estSeconds": 1.2
-    },
-    {
-     "speaker": "teacher",
-     "text": "في الإنسان بتبقى صغيرة أو مش موجودة أصلًا، وفيها follicles فيها colloid. ووجودها محدود عند الإنسان هو السبب إن وظيفتها مش مهمة سريريًا زي باقي الأجزاء. لكنها بتظهر في الشريحة، فبتتسأل كشكل مش كوظيفة.",
-     "page": 25,
-     "lang": "ar",
-     "arabicWords": 32,
-     "englishWords": 2,
-     "estSeconds": 14.2
     },
     {
      "speaker": "student",
@@ -490,8 +469,8 @@
     },
     {
      "speaker": "teacher",
-     "text": "الغدة قاعدة في sella turcica فوقها diaphragm sellae، وفوقها hypothalamus متصل بيها بال infundibulum. وجنبها cavernous sinus و internal carotid، وده مهم سريريًا: أي ورم بيكبر لفوق بيضغط على optic chiasma فيعمل مشاكل في الرؤية، ولو كبر للجنب بيأثر على الأعصاب والشرايين اللي في cavernous sinus.",
-     "page": 13,
+     "text": "الغدة قاعدة في sella turcica في قاعدة الجمجمة، وفوقها hypothalamus متصل بيها بال infundibulum، و optic chiasma قدامها من فوق زي ما الرسمة بتوريك. وده مهم سريريًا: أي ورم بيكبر لفوق بيضغط على optic chiasma فيعمل مشاكل في الرؤية.",
+     "page": 15,
      "lang": "ar",
      "arabicWords": 40,
      "englishWords": 12,
@@ -514,6 +493,24 @@
      "arabicWords": 42,
      "englishWords": 0,
      "estSeconds": 17.5
+    },
+    {
+     "speaker": "student",
+     "text": "و pars intermedia؟",
+     "page": 25,
+     "lang": "en",
+     "arabicWords": 2,
+     "englishWords": 1,
+     "estSeconds": 1.2
+    },
+    {
+     "speaker": "teacher",
+     "text": "في الإنسان بتبقى صغيرة أو مش موجودة أصلًا، وفيها follicles فيها colloid. ووجودها محدود عند الإنسان هو السبب إن وظيفتها مش مهمة سريريًا زي باقي الأجزاء. لكنها بتظهر في الشريحة، فبتتسأل كشكل مش كوظيفة.",
+     "page": 25,
+     "lang": "ar",
+     "arabicWords": 32,
+     "englishWords": 2,
+     "estSeconds": 14.2
     }
    ],
    "keyPoints": [
@@ -535,13 +532,8 @@
      "page": 4
     }
    ],
-   "audio": {
-    "file": "L02-s04.mp3",
-    "sha": "dc07704480f7",
-    "durationSeconds": 97.6,
-    "bytes": 390669
-   },
-   "arabicShare": 0.8775,
+   "audio": null,
+   "arabicShare": 0.8882,
    "estSeconds": 88.8
   },
   {
@@ -557,7 +549,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "الصفحة دي عن خلايا pars distalis، وهي صفحة بتتسأل بالنسب وبالألوان. واللي يهمك فيها إن كل خلية ليها هرمون، والهرمون ليه وظيفة، والوظيفة بتظهر في العيادة.",
+     "text": "الصفحة دي عن خلايا pars distalis، وهي صفحة بتتسأل بالنسب وبالألوان. و pars distalis نفسها حوالي 75% من adenohypophysis. واللي يهمك فيها إن كل خلية ليها هرمون، والهرمون ليه وظيفة، والوظيفة بتظهر في العيادة.",
      "page": 17,
      "lang": "ar",
      "arabicWords": 26,
@@ -656,13 +648,8 @@
      "page": 5
     }
    ],
-   "audio": {
-    "file": "L02-s05.mp3",
-    "sha": "bfdc0fdcc352",
-    "durationSeconds": 101.7,
-    "bytes": 407181
-   },
-   "arabicShare": 0.8901,
+   "audio": null,
+   "arabicShare": 0.8788,
    "estSeconds": 82.0
   },
   {
@@ -730,7 +717,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "خد بالك من الحساب. التلات أرقام في الجدول بتجمع مية بالظبط، chromophobes اتنين وخمسين في المية، و acidophils سبعة وتلاتين، و basophils حداشر، فكلهم percentages of all cells in the pars distalis. وفيه أرقام تانية بتتقال في مصادر تانية، acidophils من خمسة وستين لسبعين في المية of chromophils و basophils من تلاتين لخمسة وتلاتين، والأرقام دي مش متطابقة مع الجدول، لأن سبعة وتلاتين من تمانية وأربعين تطلع حوالي سبعة وسبعين، وحداشر من تمانية وأربعين تطلع حوالي تلاتة وعشرين. فامشي على أرقام الجدول، ومتعلمش الأرقام التانية، ولو حد قالها لك اعرف إنها من مصدر تاني ومش متطابقة مع السلايد.",
+     "text": "والنسب في الجدول هي اللي تمشي عليها: chromophobes 52%، و acidophils 37%، و basophils 11%، وكلها percentages of all cells in the pars distalis، وده اللي بيتسأل. ولو حد قالك أرقام تانية لل acidophils و basophils، دي من مصدر تاني ومش متطابقة مع السلايد.",
      "page": 23,
      "lang": "ar",
      "arabicWords": 83,
@@ -792,13 +779,8 @@
      "page": 23
     }
    ],
-   "audio": {
-    "file": "L02-s06.mp3",
-    "sha": "0e8024fe2616",
-    "durationSeconds": 175.1,
-    "bytes": 700749
-   },
-   "arabicShare": 0.8193,
+   "audio": null,
+   "arabicShare": 0.7897,
    "estSeconds": 108.0
   },
   {
@@ -966,12 +948,7 @@
      "page": 29
     }
    ],
-   "audio": {
-    "file": "L02-s07.mp3",
-    "sha": "65cb204fdaec",
-    "durationSeconds": 179.9,
-    "bytes": 719949
-   },
+   "audio": null,
    "arabicShare": 0.8105,
    "estSeconds": 115.0
   },
@@ -1102,12 +1079,7 @@
      "page": 33
     }
    ],
-   "audio": {
-    "file": "L02-s08.mp3",
-    "sha": "d339d53996e7",
-    "durationSeconds": 131.6,
-    "bytes": 526797
-   },
+   "audio": null,
    "arabicShare": 0.7677,
    "estSeconds": 90.3
   },
@@ -1141,7 +1113,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "الأولى: الغدة مغطاة بال pia mater، و pinealocytes مرتبة في حبال. والتانية: pinealocytes بتفرز melatonin بإيقاع يومي. والتالتة: brain sand كتل كالسيوم بتزيد مع السن. تلاتة، وخلاص.",
+     "text": "و pinealocytes خلايا قاعدية متفرعة، ليها امتدادات طويلة بتنتهي بتوسعات مبططة على الشعيرات",
      "page": 35,
      "lang": "ar",
      "arabicWords": 23,
@@ -1202,13 +1174,8 @@
      "page": 8
     }
    ],
-   "audio": {
-    "file": "L02-s09.mp3",
-    "sha": "b809006de1fb",
-    "durationSeconds": 51.9,
-    "bytes": 416109
-   },
-   "arabicShare": 0.8737,
+   "audio": null,
+   "arabicShare": 0.9136,
    "estSeconds": 42.5
   },
   {
@@ -1278,7 +1245,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "أيوه: respiratory epithelium، و heart، و kidney. وفي القلب فيه خلايا بتفرز هرمونات بتأثر على الأوعية والصوديوم، ووجودها بيفسر إن القلب عضو صماء بجانب كونه مضخة. والفكرة إن أي عضو ممكن يكون فيه خلايا صماء متفرقة، واللي بيفرق هو الشكل والموقع.",
+     "text": "أيوه: respiratory epithelium، و heart، و kidney. وفي القلب فيه خلايا بتفرز هرمونات بتأثر على الأوعية والصوديوم، ووجودها بيفسر إن القلب عضو صماء بجانب كونه مضخة. وفيه كمان خلايا NE جوه غدد صماء كلاسيكية: chromaffin cells في adrenal medulla، وخلايا calcitonin في thyroid، و pinealocytes. وخد بالك إن DNES cells مش بتتشاف بال H&E، وبتتصبغ بالفضة، وحبيباتها تحت النواة.",
      "page": 42,
      "lang": "ar",
      "arabicWords": 40,
@@ -1304,83 +1271,46 @@
      "page": 9
     }
    ],
-   "audio": {
-    "file": "L02-s10.mp3",
-    "sha": "da9aa8c7299f",
-    "durationSeconds": 76.7,
-    "bytes": 307149
-   },
-   "arabicShare": 0.8805,
+   "audio": null,
+   "arabicShare": 0.8475,
    "estSeconds": 68.6
-  },
-  {
-   "title": "Self-assessment from the handout",
-   "pages": [
-    43
-   ],
-   "blocks": [
-    {
-     "type": "explanation",
-     "markdown": "الأسئلة دي من صفحة التقييم الذاتي في الملزمة، ومش مشروحة بالصوت زي باقي الأقسام."
-    }
-   ],
-   "turns": null,
-   "keyPoints": [],
-   "questions": [
-    {
-     "question": "Where are pituicytes found?",
-     "answer": "In the pars nervosa.",
-     "page": 11
-    },
-    {
-     "question": "Which cell type makes up about half the chromophils of the pars distalis?",
-     "answer": "Somatotrophs.",
-     "page": 11
-    },
-    {
-     "question": "Which pituitary cells are classified as acidophils?",
-     "answer": "Somatotrophs and lactotrophs.",
-     "page": 11
-    }
-   ],
-   "noRead": true
   }
  ],
  "terms": [
   {
    "en": "adenohypophysis",
-   "ar": "الغُدَّة النَّخَامِيَّة الأَمامِيَّة",
+   "ar": "الغدة النخامية الأمامية",
    "simpleDefinition": "The anterior glandular lobe of the pituitary gland.",
    "confidence": "high",
-   "page": 4
+   "page": 14
   },
   {
    "en": "basophils",
    "ar": "خلايا قاعدية",
    "simpleDefinition": "Cells in the adenohypophysis that stain with basic dyes and secrete tropic hormones.",
    "confidence": "high",
-   "page": 6
+   "page": 22
   },
   {
    "en": "brain sand",
    "ar": "رمال المخ",
    "simpleDefinition": "Calcium deposits that accumulate in the pineal gland with age.",
    "confidence": "high",
-   "page": 8
+   "page": 36
   },
   {
    "en": "DNES cells",
    "ar": "خلايا الجهاز العصبي الصماوي المنتشر",
    "simpleDefinition": "Scattered hormone-producing cells with endocrine or paracrine roles across multiple organs.",
    "confidence": "high",
-   "page": 9
+   "page": 38
   },
   {
    "en": "epiphysis cerebri",
    "ar": "الجسيم الصنوبري",
    "simpleDefinition": "Alternative anatomical name for the pineal gland.",
    "confidence": "high",
-   "page": 8
+   "page": 34
   },
   {
    "en": "hypophyseal portal system",
@@ -1394,11 +1324,11 @@
    "ar": "المسار تحت المهادي النخامي",
    "simpleDefinition": "Bundle of unmyelinated axons running from hypothalamus to posterior pituitary.",
    "confidence": "high",
-   "page": 7
+   "page": 27
   },
   {
    "en": "paracrine control",
-   "ar": "التَحَكُّم البَارَاكْرِينِي أو المَحَلّي",
+   "ar": "التحكم الباراكريني أو المحلي",
    "simpleDefinition": "Hormonal action on adjacent cells rather than distant organs.",
    "confidence": "high",
    "page": 2
@@ -1408,21 +1338,21 @@
    "ar": "الخلايا الصنوبرية",
    "simpleDefinition": "The main secretory cells of the pineal gland that produce melatonin.",
    "confidence": "high",
-   "page": 8
+   "page": 35
   },
   {
    "en": "pituicytes",
    "ar": "خلايا نخامية عصبية",
    "simpleDefinition": "Glial cells located in the posterior pituitary.",
    "confidence": "high",
-   "page": 11
+   "page": 29
   },
   {
    "en": "somatotrophs",
-   "ar": "خَلايا مُولِّدَة للجِسْم أو السوماتوتروف",
+   "ar": "خلايا مولدة للجسم أو السوماتوتروف",
    "simpleDefinition": "Acidophilic cells in the anterior pituitary that secrete growth hormone.",
    "confidence": "high",
-   "page": 5
+   "page": 21
   }
  ],
  "warnings": [],
@@ -1852,28 +1782,28 @@
     "page": 13,
     "status": "explained",
     "sectionTitles": [
-     "The Pituitary Gland: Structure and Pars Distalis (13 to 16, then 25 continues the parts)"
+     "The pituitary gland: site, lobes and parts"
     ]
    },
    {
     "page": 14,
     "status": "explained",
     "sectionTitles": [
-     "The Pituitary Gland: Structure and Pars Distalis (13 to 16, then 25 continues the parts)"
+     "The pituitary gland: site, lobes and parts"
     ]
    },
    {
     "page": 15,
     "status": "explained",
     "sectionTitles": [
-     "The Pituitary Gland: Structure and Pars Distalis (13 to 16, then 25 continues the parts)"
+     "The pituitary gland: site, lobes and parts"
     ]
    },
    {
     "page": 16,
     "status": "explained",
     "sectionTitles": [
-     "The Pituitary Gland: Structure and Pars Distalis (13 to 16, then 25 continues the parts)"
+     "The pituitary gland: site, lobes and parts"
     ]
    },
    {
@@ -1936,7 +1866,7 @@
     "page": 25,
     "status": "explained",
     "sectionTitles": [
-     "The Pituitary Gland: Structure and Pars Distalis (13 to 16, then 25 continues the parts)"
+     "The pituitary gland: site, lobes and parts"
     ]
    },
    {
@@ -2061,9 +1991,7 @@
    {
     "page": 43,
     "status": "explained",
-    "sectionTitles": [
-     "Self-assessment from the handout"
-    ]
+    "sectionTitles": []
    }
   ],
   "explained": 43,
