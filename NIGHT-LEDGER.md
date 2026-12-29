@@ -640,3 +640,12 @@ His rule is that the important questions come first and the site's own written o
 
 ### Round 12 — one bullet per point in a written answer
 26 answers were delivered as a single blob with three or more numbered points inside one item, so the self-marking checklist could only be ticked for the whole answer. Each is now one item per point, with every character kept and the numbering left in place so the student can still see the structure. 0 answers remain in that shape. `validate_data.py` clean, regression 0 failed.
+
+### The three numbers, made to agree
+Before: the home headline counted every item (4,554), the lecture pages counted their own file rows (4,558 across the bank), and the index counted neither — 4,532 by the old sum. Twenty-two lectures disagreed with their own file.
+After:
+- A held-out item now leaves the lecture list as well as the totals, so a student cannot meet a question that cannot be marked. The lecture page and the home page count the same thing.
+- The headline reads "4513 questions (4204 unique · 41 held out)". 4,513 is exactly the sum of the seventy per-lecture counts.
+- The arithmetic, written out: the files hold 4,558 rows; 4 of those are lecture-notice cards, which are not questions, leaving 4,554; of those 41 are held out (21 source-incomplete, 20 merged prompts), leaving 4,513 practisable. `data/index.csv` carries `entries 4554`, `incomplete 41`, `gradable 4513`, and its per-lecture counts sum to 4,513.
+- Proof for two lectures: L15 holds 85 rows, holds out 2631 and 2634, and its index entry says 83. R61 holds 70 rows, holds out 2915, and its index entry says 69.
+- verified: the header was executed in Node against the real index and its 4,513 compared to the sum of the per-lecture counts — equal. `validate_data.py` clean, regression 0 failed.
