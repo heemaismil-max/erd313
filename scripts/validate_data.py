@@ -223,8 +223,33 @@ def main(argv):
                 elif isinstance(_node, list):
                     _stack.extend(_node)
 
+    # Every cross-reference a card shows must point at a question that exists:
+    # dupOf (the same question again) and simOf (a similar question elsewhere).
+    _refs = 0
+    _missing_refs = 0
+    for _stem in sorted(bank):
+        for _q in bank[_stem].get("questions", []):
+            if not isinstance(_q, dict):
+                continue
+            for _field in ("dupOf", "simOf"):
+                for _ref in _q.get(_field) or []:
+                    _refs += 1
+                    _lec, _, _num = str(_ref).partition(":")
+                    _target = None
+                    _owner = bank.get(_lec)
+                    if _owner:
+                        for _b in _owner.get("questions", []):
+                            if isinstance(_b, dict) and str(_b.get("n")) == _num:
+                                _target = _b
+                                break
+                    if _target is None:
+                        _missing_refs += 1
+                        if _missing_refs <= 20:
+                            errors.append(f"{_stem}:{_q.get('n')} {_field} points at {_ref}, which is not in the bank")
+
     if not quiet:
         print(f"  recordings         {_pointers} pointers, every sha matching its file")
+        print(f"  cross-references   {_refs} dupOf/simOf pointers, {_missing_refs} missing")
 
     if errors:
         print(f"\n{len(errors)} error(s):")
