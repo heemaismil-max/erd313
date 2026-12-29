@@ -407,7 +407,7 @@
    ]
   },
   "I01": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -425,62 +425,72 @@
     {
      "section": 1,
      "file": "I01-s01.mp3",
-     "sha": "66f88e271cdc",
-     "durationSeconds": 68.3
+     "sha": "a21c24718ea0",
+     "durationSeconds": 67.8,
+     "bytes": 271629
     },
     {
      "section": 2,
      "file": "I01-s02.mp3",
-     "sha": "efa03c7ca11c",
-     "durationSeconds": 67.3
+     "sha": "aede2096805c",
+     "durationSeconds": 72.0,
+     "bytes": 288333
     },
     {
      "section": 3,
      "file": "I01-s03.mp3",
-     "sha": "10d56d58c7dc",
-     "durationSeconds": 84.0
+     "sha": "00d165d78706",
+     "durationSeconds": 84.8,
+     "bytes": 339789
     },
     {
      "section": 4,
      "file": "I01-s04.mp3",
-     "sha": "5ed35d1714b8",
-     "durationSeconds": 59.6
+     "sha": "c42b75508bda",
+     "durationSeconds": 61.3,
+     "bytes": 245613
     },
     {
      "section": 5,
      "file": "I01-s05.mp3",
-     "sha": "3dfcfa612420",
-     "durationSeconds": 55.0
+     "sha": "495d9993b818",
+     "durationSeconds": 58.1,
+     "bytes": 232749
     },
     {
      "section": 6,
      "file": "I01-s06.mp3",
-     "sha": "201f5dafffb7",
-     "durationSeconds": 47.7
+     "sha": "a6763e72ccd2",
+     "durationSeconds": 51.0,
+     "bytes": 204429
     },
     {
      "section": 7,
      "file": "I01-s07.mp3",
-     "sha": "07d5f17fec92",
-     "durationSeconds": 53.1
+     "sha": "5b712d85065f",
+     "durationSeconds": 64.2,
+     "bytes": 257421
     },
     {
      "section": 8,
      "file": "I01-s08.mp3",
-     "sha": "e9d545b170d5",
-     "durationSeconds": 81.9
+     "sha": "09d9d99cdcf5",
+     "durationSeconds": 92.6,
+     "bytes": 370989
     },
     {
      "section": 9,
      "file": "I01-s09.mp3",
-     "sha": "62ebabc895f1",
-     "durationSeconds": 72.2
+     "sha": "287f1a649b92",
+     "durationSeconds": 77.7,
+     "bytes": 311181
     },
     {
      "section": 10,
      "file": "I01-s10.mp3",
-     "sha": "48927194908a",
-     "durationSeconds": 50.8
+     "sha": "5694e5becd9f",
+     "durationSeconds": 65.9,
+     "bytes": 264141
     }
    ]
   },
