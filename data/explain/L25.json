@@ -30,7 +30,7 @@
  },
  "sections": [
   {
-   "title": "What the lecture covers: the classification of adrenal tumours",
+   "title": "المحاضرة دي عن إيه: تصنيف أورام adrenal",
    "pages": [
     1
    ],
@@ -106,7 +106,7 @@
    }
   },
   {
-   "title": "Adrenocortical adenoma: general features and gross pathology",
+   "title": "adrenocortical adenoma: الصفات العامة والشكل بالعين المجردة",
    "pages": [
     2
    ],
@@ -175,7 +175,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "فعلاً الرقمين مش متسقين مع بعض، خد بالك من النقطة دي وانت بتراجع، لأن السؤال ممكن ييجي على الحجم مش على الوزن.",
+     "text": "فعلا الرقمين مش متسقين، والسلايد نفسه هو اللي غلط هنا: كاتبة إن adenoma متوسطها 1 ل 2 cm ووزنها 50 ل 100 gm، والاتنين مش ممكن يكونوا صح مع بعض. الصح إن adenoma بالحجم ده وزنها جرامات قليلة، لأن 50 ل 100 gm ده وزن carcinoma مش adenoma. فخد الحجم من السلايد واترك الوزن، ولو السؤال سأل عن الوزن فالإجابة إن adenoma صغيرة الوزن ووزن carcinoma بيتعدى 1000 gm.",
      "page": 2
     },
     {
@@ -203,16 +203,11 @@
      "page": 2
     }
    ],
-   "arabicShare": 0.7126,
-   "audio": {
-    "file": "L25-s02.mp3",
-    "sha": "c492a864af9e",
-    "durationSeconds": 80.6,
-    "bytes": 645165
-   }
+   "arabicShare": 0.7246,
+   "audio": null
   },
   {
-   "title": "Adenoma histopathology, and the start of adrenocortical carcinoma",
+   "title": "histopathology بتاع adenoma، وبداية adrenocortical carcinoma",
    "pages": [
     3
    ],
@@ -307,7 +302,7 @@
    }
   },
   {
-   "title": "Carcinoma: how it presents and what it looks like grossly",
+   "title": "carcinoma: بيتقدم إزاي وشكله بالعين المجردة",
    "pages": [
     4
    ],
@@ -395,7 +390,7 @@
    }
   },
   {
-   "title": "Carcinoma microscopy and prognosis",
+   "title": "carcinoma تحت الميكروسكوب وال prognosis",
    "pages": [
     5
    ],
@@ -483,7 +478,7 @@
    }
   },
   {
-   "title": "Pheochromocytoma: the clinical picture and the rule of 10s",
+   "title": "pheochromocytoma: الصورة الكلينيكية وقاعدة العشرة",
    "pages": [
     6
    ],
@@ -584,7 +579,7 @@
    }
   },
   {
-   "title": "Pheochromocytoma histology, and the neuroblastic group",
+   "title": "histology بتاع pheochromocytoma، ومجموعة neuroblastic",
    "pages": [
     7
    ],
@@ -654,7 +649,7 @@
    }
   },
   {
-   "title": "Neuroblastoma: where it arises, how it presents, gross pathology",
+   "title": "neuroblastoma: من فين بيطلع، وبيتقدم إزاي، وشكله بالعين المجردة",
    "pages": [
     8
    ],
@@ -754,7 +749,7 @@
    }
   },
   {
-   "title": "Neuroblastoma histology, and ganglioneuroma",
+   "title": "histology بتاع neuroblastoma، وال ganglioneuroma",
    "pages": [
     9
    ],
@@ -824,7 +819,7 @@
    }
   },
   {
-   "title": "Ganglioneuroma gross and histology, and metastatic tumours of the adrenal",
+   "title": "ganglioneuroma بالعين المجردة وتحت الميكروسكوب، والأورام المنتشرة لل adrenal",
    "pages": [
     10
    ],
@@ -1232,70 +1227,70 @@
     "page": 1,
     "status": "explained",
     "sectionTitles": [
-     "What the lecture covers: the classification of adrenal tumours"
+     "المحاضرة دي عن إيه: تصنيف أورام adrenal"
     ]
    },
    {
     "page": 2,
     "status": "explained",
     "sectionTitles": [
-     "Adrenocortical adenoma: general features and gross pathology"
+     "المحاضرة دي عن إيه: تصنيف أورام adrenal"
     ]
    },
    {
     "page": 3,
     "status": "explained",
     "sectionTitles": [
-     "Adenoma histopathology, and the start of adrenocortical carcinoma"
+     "المحاضرة دي عن إيه: تصنيف أورام adrenal"
     ]
    },
    {
     "page": 4,
     "status": "explained",
     "sectionTitles": [
-     "Carcinoma: how it presents and what it looks like grossly"
+     "المحاضرة دي عن إيه: تصنيف أورام adrenal"
     ]
    },
    {
     "page": 5,
     "status": "explained",
     "sectionTitles": [
-     "Carcinoma microscopy and prognosis"
+     "المحاضرة دي عن إيه: تصنيف أورام adrenal"
     ]
    },
    {
     "page": 6,
     "status": "explained",
     "sectionTitles": [
-     "Pheochromocytoma: the clinical picture and the rule of 10s"
+     "المحاضرة دي عن إيه: تصنيف أورام adrenal"
     ]
    },
    {
     "page": 7,
     "status": "explained",
     "sectionTitles": [
-     "Pheochromocytoma histology, and the neuroblastic group"
+     "المحاضرة دي عن إيه: تصنيف أورام adrenal"
     ]
    },
    {
     "page": 8,
     "status": "explained",
     "sectionTitles": [
-     "Neuroblastoma: where it arises, how it presents, gross pathology"
+     "المحاضرة دي عن إيه: تصنيف أورام adrenal"
     ]
    },
    {
     "page": 9,
     "status": "explained",
     "sectionTitles": [
-     "Neuroblastoma histology, and ganglioneuroma"
+     "المحاضرة دي عن إيه: تصنيف أورام adrenal"
     ]
    },
    {
     "page": 10,
     "status": "explained",
     "sectionTitles": [
-     "Ganglioneuroma gross and histology, and metastatic tumours of the adrenal"
+     "المحاضرة دي عن إيه: تصنيف أورام adrenal"
     ]
    }
   ],
