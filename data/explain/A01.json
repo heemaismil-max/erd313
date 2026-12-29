@@ -31,7 +31,7 @@
  },
  "sections": [
   {
-   "title": "The map of the lecture: which zone secretes what",
+   "title": "خريطة المحاضرة: أنهي zone بتطلع إيه",
    "pages": [
     1
    ],
@@ -41,7 +41,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 1,
-     "text": "المحاضرة دي pathology لل adrenal glands، والدكتورة أسماء محمود أحمد كاتبة aims في سلايد صغير: تعرف أسباب adrenocortical hyperfunction، وتعرف أسباب adrenocortical hypofunction."
+     "text": "المحاضرة دي pathology لل adrenal glands، ومحورها كله سؤال واحد: أنهي هرمون زاد أو قل. و aims على السلايد بتقوله بالحرف: أسباب زيادة شغل cortex، وأسباب نقصه، فخدها كخريطة للمحاضرة مش كعنوان."
     },
     {
      "speaker": "student",
@@ -103,16 +103,11 @@
      "page": 1
     }
    ],
-   "arabicShare": 0.7821,
-   "audio": {
-    "file": "A01-s01.mp3",
-    "sha": "e69196d5ac80",
-    "durationSeconds": 82.0,
-    "bytes": 656301
-   }
+   "arabicShare": 0.8121,
+   "audio": null
   },
   {
-   "title": "Cushing syndrome: the definition and the symptom list",
+   "title": "Cushing syndrome: التعريف وقائمة الأعراض",
    "pages": [
     2
    ],
@@ -192,7 +187,7 @@
    }
   },
   {
-   "title": "The causes: ACTH independent, ACTH dependent, and the iatrogenic one",
+   "title": "الأسباب: ACTH مستقل، و ACTH معتمد، والسبب الدوائي",
    "pages": [
     2
    ],
@@ -279,7 +274,7 @@
    }
   },
   {
-   "title": "Cortisol is high in all of them, so ACTH does the sorting",
+   "title": "cortisol عالي في كلهم، ف ACTH هو اللي بيفرز بينهم",
    "pages": [
     2
    ],
@@ -372,7 +367,7 @@
    }
   },
   {
-   "title": "The schematic: four pictures of Cushing syndrome",
+   "title": "الرسم التخطيطي: أربع صور لل Cushing syndrome",
    "pages": [
     3
    ],
@@ -452,7 +447,7 @@
    }
   },
   {
-   "title": "Primary hyperaldosteronism: Conn syndrome",
+   "title": "hyperaldosteronism أولي: Conn syndrome",
    "pages": [
     3
    ],
@@ -528,7 +523,7 @@
    }
   },
   {
-   "title": "Secondary hyperaldosteronism: the renin is up",
+   "title": "hyperaldosteronism ثانوي: renin عالي",
    "pages": [
     3
    ],
@@ -608,7 +603,7 @@
    }
   },
   {
-   "title": "Adrenogenital syndromes and congenital adrenal hyperplasia",
+   "title": "adrenogenital syndromes و congenital adrenal hyperplasia",
    "pages": [
     4
    ],
@@ -690,7 +685,7 @@
    }
   },
   {
-   "title": "Adrenocortical hypofunction: Addison disease",
+   "title": "نقص شغل cortex: Addison disease",
    "pages": [
     4
    ],
@@ -777,7 +772,7 @@
    }
   },
   {
-   "title": "The causes of Addison disease",
+   "title": "أسباب Addison disease",
    "pages": [
     5
    ],
@@ -851,7 +846,7 @@
    }
   },
   {
-   "title": "Acute adrenal insufficiency: Waterhouse-Friderichsen",
+   "title": "adrenal insufficiency حاد: Waterhouse-Friderichsen",
    "pages": [
     5
    ],
@@ -932,7 +927,7 @@
    }
   },
   {
-   "title": "Secondary adrenal insufficiency, and the reference books",
+   "title": "adrenal insufficiency ثانوي، وملخص المحاضرة",
    "pages": [
     5
    ],
@@ -967,12 +962,18 @@
      "lang": "ar",
      "page": 5,
      "text": "حسب اللي مكتوب، أيوه: الأولية فيها ACTH عالي فبيحصل hyperpigmentation، والثانوية فيها ACTH واطي فمفيش hyperpigmentation."
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "page": 5,
+     "text": "وآخر حاجة: القاعدة اللي تجمع المحاضرة كلها هي الهرمون الزايد أو الناقص. cortisol زايد مع ACTH عالي أو واطي بيدي صورتين مختلفتين، و aldosterone زايد بيدي hypertension و hypokalemia و renin هو اللي يفرق، و androgens زايدة بتدي virilization، والنقص الكامل بيدي Addison، والحاد بيدي Waterhouse-Friderichsen. لو مسكت الهرمون، مسكت الأربعة."
     }
    ],
    "keyPoints": [
     "Secondary adrenocortical insufficiency is caused by disorders of the hypothalamus or pituitary, such as cancer or infection.",
     "ACTH is low in the secondary form, so hyperpigmentation does not occur, unlike the primary form.",
-    "The slide names First Aid for the Basic Sciences Organ Systems 3rd edition 2017 and Kaplan medical USMLE step 1 lecture notes 2021, pages 246-247, as references."
+    "One rule holds the four diseases together: a hormone is in excess or deficient. Excess cortisol with high or low ACTH gives the two pictures of Cushing syndrome, excess aldosterone gives hypertension with hypokalaemia and the renin separates primary from secondary, excess androgens give virilization, full deficiency is Addison disease and the acute form is Waterhouse-Friderichsen."
    ],
    "questions": [
     {
@@ -981,13 +982,8 @@
      "page": 5
     }
    ],
-   "arabicShare": 0.7742,
-   "audio": {
-    "file": "A01-s12.mp3",
-    "sha": "e0135853d392",
-    "durationSeconds": 49.6,
-    "bytes": 397101
-   }
+   "arabicShare": 0.8053,
+   "audio": null
   }
  ],
  "terms": [
@@ -1352,42 +1348,42 @@
     "page": 1,
     "status": "explained",
     "sectionTitles": [
-     "The map of the lecture: which zone secretes what"
+     "خريطة المحاضرة: أنهي zone بتطلع إيه"
     ]
    },
    {
     "page": 2,
     "status": "explained",
     "sectionTitles": [
-     "Cushing syndrome: the definition and the symptom list",
-     "The causes: ACTH independent, ACTH dependent, and the iatrogenic one",
-     "Cortisol is high in all of them, so ACTH does the sorting"
+     "خريطة المحاضرة: أنهي zone بتطلع إيه",
+     "Cushing syndrome: التعريف وقائمة الأعراض",
+     "الأسباب: ACTH مستقل، و ACTH معتمد، والسبب الدوائي"
     ]
    },
    {
     "page": 3,
     "status": "explained",
     "sectionTitles": [
-     "The schematic: four pictures of Cushing syndrome",
-     "Primary hyperaldosteronism: Conn syndrome",
-     "Secondary hyperaldosteronism: the renin is up"
+     "خريطة المحاضرة: أنهي zone بتطلع إيه",
+     "Cushing syndrome: التعريف وقائمة الأعراض",
+     "الأسباب: ACTH مستقل، و ACTH معتمد، والسبب الدوائي"
     ]
    },
    {
     "page": 4,
     "status": "explained",
     "sectionTitles": [
-     "Adrenogenital syndromes and congenital adrenal hyperplasia",
-     "Adrenocortical hypofunction: Addison disease"
+     "خريطة المحاضرة: أنهي zone بتطلع إيه",
+     "Cushing syndrome: التعريف وقائمة الأعراض"
     ]
    },
    {
     "page": 5,
     "status": "explained",
     "sectionTitles": [
-     "The causes of Addison disease",
-     "Acute adrenal insufficiency: Waterhouse-Friderichsen",
-     "Secondary adrenal insufficiency, and the reference books"
+     "خريطة المحاضرة: أنهي zone بتطلع إيه",
+     "Cushing syndrome: التعريف وقائمة الأعراض",
+     "الأسباب: ACTH مستقل، و ACTH معتمد، والسبب الدوائي"
     ]
    }
   ],
