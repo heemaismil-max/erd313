@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:46+02:00",
+ "updated": "2026-12-29T21:47+02:00",
  "note": "L01 was wired by me from the parent's Gemini takes on 2026-12-29; every other lecture's audio is written by the recorder task agents with edge-tts (ar-SA-HamedNeural lecturer, ar-SA-ZariyahNeural student). Gemini replaces edge-tts lecture by lecture as the parent records. \"stale\" lists sections whose text changed after their take was made.",
  "lectures": {
   "A01": {
@@ -5128,7 +5128,7 @@
    ]
   },
   "L03": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -5143,44 +5143,44 @@
     {
      "section": 1,
      "file": "L03-s01.mp3",
-     "sha": "9e68ab2e4634",
-     "durationSeconds": 204.6
+     "sha": "d7cc904bf62c",
+     "durationSeconds": 146.5
     },
     {
      "section": 2,
      "file": "L03-s02.mp3",
-     "sha": "30269746ad7a",
-     "durationSeconds": 150.9
+     "sha": "ec5d3ec8d3d2",
+     "durationSeconds": 104.9
     },
     {
      "section": 3,
      "file": "L03-s03.mp3",
-     "sha": "7786a2d2879a",
-     "durationSeconds": 117.6
+     "sha": "647a324aec55",
+     "durationSeconds": 85.4
     },
     {
      "section": 4,
      "file": "L03-s04.mp3",
-     "sha": "d19e9246d1b8",
-     "durationSeconds": 115.3
+     "sha": "516b5183587a",
+     "durationSeconds": 90.5
     },
     {
      "section": 5,
      "file": "L03-s05.mp3",
-     "sha": "1f7cf1eff52a",
-     "durationSeconds": 107.7
+     "sha": "a868083175cc",
+     "durationSeconds": 86.2
     },
     {
      "section": 6,
      "file": "L03-s06.mp3",
-     "sha": "ebd8c8e22030",
-     "durationSeconds": 86.1
+     "sha": "80c9351007f4",
+     "durationSeconds": 63.8
     },
     {
      "section": 7,
      "file": "L03-s07.mp3",
-     "sha": "857da71145d7",
-     "durationSeconds": 344.4
+     "sha": "ecf542333dd7",
+     "durationSeconds": 257.4
     }
    ]
   },
