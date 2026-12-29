@@ -1,5 +1,181 @@
 {
  "note": "Cumulative queue of sections whose TEXT changed and therefore need recording. The parent records; this file is what they work from. One entry per lecture and section, with the reason. Remove an entry only when the parent confirms the take is in.",
  "updated": "2026-12-29",
- "sections": []
+ "sections": [
+  {
+   "lecture": "A01",
+   "sections": [
+    12
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "B46",
+   "sections": [
+    9
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "B50",
+   "sections": [
+    10
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "E38",
+   "sections": [
+    11
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "E39",
+   "sections": [
+    10
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "I01",
+   "sections": [
+    10
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "L01",
+   "sections": [
+    5
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "L17",
+   "sections": [
+    15
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "L30",
+   "sections": [
+    7
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "P01",
+   "sections": [
+    8
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "P48",
+   "sections": [
+    11
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "R34",
+   "sections": [
+    6
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "R35",
+   "sections": [
+    12
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "R36",
+   "sections": [
+    9
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "R41",
+   "sections": [
+    10
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "R42",
+   "sections": [
+    9
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "R43",
+   "sections": [
+    12
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "R45",
+   "sections": [
+    1
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "R51",
+   "sections": [
+    1
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "R54",
+   "sections": [
+    1
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "R55",
+   "sections": [
+    1
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "R61",
+   "sections": [
+    10
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "R62",
+   "sections": [
+    16
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "R67",
+   "sections": [
+    6
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "R68",
+   "sections": [
+    11
+   ],
+   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  }
+ ]
 }

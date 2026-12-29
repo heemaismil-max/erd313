@@ -923,26 +923,7 @@
     "bytes": 239085
    },
    "blocks": [],
-   "turns": [
-    {
-     "speaker": "teacher",
-     "lang": "ar",
-     "text": "آخر حاجة على السلايد قائمة references: First Aid for the Basic Sciences Organ Systems 3rd ed. (2017)، صفحات 134 و 144 و 145، و Kaplan medical USMLE step 1 lecture notes (2021)، صفحة 244.",
-     "page": 4
-    },
-    {
-     "speaker": "student",
-     "lang": "ar",
-     "text": "دي محتاج أحفظها؟",
-     "page": 4
-    },
-    {
-     "speaker": "teacher",
-     "lang": "ar",
-     "text": "لأ، دي بس المصادر اللي الدكتور بنى عليها السلايدات، ومفيش عليها أسئلة، بس من حقك تعرف المحاضرة جاية منين.",
-     "page": 4
-    }
-   ],
+   "turns": [],
    "keyPoints": [
     "The last slide lists two references: First Aid for the Basic Sciences Organ Systems 3rd ed. (2017), pages 134, 144 and 145, and Kaplan medical USMLE step 1 lecture notes (2021), page 244."
    ],

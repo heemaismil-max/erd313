@@ -1,1555 +1,1555 @@
 {
-  "schemaVersion": "2.0",
-  "lecture": {
-    "id": "L13",
-    "title": "Calcium metabolism",
-    "subject": "Physiology",
-    "sourceFile": "10 slide images from slides/L13",
-    "sourceKind": "images",
-    "pages": 10,
-    "sha256": "9e383d1ade560712eb5b58a36ad1d2701d46cd97976ebfc365281c7d961e5382",
-    "mode": "mastery",
-    "format": "dialogue",
-    "language": "ar+en",
-    "doctor": "Prof. Ebtihal A. Abd El-Aziz",
-    "number": 13,
-    "narrationLanguages": [
-      "en",
-      "ar"
-    ],
-    "arabicShareTarget": "0.50-0.55 of speaking time"
-  },
-  "generated": {
-    "provider": "instinct",
-    "model": "hand-written dialogue",
-    "promptVersions": {
-      "explain": "explain.v13.md",
-      "synthesize": "synthesize.v1.md"
-    },
-    "finishedAt": "2026-12-28T00:55:25Z",
-    "requests": 10,
-    "usage": {
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "thoughtTokens": 0
-    },
-    "note": "written directly from the slide images in the bilingual lane; token accounting does not apply"
-  },
-  "sections": [
-    {
-      "title": "Distribution of Body Calcium and the Bone Reservoir",
-      "pages": [
-        1,
-        2
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "المحاضرة دي عن calcium metabolism، والشريحة الأولى بتحط الأهداف وقائمة المراجع قبل أي حاجة. والمراجع للقراءة الإضافية بس، اللي يهمك هو المحاضرة نفسها.",
-          "page": 1,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والرقم اللي بتبدأ بيه المحاضرة كلها هو ال total plasma calcium، وحوالي تسعة لاحداشر milligram per decilitre. وكل اضطراب هنشوفه بعد كده بيتقاس بالنسبة للرقم ده.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والكالسيوم ده كله بنفس الشكل؟",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "لأ، وده أهم تفصيل. في البلازما بيتقسم لتلات أجزاء: جزء مرتبط بال protein بحوالي أربعين في المية، وجزء free ionized بحوالي خمسين في المية، وجزء complexed to anions بعشرة في المية.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والجزء اللي بيشتغل هو ال free ionized بس، لأنه هو اللي بيأثر على الأعصاب والعضلات. والمرتبط بال protein مخزون مش فعال، فمريض عنده protein واطي ممكن يطلع رقمه الكلي واطي وهو سليم.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Total body calcium: extracellular, intracellular, bone reservoir.",
-          "page": 2,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والعظم هو الخزنة: تسعة وتسعين في المية من كالسيوم الجسم كله. ال extracellular نقطة واحد في المية، وال intracellular نقطة تسعة في المية. يعني اللي بيدور في الدم جزء صغير جدا.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والعظم نفسه بيتقسم لجزء stable بتسعة وتسعين في المية، وجزء labile بواحد في المية. والجزء الصغير ده هو اللي بيشتغل ك buffer، بياخد ويطلع كالسيوم حسب حاجة الدم.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالهرمونات بتشتغل على الجزء الصغير ده؟",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وخلينا نفهم ليه الجسم بيتعب نفسه ويظبط الجزء الحر بس. لأن الجزء المرتبط بال protein مش متاح للخلايا، هو مربوط ومش بيعمل حاجة. فالجسم بيفضل يحافظ على الجزء الحر ثابت، والكلي بيتحرك في نطاق ضيق جدا.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده بيفسر حاجة بتلخبط في التحاليل. لو المريض عنده albumin واطي، الرقم الكلي بيطلع واطي وهو سليم، لأن الجزء الحر طبيعي. ولو المريض عنده alkalosis، الكالسيوم بيتربط بالبروتين أكتر فالجزء الحر يقل، وممكن يجيله tetany والرقم الكلي طبيعي.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والعظم هنا زي البنك: تسعة وتسعين في المية رصيد مش بيتحرك، وواحد في المية في الجيب بيتصرف كل يوم. والهرمونات بتتعامل مع الجيب مش مع الرصيد، إلا لما الضغط يطول.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والسؤال اللي بيتكرر: أنهي جزء هو اللي بيشتغل؟ الإجابة ال free ionized. ولو السؤال قال total، فده اللي بيتقاس في المعمل بس مش اللي بيعمل التأثير.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Regulators: parathyroid hormone, thyrocalcitonin, active vitamin D.",
-          "page": 2,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "بالظبط. التلات حاجات اللي بتنظم الكالسيوم هي parathyroid hormone، و thyrocalcitonin، و active vitamin D. وكل واحد فيهم بيشتغل على عضو مختلف بنفس الهدف: إن الرقم في الدم يفضل ثابت.",
-          "page": 2,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Normal total plasma calcium is about nine to eleven milligrams per hundred millilitres.",
-        "Plasma calcium is about forty percent protein bound, fifty percent free ionized, and ten percent complexed to anions.",
-        "Only the free ionized fraction is biologically active and it is the fraction the body regulates.",
-        "Total body calcium: extracellular about zero point one percent, intracellular about zero point nine percent, bone about ninety nine percent.",
-        "Bone splits into a stable fraction of about ninety nine percent and a labile pool of about one percent that buffers plasma calcium.",
-        "Calcium is regulated by parathyroid hormone, thyrocalcitonin and active vitamin D."
-      ],
-      "questions": [
-        {
-          "question": "What are the three forms of calcium in plasma and their approximate shares?",
-          "answer": "Protein bound about forty percent, free ionized about fifty percent, complexed to anions about ten percent.",
-          "page": 2
-        },
-        {
-          "question": "Which fraction of plasma calcium is biologically active?",
-          "answer": "The free ionized fraction.",
-          "page": 2
-        }
-      ],
-      "audio": {
-        "file": "L13-s01.mp3",
-        "sha": "fab17ccf90a9",
-        "durationSeconds": 164.5,
-        "bytes": 1316589
-      },
-      "arabicShare": 96.067,
-      "arabicMeasure": {
-        "spokenWords": 356,
-        "arabicSharePercent": 96.1,
-        "estimatedSeconds": 148.3,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "The Parathyroid Glands and the Intestinal Effect of PTH",
-      "pages": [
-        3,
-        4
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "ال parathyroid glands أربع غدد صغيرة على السطح الخلفي للفصين الجانبيين لل thyroid، والشكل في الشريحة بيشاور عليهم بدواير صفراء.",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وال chief cells هي المصنع: بتطلع ال parathyroid hormone أو PTH، ووظيفته إنه يرفع ال ionized calcium في البلازما ويقلل ال phosphate في نفس الوقت.",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "ليه بيقلل الفوسفات مع إنه بيرفع الكالسيوم؟",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "لأن الاتنين لو طلعوا مع بعض هيترسبوا في الأنسجة الرخوة على شكل بلورات، وده ضرر كبير. فالهرمون بيرفع واحد ويوطي التاني، والنتيجة إن نسبة الكالسيوم للفوسفات بتتحسن.",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والشريحة بتقول إن الهرمون بيأثر على الأمعاء، وده بيخلي الناس تفتكر إنه مباشر. لكنه مش مباشر: بينشط إنزيم اسمه one alpha hydroxylase في الكلى، فالإنزيم ده بيصنع الشكل النشط من vitamin D، والفيتامين هو اللي بيزود الامتصاص من الأمعاء.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Intestinal effect: indirect, through the kidney and vitamin D.",
-          "page": 4,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والسلسلة دي هي اللي بتحفظها: الهرمون ينشط الإنزيم في الكلى، والإنزيم يصنع ال calcitriol، وال calcitriol يروح للأمعاء. فلو الكلى تعبانة، السلسلة كلها بتتعطل.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وفي الكلى نفسها الهرمون بيشتغل على قطعتين في اتجاهين مختلفين: بيزود إعادة امتصاص الكالسيوم في ال distal tubules، وبيقلل إعادة امتصاص الفوسفات في ال proximal tubules.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فنفس الهرمون بيعمل عكس بعض في نفس العضو؟",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والترتيب اللي بيحصل في الجسم مش عشوائي. ال PTH بيبدأ بالكلى لأنها أسرع عضو بيستجيب، وبيخلق الشكل النشط من vitamin D فيها، والفيتامين بعد كده بيروح للأمعاء. فالكلى هي المحطة اللي بتفتح الباب للأمعاء.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده بيفسر ليه مريض الكلى المزمن عنده مشكلة في الكالسيوم حتى لو بياخد vitamin D. الكلى ما بتقدرش تحول الفيتامين لشكله النشط، فامتصاص الأمعاء بيقل، والكالسيوم ينزل، والغدة تطلع PTH أكتر.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والغلطة الشائعة إن الطالب يقول إن ال PTH بيزود امتصاص الكالسيوم من الأمعاء مباشرة. الصح إنه بيعملها بشكل غير مباشر عن طريق الكلى والفيتامين، وده اللي بيتسأل في الامتحان بصيغة فيها trap.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وفي الكلى نفسها، الفرق بين القطعة القريبة والبعيدة مش تفصيلة. القريبة هي اللي بترجع الفوسفات، والبعيدة هي اللي بترجع الكالسيوم تحت تأثير ال PTH. علشان كده الدوا اللي بيشتغل على قطعة واحدة بيأثر على معدن واحد.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Kidney effect: the fastest of the three.",
-          "page": 4,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه، والنتيجة مقصودة: الكالسيوم يفضل جوه، والفوسفات يتخرج في البول. وده اللي بيمنع الترسيب في الأنسجة، وده سبب إن الاتنين بيتحركوا في اتجاهين متعاكسين.",
-          "page": 4,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "The four parathyroid glands lie on the posterior surface of the lateral lobes of the thyroid.",
-        "Chief cells secrete parathyroid hormone, which raises plasma ionized calcium and lowers plasma phosphate.",
-        "The intestinal effect is indirect: PTH activates one-alpha-hydroxylase in the kidney, which produces the active form of vitamin D.",
-        "In the kidney PTH increases calcium reabsorption in the distal tubules and decreases phosphate reabsorption in the proximal tubules."
-      ],
-      "questions": [
-        {
-          "question": "How does PTH increase intestinal calcium absorption without acting on the gut directly?",
-          "answer": "It activates one-alpha-hydroxylase in the kidney, which produces active vitamin D, and that increases intestinal absorption.",
-          "page": 4
-        },
-        {
-          "question": "What does PTH do to calcium and phosphate handling in the kidney?",
-          "answer": "It increases calcium reabsorption in the distal tubules and decreases phosphate reabsorption in the proximal tubules.",
-          "page": 4
-        }
-      ],
-      "audio": {
-        "file": "L13-s02.mp3",
-        "sha": "d8bb88b49986",
-        "durationSeconds": 152.6,
-        "bytes": 1221549
-      },
-      "arabicShare": 95.415,
-      "arabicMeasure": {
-        "spokenWords": 349,
-        "arabicSharePercent": 95.4,
-        "estimatedSeconds": 145.4,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "PTH and Bone: The Rapid and the Slow Phase",
-      "pages": [
-        4
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "العظم هو الهدف التالت، والشريحة بتقسم التأثير لمرحلتين لأن كل واحدة بتشتغل بساعة مختلفة: السريعة بالدقايق، والبطيئة بالأيام والأسابيع.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "المرحلة السريعة اسمها osteolysis، وهي مش بتكسر العظم. ال osteoblasts وال osteocytes بيكوّنوا نظام أغشية متصل اسمه osteocytic membrane system، والهرمون بينشط مضخات الكالسيوم عليه، فالكالسيوم بيتسحب للدم من سائل العظم.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فمفيش خلايا جديدة بتتكون في المرحلة دي؟",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "بالظبط، وعلشان كده بتحصل في دقايق. اللي بيحصل نقل مش هدم، ومفيش حاجة محتاجة خلية جديدة تتكون. الفايدة سريعة لأن العملية كلها على غشاء موجود بالفعل.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والمرحلة البطيئة بتاخد أيام لأسابيع، والهرمون بيحفز تكوين وتنشيط ال osteoclasts. والخلية دي بتحلل المادة المعدنية وال protein مع بعض، فبتطلع كالسيوم وفوسفات في نفس الوقت.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Slow phase: calcium and phosphate released together, phosphate cleared by the kidney.",
-          "page": 4,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده اللي بيكمل الصورة. الفوسفات الزيادة بيتخرج عن طريق الكلى، والهرمون نفسه بيقلل إعادة امتصاصه. فالتنظيم كله شغال كوحدة واحدة، مش كل عضو لوحده.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فلو الهرمون عالي مدة طويلة، مين اللي بيدفع التمن؟",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وخلينا نفهم ليه المرحلة السريعة مش بتضعف العظم. ال calcium بيتسحب من السائل اللي حوالين البلورات، يعني من الطبقة المتحركة، مش من البلورة نفسها. فالعظم بيقرض كالسيوم مش بيتهد.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والمرحلة البطيئة مختلفة تماما، لأن ال osteoclast خلية بتشتغل بالتحلل: بتفرز أحماض وإنزيمات بتفك المادة المعدنية وال protein مع بعض. فالعظم بيتاكل فعلا، وده اللي بيمشي مع ال hyperparathyroidism المزمن.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده بيفسر الفرق في الأشعة: في الحالة الحادة مفيش تغير في العظم، وفي المزمنة بتظهر مناطق cystic وفقد كالسيوم. نفس الهرمون، بس المدة هي اللي بتحدد الضرر.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والربط مع ال clinical: المريض اللي عنده فرط نشاط مزمن بيجيلك بكسور من صدمة بسيطة، مش بأعراض كالسيوم حادة. فاللي بيشكي بسرعة مش هو اللي عنده المرض المزمن غالبا.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "One PTH value: what the gland is doing, not how long it has been doing it.",
-          "page": 4,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "العظم. المرحلة السريعة بفر سريع بيظبط الكالسيوم، والبطيئة مصدر طويل المدى بيغذي الجسم على حساب العظم نفسه. وعلشان كده ال hyperparathyroidism المزمن بيعمل مرض في العظم.",
-          "page": 4,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "PTH acts on bone in a rapid phase and a slow phase.",
-        "Rapid phase: osteolysis within minutes, through the osteocytic membrane system, where osteocytes and osteoblasts pump calcium out of bone fluid without destroying matrix.",
-        "Slow phase: activation and formation of new osteoclasts, which resorb both calcium and phosphate from the bone mineral matrix over days to weeks.",
-        "Long standing high PTH is paid for by the bone itself."
-      ],
-      "questions": [
-        {
-          "question": "What is the mechanism of the rapid phase of PTH action on bone?",
-          "answer": "Osteoblasts and osteocytes form the osteocytic membrane system and PTH activates calcium pumps on it, moving calcium from bone fluid into blood within minutes.",
-          "page": 4
-        },
-        {
-          "question": "What does the slow phase do?",
-          "answer": "It activates and forms new osteoclasts, which resorb calcium and phosphate from the bone matrix over days to weeks.",
-          "page": 4
-        }
-      ],
-      "audio": {
-        "file": "L13-s03.mp3",
-        "sha": "6e2052879b34",
-        "durationSeconds": 151.9,
-        "bytes": 1215981
-      },
-      "arabicShare": 90.997,
-      "arabicMeasure": {
-        "spokenWords": 311,
-        "arabicSharePercent": 91.0,
-        "estimatedSeconds": 129.6,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "What Controls Parathyroid Hormone Secretion",
-      "pages": [
-        5
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الرسم في الشريحة الخامسة حلقة feedback، وبيبدأ من فوق بخانة انخفاض الكالسيوم في الدم. الكالسيوم ينزل، الغدة تطلع الهرمون، والهرمون يرفع الكالسيوم تاني.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والتلات أسهم اللي طالعين من الهرمون هما اللي شرحناهم: bone efflux، و urinary calcium loss أقل، و intestinal absorption أعلى بوساطة vitamin D. يعني الهرمون بيشتغل على تلات جبهات في نفس الوقت.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والمنظم الأساسي هو الكالسيوم نفسه؟",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه، وده اللي بيميز الغدة دي عن معظم الغدد. المنظم مش هرمون من ال pituitary، المنظم هو ال calcium ion نفسه. الكالسيوم ينزل فال PTH يطلع، ويعلى فال PTH يقل، من غير وسيط.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Stimuli: pregnancy, lactation, increased phosphate, mild magnesium depletion.",
-          "page": 5,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والحمل والرضاعة مثال عملي جميل: الأم بتفقد كالسيوم للجنين وللبن، فالكالسيوم ينزل وال PTH يطلع ليعوض. ولو الحالة استمرت فترة طويلة، العظم هو اللي بيتأثر.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وزيادة ال phosphate بتحفز الإفراز لأنها بترتبط بالكالسيوم فبتنزل الجزء الحر. ونقص ال magnesium البسيط بيعمل نفس الشيء، وده بيتنسى في الامتحان.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالغدة بتحس بالجزء الحر مش بالكلي؟",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وإزاي الغدة بتحس بالكالسيوم أصلا؟ على سطح الخلية الرئيسية فيه receptor حساس للكالسيوم، ولما الكالسيوم يعلى بيهدى إفراز ال PTH. يعني المستقبل ده هو ال thermostat بتاع الجسم.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده بيفسر ليه الغدة بتشتغل في ثواني. مفيش هرمون تاني في السلسلة، ومفيش إشارة من المخ، الحلقة قصيرة جدا: كالسيوم يقل، ال receptor يحس، ال PTH يطلع.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والغلطة الشائعة إن الطالب يفتكر إن ال phosphate بيقلل ال PTH. الصح العكس: ال phosphate الزيادة بتربط الكالسيوم فبتنزل الجزء الحر، فالغدة بتطلع PTH أكتر.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Mild magnesium depletion raises PTH.",
-          "page": 5,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "بالظبط، وده المفتاح. أي حاجة بتغير ال ionized fraction، زي ال protein أو ال phosphate أو ال pH، بتغير إفراز الهرمون حتى لو الرقم الكلي ما اتغيرش.",
-          "page": 5,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Low plasma calcium stimulates PTH release, which raises calcium by bone efflux, reduced urinary loss and increased intestinal absorption.",
-        "Calcium itself is the main regulator of PTH secretion, with high calcium inhibiting release.",
-        "Pregnancy and lactation are physiological stimuli because calcium is being lost to the fetus and to milk.",
-        "Increased plasma phosphate stimulates PTH secretion, and mild magnesium depletion does the same.",
-        "The gland senses ionized calcium, so anything that changes the free fraction changes secretion."
-      ],
-      "questions": [
-        {
-          "question": "What are the three effects of PTH shown in the feedback diagram?",
-          "answer": "Bone calcium efflux, decreased urinary calcium loss, and increased intestinal absorption.",
-          "page": 5
-        },
-        {
-          "question": "How does increased plasma phosphate stimulate PTH secretion?",
-          "answer": "Phosphate binds calcium and lowers the ionized fraction, and the gland responds to the fall in ionized calcium.",
-          "page": 5
-        }
-      ],
-      "audio": {
-        "file": "L13-s04.mp3",
-        "sha": "c683ab36aa7c",
-        "durationSeconds": 126.9,
-        "bytes": 507981
-      },
-      "arabicShare": 0.951,
-      "arabicMeasure": {
-        "spokenWords": 266,
-        "arabicSharePercent": 95.1,
-        "estimatedSeconds": 110.8,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "Hypoparathyroidism and Tetany",
-      "pages": [
-        6
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الشريحة السادسة بتقلب الحلقة: إيه اللي يحصل لما الغدد تضيع. وأشهر سبب هو جراحة ال thyroid، لما الجراح بيشيل الغدة أو بيمسك على الأربع غدد بالغلط.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والنتيجة مباشرة: hypocalcaemia. الكالسيوم بينزل بسرعة، والأعصاب بتبقى قابلة للاستثارة أكتر، فبتظهر التشنجات اللي اسمها tetany. والاسم ده مش تشنج عادي، ده زيادة استثارة عصبية عضلية عامة.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والتقسيم ل manifest و latent على أساس إيه؟",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "على الرقم. الشكل الظاهر بيحصل لما الكالسيوم ينزل تحت سبعة milligram per decilitre، والشكل الكامن بين سبعة وتسعة، وده اللي هنشوفه في الشريحة اللي بعدها.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وصورة الشكل الظاهر واضحة: fibrillary twitches، وانقباضات tonic و clonic، و carpal spasm في اليد، و pedal spasm في القدم. ودي علامات بتتشاف بعين الدكتور من غير تحليل.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Mechanism: low calcium, lowered firing threshold, tetany.",
-          "page": 6,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده تفسير الفسيولوجيا. الكالسيوم بينظم نفاذية الغشاء، فلما يقل الغشاء بيبقى سهل الاستثارة، وأي إشارة صغيرة بتخلي العضلة تنقبض. علشان كده العرض الأساسي هو ال neuromuscular hyperexcitability.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالعلاج كالسيوم مش مهدئ عضلات؟",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده بيخلي الجراحة على الغدة الدرقية أخطر مما يبان. الجراح بيشيل الغدة، والغدد الجار درقية ملزوقة على سطحها الخلفي، فممكن تتشال معاها أو يتقطع تزويدها الدموي. والنتيجة بتظهر في أول يومين بعد العملية.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والعلامات اللي بتتشاف في السرير: Chvostek، يعني خبطة خفيفة على العصب الوجهي بتعمل شد في عضلات الوش، و Trousseau، يعني كف اليد بيتقفل لما نحبس الضغط على الساعد. الاتنين اختبارات قديمة وبسيطة وبيفرقوا.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والميكانيزم اللي ورا كل ده إن الكالسيوم بيثبط قنوات الصوديوم في الغشاء العصبي. لما يقل، الغشاء بيبقى قريب من ال threshold، فأي إشارة صغيرة بتشعل العصب، والعضلة بتتقبض من غير أمر.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والعلاج على مراحل: في الحالة الحادة كالسيوم في الوريد، وفي المزمنة كالسيوم بالفم مع الشكل النشط من vitamin D. ولو الغدد اتشالت نهائيا، العلاج مدى الحياة وبيحتاج متابعة مستمرة.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Timing: hypocalcaemia within the first two days after thyroid surgery.",
-          "page": 6,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "بالظبط. لو عالجت العضلة بمهدئ، المشكلة في الدم لسه موجودة وهترجع. لازم ترفع الكالسيوم نفسه وتدور على السبب، ولو الغدة اتشالت نهائيا فالعلاج بيبقى مدى الحياة.",
-          "page": 6,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Hypoparathyroidism most often follows damage to or removal of the glands during thyroid surgery.",
-        "The direct consequence is hypocalcaemia, which raises neuromuscular excitability and produces tetany.",
-        "Tetany is divided into manifest and latent forms according to how far plasma calcium falls.",
-        "Manifest tetany occurs below seven milligrams per hundred millilitres, with fibrillary twitches, tonic and clonic contractions, carpal spasm and pedal spasm.",
-        "Low calcium raises membrane excitability, which is why the treatment is calcium and vitamin D, not sedation."
-      ],
-      "questions": [
-        {
-          "question": "What is the commonest cause of hypoparathyroidism in the lecture?",
-          "answer": "Damage or accidental removal of the parathyroid glands during thyroid surgery.",
-          "page": 6
-        },
-        {
-          "question": "What plasma calcium level marks manifest tetany?",
-          "answer": "Below about seven milligrams per hundred millilitres.",
-          "page": 6
-        }
-      ],
-      "audio": {
-        "file": "L13-s05.mp3",
-        "sha": "a856dc2bff48",
-        "durationSeconds": 149.3,
-        "bytes": 1195245
-      },
-      "arabicShare": 94.603,
-      "arabicMeasure": {
-        "spokenWords": 315,
-        "arabicSharePercent": 94.6,
-        "estimatedSeconds": 131.2,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "Laryngeal Spasm, Latent Tetany and Hyperparathyroidism",
-      "pages": [
-        7
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الشريحة السابعة بتبدأ بأخطر صورة في ال manifest tetany: تشنج عضلات ال larynx. العضلات دي بتتقفل، فالهوا ما يعديش، والمريض بيبقى عنده respiratory distress حاد.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والتسلسل اللي لازم تحفظه: laryngeal stridor، يعني صوت صفير مع الشهيق، وبعده cyanosis لأن الأكسجين قل، ولو ما اتعالجش بسرعة الموت بال asphyxia. وده السبب إن التشنج مش عرض بسيط.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والشكل الكامن بيبقى سليم في الراحة؟",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه، والفرق هو الرقم. الكالسيوم بين سبعة وتسعة، والمريض في الراحة ما عندهوش أعراض خالص، لكن الأعصاب لسه على الحافة. وأي stress، أو انفعال، أو حمل، أو رضاعة، ممكن يقلب الصورة ويظهر الأعراض.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Hyperparathyroidism: calcium twelve to fifteen milligrams per decilitre.",
-          "page": 7,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده التحول التاني: فرط نشاط الغدة، يعني PTH زيادة، والكالسيوم بيطلع لاتناشر لخمستاشر milligram per decilitre، وأشهر سبب adenoma أو tumour في الغدة نفسها.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والكالسيوم العالي بيثبط الجهاز العصبي المركزي والطرفي، فالصورة معكوسة: muscle weakness، و constipation، و abdominal pain، و loss of appetite. مفيش تشنج خالص.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والعظم بيدفع التمن. الأشعة بتوريك decalcification ومناطق cystic، والعظم الضعيف بيتكسر من صدمة بسيطة. والمرض ده اسمه osteitis fibrosa cystica، وهو النتيجة النهائية لل PTH العالي على المدى الطويل.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فنفس الغدة بتعمل مرضين متعاكسين؟",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والشكل الكامن خطر من ناحية تانية: المريض بيطلع من العيادة سليم، وبعد أسبوع بييجي بتشنج لأن دخل في انفعال أو حمل. علشان كده الرقم لازم يتظبط حتى لو الأعراض مش موجودة.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وفي فرط نشاط الغدة الصورة معكوسة. الكالسيوم العالي بيثبط الأعصاب، فالمريض بيبقى ضعيف، وممسك، وبيشكي من وجع في البطن، وفاقد شهيته. والتلاتة دول مع بعض بتخلي الناس تفتكر مشكلة في المعدة.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والمرض العظمي في الشريحة اسمه osteitis fibrosa cystica، وميكانيزمه إن ال osteoclasts بتشتغل بشكل مزمن تحت ال PTH العالي، فبتفك العظم وبتعمل مناطق كيسية. والكالسيوم اللي بيطلع منها هو اللي بيرفع الكالسيوم في الدم.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Mnemonic: stones, bones, abdominal groans, psychic moans.",
-          "page": 7,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه، والاتنين على نفس المحور. نقص الهرمون بيعمل hypocalcaemia وتشنج، وزيادته بتعمل hypercalcaemia وضعف وتكسر عظام. والفهم ده بيخليك تتوقع الصورة قبل ما تحفظها.",
-          "page": 7,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Manifest tetany can involve laryngeal muscle spasm, with respiratory distress, cyanosis and death by asphyxia from laryngeal stridor.",
-        "Latent tetany: plasma calcium between seven and nine milligrams per hundred millilitres, no symptoms at rest, triggered by stress, emotion, pregnancy or lactation.",
-        "Hyperparathyroidism is excessive PTH, usually from a parathyroid tumour, with calcium rising to twelve to fifteen milligrams per hundred millilitres.",
-        "Hypercalcaemia depresses the central and peripheral nervous systems: muscle weakness, constipation, abdominal pain and loss of appetite.",
-        "Bone disease shows decalcification and cystic areas, fractures from slight trauma, and is called osteitis fibrosa cystica."
-      ],
-      "questions": [
-        {
-          "question": "Why can manifest tetany kill?",
-          "answer": "Laryngeal muscle spasm causes respiratory distress with stridor and cyanosis, and death by asphyxia.",
-          "page": 7
-        },
-        {
-          "question": "What is osteitis fibrosa cystica?",
-          "answer": "The bone disease of long standing hyperparathyroidism: decalcification with cystic areas and fractures from slight trauma.",
-          "page": 7
-        }
-      ],
-      "audio": {
-        "file": "L13-s06.mp3",
-        "sha": "02a3d1a08ab6",
-        "durationSeconds": 164.2,
-        "bytes": 657069
-      },
-      "arabicShare": 0.952,
-      "arabicMeasure": {
-        "spokenWords": 310,
-        "arabicSharePercent": 95.2,
-        "estimatedSeconds": 129.2,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "Hypercalciuria and the Role of Calcitonin",
-      "pages": [
-        8
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الشريحة التامنة بتضيف النتيجة الكلوية: hypercalciuria، يعني كالسيوم أكتر في البول وحصوات في الكلى. الكالسيوم الزيادة بيترسب في الحوض والأنابيب، فبتتكون stones.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والشريحة بتذكر كمان إن ال secondary hyperparathyroidism ممكن يجي من chronic kidney failure. الكلى ما بتقدرش تصنع الشكل النشط من vitamin D، فامتصاص الكالسيوم بيقل، والكالسيوم ينزل، فالغدة تطلع PTH أكتر.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالهرمون العالي هنا مش السبب؟",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "بالظبط، هو رد فعل. وده الفرق بين ال primary وال secondary، والتفريق بينهم هو اللي بيحدد العلاج. في الأول الغدة هي المشكلة، وفي التاني الكلى هي المشكلة.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Calcitonin: parafollicular cells of the thyroid; stimulus, a rise in ionized calcium.",
-          "page": 8,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وال thyrocalcitonin هو الطرف المقابل لل PTH. بيتفرز من ال parafollicular cells، ووظيفته إنه يقلل تركيز الكالسيوم في الدم، فبيشتغل عكس الهرمون الجار درقي في كل حاجة تقريبا.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وعلى العظم بيعمل تلات حاجات: بيقلل نشاط ال osteoclasts، وبيقلل تكوين خلايا جديدة منها، وبيزود نشاط ال osteoblasts اللي بتحط كالسيوم في العظم. فالنتيجة إن الكالسيوم يدخل العظم بدل ما يخرج منه.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فده مثال تاني على ال feedback؟",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وال hypercalciuria مش تفصيلة، هي سبب مباشر للحصوات. الكلى بتفلتر كالسيوم أكتر من قدرها على الرجوع، والكالسيوم الزيادة بيترسب مع ال oxalate أو ال phosphate، فبتتكون حصوة.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وفي الفشل الكلوي المزمن الحلقة بتلف بشكل واضح: الكلى ما بتصنعش الشكل النشط من vitamin D، فامتصاص الكالسيوم يقل، فالكالسيوم ينزل، فالغدة تطلع PTH أكتر، فال PTH ياخد كالسيوم من العظم. فالنتيجة عظم ضعيف وكالسيوم مش مستقر.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده بيفسر ليه ال secondary hyperparathyroidism بيتعالج بتحسين الكلى والفيتامين، مش باستئصال الغدة. لو شلت الغدة، بتشيل رد الفعل وتسيب السبب.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وال calcitonin دوره محدود في الإنسان البالغ، لكنه مفيد كفكرة: هو الهرمون الوحيد اللي بيوطي الكالسيوم بشكل مباشر على العظم، وده اللي بيخليه عكس ال PTH في الشريحة.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Calcitonin: osteoclast off, osteoblast on.",
-          "page": 8,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه، بس في الاتجاه المعاكس. الكالسيوم يعلى، فالخلايا تحس وتفرز الهرمون، فالهرمون يقلل الكالسيوم. وده اللي بيخلي الاتنين مع بعض يحافظوا على الرقم في النطاق الضيق.",
-          "page": 8,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Hypercalciuria means increased urinary calcium excretion and kidney stone formation.",
-        "Secondary hyperparathyroidism can follow chronic kidney failure, because the kidney cannot produce active vitamin D.",
-        "Thyrocalcitonin is secreted by the parafollicular cells of the thyroid and lowers plasma ionized calcium.",
-        "Its main stimulus is a rise in plasma ionized calcium.",
-        "It lowers calcium by decreasing osteoclast activity and formation and increasing osteoblastic bone deposition."
-      ],
-      "questions": [
-        {
-          "question": "Why does chronic kidney failure cause secondary hyperparathyroidism?",
-          "answer": "The kidney cannot make active vitamin D, intestinal calcium absorption falls, plasma calcium falls, and the gland responds by secreting more PTH.",
-          "page": 8
-        },
-        {
-          "question": "How does calcitonin lower plasma calcium?",
-          "answer": "It reduces osteoclast activity and formation and increases osteoblastic activity, so calcium is deposited rather than released.",
-          "page": 8
-        }
-      ],
-      "audio": {
-        "file": "L13-s07.mp3",
-        "sha": "b9a92d1f5065",
-        "durationSeconds": 146.1,
-        "bytes": 584781
-      },
-      "arabicShare": 0.945,
-      "arabicMeasure": {
-        "spokenWords": 307,
-        "arabicSharePercent": 94.5,
-        "estimatedSeconds": 127.9,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "Vitamin D3: Structure and the Two Hydroxylations",
-      "pages": [
-        9
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الشريحة التاسعة بتدخل على vitamin D3، واسمه cholecalciferol. وهو مركب steroid، مش vitamin بالمعنى التقليدي، وبيتصرف في الجسم زي الهرمون.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "ومصدره حاجتين: الأكل الحيواني، والجلد. وأشعة ultraviolet بتضرب مركب في الجلد اسمه seven dehydrocholesterol، فبتحوله للشكل الأولي.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والشكل اللي بيتصنع في الجلد ده نشط؟",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "لأ، وده أهم تفصيل. اللي بيتصنع في الجلد مش نشط، ولازم يعدي على خطوتين hydroxylation عشان يبقى فعال، والخطوتين مش في نفس العضو.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "الأولى في الكبد: الإنزيم بيضيف hydroxyl عند رقم خمسة وعشرين، فبيتكون twenty five hydroxycholecalciferol. وده الشكل اللي بيتقاس في الدم لما نسأل عن مخزون الفيتامين.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Second hydroxylation: kidney, one, twenty five dihydroxycholecalciferol.",
-          "page": 9,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والكلى هي المحطة التانية والأخيرة. إنزيم اسمه one alpha hydroxylase بيضيف ال hydroxyl التاني، فالمركب يبقى one, twenty five dihydroxycholecalciferol، وده الشكل النشط فعلا اللي بيشتغل على الأمعاء والعظم.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فمريض الفشل الكلوي ما يقدرش يكمل الخطوة التانية؟",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وليه خطوتين hydroxylation مش خطوة واحدة؟ لأن الجسم محتاج يتحكم في التنشيط، والتحكم بيبقى في الآخر. لو التنشيط كان في الجلد، كان كل تعرض للشمس بيعمل هرمون نشط من غير تنظيم.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والكبد بيعمل الشكل الوسيط اللي بيتخزن في الدم، والكلى بتعمل الشكل النشط اللي بيعيش ساعات. علشان كده الشكل النشط بيتقاس صعب، وبنقيس الوسيط لما نسأل عن المخزون.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده بيفسر الفرق في التحاليل: مريض عنده نقص فيتامين د بيبان في ال twenty five hydroxy، ومريض عنده فشل كلوي بيبان في ال one, twenty five والكالسيوم مع بعض. نفس الفيتامين، ومشكلة في محطة مختلفة.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والغلطة الشائعة إن الطالب يفتكر إن فيتامين د فيتامين بالمعنى الغذائي. هو مركب steroid، والجسم بيصنعه، وبيتصرف زي الهرمون، والاسم التاريخي هو اللي غلط.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Kidney failure: active form prescribed directly.",
-          "page": 9,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "بالظبط، وده اللي بيفسر حاجة مهمة في العيادة. المريض ممكن ياخد vitamin D عادي، لكن جسمه ما يقدرش يكمل الخطوة التانية، فمحتاج الشكل النشط جاهز. علشان كده بنديله ال calcitriol مش الفيتامين الخام.",
-          "page": 9,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Vitamin D3, cholecalciferol, is a steroid compound that acts like a hormone.",
-        "It comes from animal sources and from endogenous skin production, where ultraviolet light acts on seven-dehydrocholesterol.",
-        "The skin product is not biologically active and needs two hydroxylations.",
-        "First hydroxylation in the liver gives twenty-five-hydroxycholecalciferol; the second in the kidney gives one, twenty-five-dihydroxycholecalciferol.",
-        "Kidney failure blocks the second step, so the active form has to be given directly."
-      ],
-      "questions": [
-        {
-          "question": "Where do the two hydroxylations of vitamin D3 take place?",
-          "answer": "The first in the liver, the second in the kidney.",
-          "page": 9
-        },
-        {
-          "question": "Why does a patient with kidney failure need the active form of vitamin D?",
-          "answer": "The kidney cannot perform the second hydroxylation, so the inactive precursor cannot be converted.",
-          "page": 9
-        }
-      ],
-      "audio": {
-        "file": "L13-s08.mp3",
-        "sha": "54e4287f7fa4",
-        "durationSeconds": 134.0,
-        "bytes": 536493
-      },
-      "arabicShare": 0.955,
-      "arabicMeasure": {
-        "spokenWords": 292,
-        "arabicSharePercent": 95.5,
-        "estimatedSeconds": 121.7,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "What Active Vitamin D Does to Intestine, Bone, Kidney and Immune Cells",
-      "pages": [
-        10
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الشريحة العاشرة بتاخد الشكل النشط لأعضائه المستهدفة، وتبدأ بالأمعاء الدقيقة. الهرمون بيحفز تصنيع calcium binding proteins، والبروتينات دي هي اللي بتنقل الكالسيوم من الفضاء المعوي للدم.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وفي العظم التأثير بيعتمد على الحالة. لو الكالسيوم طبيعي، بيدفع ناحية ال mineralisation، يعني بيحط كالسيوم وفوسفات في العظم. ولو الكالسيوم واطي، بيعمل العكس وبيحلل العظم.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فنفس الهرمون باتجاهين؟",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه، والشرط هو مستوى الكالسيوم. ده مش تناقض، ده تنظيم: الجسم بيبني العظم لما يكون مرتاح، وبيكسره لما يحتاج كالسيوم في الدم بشكل عاجل.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وفي الكلى بيزود إعادة امتصاص الكالسيوم والفوسفات، لكن الشريحة بتقول إن التأثير ده weak في تنظيم السائل خارج الخلايا. العظم والأمعاء هما اللاعبين الأساسيين.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Immune effects: immunomodulation, phagocytosis, anti tumour activity, receptors on immune cells.",
-          "page": 10,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده الجزء اللي بيفاجئ الطلبة. الفيتامين ليه وظايف مناعية: بيعدل استجابة المناعة، وبيحفز ال phagocytosis، وليه نشاط مضاد للأورام. والسبب إن مستقبلاته موجودة على معظم خلايا المناعة، فهو بيأثر فيها مباشرة.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالخلاصة إنه مش فيتامين للعضم بس؟",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "بالظبط، وده اللي بتخرج بيه. هو هرمون بيشتغل على الأمعاء والعظم والكلى والمناعة. وكل مرة تفتكر إنه للعضم بس، افتكر إن مستقبلاته في كل حتة تقريبا.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وفي الأمعاء الميكانيزم مش سحر: الهرمون بيدخل النواة وبيحفز جينات بروتين رابط للكالسيوم، والبروتين ده بينقل الكالسيوم من الفضاء المعوي للدم. يعني الهرمون بيبني المعدة اللي بتنقل، مش بينقل بنفسه.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وفي العظم التأثير بيعتمد على حالة الجسم. لو الكالسيوم كفاية، بيدفع ناحية التمعدن وبيحط كالسيوم في العظم. ولو الكالسيوم واطي، بيحفز ال osteoclasts وبيطلع كالسيوم للدم. نفس الهرمون، واتجاهين، حسب الحاجة.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والكلى تأثيرها ضعيف في تنظيم السائل خارج الخلايا، لكنه مش مهمل. بيرجع كالسيوم وفوسفات من الأنابيب، فبيمنع فقد مستمر.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والجزء المناعي هو اللي بيديك صورة أوسع: مستقبلات الفيتامين موجودة على خلايا المناعة، فبيعدل الاستجابة، وبيحفز البلعمة، وليه نشاط مضاد للأورام. وده مجال بحثي كبير مش تفصيلة في المحاضرة.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Closing idea: three hormones, three organs, one constant number.",
-          "page": 10,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والخيط اللي بيربط المحاضرة كلها: PTH بيرفع الكالسيوم، و calcitonin بينزله، و vitamin D بيظبط الامتصاص والتمعدن. وتلاتتهم بيشتغلوا على العظم والكلى والأمعاء، فالنتيجة إن الرقم في الدم بيفضل ثابت.",
-          "page": 10,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Active vitamin D stimulates intestinal calcium absorption through calcium binding proteins.",
-        "With normal calcium it drives bone mineralisation; in hypocalcaemia it mobilises bone calcium and phosphate.",
-        "It increases calcium and phosphate reabsorption in the renal tubules, a weak effect for extracellular fluid regulation.",
-        "It has immunomodulatory functions, promotes phagocytosis and shows anti tumour activity, because receptors are present on most immune cells.",
-        "The lecture closes on one idea: three hormones acting on three organs hold plasma calcium constant."
-      ],
-      "questions": [
-        {
-          "question": "What does active vitamin D do in the small intestine?",
-          "answer": "It stimulates calcium absorption through calcium binding proteins.",
-          "page": 10
-        },
-        {
-          "question": "Why does vitamin D affect immune cells?",
-          "answer": "Its receptors are present on most immune cells, so it modulates immune responses, phagocytosis and anti tumour activity.",
-          "page": 10
-        }
-      ],
-      "audio": {
-        "file": "L13-s09.mp3",
-        "sha": "ddbdb35031ee",
-        "durationSeconds": 170.4,
-        "bytes": 1363821
-      },
-      "arabicShare": 93.846,
-      "arabicMeasure": {
-        "spokenWords": 325,
-        "arabicSharePercent": 93.8,
-        "estimatedSeconds": 135.4,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    }
+ "schemaVersion": "2.0",
+ "lecture": {
+  "id": "L13",
+  "title": "Calcium metabolism",
+  "subject": "Physiology",
+  "sourceFile": "10 slide images from slides/L13",
+  "sourceKind": "images",
+  "pages": 10,
+  "sha256": "9e383d1ade560712eb5b58a36ad1d2701d46cd97976ebfc365281c7d961e5382",
+  "mode": "mastery",
+  "format": "dialogue",
+  "language": "ar+en",
+  "doctor": "Prof. Ebtihal A. Abd El-Aziz",
+  "number": 13,
+  "narrationLanguages": [
+   "en",
+   "ar"
   ],
-  "terms": [
-    {
-      "en": "free ionized calcium",
-      "ar": "الكالسيوم المؤين الحر",
-      "simpleDefinition": "The biologically active fraction of plasma calcium, about half of the total.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "labile bone pool",
-      "ar": "جزء العظم المتغير",
-      "simpleDefinition": "About one percent of bone calcium that buffers plasma calcium.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "parathyroid hormone",
-      "ar": "هرمون الغدة الجار درقية",
-      "simpleDefinition": "Chief cell hormone that raises ionized calcium and lowers phosphate.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "osteolysis",
-      "ar": "تحلل العظم",
-      "simpleDefinition": "The rapid phase of PTH action, pumping calcium out of bone fluid within minutes.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "osteoclast",
-      "ar": "الخلية الهاضمة للعظم",
-      "simpleDefinition": "The resorbing cell activated in the slow phase of PTH action.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "tetany",
-      "ar": "التشنج العضلي",
-      "simpleDefinition": "Neuromuscular hyperexcitability of hypocalcaemia, manifest or latent.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "osteitis fibrosa cystica",
-      "ar": "التهاب العظم الليفي الكيسي",
-      "simpleDefinition": "Cystic bone disease of long standing hyperparathyroidism.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "calcitonin",
-      "ar": "الكالسيتونين",
-      "simpleDefinition": "Parafollicular cell hormone that lowers plasma calcium.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "cholecalciferol",
-      "ar": "كوليكالسيفيرول",
-      "simpleDefinition": "Vitamin D3, a steroid that behaves as a hormone after two hydroxylations.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "one-alpha-hydroxylase",
-      "ar": "إنزيم وان ألفا هيدروكسيلاز",
-      "simpleDefinition": "The renal enzyme that performs the second hydroxylation of vitamin D.",
-      "confidence": "high",
-      "page": 9
-    }
-  ],
-  "warnings": [
-    {
-      "page": 4,
-      "issue": "Slide spelling error: 'exchangable' for exchangeable, in the sentence on the rapidly exchangeable pool. The narration calls it the labile pool, which is the slide's own second name for it."
-    },
-    {
-      "page": 6,
-      "issue": "Slide spelling error: 'carbal spasm' for carpal spasm in manifest tetany. The narration says carpal spasm."
-    },
-    {
-      "page": 7,
-      "issue": "Typo in the slide text: 'sever' for 'severe', and 'hyperthyroidism' where 'hyperparathyroidism' is meant. The narration uses the correct words."
-    }
-  ],
-  "synthesis": {
-    "overview": "Calcium is held constant by three hormones acting on three organs. The lecture starts from the numbers: total plasma calcium nine to eleven milligrams per hundred millilitres, of which only the free ionized half is active, and ninety nine percent of body calcium sitting in bone as a reservoir with a small labile pool. Parathyroid hormone is the main defender: it raises calcium by pulling it from bone in a rapid phase through the osteocytic membrane system and a slow phase through osteoclasts, by reclaiming it in the distal tubule, and by producing active vitamin D in the kidney to increase intestinal absorption, while dropping phosphate so the two do not precipitate. Its loss after thyroid surgery gives hypocalcaemia and tetany, manifest below seven and latent between seven and nine. Its excess gives hypercalcaemia, bone cysts and stones. Calcitonin opposes it, and vitamin D3 needs two hydroxylations, liver then kidney, before it can act.",
-    "mindMap": "- Calcium metabolism\n  - Numbers\n    - total plasma calcium nine to eleven\n    - ionized fifty, bound forty, complexed ten\n    - bone ninety nine, labile one percent\n  - PTH\n    - chief cells, four glands behind the thyroid\n    - bone: rapid osteolysis, slow osteoclasts\n    - kidney: calcium kept, phosphate lost\n    - intestine: indirect through vitamin D\n    - control: calcium itself, phosphate, magnesium\n  - Disease\n    - low PTH: hypocalcaemia, tetany, manifest and latent\n    - laryngeal spasm, stridor, asphyxia\n    - high PTH: hypercalcaemia, bone cysts, stones\n  - Calcitonin\n    - parafollicular cells\n    - osteoclasts off, osteoblasts on\n  - Vitamin D3\n    - skin and diet, ultraviolet on seven-dehydrocholesterol\n    - liver then kidney hydroxylation\n    - intestine, bone, kidney, immune cells",
-    "glossary": [
-      {
-        "en": "free ionized calcium",
-        "ar": "الكالسيوم المؤين الحر",
-        "simpleDefinition": "The active half of plasma calcium.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "parathyroid hormone",
-        "ar": "هرمون الغدة الجار درقية",
-        "simpleDefinition": "Raises calcium, lowers phosphate.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "osteolysis",
-        "ar": "تحلل العظم",
-        "simpleDefinition": "Rapid calcium release through the osteocytic membrane system.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "tetany",
-        "ar": "التشنج العضلي",
-        "simpleDefinition": "Hyperexcitability of hypocalcaemia.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "osteitis fibrosa cystica",
-        "ar": "التهاب العظم الليفي الكيسي",
-        "simpleDefinition": "Cystic bone disease of hyperparathyroidism.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "calcitonin",
-        "ar": "الكالسيتونين",
-        "simpleDefinition": "Lowers calcium by switching osteoclasts off.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "cholecalciferol",
-        "ar": "كوليكالسيفيرول",
-        "simpleDefinition": "Vitamin D3 before hydroxylation.",
-        "confidence": "high",
-        "pages": [
-          9
-        ]
-      }
-    ],
-    "flashcards": [
-      {
-        "front": "What is the normal total plasma calcium?",
-        "back": "About nine to eleven milligrams per hundred millilitres.",
-        "page": 2
-      },
-      {
-        "front": "Which plasma calcium fraction is active?",
-        "back": "The free ionized fraction, about fifty percent of the total.",
-        "page": 2
-      },
-      {
-        "front": "How does PTH raise calcium within minutes?",
-        "back": "Osteolysis through the osteocytic membrane system, pumping calcium out of bone fluid.",
-        "page": 4
-      },
-      {
-        "front": "What does PTH do to phosphate in the kidney?",
-        "back": "It decreases phosphate reabsorption in the proximal tubule.",
-        "page": 4
-      },
-      {
-        "front": "What is the commonest cause of hypoparathyroidism?",
-        "back": "Damage or removal of the glands during thyroid surgery.",
-        "page": 6
-      },
-      {
-        "front": "What calcium level defines manifest tetany?",
-        "back": "Below about seven milligrams per hundred millilitres.",
-        "page": 6
-      },
-      {
-        "front": "Why does latent tetany show no symptoms at rest?",
-        "back": "Calcium sits between seven and nine, and stress, pregnancy or lactation are needed to bring symptoms out.",
-        "page": 7
-      },
-      {
-        "front": "What bone disease follows long standing hyperparathyroidism?",
-        "back": "Osteitis fibrosa cystica, with decalcification and cystic areas.",
-        "page": 7
-      },
-      {
-        "front": "Where are the two hydroxylations of vitamin D3?",
-        "back": "The liver first, then the kidney.",
-        "page": 9
-      },
-      {
-        "front": "What does active vitamin D do when calcium is low?",
-        "back": "It mobilises calcium and phosphate from bone instead of mineralising it.",
-        "page": 10
-      }
-    ],
-    "mcqs": [
-      {
-        "question": "A patient after total thyroidectomy develops carpal spasm and a plasma calcium of six point five. Which mechanism explains the spasm?",
-        "options": [
-          "High phosphate",
-          "Low ionized calcium raising neuromuscular excitability",
-          "High calcitonin",
-          "Low magnesium only"
-        ],
-        "correctIndex": 1,
-        "explanation": "Loss of the parathyroid glands lowers ionized calcium, which raises membrane excitability and produces tetany.",
-        "page": 6
-      },
-      {
-        "question": "Which statement about PTH action on bone is correct?",
-        "options": [
-          "The rapid phase destroys the bone matrix",
-          "The slow phase works within minutes",
-          "The rapid phase pumps calcium out of bone fluid through the osteocytic membrane system",
-          "PTH has no effect on osteoclasts"
-        ],
-        "correctIndex": 2,
-        "explanation": "Osteolysis is a pump arrangement, not a demolition; the slow phase recruits osteoclasts over days.",
-        "page": 4
-      },
-      {
-        "question": "A patient with chronic kidney failure has a high PTH. What is the mechanism?",
-        "options": [
-          "A parathyroid tumour",
-          "The kidney cannot make active vitamin D, so calcium falls and PTH rises",
-          "Calcitonin excess",
-          "Excess dietary calcium"
-        ],
-        "correctIndex": 1,
-        "explanation": "That is secondary hyperparathyroidism: the kidney cannot complete the second hydroxylation, so calcium falls and the gland responds.",
-        "page": 8
-      },
-      {
-        "question": "Which is the correct order for vitamin D activation?",
-        "options": [
-          "Kidney then liver",
-          "Skin then intestine",
-          "Liver then kidney",
-          "Bone then kidney"
-        ],
-        "correctIndex": 2,
-        "explanation": "The first hydroxylation is hepatic, the second renal.",
-        "page": 9
-      }
-    ],
-    "clinicalCase": {
-      "stem": "A woman of forty five has bone pain, muscle weakness, constipation and abdominal pain. Her plasma calcium is high, her phosphate is low, and an X-ray shows cystic areas in the phalanges. She passes a kidney stone.",
-      "questions": [
-        {
-          "question": "What is the most likely diagnosis?",
-          "answer": "Primary hyperparathyroidism, usually from a parathyroid adenoma, with hypercalcaemia, hypophosphataemia, bone cysts and a renal stone."
-        },
-        {
-          "question": "Why is her phosphate low rather than high?",
-          "answer": "PTH decreases phosphate reabsorption in the proximal tubule, so phosphate is lost in the urine even as calcium is retained."
-        },
-        {
-          "question": "What is the name of the bone disease and what causes it?",
-          "answer": "Osteitis fibrosa cystica, from sustained osteoclastic resorption driven by excess PTH."
-        }
-      ],
-      "pages": [
-        5,
-        7,
-        8
-      ],
-      "label": "AI-generated practice case"
-    }
+  "arabicShareTarget": "0.50-0.55 of speaking time"
+ },
+ "generated": {
+  "provider": "instinct",
+  "model": "hand-written dialogue",
+  "promptVersions": {
+   "explain": "explain.v13.md",
+   "synthesize": "synthesize.v1.md"
   },
-  "coverage": {
-    "pages": [
-      {
-        "page": 1,
-        "status": "explained",
-        "sectionTitles": [
-          "Distribution of Body Calcium and the Bone Reservoir"
-        ]
-      },
-      {
-        "page": 2,
-        "status": "explained",
-        "sectionTitles": [
-          "Distribution of Body Calcium and the Bone Reservoir"
-        ]
-      },
-      {
-        "page": 3,
-        "status": "explained",
-        "sectionTitles": [
-          "The Parathyroid Glands and the Intestinal Effect of PTH"
-        ]
-      },
-      {
-        "page": 4,
-        "status": "explained",
-        "sectionTitles": [
-          "The Parathyroid Glands and the Intestinal Effect of PTH",
-          "PTH and Bone: The Rapid and the Slow Phase"
-        ]
-      },
-      {
-        "page": 5,
-        "status": "explained",
-        "sectionTitles": [
-          "What Controls Parathyroid Hormone Secretion"
-        ]
-      },
-      {
-        "page": 6,
-        "status": "explained",
-        "sectionTitles": [
-          "Hypoparathyroidism and Tetany"
-        ]
-      },
-      {
-        "page": 7,
-        "status": "explained",
-        "sectionTitles": [
-          "Laryngeal Spasm, Latent Tetany and Hyperparathyroidism"
-        ]
-      },
-      {
-        "page": 8,
-        "status": "explained",
-        "sectionTitles": [
-          "Hypercalciuria and the Role of Calcitonin"
-        ]
-      },
-      {
-        "page": 9,
-        "status": "explained",
-        "sectionTitles": [
-          "Vitamin D3: Structure and the Two Hydroxylations"
-        ]
-      },
-      {
-        "page": 10,
-        "status": "explained",
-        "sectionTitles": [
-          "What Active Vitamin D Does to Intestine, Bone, Kidney and Immune Cells"
-        ]
-      }
-    ],
-    "explained": 10,
-    "warned": 3,
-    "missing": 0,
-    "clampedPages": 0,
-    "figureCheck": {
-      "checked": 3,
-      "missingLabels": []
+  "finishedAt": "2026-12-28T00:55:25Z",
+  "requests": 10,
+  "usage": {
+   "inputTokens": 0,
+   "outputTokens": 0,
+   "thoughtTokens": 0
+  },
+  "note": "written directly from the slide images in the bilingual lane; token accounting does not apply"
+ },
+ "sections": [
+  {
+   "title": "Distribution of Body Calcium and the Bone Reservoir",
+   "pages": [
+    1,
+    2
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "المحاضرة دي عن calcium metabolism، والشريحة الأولى بتحط الأهداف قبل أي حاجة.",
+     "page": 1,
+     "lang": "ar"
     },
-    "arabicGloss": {
-      "turns": 134,
-      "glossedTurns": 110,
-      "inBand": true
+    {
+     "speaker": "teacher",
+     "text": "والرقم اللي بتبدأ بيه المحاضرة كلها هو ال total plasma calcium، وحوالي تسعة لاحداشر milligram per decilitre. وكل اضطراب هنشوفه بعد كده بيتقاس بالنسبة للرقم ده.",
+     "page": 2,
+     "lang": "ar"
     },
-    "arabicShare": 0.839,
-    "arabicMeasure": {
-      "arabicWords": 2431,
-      "englishWords": 467,
-      "arabicSharePercent": 83.9,
-      "spokenWords": 2898,
-      "estimatedMinutes": 19.3,
-      "method": "token count: Arabic-script words against Latin-script words"
+    {
+     "speaker": "student",
+     "text": "والكالسيوم ده كله بنفس الشكل؟",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأ، وده أهم تفصيل. في البلازما بيتقسم لتلات أجزاء: جزء مرتبط بال protein بحوالي أربعين في المية، وجزء free ionized بحوالي خمسين في المية، وجزء complexed to anions بعشرة في المية.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والجزء اللي بيشتغل هو ال free ionized بس، لأنه هو اللي بيأثر على الأعصاب والعضلات. والمرتبط بال protein مخزون مش فعال، فمريض عنده protein واطي ممكن يطلع رقمه الكلي واطي وهو سليم.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Total body calcium: extracellular, intracellular, bone reservoir.",
+     "page": 2,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والعظم هو الخزنة: تسعة وتسعين في المية من كالسيوم الجسم كله. ال extracellular نقطة واحد في المية، وال intracellular نقطة تسعة في المية. يعني اللي بيدور في الدم جزء صغير جدا.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والعظم نفسه بيتقسم لجزء stable بتسعة وتسعين في المية، وجزء labile بواحد في المية. والجزء الصغير ده هو اللي بيشتغل ك buffer، بياخد ويطلع كالسيوم حسب حاجة الدم.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالهرمونات بتشتغل على الجزء الصغير ده؟",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وخلينا نفهم ليه الجسم بيتعب نفسه ويظبط الجزء الحر بس. لأن الجزء المرتبط بال protein مش متاح للخلايا، هو مربوط ومش بيعمل حاجة. فالجسم بيفضل يحافظ على الجزء الحر ثابت، والكلي بيتحرك في نطاق ضيق جدا.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده بيفسر حاجة بتلخبط في التحاليل. لو المريض عنده albumin واطي، الرقم الكلي بيطلع واطي وهو سليم، لأن الجزء الحر طبيعي. ولو المريض عنده alkalosis، الكالسيوم بيتربط بالبروتين أكتر فالجزء الحر يقل، وممكن يجيله tetany والرقم الكلي طبيعي.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والعظم هنا زي البنك: تسعة وتسعين في المية رصيد مش بيتحرك، وواحد في المية في الجيب بيتصرف كل يوم. والهرمونات بتتعامل مع الجيب مش مع الرصيد، إلا لما الضغط يطول.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والسؤال اللي بيتكرر: أنهي جزء هو اللي بيشتغل؟ الإجابة ال free ionized. ولو السؤال قال total، فده اللي بيتقاس في المعمل بس مش اللي بيعمل التأثير.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Regulators: parathyroid hormone, thyrocalcitonin, active vitamin D.",
+     "page": 2,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالظبط. التلات حاجات اللي بتنظم الكالسيوم هي parathyroid hormone، و thyrocalcitonin، و active vitamin D. وكل واحد فيهم بيشتغل على عضو مختلف بنفس الهدف: إن الرقم في الدم يفضل ثابت.",
+     "page": 2,
+     "lang": "ar"
     }
+   ],
+   "keyPoints": [
+    "Normal total plasma calcium is about nine to eleven milligrams per hundred millilitres.",
+    "Plasma calcium is about forty percent protein bound, fifty percent free ionized, and ten percent complexed to anions.",
+    "Only the free ionized fraction is biologically active and it is the fraction the body regulates.",
+    "Total body calcium: extracellular about zero point one percent, intracellular about zero point nine percent, bone about ninety nine percent.",
+    "Bone splits into a stable fraction of about ninety nine percent and a labile pool of about one percent that buffers plasma calcium.",
+    "Calcium is regulated by parathyroid hormone, thyrocalcitonin and active vitamin D."
+   ],
+   "questions": [
+    {
+     "question": "What are the three forms of calcium in plasma and their approximate shares?",
+     "answer": "Protein bound about forty percent, free ionized about fifty percent, complexed to anions about ten percent.",
+     "page": 2
+    },
+    {
+     "question": "Which fraction of plasma calcium is biologically active?",
+     "answer": "The free ionized fraction.",
+     "page": 2
+    }
+   ],
+   "audio": {
+    "file": "L13-s01.mp3",
+    "sha": "fab17ccf90a9",
+    "durationSeconds": 164.5,
+    "bytes": 1316589
+   },
+   "arabicShare": 96.067,
+   "arabicMeasure": {
+    "spokenWords": 356,
+    "arabicSharePercent": 96.1,
+    "estimatedSeconds": 148.3,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "The Parathyroid Glands and the Intestinal Effect of PTH",
+   "pages": [
+    3,
+    4
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "ال parathyroid glands أربع غدد صغيرة على السطح الخلفي للفصين الجانبيين لل thyroid، والشكل في الشريحة بيشاور عليهم بدواير صفراء.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وال chief cells هي المصنع: بتطلع ال parathyroid hormone أو PTH، ووظيفته إنه يرفع ال ionized calcium في البلازما ويقلل ال phosphate في نفس الوقت.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "ليه بيقلل الفوسفات مع إنه بيرفع الكالسيوم؟",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأن الاتنين لو طلعوا مع بعض هيترسبوا في الأنسجة الرخوة على شكل بلورات، وده ضرر كبير. فالهرمون بيرفع واحد ويوطي التاني، والنتيجة إن نسبة الكالسيوم للفوسفات بتتحسن.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والشريحة بتقول إن الهرمون بيأثر على الأمعاء، وده بيخلي الناس تفتكر إنه مباشر. لكنه مش مباشر: بينشط إنزيم اسمه one alpha hydroxylase في الكلى، فالإنزيم ده بيصنع الشكل النشط من vitamin D، والفيتامين هو اللي بيزود الامتصاص من الأمعاء.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Intestinal effect: indirect, through the kidney and vitamin D.",
+     "page": 4,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والسلسلة دي هي اللي بتحفظها: الهرمون ينشط الإنزيم في الكلى، والإنزيم يصنع ال calcitriol، وال calcitriol يروح للأمعاء. فلو الكلى تعبانة، السلسلة كلها بتتعطل.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفي الكلى نفسها الهرمون بيشتغل على قطعتين في اتجاهين مختلفين: بيزود إعادة امتصاص الكالسيوم في ال distal tubules، وبيقلل إعادة امتصاص الفوسفات في ال proximal tubules.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فنفس الهرمون بيعمل عكس بعض في نفس العضو؟",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والترتيب اللي بيحصل في الجسم مش عشوائي. ال PTH بيبدأ بالكلى لأنها أسرع عضو بيستجيب، وبيخلق الشكل النشط من vitamin D فيها، والفيتامين بعد كده بيروح للأمعاء. فالكلى هي المحطة اللي بتفتح الباب للأمعاء.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده بيفسر ليه مريض الكلى المزمن عنده مشكلة في الكالسيوم حتى لو بياخد vitamin D. الكلى ما بتقدرش تحول الفيتامين لشكله النشط، فامتصاص الأمعاء بيقل، والكالسيوم ينزل، والغدة تطلع PTH أكتر.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والغلطة الشائعة إن الطالب يقول إن ال PTH بيزود امتصاص الكالسيوم من الأمعاء مباشرة. الصح إنه بيعملها بشكل غير مباشر عن طريق الكلى والفيتامين، وده اللي بيتسأل في الامتحان بصيغة فيها trap.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفي الكلى نفسها، الفرق بين القطعة القريبة والبعيدة مش تفصيلة. القريبة هي اللي بترجع الفوسفات، والبعيدة هي اللي بترجع الكالسيوم تحت تأثير ال PTH. علشان كده الدوا اللي بيشتغل على قطعة واحدة بيأثر على معدن واحد.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Kidney effect: the fastest of the three.",
+     "page": 4,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، والنتيجة مقصودة: الكالسيوم يفضل جوه، والفوسفات يتخرج في البول. وده اللي بيمنع الترسيب في الأنسجة، وده سبب إن الاتنين بيتحركوا في اتجاهين متعاكسين.",
+     "page": 4,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "The four parathyroid glands lie on the posterior surface of the lateral lobes of the thyroid.",
+    "Chief cells secrete parathyroid hormone, which raises plasma ionized calcium and lowers plasma phosphate.",
+    "The intestinal effect is indirect: PTH activates one-alpha-hydroxylase in the kidney, which produces the active form of vitamin D.",
+    "In the kidney PTH increases calcium reabsorption in the distal tubules and decreases phosphate reabsorption in the proximal tubules."
+   ],
+   "questions": [
+    {
+     "question": "How does PTH increase intestinal calcium absorption without acting on the gut directly?",
+     "answer": "It activates one-alpha-hydroxylase in the kidney, which produces active vitamin D, and that increases intestinal absorption.",
+     "page": 4
+    },
+    {
+     "question": "What does PTH do to calcium and phosphate handling in the kidney?",
+     "answer": "It increases calcium reabsorption in the distal tubules and decreases phosphate reabsorption in the proximal tubules.",
+     "page": 4
+    }
+   ],
+   "audio": {
+    "file": "L13-s02.mp3",
+    "sha": "d8bb88b49986",
+    "durationSeconds": 152.6,
+    "bytes": 1221549
+   },
+   "arabicShare": 95.415,
+   "arabicMeasure": {
+    "spokenWords": 349,
+    "arabicSharePercent": 95.4,
+    "estimatedSeconds": 145.4,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "PTH and Bone: The Rapid and the Slow Phase",
+   "pages": [
+    4
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "العظم هو الهدف التالت، والشريحة بتقسم التأثير لمرحلتين لأن كل واحدة بتشتغل بساعة مختلفة: السريعة بالدقايق، والبطيئة بالأيام والأسابيع.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "المرحلة السريعة اسمها osteolysis، وهي مش بتكسر العظم. ال osteoblasts وال osteocytes بيكوّنوا نظام أغشية متصل اسمه osteocytic membrane system، والهرمون بينشط مضخات الكالسيوم عليه، فالكالسيوم بيتسحب للدم من سائل العظم.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فمفيش خلايا جديدة بتتكون في المرحلة دي؟",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالظبط، وعلشان كده بتحصل في دقايق. اللي بيحصل نقل مش هدم، ومفيش حاجة محتاجة خلية جديدة تتكون. الفايدة سريعة لأن العملية كلها على غشاء موجود بالفعل.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والمرحلة البطيئة بتاخد أيام لأسابيع، والهرمون بيحفز تكوين وتنشيط ال osteoclasts. والخلية دي بتحلل المادة المعدنية وال protein مع بعض، فبتطلع كالسيوم وفوسفات في نفس الوقت.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Slow phase: calcium and phosphate released together, phosphate cleared by the kidney.",
+     "page": 4,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده اللي بيكمل الصورة. الفوسفات الزيادة بيتخرج عن طريق الكلى، والهرمون نفسه بيقلل إعادة امتصاصه. فالتنظيم كله شغال كوحدة واحدة، مش كل عضو لوحده.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فلو الهرمون عالي مدة طويلة، مين اللي بيدفع التمن؟",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وخلينا نفهم ليه المرحلة السريعة مش بتضعف العظم. ال calcium بيتسحب من السائل اللي حوالين البلورات، يعني من الطبقة المتحركة، مش من البلورة نفسها. فالعظم بيقرض كالسيوم مش بيتهد.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والمرحلة البطيئة مختلفة تماما، لأن ال osteoclast خلية بتشتغل بالتحلل: بتفرز أحماض وإنزيمات بتفك المادة المعدنية وال protein مع بعض. فالعظم بيتاكل فعلا، وده اللي بيمشي مع ال hyperparathyroidism المزمن.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده بيفسر الفرق في الأشعة: في الحالة الحادة مفيش تغير في العظم، وفي المزمنة بتظهر مناطق cystic وفقد كالسيوم. نفس الهرمون، بس المدة هي اللي بتحدد الضرر.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والربط مع ال clinical: المريض اللي عنده فرط نشاط مزمن بيجيلك بكسور من صدمة بسيطة، مش بأعراض كالسيوم حادة. فاللي بيشكي بسرعة مش هو اللي عنده المرض المزمن غالبا.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "One PTH value: what the gland is doing, not how long it has been doing it.",
+     "page": 4,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "العظم. المرحلة السريعة بفر سريع بيظبط الكالسيوم، والبطيئة مصدر طويل المدى بيغذي الجسم على حساب العظم نفسه. وعلشان كده ال hyperparathyroidism المزمن بيعمل مرض في العظم.",
+     "page": 4,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "PTH acts on bone in a rapid phase and a slow phase.",
+    "Rapid phase: osteolysis within minutes, through the osteocytic membrane system, where osteocytes and osteoblasts pump calcium out of bone fluid without destroying matrix.",
+    "Slow phase: activation and formation of new osteoclasts, which resorb both calcium and phosphate from the bone mineral matrix over days to weeks.",
+    "Long standing high PTH is paid for by the bone itself."
+   ],
+   "questions": [
+    {
+     "question": "What is the mechanism of the rapid phase of PTH action on bone?",
+     "answer": "Osteoblasts and osteocytes form the osteocytic membrane system and PTH activates calcium pumps on it, moving calcium from bone fluid into blood within minutes.",
+     "page": 4
+    },
+    {
+     "question": "What does the slow phase do?",
+     "answer": "It activates and forms new osteoclasts, which resorb calcium and phosphate from the bone matrix over days to weeks.",
+     "page": 4
+    }
+   ],
+   "audio": {
+    "file": "L13-s03.mp3",
+    "sha": "6e2052879b34",
+    "durationSeconds": 151.9,
+    "bytes": 1215981
+   },
+   "arabicShare": 90.997,
+   "arabicMeasure": {
+    "spokenWords": 311,
+    "arabicSharePercent": 91.0,
+    "estimatedSeconds": 129.6,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "What Controls Parathyroid Hormone Secretion",
+   "pages": [
+    5
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الرسم في الشريحة الخامسة حلقة feedback، وبيبدأ من فوق بخانة انخفاض الكالسيوم في الدم. الكالسيوم ينزل، الغدة تطلع الهرمون، والهرمون يرفع الكالسيوم تاني.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والتلات أسهم اللي طالعين من الهرمون هما اللي شرحناهم: bone efflux، و urinary calcium loss أقل، و intestinal absorption أعلى بوساطة vitamin D. يعني الهرمون بيشتغل على تلات جبهات في نفس الوقت.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والمنظم الأساسي هو الكالسيوم نفسه؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، وده اللي بيميز الغدة دي عن معظم الغدد. المنظم مش هرمون من ال pituitary، المنظم هو ال calcium ion نفسه. الكالسيوم ينزل فال PTH يطلع، ويعلى فال PTH يقل، من غير وسيط.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Stimuli: pregnancy, lactation, increased phosphate, mild magnesium depletion.",
+     "page": 5,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والحمل والرضاعة مثال عملي جميل: الأم بتفقد كالسيوم للجنين وللبن، فالكالسيوم ينزل وال PTH يطلع ليعوض. ولو الحالة استمرت فترة طويلة، العظم هو اللي بيتأثر.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وزيادة ال phosphate بتحفز الإفراز لأنها بترتبط بالكالسيوم فبتنزل الجزء الحر. ونقص ال magnesium البسيط بيعمل نفس الشيء، وده بيتنسى في الامتحان.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالغدة بتحس بالجزء الحر مش بالكلي؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وإزاي الغدة بتحس بالكالسيوم أصلا؟ على سطح الخلية الرئيسية فيه receptor حساس للكالسيوم، ولما الكالسيوم يعلى بيهدى إفراز ال PTH. يعني المستقبل ده هو ال thermostat بتاع الجسم.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده بيفسر ليه الغدة بتشتغل في ثواني. مفيش هرمون تاني في السلسلة، ومفيش إشارة من المخ، الحلقة قصيرة جدا: كالسيوم يقل، ال receptor يحس، ال PTH يطلع.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والغلطة الشائعة إن الطالب يفتكر إن ال phosphate بيقلل ال PTH. الصح العكس: ال phosphate الزيادة بتربط الكالسيوم فبتنزل الجزء الحر، فالغدة بتطلع PTH أكتر.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Mild magnesium depletion raises PTH.",
+     "page": 5,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالظبط، وده المفتاح. أي حاجة بتغير ال ionized fraction، زي ال protein أو ال phosphate أو ال pH، بتغير إفراز الهرمون حتى لو الرقم الكلي ما اتغيرش.",
+     "page": 5,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Low plasma calcium stimulates PTH release, which raises calcium by bone efflux, reduced urinary loss and increased intestinal absorption.",
+    "Calcium itself is the main regulator of PTH secretion, with high calcium inhibiting release.",
+    "Pregnancy and lactation are physiological stimuli because calcium is being lost to the fetus and to milk.",
+    "Increased plasma phosphate stimulates PTH secretion, and mild magnesium depletion does the same.",
+    "The gland senses ionized calcium, so anything that changes the free fraction changes secretion."
+   ],
+   "questions": [
+    {
+     "question": "What are the three effects of PTH shown in the feedback diagram?",
+     "answer": "Bone calcium efflux, decreased urinary calcium loss, and increased intestinal absorption.",
+     "page": 5
+    },
+    {
+     "question": "How does increased plasma phosphate stimulate PTH secretion?",
+     "answer": "Phosphate binds calcium and lowers the ionized fraction, and the gland responds to the fall in ionized calcium.",
+     "page": 5
+    }
+   ],
+   "audio": {
+    "file": "L13-s04.mp3",
+    "sha": "c683ab36aa7c",
+    "durationSeconds": 126.9,
+    "bytes": 507981
+   },
+   "arabicShare": 0.951,
+   "arabicMeasure": {
+    "spokenWords": 266,
+    "arabicSharePercent": 95.1,
+    "estimatedSeconds": 110.8,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "Hypoparathyroidism and Tetany",
+   "pages": [
+    6
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الشريحة السادسة بتقلب الحلقة: إيه اللي يحصل لما الغدد تضيع. وأشهر سبب هو جراحة ال thyroid، لما الجراح بيشيل الغدة أو بيمسك على الأربع غدد بالغلط.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والنتيجة مباشرة: hypocalcaemia. الكالسيوم بينزل بسرعة، والأعصاب بتبقى قابلة للاستثارة أكتر، فبتظهر التشنجات اللي اسمها tetany. والاسم ده مش تشنج عادي، ده زيادة استثارة عصبية عضلية عامة.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والتقسيم ل manifest و latent على أساس إيه؟",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "على الرقم. الشكل الظاهر بيحصل لما الكالسيوم ينزل تحت سبعة milligram per decilitre، والشكل الكامن بين سبعة وتسعة، وده اللي هنشوفه في الشريحة اللي بعدها.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وصورة الشكل الظاهر واضحة: fibrillary twitches، وانقباضات tonic و clonic، و carpal spasm في اليد، و pedal spasm في القدم. ودي علامات بتتشاف بعين الدكتور من غير تحليل.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Mechanism: low calcium, lowered firing threshold, tetany.",
+     "page": 6,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده تفسير الفسيولوجيا. الكالسيوم بينظم نفاذية الغشاء، فلما يقل الغشاء بيبقى سهل الاستثارة، وأي إشارة صغيرة بتخلي العضلة تنقبض. علشان كده العرض الأساسي هو ال neuromuscular hyperexcitability.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالعلاج كالسيوم مش مهدئ عضلات؟",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده بيخلي الجراحة على الغدة الدرقية أخطر مما يبان. الجراح بيشيل الغدة، والغدد الجار درقية ملزوقة على سطحها الخلفي، فممكن تتشال معاها أو يتقطع تزويدها الدموي. والنتيجة بتظهر في أول يومين بعد العملية.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والعلامات اللي بتتشاف في السرير: Chvostek، يعني خبطة خفيفة على العصب الوجهي بتعمل شد في عضلات الوش، و Trousseau، يعني كف اليد بيتقفل لما نحبس الضغط على الساعد. الاتنين اختبارات قديمة وبسيطة وبيفرقوا.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والميكانيزم اللي ورا كل ده إن الكالسيوم بيثبط قنوات الصوديوم في الغشاء العصبي. لما يقل، الغشاء بيبقى قريب من ال threshold، فأي إشارة صغيرة بتشعل العصب، والعضلة بتتقبض من غير أمر.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والعلاج على مراحل: في الحالة الحادة كالسيوم في الوريد، وفي المزمنة كالسيوم بالفم مع الشكل النشط من vitamin D. ولو الغدد اتشالت نهائيا، العلاج مدى الحياة وبيحتاج متابعة مستمرة.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Timing: hypocalcaemia within the first two days after thyroid surgery.",
+     "page": 6,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالظبط. لو عالجت العضلة بمهدئ، المشكلة في الدم لسه موجودة وهترجع. لازم ترفع الكالسيوم نفسه وتدور على السبب، ولو الغدة اتشالت نهائيا فالعلاج بيبقى مدى الحياة.",
+     "page": 6,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Hypoparathyroidism most often follows damage to or removal of the glands during thyroid surgery.",
+    "The direct consequence is hypocalcaemia, which raises neuromuscular excitability and produces tetany.",
+    "Tetany is divided into manifest and latent forms according to how far plasma calcium falls.",
+    "Manifest tetany occurs below seven milligrams per hundred millilitres, with fibrillary twitches, tonic and clonic contractions, carpal spasm and pedal spasm.",
+    "Low calcium raises membrane excitability, which is why the treatment is calcium and vitamin D, not sedation."
+   ],
+   "questions": [
+    {
+     "question": "What is the commonest cause of hypoparathyroidism in the lecture?",
+     "answer": "Damage or accidental removal of the parathyroid glands during thyroid surgery.",
+     "page": 6
+    },
+    {
+     "question": "What plasma calcium level marks manifest tetany?",
+     "answer": "Below about seven milligrams per hundred millilitres.",
+     "page": 6
+    }
+   ],
+   "audio": {
+    "file": "L13-s05.mp3",
+    "sha": "a856dc2bff48",
+    "durationSeconds": 149.3,
+    "bytes": 1195245
+   },
+   "arabicShare": 94.603,
+   "arabicMeasure": {
+    "spokenWords": 315,
+    "arabicSharePercent": 94.6,
+    "estimatedSeconds": 131.2,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "Laryngeal Spasm, Latent Tetany and Hyperparathyroidism",
+   "pages": [
+    7
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الشريحة السابعة بتبدأ بأخطر صورة في ال manifest tetany: تشنج عضلات ال larynx. العضلات دي بتتقفل، فالهوا ما يعديش، والمريض بيبقى عنده respiratory distress حاد.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والتسلسل اللي لازم تحفظه: laryngeal stridor، يعني صوت صفير مع الشهيق، وبعده cyanosis لأن الأكسجين قل، ولو ما اتعالجش بسرعة الموت بال asphyxia. وده السبب إن التشنج مش عرض بسيط.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والشكل الكامن بيبقى سليم في الراحة؟",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، والفرق هو الرقم. الكالسيوم بين سبعة وتسعة، والمريض في الراحة ما عندهوش أعراض خالص، لكن الأعصاب لسه على الحافة. وأي stress، أو انفعال، أو حمل، أو رضاعة، ممكن يقلب الصورة ويظهر الأعراض.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Hyperparathyroidism: calcium twelve to fifteen milligrams per decilitre.",
+     "page": 7,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده التحول التاني: فرط نشاط الغدة، يعني PTH زيادة، والكالسيوم بيطلع لاتناشر لخمستاشر milligram per decilitre، وأشهر سبب adenoma أو tumour في الغدة نفسها.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والكالسيوم العالي بيثبط الجهاز العصبي المركزي والطرفي، فالصورة معكوسة: muscle weakness، و constipation، و abdominal pain، و loss of appetite. مفيش تشنج خالص.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والعظم بيدفع التمن. الأشعة بتوريك decalcification ومناطق cystic، والعظم الضعيف بيتكسر من صدمة بسيطة. والمرض ده اسمه osteitis fibrosa cystica، وهو النتيجة النهائية لل PTH العالي على المدى الطويل.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فنفس الغدة بتعمل مرضين متعاكسين؟",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والشكل الكامن خطر من ناحية تانية: المريض بيطلع من العيادة سليم، وبعد أسبوع بييجي بتشنج لأن دخل في انفعال أو حمل. علشان كده الرقم لازم يتظبط حتى لو الأعراض مش موجودة.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفي فرط نشاط الغدة الصورة معكوسة. الكالسيوم العالي بيثبط الأعصاب، فالمريض بيبقى ضعيف، وممسك، وبيشكي من وجع في البطن، وفاقد شهيته. والتلاتة دول مع بعض بتخلي الناس تفتكر مشكلة في المعدة.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والمرض العظمي في الشريحة اسمه osteitis fibrosa cystica، وميكانيزمه إن ال osteoclasts بتشتغل بشكل مزمن تحت ال PTH العالي، فبتفك العظم وبتعمل مناطق كيسية. والكالسيوم اللي بيطلع منها هو اللي بيرفع الكالسيوم في الدم.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Mnemonic: stones, bones, abdominal groans, psychic moans.",
+     "page": 7,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، والاتنين على نفس المحور. نقص الهرمون بيعمل hypocalcaemia وتشنج، وزيادته بتعمل hypercalcaemia وضعف وتكسر عظام. والفهم ده بيخليك تتوقع الصورة قبل ما تحفظها.",
+     "page": 7,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Manifest tetany can involve laryngeal muscle spasm, with respiratory distress, cyanosis and death by asphyxia from laryngeal stridor.",
+    "Latent tetany: plasma calcium between seven and nine milligrams per hundred millilitres, no symptoms at rest, triggered by stress, emotion, pregnancy or lactation.",
+    "Hyperparathyroidism is excessive PTH, usually from a parathyroid tumour, with calcium rising to twelve to fifteen milligrams per hundred millilitres.",
+    "Hypercalcaemia depresses the central and peripheral nervous systems: muscle weakness, constipation, abdominal pain and loss of appetite.",
+    "Bone disease shows decalcification and cystic areas, fractures from slight trauma, and is called osteitis fibrosa cystica."
+   ],
+   "questions": [
+    {
+     "question": "Why can manifest tetany kill?",
+     "answer": "Laryngeal muscle spasm causes respiratory distress with stridor and cyanosis, and death by asphyxia.",
+     "page": 7
+    },
+    {
+     "question": "What is osteitis fibrosa cystica?",
+     "answer": "The bone disease of long standing hyperparathyroidism: decalcification with cystic areas and fractures from slight trauma.",
+     "page": 7
+    }
+   ],
+   "audio": {
+    "file": "L13-s06.mp3",
+    "sha": "02a3d1a08ab6",
+    "durationSeconds": 164.2,
+    "bytes": 657069
+   },
+   "arabicShare": 0.952,
+   "arabicMeasure": {
+    "spokenWords": 310,
+    "arabicSharePercent": 95.2,
+    "estimatedSeconds": 129.2,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "Hypercalciuria and the Role of Calcitonin",
+   "pages": [
+    8
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الشريحة التامنة بتضيف النتيجة الكلوية: hypercalciuria، يعني كالسيوم أكتر في البول وحصوات في الكلى. الكالسيوم الزيادة بيترسب في الحوض والأنابيب، فبتتكون stones.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والشريحة بتذكر كمان إن ال secondary hyperparathyroidism ممكن يجي من chronic kidney failure. الكلى ما بتقدرش تصنع الشكل النشط من vitamin D، فامتصاص الكالسيوم بيقل، والكالسيوم ينزل، فالغدة تطلع PTH أكتر.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالهرمون العالي هنا مش السبب؟",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالظبط، هو رد فعل. وده الفرق بين ال primary وال secondary، والتفريق بينهم هو اللي بيحدد العلاج. في الأول الغدة هي المشكلة، وفي التاني الكلى هي المشكلة.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Calcitonin: parafollicular cells of the thyroid; stimulus, a rise in ionized calcium.",
+     "page": 8,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وال thyrocalcitonin هو الطرف المقابل لل PTH. بيتفرز من ال parafollicular cells، ووظيفته إنه يقلل تركيز الكالسيوم في الدم، فبيشتغل عكس الهرمون الجار درقي في كل حاجة تقريبا.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وعلى العظم بيعمل تلات حاجات: بيقلل نشاط ال osteoclasts، وبيقلل تكوين خلايا جديدة منها، وبيزود نشاط ال osteoblasts اللي بتحط كالسيوم في العظم. فالنتيجة إن الكالسيوم يدخل العظم بدل ما يخرج منه.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فده مثال تاني على ال feedback؟",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وال hypercalciuria مش تفصيلة، هي سبب مباشر للحصوات. الكلى بتفلتر كالسيوم أكتر من قدرها على الرجوع، والكالسيوم الزيادة بيترسب مع ال oxalate أو ال phosphate، فبتتكون حصوة.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفي الفشل الكلوي المزمن الحلقة بتلف بشكل واضح: الكلى ما بتصنعش الشكل النشط من vitamin D، فامتصاص الكالسيوم يقل، فالكالسيوم ينزل، فالغدة تطلع PTH أكتر، فال PTH ياخد كالسيوم من العظم. فالنتيجة عظم ضعيف وكالسيوم مش مستقر.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده بيفسر ليه ال secondary hyperparathyroidism بيتعالج بتحسين الكلى والفيتامين، مش باستئصال الغدة. لو شلت الغدة، بتشيل رد الفعل وتسيب السبب.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وال calcitonin دوره محدود في الإنسان البالغ، لكنه مفيد كفكرة: هو الهرمون الوحيد اللي بيوطي الكالسيوم بشكل مباشر على العظم، وده اللي بيخليه عكس ال PTH في الشريحة.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Calcitonin: osteoclast off, osteoblast on.",
+     "page": 8,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، بس في الاتجاه المعاكس. الكالسيوم يعلى، فالخلايا تحس وتفرز الهرمون، فالهرمون يقلل الكالسيوم. وده اللي بيخلي الاتنين مع بعض يحافظوا على الرقم في النطاق الضيق.",
+     "page": 8,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Hypercalciuria means increased urinary calcium excretion and kidney stone formation.",
+    "Secondary hyperparathyroidism can follow chronic kidney failure, because the kidney cannot produce active vitamin D.",
+    "Thyrocalcitonin is secreted by the parafollicular cells of the thyroid and lowers plasma ionized calcium.",
+    "Its main stimulus is a rise in plasma ionized calcium.",
+    "It lowers calcium by decreasing osteoclast activity and formation and increasing osteoblastic bone deposition."
+   ],
+   "questions": [
+    {
+     "question": "Why does chronic kidney failure cause secondary hyperparathyroidism?",
+     "answer": "The kidney cannot make active vitamin D, intestinal calcium absorption falls, plasma calcium falls, and the gland responds by secreting more PTH.",
+     "page": 8
+    },
+    {
+     "question": "How does calcitonin lower plasma calcium?",
+     "answer": "It reduces osteoclast activity and formation and increases osteoblastic activity, so calcium is deposited rather than released.",
+     "page": 8
+    }
+   ],
+   "audio": {
+    "file": "L13-s07.mp3",
+    "sha": "b9a92d1f5065",
+    "durationSeconds": 146.1,
+    "bytes": 584781
+   },
+   "arabicShare": 0.945,
+   "arabicMeasure": {
+    "spokenWords": 307,
+    "arabicSharePercent": 94.5,
+    "estimatedSeconds": 127.9,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "Vitamin D3: Structure and the Two Hydroxylations",
+   "pages": [
+    9
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الشريحة التاسعة بتدخل على vitamin D3، واسمه cholecalciferol. وهو مركب steroid، مش vitamin بالمعنى التقليدي، وبيتصرف في الجسم زي الهرمون.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ومصدره حاجتين: الأكل الحيواني، والجلد. وأشعة ultraviolet بتضرب مركب في الجلد اسمه seven dehydrocholesterol، فبتحوله للشكل الأولي.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والشكل اللي بيتصنع في الجلد ده نشط؟",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأ، وده أهم تفصيل. اللي بيتصنع في الجلد مش نشط، ولازم يعدي على خطوتين hydroxylation عشان يبقى فعال، والخطوتين مش في نفس العضو.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "الأولى في الكبد: الإنزيم بيضيف hydroxyl عند رقم خمسة وعشرين، فبيتكون twenty five hydroxycholecalciferol. وده الشكل اللي بيتقاس في الدم لما نسأل عن مخزون الفيتامين.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Second hydroxylation: kidney, one, twenty five dihydroxycholecalciferol.",
+     "page": 9,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والكلى هي المحطة التانية والأخيرة. إنزيم اسمه one alpha hydroxylase بيضيف ال hydroxyl التاني، فالمركب يبقى one, twenty five dihydroxycholecalciferol، وده الشكل النشط فعلا اللي بيشتغل على الأمعاء والعظم.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فمريض الفشل الكلوي ما يقدرش يكمل الخطوة التانية؟",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وليه خطوتين hydroxylation مش خطوة واحدة؟ لأن الجسم محتاج يتحكم في التنشيط، والتحكم بيبقى في الآخر. لو التنشيط كان في الجلد، كان كل تعرض للشمس بيعمل هرمون نشط من غير تنظيم.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والكبد بيعمل الشكل الوسيط اللي بيتخزن في الدم، والكلى بتعمل الشكل النشط اللي بيعيش ساعات. علشان كده الشكل النشط بيتقاس صعب، وبنقيس الوسيط لما نسأل عن المخزون.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده بيفسر الفرق في التحاليل: مريض عنده نقص فيتامين د بيبان في ال twenty five hydroxy، ومريض عنده فشل كلوي بيبان في ال one, twenty five والكالسيوم مع بعض. نفس الفيتامين، ومشكلة في محطة مختلفة.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والغلطة الشائعة إن الطالب يفتكر إن فيتامين د فيتامين بالمعنى الغذائي. هو مركب steroid، والجسم بيصنعه، وبيتصرف زي الهرمون، والاسم التاريخي هو اللي غلط.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Kidney failure: active form prescribed directly.",
+     "page": 9,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالظبط، وده اللي بيفسر حاجة مهمة في العيادة. المريض ممكن ياخد vitamin D عادي، لكن جسمه ما يقدرش يكمل الخطوة التانية، فمحتاج الشكل النشط جاهز. علشان كده بنديله ال calcitriol مش الفيتامين الخام.",
+     "page": 9,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Vitamin D3, cholecalciferol, is a steroid compound that acts like a hormone.",
+    "It comes from animal sources and from endogenous skin production, where ultraviolet light acts on seven-dehydrocholesterol.",
+    "The skin product is not biologically active and needs two hydroxylations.",
+    "First hydroxylation in the liver gives twenty-five-hydroxycholecalciferol; the second in the kidney gives one, twenty-five-dihydroxycholecalciferol.",
+    "Kidney failure blocks the second step, so the active form has to be given directly."
+   ],
+   "questions": [
+    {
+     "question": "Where do the two hydroxylations of vitamin D3 take place?",
+     "answer": "The first in the liver, the second in the kidney.",
+     "page": 9
+    },
+    {
+     "question": "Why does a patient with kidney failure need the active form of vitamin D?",
+     "answer": "The kidney cannot perform the second hydroxylation, so the inactive precursor cannot be converted.",
+     "page": 9
+    }
+   ],
+   "audio": {
+    "file": "L13-s08.mp3",
+    "sha": "54e4287f7fa4",
+    "durationSeconds": 134.0,
+    "bytes": 536493
+   },
+   "arabicShare": 0.955,
+   "arabicMeasure": {
+    "spokenWords": 292,
+    "arabicSharePercent": 95.5,
+    "estimatedSeconds": 121.7,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "What Active Vitamin D Does to Intestine, Bone, Kidney and Immune Cells",
+   "pages": [
+    10
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الشريحة العاشرة بتاخد الشكل النشط لأعضائه المستهدفة، وتبدأ بالأمعاء الدقيقة. الهرمون بيحفز تصنيع calcium binding proteins، والبروتينات دي هي اللي بتنقل الكالسيوم من الفضاء المعوي للدم.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفي العظم التأثير بيعتمد على الحالة. لو الكالسيوم طبيعي، بيدفع ناحية ال mineralisation، يعني بيحط كالسيوم وفوسفات في العظم. ولو الكالسيوم واطي، بيعمل العكس وبيحلل العظم.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فنفس الهرمون باتجاهين؟",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، والشرط هو مستوى الكالسيوم. ده مش تناقض، ده تنظيم: الجسم بيبني العظم لما يكون مرتاح، وبيكسره لما يحتاج كالسيوم في الدم بشكل عاجل.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفي الكلى بيزود إعادة امتصاص الكالسيوم والفوسفات، لكن الشريحة بتقول إن التأثير ده weak في تنظيم السائل خارج الخلايا. العظم والأمعاء هما اللاعبين الأساسيين.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Immune effects: immunomodulation, phagocytosis, anti tumour activity, receptors on immune cells.",
+     "page": 10,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده الجزء اللي بيفاجئ الطلبة. الفيتامين ليه وظايف مناعية: بيعدل استجابة المناعة، وبيحفز ال phagocytosis، وليه نشاط مضاد للأورام. والسبب إن مستقبلاته موجودة على معظم خلايا المناعة، فهو بيأثر فيها مباشرة.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالخلاصة إنه مش فيتامين للعضم بس؟",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالظبط، وده اللي بتخرج بيه. هو هرمون بيشتغل على الأمعاء والعظم والكلى والمناعة. وكل مرة تفتكر إنه للعضم بس، افتكر إن مستقبلاته في كل حتة تقريبا.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفي الأمعاء الميكانيزم مش سحر: الهرمون بيدخل النواة وبيحفز جينات بروتين رابط للكالسيوم، والبروتين ده بينقل الكالسيوم من الفضاء المعوي للدم. يعني الهرمون بيبني المعدة اللي بتنقل، مش بينقل بنفسه.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفي العظم التأثير بيعتمد على حالة الجسم. لو الكالسيوم كفاية، بيدفع ناحية التمعدن وبيحط كالسيوم في العظم. ولو الكالسيوم واطي، بيحفز ال osteoclasts وبيطلع كالسيوم للدم. نفس الهرمون، واتجاهين، حسب الحاجة.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والكلى تأثيرها ضعيف في تنظيم السائل خارج الخلايا، لكنه مش مهمل. بيرجع كالسيوم وفوسفات من الأنابيب، فبيمنع فقد مستمر.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والجزء المناعي هو اللي بيديك صورة أوسع: مستقبلات الفيتامين موجودة على خلايا المناعة، فبيعدل الاستجابة، وبيحفز البلعمة، وليه نشاط مضاد للأورام. وده مجال بحثي كبير مش تفصيلة في المحاضرة.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Closing idea: three hormones, three organs, one constant number.",
+     "page": 10,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والخيط اللي بيربط المحاضرة كلها: PTH بيرفع الكالسيوم، و calcitonin بينزله، و vitamin D بيظبط الامتصاص والتمعدن. وتلاتتهم بيشتغلوا على العظم والكلى والأمعاء، فالنتيجة إن الرقم في الدم بيفضل ثابت.",
+     "page": 10,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Active vitamin D stimulates intestinal calcium absorption through calcium binding proteins.",
+    "With normal calcium it drives bone mineralisation; in hypocalcaemia it mobilises bone calcium and phosphate.",
+    "It increases calcium and phosphate reabsorption in the renal tubules, a weak effect for extracellular fluid regulation.",
+    "It has immunomodulatory functions, promotes phagocytosis and shows anti tumour activity, because receptors are present on most immune cells.",
+    "The lecture closes on one idea: three hormones acting on three organs hold plasma calcium constant."
+   ],
+   "questions": [
+    {
+     "question": "What does active vitamin D do in the small intestine?",
+     "answer": "It stimulates calcium absorption through calcium binding proteins.",
+     "page": 10
+    },
+    {
+     "question": "Why does vitamin D affect immune cells?",
+     "answer": "Its receptors are present on most immune cells, so it modulates immune responses, phagocytosis and anti tumour activity.",
+     "page": 10
+    }
+   ],
+   "audio": {
+    "file": "L13-s09.mp3",
+    "sha": "ddbdb35031ee",
+    "durationSeconds": 170.4,
+    "bytes": 1363821
+   },
+   "arabicShare": 93.846,
+   "arabicMeasure": {
+    "spokenWords": 325,
+    "arabicSharePercent": 93.8,
+    "estimatedSeconds": 135.4,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
   }
+ ],
+ "terms": [
+  {
+   "en": "free ionized calcium",
+   "ar": "الكالسيوم المؤين الحر",
+   "simpleDefinition": "The biologically active fraction of plasma calcium, about half of the total.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "labile bone pool",
+   "ar": "جزء العظم المتغير",
+   "simpleDefinition": "About one percent of bone calcium that buffers plasma calcium.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "parathyroid hormone",
+   "ar": "هرمون الغدة الجار درقية",
+   "simpleDefinition": "Chief cell hormone that raises ionized calcium and lowers phosphate.",
+   "confidence": "high",
+   "page": 3
+  },
+  {
+   "en": "osteolysis",
+   "ar": "تحلل العظم",
+   "simpleDefinition": "The rapid phase of PTH action, pumping calcium out of bone fluid within minutes.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "osteoclast",
+   "ar": "الخلية الهاضمة للعظم",
+   "simpleDefinition": "The resorbing cell activated in the slow phase of PTH action.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "tetany",
+   "ar": "التشنج العضلي",
+   "simpleDefinition": "Neuromuscular hyperexcitability of hypocalcaemia, manifest or latent.",
+   "confidence": "high",
+   "page": 6
+  },
+  {
+   "en": "osteitis fibrosa cystica",
+   "ar": "التهاب العظم الليفي الكيسي",
+   "simpleDefinition": "Cystic bone disease of long standing hyperparathyroidism.",
+   "confidence": "high",
+   "page": 7
+  },
+  {
+   "en": "calcitonin",
+   "ar": "الكالسيتونين",
+   "simpleDefinition": "Parafollicular cell hormone that lowers plasma calcium.",
+   "confidence": "high",
+   "page": 8
+  },
+  {
+   "en": "cholecalciferol",
+   "ar": "كوليكالسيفيرول",
+   "simpleDefinition": "Vitamin D3, a steroid that behaves as a hormone after two hydroxylations.",
+   "confidence": "high",
+   "page": 9
+  },
+  {
+   "en": "one-alpha-hydroxylase",
+   "ar": "إنزيم وان ألفا هيدروكسيلاز",
+   "simpleDefinition": "The renal enzyme that performs the second hydroxylation of vitamin D.",
+   "confidence": "high",
+   "page": 9
+  }
+ ],
+ "warnings": [
+  {
+   "page": 4,
+   "issue": "Slide spelling error: 'exchangable' for exchangeable, in the sentence on the rapidly exchangeable pool. The narration calls it the labile pool, which is the slide's own second name for it."
+  },
+  {
+   "page": 6,
+   "issue": "Slide spelling error: 'carbal spasm' for carpal spasm in manifest tetany. The narration says carpal spasm."
+  },
+  {
+   "page": 7,
+   "issue": "Typo in the slide text: 'sever' for 'severe', and 'hyperthyroidism' where 'hyperparathyroidism' is meant. The narration uses the correct words."
+  }
+ ],
+ "synthesis": {
+  "overview": "Calcium is held constant by three hormones acting on three organs. The lecture starts from the numbers: total plasma calcium nine to eleven milligrams per hundred millilitres, of which only the free ionized half is active, and ninety nine percent of body calcium sitting in bone as a reservoir with a small labile pool. Parathyroid hormone is the main defender: it raises calcium by pulling it from bone in a rapid phase through the osteocytic membrane system and a slow phase through osteoclasts, by reclaiming it in the distal tubule, and by producing active vitamin D in the kidney to increase intestinal absorption, while dropping phosphate so the two do not precipitate. Its loss after thyroid surgery gives hypocalcaemia and tetany, manifest below seven and latent between seven and nine. Its excess gives hypercalcaemia, bone cysts and stones. Calcitonin opposes it, and vitamin D3 needs two hydroxylations, liver then kidney, before it can act.",
+  "mindMap": "- Calcium metabolism\n  - Numbers\n    - total plasma calcium nine to eleven\n    - ionized fifty, bound forty, complexed ten\n    - bone ninety nine, labile one percent\n  - PTH\n    - chief cells, four glands behind the thyroid\n    - bone: rapid osteolysis, slow osteoclasts\n    - kidney: calcium kept, phosphate lost\n    - intestine: indirect through vitamin D\n    - control: calcium itself, phosphate, magnesium\n  - Disease\n    - low PTH: hypocalcaemia, tetany, manifest and latent\n    - laryngeal spasm, stridor, asphyxia\n    - high PTH: hypercalcaemia, bone cysts, stones\n  - Calcitonin\n    - parafollicular cells\n    - osteoclasts off, osteoblasts on\n  - Vitamin D3\n    - skin and diet, ultraviolet on seven-dehydrocholesterol\n    - liver then kidney hydroxylation\n    - intestine, bone, kidney, immune cells",
+  "glossary": [
+   {
+    "en": "free ionized calcium",
+    "ar": "الكالسيوم المؤين الحر",
+    "simpleDefinition": "The active half of plasma calcium.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "parathyroid hormone",
+    "ar": "هرمون الغدة الجار درقية",
+    "simpleDefinition": "Raises calcium, lowers phosphate.",
+    "confidence": "high",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "en": "osteolysis",
+    "ar": "تحلل العظم",
+    "simpleDefinition": "Rapid calcium release through the osteocytic membrane system.",
+    "confidence": "high",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "en": "tetany",
+    "ar": "التشنج العضلي",
+    "simpleDefinition": "Hyperexcitability of hypocalcaemia.",
+    "confidence": "high",
+    "pages": [
+     6
+    ]
+   },
+   {
+    "en": "osteitis fibrosa cystica",
+    "ar": "التهاب العظم الليفي الكيسي",
+    "simpleDefinition": "Cystic bone disease of hyperparathyroidism.",
+    "confidence": "high",
+    "pages": [
+     7
+    ]
+   },
+   {
+    "en": "calcitonin",
+    "ar": "الكالسيتونين",
+    "simpleDefinition": "Lowers calcium by switching osteoclasts off.",
+    "confidence": "high",
+    "pages": [
+     8
+    ]
+   },
+   {
+    "en": "cholecalciferol",
+    "ar": "كوليكالسيفيرول",
+    "simpleDefinition": "Vitamin D3 before hydroxylation.",
+    "confidence": "high",
+    "pages": [
+     9
+    ]
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What is the normal total plasma calcium?",
+    "back": "About nine to eleven milligrams per hundred millilitres.",
+    "page": 2
+   },
+   {
+    "front": "Which plasma calcium fraction is active?",
+    "back": "The free ionized fraction, about fifty percent of the total.",
+    "page": 2
+   },
+   {
+    "front": "How does PTH raise calcium within minutes?",
+    "back": "Osteolysis through the osteocytic membrane system, pumping calcium out of bone fluid.",
+    "page": 4
+   },
+   {
+    "front": "What does PTH do to phosphate in the kidney?",
+    "back": "It decreases phosphate reabsorption in the proximal tubule.",
+    "page": 4
+   },
+   {
+    "front": "What is the commonest cause of hypoparathyroidism?",
+    "back": "Damage or removal of the glands during thyroid surgery.",
+    "page": 6
+   },
+   {
+    "front": "What calcium level defines manifest tetany?",
+    "back": "Below about seven milligrams per hundred millilitres.",
+    "page": 6
+   },
+   {
+    "front": "Why does latent tetany show no symptoms at rest?",
+    "back": "Calcium sits between seven and nine, and stress, pregnancy or lactation are needed to bring symptoms out.",
+    "page": 7
+   },
+   {
+    "front": "What bone disease follows long standing hyperparathyroidism?",
+    "back": "Osteitis fibrosa cystica, with decalcification and cystic areas.",
+    "page": 7
+   },
+   {
+    "front": "Where are the two hydroxylations of vitamin D3?",
+    "back": "The liver first, then the kidney.",
+    "page": 9
+   },
+   {
+    "front": "What does active vitamin D do when calcium is low?",
+    "back": "It mobilises calcium and phosphate from bone instead of mineralising it.",
+    "page": 10
+   }
+  ],
+  "mcqs": [
+   {
+    "question": "A patient after total thyroidectomy develops carpal spasm and a plasma calcium of six point five. Which mechanism explains the spasm?",
+    "options": [
+     "High phosphate",
+     "Low ionized calcium raising neuromuscular excitability",
+     "High calcitonin",
+     "Low magnesium only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Loss of the parathyroid glands lowers ionized calcium, which raises membrane excitability and produces tetany.",
+    "page": 6
+   },
+   {
+    "question": "Which statement about PTH action on bone is correct?",
+    "options": [
+     "The rapid phase destroys the bone matrix",
+     "The slow phase works within minutes",
+     "The rapid phase pumps calcium out of bone fluid through the osteocytic membrane system",
+     "PTH has no effect on osteoclasts"
+    ],
+    "correctIndex": 2,
+    "explanation": "Osteolysis is a pump arrangement, not a demolition; the slow phase recruits osteoclasts over days.",
+    "page": 4
+   },
+   {
+    "question": "A patient with chronic kidney failure has a high PTH. What is the mechanism?",
+    "options": [
+     "A parathyroid tumour",
+     "The kidney cannot make active vitamin D, so calcium falls and PTH rises",
+     "Calcitonin excess",
+     "Excess dietary calcium"
+    ],
+    "correctIndex": 1,
+    "explanation": "That is secondary hyperparathyroidism: the kidney cannot complete the second hydroxylation, so calcium falls and the gland responds.",
+    "page": 8
+   },
+   {
+    "question": "Which is the correct order for vitamin D activation?",
+    "options": [
+     "Kidney then liver",
+     "Skin then intestine",
+     "Liver then kidney",
+     "Bone then kidney"
+    ],
+    "correctIndex": 2,
+    "explanation": "The first hydroxylation is hepatic, the second renal.",
+    "page": 9
+   }
+  ],
+  "clinicalCase": {
+   "stem": "A woman of forty five has bone pain, muscle weakness, constipation and abdominal pain. Her plasma calcium is high, her phosphate is low, and an X-ray shows cystic areas in the phalanges. She passes a kidney stone.",
+   "questions": [
+    {
+     "question": "What is the most likely diagnosis?",
+     "answer": "Primary hyperparathyroidism, usually from a parathyroid adenoma, with hypercalcaemia, hypophosphataemia, bone cysts and a renal stone."
+    },
+    {
+     "question": "Why is her phosphate low rather than high?",
+     "answer": "PTH decreases phosphate reabsorption in the proximal tubule, so phosphate is lost in the urine even as calcium is retained."
+    },
+    {
+     "question": "What is the name of the bone disease and what causes it?",
+     "answer": "Osteitis fibrosa cystica, from sustained osteoclastic resorption driven by excess PTH."
+    }
+   ],
+   "pages": [
+    5,
+    7,
+    8
+   ],
+   "label": "AI-generated practice case"
+  }
+ },
+ "coverage": {
+  "pages": [
+   {
+    "page": 1,
+    "status": "explained",
+    "sectionTitles": [
+     "Distribution of Body Calcium and the Bone Reservoir"
+    ]
+   },
+   {
+    "page": 2,
+    "status": "explained",
+    "sectionTitles": [
+     "Distribution of Body Calcium and the Bone Reservoir"
+    ]
+   },
+   {
+    "page": 3,
+    "status": "explained",
+    "sectionTitles": [
+     "The Parathyroid Glands and the Intestinal Effect of PTH"
+    ]
+   },
+   {
+    "page": 4,
+    "status": "explained",
+    "sectionTitles": [
+     "The Parathyroid Glands and the Intestinal Effect of PTH",
+     "PTH and Bone: The Rapid and the Slow Phase"
+    ]
+   },
+   {
+    "page": 5,
+    "status": "explained",
+    "sectionTitles": [
+     "What Controls Parathyroid Hormone Secretion"
+    ]
+   },
+   {
+    "page": 6,
+    "status": "explained",
+    "sectionTitles": [
+     "Hypoparathyroidism and Tetany"
+    ]
+   },
+   {
+    "page": 7,
+    "status": "explained",
+    "sectionTitles": [
+     "Laryngeal Spasm, Latent Tetany and Hyperparathyroidism"
+    ]
+   },
+   {
+    "page": 8,
+    "status": "explained",
+    "sectionTitles": [
+     "Hypercalciuria and the Role of Calcitonin"
+    ]
+   },
+   {
+    "page": 9,
+    "status": "explained",
+    "sectionTitles": [
+     "Vitamin D3: Structure and the Two Hydroxylations"
+    ]
+   },
+   {
+    "page": 10,
+    "status": "explained",
+    "sectionTitles": [
+     "What Active Vitamin D Does to Intestine, Bone, Kidney and Immune Cells"
+    ]
+   }
+  ],
+  "explained": 10,
+  "warned": 3,
+  "missing": 0,
+  "clampedPages": 0,
+  "figureCheck": {
+   "checked": 3,
+   "missingLabels": []
+  },
+  "arabicGloss": {
+   "turns": 134,
+   "glossedTurns": 110,
+   "inBand": true
+  },
+  "arabicShare": 0.839,
+  "arabicMeasure": {
+   "arabicWords": 2431,
+   "englishWords": 467,
+   "arabicSharePercent": 83.9,
+   "spokenWords": 2898,
+   "estimatedMinutes": 19.3,
+   "method": "token count: Arabic-script words against Latin-script words"
+  }
+ }
 }
