@@ -251,6 +251,8 @@ def main(argv):
     # yeh U+06CC, a Persian kaf U+06A9) silently breaks every search for that word.
     _AR_OK = set(" \u060c\u061f\u0640\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669")
     _bad_ar = 0
+    _bad_punct = []
+    _bad_terms = []
     for _stem in sorted(bank):
         for _q in bank[_stem].get("questions", []):
             if not isinstance(_q, dict):
@@ -265,6 +267,15 @@ def main(argv):
                 and not (0x00C0 <= ord(c) <= 0x00FF))
             if "\u06cc" in _line or "\u06a9" in _line:
                 _offenders = sorted(set(_offenders) | {c for c in _line if c in "\u06cc\u06a9"})
+            _ASCII_OK = set(" .,()/-+%")
+            _ascii_bad = sorted({c for c in _line if c.isascii() and not c.isalnum() and c not in _ASCII_OK})
+            if _ascii_bad:
+                _bad_punct.append(f"{_stem}:{_q.get('n')} " + "".join(_ascii_bad))
+            for _bad_term, _term in (("\u062e\u0627\u0631\u062c \u0627\u0644\u0631\u062d\u0645", "ectopic"),
+                                     ("\u063a\u064a\u0631 \u062c\u0631\u0627\u062d\u064a", "noninvasive"),
+                                     ("\u0627\u0644\u0644\u0627\u0645\u0639\u0629", "laminated")):
+                if _bad_term in _line:
+                    _bad_terms.append(f"{_stem}:{_q.get('n')} {_term}")
             if _offenders:
                 _bad_ar += 1
                 if _bad_ar <= 20:
@@ -275,6 +286,8 @@ def main(argv):
         print(f"  recordings         {_pointers} pointers, every sha matching its file")
         print(f"  cross-references   {_refs} dupOf/simOf pointers, {_missing_refs} missing")
         print(f"  Arabic characters  {_bad_ar} lines with a character outside Arabic/Latin")
+        print(f"  Arabic punctuation {len(_bad_punct)} lines with a mark outside the allowed set (= : ; etc)")
+        print(f"  known terms        {len(_bad_terms)} lines rendering a known term with the wrong Arabic word")
 
     if errors:
         print(f"\n{len(errors)} error(s):")
