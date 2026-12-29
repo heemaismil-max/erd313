@@ -80,6 +80,12 @@
      "lang": "ar"
     },
     {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وإيه تاني غير hypothalamus؟",
+     "page": 1
+    },
+    {
      "speaker": "teacher",
      "text": "و pineal gland بيفرز melatonin وده اللي بينظم sleep-wake cycle، و thymus نشط في الطفولة وبيفرز thymosin و thymopoietin اللي بيساعدوا نضوج T cells.",
      "page": 1,
@@ -93,7 +99,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "وباقي القائمة الجهاز الهضمي والكلى والكبد والقلب و adipose tissue و uterus، وكل واحد فيهم بيفرز hormone أو peptide، والسؤال بيجيب منهم أمثلة على النوع التالت.",
+     "text": "وباقي القائمة كل عضو ليه هرموناته: المعدة gastrin و ghrelin، والأمعاء الدقيقة secretin و CCK و GIP، والقولون GLP-1 و PYY، والكلى erythropoietin و renin و calcitriol، والكبد IGF و thrombopoietin، والقلب atrial و B-type natriuretic peptides، و adipose tissue leptin، و uterus prostaglandins و relaxin. والسؤال بيجيب منهم أمثلة على النوع التالت، فاحفظ العضو مع هرمونه.",
      "page": 1,
      "lang": "ar"
     },
@@ -138,14 +144,9 @@
      "page": 1
     }
    ],
-   "arabicShare": 0.7986,
+   "arabicShare": 0.7827,
    "estSeconds": 122.9,
-   "audio": {
-    "file": "L01-s01.mp3",
-    "sha": "a6c2ef3fc873",
-    "durationSeconds": 135.9,
-    "bytes": 1087725
-   }
+   "audio": null
   },
   {
    "title": "Anatomy of the pituitary gland: parts and relations",
@@ -216,7 +217,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "أيوه، وهي اللي بتفسر فقدان الإبصار الجانبي في adenoma، وهنشرحها في السلايد اللي بعده. القاعدة إن أي كتلة في sella بتأثر على اللي جنبها بالترتيب ده.",
+     "text": "أيوه، وهي اللي بتفسر فقدان النص الخارجي من مجال الإبصار في العينين في adenoma، وهنشرحها في السلايد اللي بعده. القاعدة إن أي كتلة في sella بتأثر على اللي جنبها بالترتيب ده.",
      "page": 2,
      "lang": "ar"
     },
@@ -249,14 +250,9 @@
      "page": 2
     }
    ],
-   "arabicShare": 0.7431,
+   "arabicShare": 0.7489,
    "estSeconds": 95.4,
-   "audio": {
-    "file": "L01-s02.mp3",
-    "sha": "0d6a83df4e6b",
-    "durationSeconds": 104.8,
-    "bytes": 839085
-   }
+   "audio": null
   },
   {
    "title": "Pituitary clinical notes, blood supply and dual control",
@@ -315,13 +311,13 @@
     },
     {
      "speaker": "teacher",
-     "text": "بالظبط، وده الفرق اللي بيحدد أي جزء بيتأثر بأي طريقة، وهو سؤال متكرر. ولو حبيت تربطها بالتشريح: portal system بيربط median eminence بال anterior، و tract العصبي بيربط nuclei بال posterior.",
+     "text": "بالظبط، وده الفرق اللي بيحدد أي جزء بيتأثر بأي طريقة. ولو حبيت تربطها بالتشريح: portal system بيربط median eminence بال anterior، و tract العصبي بيربط nuclei بال posterior.",
      "page": 3,
      "lang": "ar"
     },
     {
      "speaker": "teacher",
-     "text": "وفي نفس السلايد الشكل بيوضح إن cavernous sinus بيحيط بال pituitary من الجنب، وفيه الأعصاب القحفية والشريان السباتي الداخلي، فده اللي يفسر أعراض الضغط الجانبية في الأورام الكبيرة.",
+     "text": "وفي نفس السلايد الشكل بيوضح إن cavernous sinus بيحيط بال pituitary من الجنب، وفيه الشريان السباتي الداخلي والأعصاب القحفية: التالت والرابع وأول وتاني فروع الخامس والسادس، فده اللي يفسر أعراض الضغط الجانبية في الأورام الكبيرة.",
      "page": 3,
      "lang": "ar"
     },
@@ -354,14 +350,9 @@
      "page": 3
     }
    ],
-   "arabicShare": 0.7131,
+   "arabicShare": 0.7177,
    "estSeconds": 111.7,
-   "audio": {
-    "file": "L01-s03.mp3",
-    "sha": "d9226312addb",
-    "durationSeconds": 129.7,
-    "bytes": 1038381
-   }
+   "audio": null
   },
   {
    "title": "Development of the pituitary gland",
