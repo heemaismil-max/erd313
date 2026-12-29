@@ -91,13 +91,6 @@
    "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted; plus the article-prefix pass"
   },
   {
-   "lecture": "L02",
-   "sections": [
-    1
-   ],
-   "reason": "L02 edge-tts batch: section 1 stale, its turns 1 and 3 were corrected in audit batch 447 after this batch was generated"
-  },
-  {
    "lecture": "L05",
    "sections": [
     3,

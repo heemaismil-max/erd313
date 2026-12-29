@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:39+02:00",
+ "updated": "2026-12-29T21:40+02:00",
  "note": "L01 was wired by me from the parent's Gemini takes on 2026-12-29; every other lecture's audio is written by the recorder task agents with edge-tts (ar-SA-HamedNeural lecturer, ar-SA-ZariyahNeural student). Gemini replaces edge-tts lecture by lecture as the parent records. \"stale\" lists sections whose text changed after their take was made.",
  "lectures": {
   "A01": {
@@ -5036,8 +5036,9 @@
    ]
   },
   "L02": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
+    1,
     2,
     3,
     4,
@@ -5048,63 +5049,67 @@
     9,
     10
    ],
-   "stale": [
-    1
-   ],
+   "stale": [],
    "files": [
+    {
+     "section": 1,
+     "file": "L02-s01.mp3",
+     "sha": "de86dab7a2e4",
+     "durationSeconds": 59.8
+    },
     {
      "section": 2,
      "file": "L02-s02.mp3",
-     "sha": "2bee66466cf3",
-     "durationSeconds": 168.6
+     "sha": "d4febeb3f3a5",
+     "durationSeconds": 120.0
     },
     {
      "section": 3,
      "file": "L02-s03.mp3",
-     "sha": "d73311332954",
-     "durationSeconds": 139.2
+     "sha": "d51124275ae4",
+     "durationSeconds": 108.2
     },
     {
      "section": 4,
      "file": "L02-s04.mp3",
-     "sha": "72f48b13badb",
-     "durationSeconds": 104.2
+     "sha": "a6bffbe6a39f",
+     "durationSeconds": 72.2
     },
     {
      "section": 5,
      "file": "L02-s05.mp3",
-     "sha": "927dede351d7",
-     "durationSeconds": 131.7
+     "sha": "b46d4a990c08",
+     "durationSeconds": 92.2
     },
     {
      "section": 6,
      "file": "L02-s06.mp3",
-     "sha": "78f27dfe936e",
-     "durationSeconds": 124.8
+     "sha": "cd983a6ec38f",
+     "durationSeconds": 97.2
     },
     {
      "section": 7,
      "file": "L02-s07.mp3",
-     "sha": "490a287b83a5",
-     "durationSeconds": 161.6
+     "sha": "924d6419c7aa",
+     "durationSeconds": 117.2
     },
     {
      "section": 8,
      "file": "L02-s08.mp3",
-     "sha": "0dae38671504",
-     "durationSeconds": 122.3
+     "sha": "3979197c4340",
+     "durationSeconds": 88.3
     },
     {
      "section": 9,
      "file": "L02-s09.mp3",
-     "sha": "d6c9cd35c3ed",
-     "durationSeconds": 56.0
+     "sha": "f2ebac0ceb91",
+     "durationSeconds": 37.5
     },
     {
      "section": 10,
      "file": "L02-s10.mp3",
-     "sha": "0c4a888e8586",
-     "durationSeconds": 108.3
+     "sha": "8cb38ac277f2",
+     "durationSeconds": 80.9
     }
    ]
   },
