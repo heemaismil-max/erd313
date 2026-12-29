@@ -56,11 +56,34 @@
    "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
   },
   {
+   "lecture": "L02",
+   "sections": [
+    1
+   ],
+   "reason": "page order: the summary turn now sits on the last slide it ran on"
+  },
+  {
+   "lecture": "L12",
+   "sections": [
+    7
+   ],
+   "reason": "page order: the summary turn now sits on the last slide it ran on"
+  },
+  {
    "lecture": "L17",
    "sections": [
     15
    ],
    "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "L29",
+   "sections": [
+    6,
+    7,
+    8
+   ],
+   "reason": "page order: the summary turn now sits on the last slide it ran on"
   },
   {
    "lecture": "L30",
@@ -70,11 +93,25 @@
    "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
   },
   {
+   "lecture": "M60",
+   "sections": [
+    2
+   ],
+   "reason": "page order: the summary turn now sits on the last slide it ran on"
+  },
+  {
    "lecture": "P01",
    "sections": [
     8
    ],
    "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted"
+  },
+  {
+   "lecture": "P03",
+   "sections": [
+    5
+   ],
+   "reason": "page order: the summary turn now sits on the last slide it ran on"
   },
   {
    "lecture": "P48",
