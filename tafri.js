@@ -5,14 +5,16 @@
     ".tafri-head{margin:0 0 14px}",
     ".tafri-title{font-size:1.05rem;line-height:1.6;margin:0 0 4px;font-weight:700}",
     ".tafri-sub{margin:0;opacity:.72;font-size:.86rem;line-height:1.6}",
-    ".tafri-play{display:flex;align-items:center;gap:10px;margin:16px 0 22px;padding:12px 14px;border:1px solid rgba(0,0,0,.14);border-radius:12px;background:rgba(0,0,0,.02)}",
-    ".tafri-play button{font:inherit;padding:8px 16px;border-radius:999px;border:1px solid rgba(0,0,0,.16);background:#fff;color:inherit;opacity:.55;cursor:not-allowed}",
+    ".tafri-play{display:flex;align-items:center;gap:12px;margin:16px 0 22px;padding:12px 14px;border:1px solid rgba(0,0,0,.14);border-radius:12px;background:rgba(0,0,0,.02);direction:rtl}",
+    ".tafri-play button{font:inherit;padding:8px 18px;border-radius:999px;border:1px solid rgba(0,0,0,.16);background:#fff;color:inherit;opacity:.55;cursor:not-allowed;white-space:nowrap;flex:0 0 auto}",
     ".tafri-play span{font-size:.82rem;opacity:.7;line-height:1.5}",
     ".tafri-body p{margin:0 0 1.05em;font-size:1rem;line-height:1.95;user-select:text;-webkit-user-select:text}",
-    ".tafri-body h3{margin:1.7em 0 .6em;font-size:.95rem;line-height:1.7;font-weight:700;opacity:.85}",
+    ".tafri-body h3{margin:1.7em 0 .6em;font-size:.95rem;line-height:1.7;font-weight:700;opacity:.85;direction:rtl;unicode-bidi:plaintext;text-align:right}",
     ".tafri-body h3:first-child{margin-top:0}",
     ".tafri-unread{opacity:.82;font-style:normal}",
-    ".tafri-state{opacity:.7;font-size:.9rem;padding:12px 0}",
+    ".tafri-state{opacity:.7;font-size:.9rem;padding:12px 0}"
+    ,".backbar{direction:rtl}"
+    ,".backbar .backbtn{direction:rtl;display:inline-flex;align-items:center;gap:6px}",
     "@media (max-width:480px){.tafri-panel{padding:14px 14px 56px}.tafri-body p{font-size:.98rem;line-height:1.9}}"
   ].join("\n");
   document.head.appendChild(css);
@@ -34,7 +36,7 @@
         if (d.title) html += '<p class="tafri-title">' + esc(d.title) + "</p>";
         if (d.subtitle) html += '<p class="tafri-sub">' + esc(d.subtitle) + "</p>";
         html += "</div>";
-        html += '<div class="tafri-play"><button type="button" disabled aria-disabled="true">\u25b6 شغّل التفريغ</button>' +
+        html += '<div class="tafri-play"><button type="button" disabled aria-disabled="true">\u25b6 شغّل</button>' +
                 "<span>التسجيل الصوتي للتفريغ لسه بيتسجل، وهيشتغل هنا أول ما يوصل.</span></div>";
         html += '<div class="tafri-body">';
         d.blocks.forEach(function (b, i) {
