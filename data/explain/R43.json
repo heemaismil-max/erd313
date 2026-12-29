@@ -160,7 +160,12 @@
      "page": 1
     }
    ],
-   "audio": null
+   "audio": {
+    "file": "R43-s01.mp3",
+    "sha": "e10c65d7592c",
+    "durationSeconds": 133.1,
+    "bytes": 532749
+   }
   },
   {
    "title": "Pelvic Outlet, Cavity, Orientation, Joints, and Sex Differences",
@@ -280,9 +285,9 @@
    ],
    "audio": {
     "file": "R43-s02.mp3",
-    "sha": "0e9084a61fce",
-    "durationSeconds": 121.0,
-    "bytes": 969069
+    "sha": "0ce1c464a26c",
+    "durationSeconds": 110.8,
+    "bytes": 443757
    }
   },
   {
@@ -389,9 +394,9 @@
    ],
    "audio": {
     "file": "R43-s03.mp3",
-    "sha": "a22ad3d6010e",
-    "durationSeconds": 77.8,
-    "bytes": 622701
+    "sha": "9735d9c9fdbb",
+    "durationSeconds": 83.4,
+    "bytes": 334221
    }
   },
   {
@@ -503,7 +508,12 @@
      "page": 4
     }
    ],
-   "audio": null
+   "audio": {
+    "file": "R43-s04.mp3",
+    "sha": "41ba4d532038",
+    "durationSeconds": 99.9,
+    "bytes": 399981
+   }
   },
   {
    "title": "Osteology of the Hip Bone: Internal (Medial) Surface",
@@ -611,9 +621,9 @@
    ],
    "audio": {
     "file": "R43-s05.mp3",
-    "sha": "05e5832ad916",
-    "durationSeconds": 85.2,
-    "bytes": 682605
+    "sha": "0bc1dcb1563c",
+    "durationSeconds": 80.9,
+    "bytes": 324045
    }
   },
   {
@@ -731,9 +741,9 @@
    ],
    "audio": {
     "file": "R43-s06.mp3",
-    "sha": "b81ab201f409",
-    "durationSeconds": 97.9,
-    "bytes": 783789
+    "sha": "8d0e98f85431",
+    "durationSeconds": 88.6,
+    "bytes": 355053
    }
   },
   {
@@ -857,9 +867,9 @@
    ],
    "audio": {
     "file": "R43-s07.mp3",
-    "sha": "35a9246250ed",
-    "durationSeconds": 118.3,
-    "bytes": 947181
+    "sha": "0e0be9252144",
+    "durationSeconds": 113.9,
+    "bytes": 456141
    }
   },
   {
@@ -972,9 +982,9 @@
    ],
    "audio": {
     "file": "R43-s08.mp3",
-    "sha": "2e22e3877d6b",
-    "durationSeconds": 76.6,
-    "bytes": 613485
+    "sha": "b620350a19da",
+    "durationSeconds": 85.3,
+    "bytes": 341613
    }
   },
   {
@@ -1092,9 +1102,9 @@
    ],
    "audio": {
     "file": "R43-s09.mp3",
-    "sha": "48cf2d46deed",
-    "durationSeconds": 114.8,
-    "bytes": 919149
+    "sha": "6f10cd39f1e3",
+    "durationSeconds": 109.4,
+    "bytes": 437901
    }
   },
   {
@@ -1195,9 +1205,9 @@
    ],
    "audio": {
     "file": "R43-s10.mp3",
-    "sha": "a59ed3bf55ad",
-    "durationSeconds": 98.4,
-    "bytes": 787821
+    "sha": "3a4598b4d559",
+    "durationSeconds": 96.3,
+    "bytes": 385581
    }
   },
   {
@@ -1328,9 +1338,9 @@
    ],
    "audio": {
     "file": "R43-s11.mp3",
-    "sha": "44d1b1743397",
-    "durationSeconds": 67.8,
-    "bytes": 543021
+    "sha": "7884ba12e04d",
+    "durationSeconds": 71.6,
+    "bytes": 286797
    }
   },
   {
@@ -1407,9 +1417,9 @@
    ],
    "audio": {
     "file": "R43-s12.mp3",
-    "sha": "6b7e26300c35",
-    "durationSeconds": 55.7,
-    "bytes": 446445
+    "sha": "ed4055596908",
+    "durationSeconds": 43.2,
+    "bytes": 173517
    }
   }
  ],

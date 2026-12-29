@@ -104,7 +104,12 @@
     }
    ],
    "arabicShare": 0.8121,
-   "audio": null
+   "audio": {
+    "file": "A01-s01.mp3",
+    "sha": "f781725f0036",
+    "durationSeconds": 85.1,
+    "bytes": 341037
+   }
   },
   {
    "title": "Cushing syndrome: التعريف وقائمة الأعراض",
@@ -181,9 +186,9 @@
    "arabicShare": 0.896,
    "audio": {
     "file": "A01-s02.mp3",
-    "sha": "8eb626107116",
-    "durationSeconds": 57.3,
-    "bytes": 459309
+    "sha": "fc9241546208",
+    "durationSeconds": 64.1,
+    "bytes": 256941
    }
   },
   {
@@ -268,9 +273,9 @@
    "arabicShare": 0.7008,
    "audio": {
     "file": "A01-s03.mp3",
-    "sha": "9a9c05a1f6e6",
-    "durationSeconds": 71.7,
-    "bytes": 574125
+    "sha": "adcaf49605c7",
+    "durationSeconds": 69.7,
+    "bytes": 279309
    }
   },
   {
@@ -361,9 +366,9 @@
    "arabicShare": 0.7431,
    "audio": {
     "file": "A01-s04.mp3",
-    "sha": "427151be876a",
-    "durationSeconds": 70.2,
-    "bytes": 562029
+    "sha": "6e36954a5efc",
+    "durationSeconds": 74.1,
+    "bytes": 296877
    }
   },
   {
@@ -441,9 +446,9 @@
    "arabicShare": 0.6822,
    "audio": {
     "file": "A01-s05.mp3",
-    "sha": "750f6606c325",
-    "durationSeconds": 64.6,
-    "bytes": 517101
+    "sha": "897c12eb2ac6",
+    "durationSeconds": 69.5,
+    "bytes": 278541
    }
   },
   {
@@ -517,9 +522,9 @@
    "arabicShare": 0.6374,
    "audio": {
     "file": "A01-s06.mp3",
-    "sha": "95c25582820a",
-    "durationSeconds": 53.0,
-    "bytes": 424365
+    "sha": "31dc6f206241",
+    "durationSeconds": 49.0,
+    "bytes": 196365
    }
   },
   {
@@ -597,9 +602,9 @@
    "arabicShare": 0.7895,
    "audio": {
     "file": "A01-s07.mp3",
-    "sha": "499f6e2eddd5",
-    "durationSeconds": 64.1,
-    "bytes": 513645
+    "sha": "8b97eafb42b3",
+    "durationSeconds": 58.9,
+    "bytes": 236205
    }
   },
   {
@@ -679,9 +684,9 @@
    "arabicShare": 0.6124,
    "audio": {
     "file": "A01-s08.mp3",
-    "sha": "dd69bf2e9f58",
-    "durationSeconds": 82.0,
-    "bytes": 656301
+    "sha": "fb2d7e8dbc35",
+    "durationSeconds": 73.9,
+    "bytes": 296109
    }
   },
   {
@@ -766,9 +771,9 @@
    "arabicShare": 0.777,
    "audio": {
     "file": "A01-s09.mp3",
-    "sha": "a27a53960cb4",
-    "durationSeconds": 72.8,
-    "bytes": 582765
+    "sha": "54c761b023c4",
+    "durationSeconds": 72.4,
+    "bytes": 289869
    }
   },
   {
@@ -840,9 +845,9 @@
    "arabicShare": 0.7222,
    "audio": {
     "file": "A01-s10.mp3",
-    "sha": "d45408b418ff",
+    "sha": "7815e7f8c7ff",
     "durationSeconds": 56.5,
-    "bytes": 452589
+    "bytes": 226413
    }
   },
   {
@@ -921,9 +926,9 @@
    "arabicShare": 0.6737,
    "audio": {
     "file": "A01-s11.mp3",
-    "sha": "31db6a647c5d",
-    "durationSeconds": 56.0,
-    "bytes": 448365
+    "sha": "d775ae5a67fc",
+    "durationSeconds": 54.3,
+    "bytes": 217869
    }
   },
   {
@@ -983,7 +988,12 @@
     }
    ],
    "arabicShare": 0.8053,
-   "audio": null
+   "audio": {
+    "file": "A01-s12.mp3",
+    "sha": "e23df6527dc3",
+    "durationSeconds": 59.3,
+    "bytes": 237645
+   }
   }
  ],
  "terms": [

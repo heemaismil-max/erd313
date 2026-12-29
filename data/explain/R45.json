@@ -128,9 +128,9 @@
    ],
    "audio": {
     "file": "R45-s01.mp3",
-    "sha": "86cbc5c35963",
-    "durationSeconds": 139.4,
-    "bytes": 1116141
+    "sha": "bc6bcd1c34dc",
+    "durationSeconds": 117.3,
+    "bytes": 469773
    },
    "arabicShare": 0.8372,
    "arabicMeasure": {
@@ -257,9 +257,9 @@
    ],
    "audio": {
     "file": "R45-s02.mp3",
-    "sha": "809a1a77ff4e",
-    "durationSeconds": 139.4,
-    "bytes": 1115949
+    "sha": "c4684435d580",
+    "durationSeconds": 134.7,
+    "bytes": 539469
    },
    "arabicShare": 0.8981,
    "arabicMeasure": {
@@ -390,7 +390,12 @@
      "page": 3
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R45-s03.mp3",
+    "sha": "3489fe4391ff",
+    "durationSeconds": 140.2,
+    "bytes": 561069
+   },
    "arabicShare": 0.8837,
    "arabicMeasure": {
     "spokenWords": 276,
@@ -510,9 +515,9 @@
    ],
    "audio": {
     "file": "R45-s04.mp3",
-    "sha": "7cdcff8972f5",
-    "durationSeconds": 123.6,
-    "bytes": 989421
+    "sha": "e92ed5ab2572",
+    "durationSeconds": 122.8,
+    "bytes": 491565
    },
    "arabicShare": 0.8306,
    "arabicMeasure": {
@@ -622,9 +627,9 @@
    ],
    "audio": {
     "file": "R45-s05.mp3",
-    "sha": "694014a80e78",
-    "durationSeconds": 111.6,
-    "bytes": 893805
+    "sha": "3d612a5fdcd3",
+    "durationSeconds": 110.7,
+    "bytes": 443469
    },
    "arabicShare": 0.789,
    "arabicMeasure": {
@@ -745,9 +750,9 @@
    ],
    "audio": {
     "file": "R45-s06.mp3",
-    "sha": "302fa7073798",
-    "durationSeconds": 113.6,
-    "bytes": 909165
+    "sha": "e1a1ef5ecc6f",
+    "durationSeconds": 118.0,
+    "bytes": 472653
    },
    "arabicShare": 0.8904,
    "arabicMeasure": {
@@ -863,9 +868,9 @@
    ],
    "audio": {
     "file": "R45-s07.mp3",
-    "sha": "124fdd426618",
-    "durationSeconds": 101.3,
-    "bytes": 810861
+    "sha": "e9d2c448b863",
+    "durationSeconds": 104.5,
+    "bytes": 418413
    },
    "arabicShare": 0.8019,
    "arabicMeasure": {
@@ -993,9 +998,9 @@
    ],
    "audio": {
     "file": "R45-s08.mp3",
-    "sha": "61799456f05d",
-    "durationSeconds": 117.5,
-    "bytes": 940845
+    "sha": "e0959a9fe91d",
+    "durationSeconds": 118.5,
+    "bytes": 474669
    },
    "arabicShare": 0.9008,
    "arabicMeasure": {
@@ -1105,9 +1110,9 @@
    ],
    "audio": {
     "file": "R45-s09.mp3",
-    "sha": "ab5c558e151b",
-    "durationSeconds": 119.9,
-    "bytes": 959661
+    "sha": "42a12737f4ad",
+    "durationSeconds": 108.6,
+    "bytes": 434733
    },
    "arabicShare": 0.7917,
    "arabicMeasure": {
@@ -1228,9 +1233,9 @@
    ],
    "audio": {
     "file": "R45-s10.mp3",
-    "sha": "97f8d5c95300",
-    "durationSeconds": 125.6,
-    "bytes": 1005165
+    "sha": "6c3b437666f3",
+    "durationSeconds": 125.2,
+    "bytes": 501165
    },
    "arabicShare": 0.8354,
    "arabicMeasure": {
@@ -1340,9 +1345,9 @@
    ],
    "audio": {
     "file": "R45-s11.mp3",
-    "sha": "e8b4b96090bb",
-    "durationSeconds": 109.9,
-    "bytes": 879981
+    "sha": "b972eb6a3401",
+    "durationSeconds": 109.8,
+    "bytes": 439629
    },
    "arabicShare": 0.7713,
    "arabicMeasure": {
@@ -1458,9 +1463,9 @@
    ],
    "audio": {
     "file": "R45-s12.mp3",
-    "sha": "87cac577f66a",
-    "durationSeconds": 99.3,
-    "bytes": 794925
+    "sha": "3c6cdce3323d",
+    "durationSeconds": 108.8,
+    "bytes": 435501
    },
    "arabicShare": 0.8738,
    "arabicMeasure": {

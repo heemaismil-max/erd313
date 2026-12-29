@@ -1,22 +1,10 @@
 {
- "updated": "2026-12-29T21:56+02:00",
+ "updated": "2026-12-29T22:00+02:00",
  "note": "L01 was wired by me from the parent's Gemini takes on 2026-12-29; every other lecture's audio is written by the recorder task agents with edge-tts (ar-SA-HamedNeural lecturer, ar-SA-ZariyahNeural student). Gemini replaces edge-tts lecture by lecture as the parent records. \"stale\" lists sections whose text changed after their take was made.",
  "lectures": {
   "A01": {
    "voice": "edge-tts",
    "sections": [
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11
-   ],
-   "stale": [
     1,
     2,
     3,
@@ -27,68 +15,82 @@
     8,
     9,
     10,
+    11,
     12
    ],
+   "stale": [],
    "files": [
+    {
+     "section": 1,
+     "file": "A01-s01.mp3",
+     "sha": "f781725f0036",
+     "durationSeconds": 85.1
+    },
     {
      "section": 2,
      "file": "A01-s02.mp3",
-     "sha": "8eb626107116",
-     "durationSeconds": 57.3
+     "sha": "fc9241546208",
+     "durationSeconds": 64.1
     },
     {
      "section": 3,
      "file": "A01-s03.mp3",
-     "sha": "9a9c05a1f6e6",
-     "durationSeconds": 71.7
+     "sha": "adcaf49605c7",
+     "durationSeconds": 69.7
     },
     {
      "section": 4,
      "file": "A01-s04.mp3",
-     "sha": "427151be876a",
-     "durationSeconds": 70.2
+     "sha": "6e36954a5efc",
+     "durationSeconds": 74.1
     },
     {
      "section": 5,
      "file": "A01-s05.mp3",
-     "sha": "750f6606c325",
-     "durationSeconds": 64.6
+     "sha": "897c12eb2ac6",
+     "durationSeconds": 69.5
     },
     {
      "section": 6,
      "file": "A01-s06.mp3",
-     "sha": "95c25582820a",
-     "durationSeconds": 53.0
+     "sha": "31dc6f206241",
+     "durationSeconds": 49.0
     },
     {
      "section": 7,
      "file": "A01-s07.mp3",
-     "sha": "499f6e2eddd5",
-     "durationSeconds": 64.1
+     "sha": "8b97eafb42b3",
+     "durationSeconds": 58.9
     },
     {
      "section": 8,
      "file": "A01-s08.mp3",
-     "sha": "dd69bf2e9f58",
-     "durationSeconds": 82.0
+     "sha": "fb2d7e8dbc35",
+     "durationSeconds": 73.9
     },
     {
      "section": 9,
      "file": "A01-s09.mp3",
-     "sha": "a27a53960cb4",
-     "durationSeconds": 72.8
+     "sha": "54c761b023c4",
+     "durationSeconds": 72.4
     },
     {
      "section": 10,
      "file": "A01-s10.mp3",
-     "sha": "d45408b418ff",
+     "sha": "7815e7f8c7ff",
      "durationSeconds": 56.5
     },
     {
      "section": 11,
      "file": "A01-s11.mp3",
-     "sha": "31db6a647c5d",
-     "durationSeconds": 56.0
+     "sha": "d775ae5a67fc",
+     "durationSeconds": 54.3
+    },
+    {
+     "section": 12,
+     "file": "A01-s12.mp3",
+     "sha": "e23df6527dc3",
+     "durationSeconds": 59.3
     }
    ]
   },
@@ -251,85 +253,73 @@
     10,
     11
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "E38-s01.mp3",
-     "sha": "304e926ef2ee",
-     "durationSeconds": 57.0
+     "sha": "d22f6843e6bf",
+     "durationSeconds": 58.4
     },
     {
      "section": 2,
      "file": "E38-s02.mp3",
-     "sha": "721e61b81109",
-     "durationSeconds": 60.7
+     "sha": "94501804ff49",
+     "durationSeconds": 63.8
     },
     {
      "section": 3,
      "file": "E38-s03.mp3",
-     "sha": "3875d8c304d2",
-     "durationSeconds": 101.6
+     "sha": "18084c0744a7",
+     "durationSeconds": 107.2
     },
     {
      "section": 4,
      "file": "E38-s04.mp3",
-     "sha": "1890d22fae5d",
-     "durationSeconds": 99.5
+     "sha": "cef972dfc9c4",
+     "durationSeconds": 115.3
     },
     {
      "section": 5,
      "file": "E38-s05.mp3",
-     "sha": "f8ec784201e2",
-     "durationSeconds": 80.0
+     "sha": "d74a66354d3d",
+     "durationSeconds": 76.7
     },
     {
      "section": 6,
      "file": "E38-s06.mp3",
-     "sha": "fa4d0b0e4775",
-     "durationSeconds": 141.2
+     "sha": "3bb5335c55a0",
+     "durationSeconds": 133.5
     },
     {
      "section": 7,
      "file": "E38-s07.mp3",
-     "sha": "61bfcea630f4",
-     "durationSeconds": 139.1
+     "sha": "3174165062e6",
+     "durationSeconds": 138.6
     },
     {
      "section": 8,
      "file": "E38-s08.mp3",
-     "sha": "e6fad8ca28a0",
-     "durationSeconds": 104.2
+     "sha": "dd2df3f93398",
+     "durationSeconds": 105.4
     },
     {
      "section": 9,
      "file": "E38-s09.mp3",
-     "sha": "13fea77c6197",
-     "durationSeconds": 103.4
+     "sha": "319e1f116f55",
+     "durationSeconds": 99.2
     },
     {
      "section": 10,
      "file": "E38-s10.mp3",
-     "sha": "e653bcd4968f",
-     "durationSeconds": 122.6
+     "sha": "e19f7822851c",
+     "durationSeconds": 106.8
     },
     {
      "section": 11,
      "file": "E38-s11.mp3",
-     "sha": "9e60cc2b64a9",
-     "durationSeconds": 74.3
+     "sha": "86682485ba16",
+     "durationSeconds": 41.8
     }
    ]
   },
@@ -347,78 +337,67 @@
     9,
     10
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "E39-s01.mp3",
-     "sha": "fdb55893731e",
-     "durationSeconds": 90.5
+     "sha": "ede77b83c6ad",
+     "durationSeconds": 81.3
     },
     {
      "section": 2,
      "file": "E39-s02.mp3",
-     "sha": "0011256f3e36",
-     "durationSeconds": 83.5
+     "sha": "39f4b70af132",
+     "durationSeconds": 75.0
     },
     {
      "section": 3,
      "file": "E39-s03.mp3",
-     "sha": "fcfe954cb583",
-     "durationSeconds": 89.8
+     "sha": "d3ae480a347e",
+     "durationSeconds": 85.2
     },
     {
      "section": 4,
      "file": "E39-s04.mp3",
-     "sha": "a03829d356f8",
-     "durationSeconds": 148.7
+     "sha": "5d77903954df",
+     "durationSeconds": 129.8
     },
     {
      "section": 5,
      "file": "E39-s05.mp3",
-     "sha": "14c2b1e27c7d",
-     "durationSeconds": 98.3
+     "sha": "22ef0985210e",
+     "durationSeconds": 99.7
     },
     {
      "section": 6,
      "file": "E39-s06.mp3",
-     "sha": "dad3588599a9",
-     "durationSeconds": 107.3
+     "sha": "310e6b1a4757",
+     "durationSeconds": 103.3
     },
     {
      "section": 7,
      "file": "E39-s07.mp3",
-     "sha": "2efd9d540fdf",
-     "durationSeconds": 156.0
+     "sha": "aa00672d221e",
+     "durationSeconds": 137.4
     },
     {
      "section": 8,
      "file": "E39-s08.mp3",
-     "sha": "19e42b7ee096",
-     "durationSeconds": 83.4
+     "sha": "964c77820640",
+     "durationSeconds": 81.8
     },
     {
      "section": 9,
      "file": "E39-s09.mp3",
-     "sha": "231e40fbce68",
-     "durationSeconds": 98.6
+     "sha": "1ec137dc84e9",
+     "durationSeconds": 85.5
     },
     {
      "section": 10,
      "file": "E39-s10.mp3",
-     "sha": "500718335b15",
-     "durationSeconds": 111.2
+     "sha": "a80b24701942",
+     "durationSeconds": 92.2
     }
    ]
   },
@@ -1237,56 +1216,56 @@
     {
      "section": 1,
      "file": "L25-s01.mp3",
-     "sha": "a0a996c26aa7",
-     "durationSeconds": 78.1
+     "sha": "6e30cd63c2db",
+     "durationSeconds": 71.3
     },
     {
      "section": 3,
      "file": "L25-s03.mp3",
-     "sha": "1aaf835ca73c",
-     "durationSeconds": 69.3
+     "sha": "4bf69b9e6ce3",
+     "durationSeconds": 69.1
     },
     {
      "section": 4,
      "file": "L25-s04.mp3",
-     "sha": "bd0421463f04",
-     "durationSeconds": 53.1
+     "sha": "5d308a34a3a6",
+     "durationSeconds": 53.6
     },
     {
      "section": 5,
      "file": "L25-s05.mp3",
-     "sha": "34ec42ba1b20",
-     "durationSeconds": 52.1
+     "sha": "9181833e35ab",
+     "durationSeconds": 53.7
     },
     {
      "section": 6,
      "file": "L25-s06.mp3",
-     "sha": "029f1bc5fb44",
-     "durationSeconds": 90.6
+     "sha": "334f63e22f5d",
+     "durationSeconds": 82.1
     },
     {
      "section": 7,
      "file": "L25-s07.mp3",
-     "sha": "8e3e1364e2b2",
-     "durationSeconds": 51.5
+     "sha": "9d2670dc8663",
+     "durationSeconds": 43.6
     },
     {
      "section": 8,
      "file": "L25-s08.mp3",
-     "sha": "e51389e51d5c",
-     "durationSeconds": 76.5
+     "sha": "2105b32d1a38",
+     "durationSeconds": 77.7
     },
     {
      "section": 9,
      "file": "L25-s09.mp3",
-     "sha": "dd906a31902f",
-     "durationSeconds": 44.8
+     "sha": "abe875c5299d",
+     "durationSeconds": 44.1
     },
     {
      "section": 10,
      "file": "L25-s10.mp3",
-     "sha": "d276f4d402f3",
-     "durationSeconds": 67.4
+     "sha": "a39b11a27967",
+     "durationSeconds": 70.9
     }
    ]
   },
@@ -1300,50 +1279,43 @@
     5,
     6
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "L28-s01.mp3",
-     "sha": "3b77a3537aa1",
-     "durationSeconds": 69.5
+     "sha": "8161b2a841cd",
+     "durationSeconds": 70.9
     },
     {
      "section": 2,
      "file": "L28-s02.mp3",
-     "sha": "2aff2592aec2",
-     "durationSeconds": 68.8
+     "sha": "a9bda39fdd1b",
+     "durationSeconds": 70.9
     },
     {
      "section": 3,
      "file": "L28-s03.mp3",
-     "sha": "628497d54e79",
-     "durationSeconds": 101.0
+     "sha": "8b114bba3ac9",
+     "durationSeconds": 100.3
     },
     {
      "section": 4,
      "file": "L28-s04.mp3",
-     "sha": "2106c0f71161",
-     "durationSeconds": 83.8
+     "sha": "9c5748806756",
+     "durationSeconds": 83.0
     },
     {
      "section": 5,
      "file": "L28-s05.mp3",
-     "sha": "814817b5bd9c",
-     "durationSeconds": 98.3
+     "sha": "657aba681297",
+     "durationSeconds": 93.3
     },
     {
      "section": 6,
      "file": "L28-s06.mp3",
-     "sha": "27ff11530824",
-     "durationSeconds": 72.9
+     "sha": "b44b10352cb0",
+     "durationSeconds": 68.6
     }
    ]
   },
@@ -1361,78 +1333,67 @@
     9,
     10
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "L29-s01.mp3",
-     "sha": "f69031fd5310",
-     "durationSeconds": 119.9
+     "sha": "516053e724c7",
+     "durationSeconds": 129.9
     },
     {
      "section": 2,
      "file": "L29-s02.mp3",
-     "sha": "50819aa0fb7e",
-     "durationSeconds": 72.7
+     "sha": "5d03e325bdc0",
+     "durationSeconds": 76.7
     },
     {
      "section": 3,
      "file": "L29-s03.mp3",
-     "sha": "0b7762bf3c08",
-     "durationSeconds": 68.6
+     "sha": "e4a6d8864b33",
+     "durationSeconds": 68.4
     },
     {
      "section": 4,
      "file": "L29-s04.mp3",
-     "sha": "99d5657037d9",
-     "durationSeconds": 72.4
+     "sha": "b9d573b67bf0",
+     "durationSeconds": 73.5
     },
     {
      "section": 5,
      "file": "L29-s05.mp3",
-     "sha": "0ad0a9620eb7",
-     "durationSeconds": 88.9
+     "sha": "16269eff6443",
+     "durationSeconds": 94.4
     },
     {
      "section": 6,
      "file": "L29-s06.mp3",
-     "sha": "8dba9de346de",
-     "durationSeconds": 68.7
+     "sha": "c6f264493e11",
+     "durationSeconds": 75.2
     },
     {
      "section": 7,
      "file": "L29-s07.mp3",
-     "sha": "2ee80ecdb65f",
-     "durationSeconds": 90.4
+     "sha": "c7508726e666",
+     "durationSeconds": 89.0
     },
     {
      "section": 8,
      "file": "L29-s08.mp3",
-     "sha": "e8c52231a00d",
-     "durationSeconds": 79.3
+     "sha": "3374714509c0",
+     "durationSeconds": 81.5
     },
     {
      "section": 9,
      "file": "L29-s09.mp3",
-     "sha": "8a5fc9b42250",
-     "durationSeconds": 74.6
+     "sha": "a8b0e27f10be",
+     "durationSeconds": 75.2
     },
     {
      "section": 10,
      "file": "L29-s10.mp3",
-     "sha": "c56a4c3ad59d",
-     "durationSeconds": 60.3
+     "sha": "8e9b49d918c1",
+     "durationSeconds": 68.2
     }
    ]
   },
@@ -1447,57 +1408,49 @@
     6,
     7
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "L30-s01.mp3",
-     "sha": "4959514b60ce",
-     "durationSeconds": 93.5
+     "sha": "337fc6c78507",
+     "durationSeconds": 90.3
     },
     {
      "section": 2,
      "file": "L30-s02.mp3",
-     "sha": "dae93c776282",
-     "durationSeconds": 113.8
+     "sha": "9e957b97821d",
+     "durationSeconds": 106.0
     },
     {
      "section": 3,
      "file": "L30-s03.mp3",
-     "sha": "eb91de3967aa",
-     "durationSeconds": 112.6
+     "sha": "8a6181dee99f",
+     "durationSeconds": 107.1
     },
     {
      "section": 4,
      "file": "L30-s04.mp3",
-     "sha": "230b1f756039",
-     "durationSeconds": 149.0
+     "sha": "d88ff3b8b8dd",
+     "durationSeconds": 138.6
     },
     {
      "section": 5,
      "file": "L30-s05.mp3",
-     "sha": "121be70837da",
-     "durationSeconds": 113.3
+     "sha": "04079ed88893",
+     "durationSeconds": 107.5
     },
     {
      "section": 6,
      "file": "L30-s06.mp3",
-     "sha": "604051e50be2",
-     "durationSeconds": 119.5
+     "sha": "ac4fc53db594",
+     "durationSeconds": 105.8
     },
     {
      "section": 7,
      "file": "L30-s07.mp3",
-     "sha": "8f7aa6c1f53e",
-     "durationSeconds": 99.5
+     "sha": "71dc9fb1c8b5",
+     "durationSeconds": 57.1
     }
    ]
   },
@@ -1520,113 +1473,97 @@
     14,
     15
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "L31-s01.mp3",
-     "sha": "d22f1d031094",
-     "durationSeconds": 83.1
+     "sha": "c60d667a0bd1",
+     "durationSeconds": 85.3
     },
     {
      "section": 2,
      "file": "L31-s02.mp3",
-     "sha": "42cdb8de2be6",
-     "durationSeconds": 56.5
+     "sha": "777c057a5570",
+     "durationSeconds": 60.4
     },
     {
      "section": 3,
      "file": "L31-s03.mp3",
-     "sha": "e9985817a8b5",
-     "durationSeconds": 50.3
+     "sha": "e7a6eccc58a6",
+     "durationSeconds": 48.7
     },
     {
      "section": 4,
      "file": "L31-s04.mp3",
-     "sha": "89dbffb9fb8e",
-     "durationSeconds": 61.6
+     "sha": "570041840bcc",
+     "durationSeconds": 58.4
     },
     {
      "section": 5,
      "file": "L31-s05.mp3",
-     "sha": "62e3115a78c5",
-     "durationSeconds": 81.7
+     "sha": "5cb978ceefea",
+     "durationSeconds": 79.9
     },
     {
      "section": 6,
      "file": "L31-s06.mp3",
-     "sha": "6c5913db7ed8",
-     "durationSeconds": 69.9
+     "sha": "58caadb8f0ca",
+     "durationSeconds": 68.5
     },
     {
      "section": 7,
      "file": "L31-s07.mp3",
-     "sha": "84707480cc59",
-     "durationSeconds": 91.3
+     "sha": "248a98834d49",
+     "durationSeconds": 84.9
     },
     {
      "section": 8,
      "file": "L31-s08.mp3",
-     "sha": "983898a88a68",
-     "durationSeconds": 53.9
+     "sha": "325e7cca2b08",
+     "durationSeconds": 54.2
     },
     {
      "section": 9,
      "file": "L31-s09.mp3",
-     "sha": "08087229dcf6",
-     "durationSeconds": 73.5
+     "sha": "b42a9eed411f",
+     "durationSeconds": 60.0
     },
     {
      "section": 10,
      "file": "L31-s10.mp3",
-     "sha": "264eb3fbc753",
-     "durationSeconds": 47.9
+     "sha": "7335f7d68ed9",
+     "durationSeconds": 49.8
     },
     {
      "section": 11,
      "file": "L31-s11.mp3",
-     "sha": "080266058707",
-     "durationSeconds": 77.4
+     "sha": "bd8adb110004",
+     "durationSeconds": 75.5
     },
     {
      "section": 12,
      "file": "L31-s12.mp3",
-     "sha": "97d8234dea34",
-     "durationSeconds": 68.7
+     "sha": "e3ffe0cc2dea",
+     "durationSeconds": 63.4
     },
     {
      "section": 13,
      "file": "L31-s13.mp3",
-     "sha": "08c9908fce8d",
-     "durationSeconds": 49.4
+     "sha": "ae7ecc7214bf",
+     "durationSeconds": 51.0
     },
     {
      "section": 14,
      "file": "L31-s14.mp3",
-     "sha": "60655cc06098",
-     "durationSeconds": 69.9
+     "sha": "f1db02168595",
+     "durationSeconds": 67.3
     },
     {
      "section": 15,
      "file": "L31-s15.mp3",
-     "sha": "ef4fbc4a266e",
-     "durationSeconds": 78.7
+     "sha": "a7a08cfa029f",
+     "durationSeconds": 76.0
     }
    ]
   },
@@ -2201,78 +2138,67 @@
     9,
     10
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "P04-s01.mp3",
-     "sha": "2d71de4327bf",
-     "durationSeconds": 136.8
+     "sha": "dc92cef52b5f",
+     "durationSeconds": 123.3
     },
     {
      "section": 2,
      "file": "P04-s02.mp3",
-     "sha": "d1ef3d7c08c4",
-     "durationSeconds": 81.0
+     "sha": "4406d2a0ce0d",
+     "durationSeconds": 91.2
     },
     {
      "section": 3,
      "file": "P04-s03.mp3",
-     "sha": "7a1a7aeb8e08",
-     "durationSeconds": 100.7
+     "sha": "fceda78e5ca1",
+     "durationSeconds": 98.4
     },
     {
      "section": 4,
      "file": "P04-s04.mp3",
-     "sha": "008318c00e0b",
-     "durationSeconds": 124.9
+     "sha": "86e166e2c001",
+     "durationSeconds": 115.9
     },
     {
      "section": 5,
      "file": "P04-s05.mp3",
-     "sha": "2deb85d62e7e",
-     "durationSeconds": 65.0
+     "sha": "d0d0462997cf",
+     "durationSeconds": 66.9
     },
     {
      "section": 6,
      "file": "P04-s06.mp3",
-     "sha": "1e0388d30815",
-     "durationSeconds": 130.4
+     "sha": "e638ff1ae242",
+     "durationSeconds": 120.4
     },
     {
      "section": 7,
      "file": "P04-s07.mp3",
-     "sha": "4bb24619bfac",
-     "durationSeconds": 77.4
+     "sha": "7dc7fe57073a",
+     "durationSeconds": 72.1
     },
     {
      "section": 8,
      "file": "P04-s08.mp3",
-     "sha": "24b2b0f7ecb7",
-     "durationSeconds": 114.6
+     "sha": "55ce066141b7",
+     "durationSeconds": 109.4
     },
     {
      "section": 9,
      "file": "P04-s09.mp3",
-     "sha": "8d66de51fdd0",
-     "durationSeconds": 94.2
+     "sha": "2f1d639130c1",
+     "durationSeconds": 85.1
     },
     {
      "section": 10,
      "file": "P04-s10.mp3",
-     "sha": "d878ecc75c2b",
-     "durationSeconds": 103.4
+     "sha": "310d2015f891",
+     "durationSeconds": 109.8
     }
    ]
   },
@@ -2291,85 +2217,73 @@
     10,
     11
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "P05-s01.mp3",
-     "sha": "2ea00e28abca",
-     "durationSeconds": 128.4
+     "sha": "48d308e95b90",
+     "durationSeconds": 129.0
     },
     {
      "section": 2,
      "file": "P05-s02.mp3",
-     "sha": "a79ae36c89ca",
-     "durationSeconds": 56.7
+     "sha": "51104819c1c5",
+     "durationSeconds": 57.6
     },
     {
      "section": 3,
      "file": "P05-s03.mp3",
-     "sha": "ce9c7bf95c15",
-     "durationSeconds": 73.6
+     "sha": "a7424583a975",
+     "durationSeconds": 81.9
     },
     {
      "section": 4,
      "file": "P05-s04.mp3",
-     "sha": "741981a3bb74",
-     "durationSeconds": 74.7
+     "sha": "3da39fe76be2",
+     "durationSeconds": 78.5
     },
     {
      "section": 5,
      "file": "P05-s05.mp3",
-     "sha": "84d693e9234f",
-     "durationSeconds": 87.6
+     "sha": "f43f548feb7c",
+     "durationSeconds": 83.0
     },
     {
      "section": 6,
      "file": "P05-s06.mp3",
-     "sha": "f5cc73fec2f1",
-     "durationSeconds": 48.2
+     "sha": "668eb0b91453",
+     "durationSeconds": 46.6
     },
     {
      "section": 7,
      "file": "P05-s07.mp3",
-     "sha": "fc06a54d739f",
+     "sha": "0ff67269e6be",
      "durationSeconds": 58.2
     },
     {
      "section": 8,
      "file": "P05-s08.mp3",
-     "sha": "104d79a2da86",
-     "durationSeconds": 84.6
+     "sha": "e4eeb7e7dbfd",
+     "durationSeconds": 82.9
     },
     {
      "section": 9,
      "file": "P05-s09.mp3",
-     "sha": "2e59b024f3f7",
-     "durationSeconds": 40.0
+     "sha": "2a1a1ae955ab",
+     "durationSeconds": 37.4
     },
     {
      "section": 10,
      "file": "P05-s10.mp3",
-     "sha": "f3fc9349d79e",
-     "durationSeconds": 115.5
+     "sha": "65b402cd03aa",
+     "durationSeconds": 114.2
     },
     {
      "section": 11,
      "file": "P05-s11.mp3",
-     "sha": "5bf51a4b6c71",
-     "durationSeconds": 117.6
+     "sha": "30b57c4e523c",
+     "durationSeconds": 116.0
     }
    ]
   },
@@ -2385,64 +2299,55 @@
     7,
     8
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "P06-s01.mp3",
-     "sha": "bda11135e8d4",
-     "durationSeconds": 167.9
+     "sha": "60c92b67e4dc",
+     "durationSeconds": 181.5
     },
     {
      "section": 2,
      "file": "P06-s02.mp3",
-     "sha": "80ab7b55c0de",
-     "durationSeconds": 142.7
+     "sha": "cf42d5c1ed0e",
+     "durationSeconds": 156.1
     },
     {
      "section": 3,
      "file": "P06-s03.mp3",
-     "sha": "2b0188fa6f08",
-     "durationSeconds": 173.6
+     "sha": "87f572883bb1",
+     "durationSeconds": 188.3
     },
     {
      "section": 4,
      "file": "P06-s04.mp3",
-     "sha": "b271b7a6edbd",
-     "durationSeconds": 169.4
+     "sha": "ceae0f1d5a50",
+     "durationSeconds": 172.5
     },
     {
      "section": 5,
      "file": "P06-s05.mp3",
-     "sha": "3333d0a9e5fa",
-     "durationSeconds": 184.4
+     "sha": "08c4be2df5ab",
+     "durationSeconds": 185.3
     },
     {
      "section": 6,
      "file": "P06-s06.mp3",
-     "sha": "b5337ac2a0a9",
-     "durationSeconds": 147.6
+     "sha": "1f27466f756d",
+     "durationSeconds": 152.1
     },
     {
      "section": 7,
      "file": "P06-s07.mp3",
-     "sha": "debba733a933",
-     "durationSeconds": 173.4
+     "sha": "514f1bb509f4",
+     "durationSeconds": 179.6
     },
     {
      "section": 8,
      "file": "P06-s08.mp3",
-     "sha": "42599413ad12",
-     "durationSeconds": 146.1
+     "sha": "bffefdd72617",
+     "durationSeconds": 146.7
     }
    ]
   },
@@ -2464,106 +2369,91 @@
     13,
     14
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "P07-s01.mp3",
-     "sha": "93cb1f4799df",
-     "durationSeconds": 156.8
+     "sha": "073bf0dce853",
+     "durationSeconds": 155.9
     },
     {
      "section": 2,
      "file": "P07-s02.mp3",
-     "sha": "eb8f668b4fed",
-     "durationSeconds": 122.1
+     "sha": "70b1807c3dca",
+     "durationSeconds": 127.9
     },
     {
      "section": 3,
      "file": "P07-s03.mp3",
-     "sha": "c3119ae340ed",
-     "durationSeconds": 104.6
+     "sha": "b2107b6df07e",
+     "durationSeconds": 109.3
     },
     {
      "section": 4,
      "file": "P07-s04.mp3",
-     "sha": "a6fb4b3ba128",
-     "durationSeconds": 110.6
+     "sha": "6634730139a2",
+     "durationSeconds": 123.6
     },
     {
      "section": 5,
      "file": "P07-s05.mp3",
-     "sha": "27bc38af72a5",
-     "durationSeconds": 120.5
+     "sha": "7f7230f273e1",
+     "durationSeconds": 124.8
     },
     {
      "section": 6,
      "file": "P07-s06.mp3",
-     "sha": "7725516c71c2",
-     "durationSeconds": 107.1
+     "sha": "bc46aacb7680",
+     "durationSeconds": 108.5
     },
     {
      "section": 7,
      "file": "P07-s07.mp3",
-     "sha": "a9d893a66fd0",
-     "durationSeconds": 115.3
+     "sha": "7ab172ab3d2a",
+     "durationSeconds": 127.0
     },
     {
      "section": 8,
      "file": "P07-s08.mp3",
-     "sha": "9dd8035bd0af",
-     "durationSeconds": 133.7
+     "sha": "fa22826fab59",
+     "durationSeconds": 142.1
     },
     {
      "section": 9,
      "file": "P07-s09.mp3",
-     "sha": "d557989214c5",
-     "durationSeconds": 108.5
+     "sha": "e4177d214cbc",
+     "durationSeconds": 105.9
     },
     {
      "section": 10,
      "file": "P07-s10.mp3",
-     "sha": "78f4e239e201",
-     "durationSeconds": 120.3
+     "sha": "1dd11fa617f3",
+     "durationSeconds": 131.6
     },
     {
      "section": 11,
      "file": "P07-s11.mp3",
-     "sha": "c22e0e6dea9a",
-     "durationSeconds": 114.4
+     "sha": "294f1ca9c622",
+     "durationSeconds": 127.0
     },
     {
      "section": 12,
      "file": "P07-s12.mp3",
-     "sha": "0e278e2cc3f3",
-     "durationSeconds": 128.2
+     "sha": "e8977ec1a229",
+     "durationSeconds": 134.2
     },
     {
      "section": 13,
      "file": "P07-s13.mp3",
-     "sha": "886be8553f71",
-     "durationSeconds": 140.4
+     "sha": "f844dd2eae15",
+     "durationSeconds": 142.3
     },
     {
      "section": 14,
      "file": "P07-s14.mp3",
-     "sha": "170178ed6d29",
-     "durationSeconds": 392.5
+     "sha": "971552b6de4b",
+     "durationSeconds": 407.0
     }
    ]
   },
@@ -2839,48 +2729,43 @@
     5,
     6
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    6
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "R34-s01.mp3",
-     "sha": "5e105556e2b0",
-     "durationSeconds": 164.8
+     "sha": "d0f109e6d022",
+     "durationSeconds": 152.5
     },
     {
      "section": 2,
      "file": "R34-s02.mp3",
-     "sha": "b894049cbc41",
-     "durationSeconds": 169.9
+     "sha": "a81015eecde7",
+     "durationSeconds": 166.7
     },
     {
      "section": 3,
      "file": "R34-s03.mp3",
-     "sha": "b1fb30f08bac",
-     "durationSeconds": 200.7
+     "sha": "8ac8f7657533",
+     "durationSeconds": 183.8
     },
     {
      "section": 4,
      "file": "R34-s04.mp3",
-     "sha": "6518039d5488",
-     "durationSeconds": 97.0
+     "sha": "07fd0e8d7a8a",
+     "durationSeconds": 91.8
     },
     {
      "section": 5,
      "file": "R34-s05.mp3",
-     "sha": "5bed226f7f89",
-     "durationSeconds": 130.3
+     "sha": "e7cba1236f75",
+     "durationSeconds": 129.6
     },
     {
      "section": 6,
      "file": "R34-s06.mp3",
-     "sha": "19d3e8e7a71a",
-     "durationSeconds": 164.0
+     "sha": "3e287d66db7b",
+     "durationSeconds": 151.7
     }
    ]
   },
@@ -2901,99 +2786,85 @@
     12,
     13
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "R35-s01.mp3",
-     "sha": "97a0a18c014b",
-     "durationSeconds": 93.4
+     "sha": "abd38292a829",
+     "durationSeconds": 97.8
     },
     {
      "section": 2,
      "file": "R35-s02.mp3",
-     "sha": "85a03c58f897",
-     "durationSeconds": 96.9
+     "sha": "714399fe591d",
+     "durationSeconds": 105.8
     },
     {
      "section": 3,
      "file": "R35-s03.mp3",
-     "sha": "3534b3e54e07",
-     "durationSeconds": 109.3
+     "sha": "ab8f1a41def2",
+     "durationSeconds": 119.7
     },
     {
      "section": 4,
      "file": "R35-s04.mp3",
-     "sha": "8db356c49eb9",
-     "durationSeconds": 108.4
+     "sha": "1a784777a709",
+     "durationSeconds": 116.8
     },
     {
      "section": 5,
      "file": "R35-s05.mp3",
-     "sha": "1ab5aaf3f918",
-     "durationSeconds": 138.2
+     "sha": "4fb03632e592",
+     "durationSeconds": 139.9
     },
     {
      "section": 6,
      "file": "R35-s06.mp3",
-     "sha": "120b7e27cc0c",
-     "durationSeconds": 109.8
+     "sha": "7ddd5242ea79",
+     "durationSeconds": 113.3
     },
     {
      "section": 7,
      "file": "R35-s07.mp3",
-     "sha": "7defb541d6a8",
-     "durationSeconds": 108.3
+     "sha": "469967999e10",
+     "durationSeconds": 118.8
     },
     {
      "section": 8,
      "file": "R35-s08.mp3",
-     "sha": "d2ff4740d9a7",
-     "durationSeconds": 117.1
+     "sha": "48dbe4a9d93d",
+     "durationSeconds": 115.8
     },
     {
      "section": 9,
      "file": "R35-s09.mp3",
-     "sha": "681e1e62055e",
-     "durationSeconds": 104.6
+     "sha": "efe6de11b48b",
+     "durationSeconds": 109.8
     },
     {
      "section": 10,
      "file": "R35-s10.mp3",
-     "sha": "41de57752093",
-     "durationSeconds": 98.4
+     "sha": "e6941e6b8048",
+     "durationSeconds": 103.1
     },
     {
      "section": 11,
      "file": "R35-s11.mp3",
-     "sha": "e4e348494c2a",
-     "durationSeconds": 83.0
+     "sha": "35c18ab6c876",
+     "durationSeconds": 88.2
     },
     {
      "section": 12,
      "file": "R35-s12.mp3",
-     "sha": "291158e46080",
-     "durationSeconds": 51.6
+     "sha": "5cde8acf7fda",
+     "durationSeconds": 13.9
     },
     {
      "section": 13,
      "file": "R35-s13.mp3",
-     "sha": "54d7bfe25c78",
-     "durationSeconds": 153.4
+     "sha": "fe64519d20dc",
+     "durationSeconds": 151.9
     }
    ]
   },
@@ -3010,71 +2881,61 @@
     8,
     9
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "R36-s01.mp3",
-     "sha": "44ffcd6f2d06",
-     "durationSeconds": 87.9
+     "sha": "2937f42704d5",
+     "durationSeconds": 101.0
     },
     {
      "section": 2,
      "file": "R36-s02.mp3",
-     "sha": "4b505009327c",
-     "durationSeconds": 125.0
+     "sha": "e8273d966db5",
+     "durationSeconds": 127.8
     },
     {
      "section": 3,
      "file": "R36-s03.mp3",
-     "sha": "642dab7459b0",
-     "durationSeconds": 130.4
+     "sha": "5819bdde7be0",
+     "durationSeconds": 134.6
     },
     {
      "section": 4,
      "file": "R36-s04.mp3",
-     "sha": "c4b75c39b277",
-     "durationSeconds": 122.4
+     "sha": "40103ed0234a",
+     "durationSeconds": 129.5
     },
     {
      "section": 5,
      "file": "R36-s05.mp3",
-     "sha": "72b73d36bac6",
-     "durationSeconds": 95.4
+     "sha": "31f85f4b7fe7",
+     "durationSeconds": 97.7
     },
     {
      "section": 6,
      "file": "R36-s06.mp3",
-     "sha": "c594bd549490",
-     "durationSeconds": 135.1
+     "sha": "445ab1b44ff5",
+     "durationSeconds": 137.4
     },
     {
      "section": 7,
      "file": "R36-s07.mp3",
-     "sha": "cf1262719613",
-     "durationSeconds": 117.0
+     "sha": "20fe974c7677",
+     "durationSeconds": 117.6
     },
     {
      "section": 8,
      "file": "R36-s08.mp3",
-     "sha": "36831b5a37c9",
-     "durationSeconds": 119.0
+     "sha": "f318b103f807",
+     "durationSeconds": 116.5
     },
     {
      "section": 9,
      "file": "R36-s09.mp3",
-     "sha": "5b5346428cbb",
-     "durationSeconds": 119.6
+     "sha": "3ffd7a3ed1b9",
+     "durationSeconds": 86.6
     }
    ]
   },
@@ -3084,6 +2945,7 @@
     1,
     2,
     3,
+    4,
     5,
     6,
     7,
@@ -3093,75 +2955,79 @@
     11,
     12
    ],
-   "stale": [
-    4
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "R37-s01.mp3",
-     "sha": "8f41134f2275",
-     "durationSeconds": 83.7
+     "sha": "dce903f520ea",
+     "durationSeconds": 84.9
     },
     {
      "section": 2,
      "file": "R37-s02.mp3",
-     "sha": "2bcfe4661e1f",
-     "durationSeconds": 163.8
+     "sha": "7de04b02e190",
+     "durationSeconds": 161.4
     },
     {
      "section": 3,
      "file": "R37-s03.mp3",
-     "sha": "b7272068cbde",
-     "durationSeconds": 64.4
+     "sha": "e87aabe268ba",
+     "durationSeconds": 62.8
+    },
+    {
+     "section": 4,
+     "file": "R37-s04.mp3",
+     "sha": "f2aa5c0229c0",
+     "durationSeconds": 107.1
     },
     {
      "section": 5,
      "file": "R37-s05.mp3",
-     "sha": "3188828567f5",
-     "durationSeconds": 75.1
+     "sha": "8cf9bf33938c",
+     "durationSeconds": 68.2
     },
     {
      "section": 6,
      "file": "R37-s06.mp3",
-     "sha": "f97ff10abb7c",
-     "durationSeconds": 149.8
+     "sha": "eb1dfce354fd",
+     "durationSeconds": 142.8
     },
     {
      "section": 7,
      "file": "R37-s07.mp3",
-     "sha": "65896f723e15",
-     "durationSeconds": 88.0
+     "sha": "da8f871029c7",
+     "durationSeconds": 79.5
     },
     {
      "section": 8,
      "file": "R37-s08.mp3",
-     "sha": "1926f268d7d4",
-     "durationSeconds": 113.6
+     "sha": "92288be964bb",
+     "durationSeconds": 110.9
     },
     {
      "section": 9,
      "file": "R37-s09.mp3",
-     "sha": "25fa6d0cb974",
-     "durationSeconds": 109.5
+     "sha": "3e72a80ac22a",
+     "durationSeconds": 106.5
     },
     {
      "section": 10,
      "file": "R37-s10.mp3",
-     "sha": "6203a2e3951b",
-     "durationSeconds": 108.6
+     "sha": "3da4c5ce4b53",
+     "durationSeconds": 108.4
     },
     {
      "section": 11,
      "file": "R37-s11.mp3",
-     "sha": "a3f1968c21b4",
-     "durationSeconds": 116.2
+     "sha": "4f34d21aa1bb",
+     "durationSeconds": 111.9
     },
     {
      "section": 12,
      "file": "R37-s12.mp3",
-     "sha": "978b9d345250",
-     "durationSeconds": 94.9
+     "sha": "4d37130f4b5c",
+     "durationSeconds": 94.6
     }
    ]
   },
@@ -3182,99 +3048,85 @@
     12,
     13
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "R40-s01.mp3",
-     "sha": "fff10794018c",
-     "durationSeconds": 49.4
+     "sha": "0eaba10ac641",
+     "durationSeconds": 48.0
     },
     {
      "section": 2,
      "file": "R40-s02.mp3",
-     "sha": "dd6127847a32",
-     "durationSeconds": 61.0
+     "sha": "afa9160708d4",
+     "durationSeconds": 52.1
     },
     {
      "section": 3,
      "file": "R40-s03.mp3",
-     "sha": "963aef0b149c",
-     "durationSeconds": 92.6
+     "sha": "da12bb82222a",
+     "durationSeconds": 81.7
     },
     {
      "section": 4,
      "file": "R40-s04.mp3",
-     "sha": "aed7940ad3c6",
-     "durationSeconds": 51.8
+     "sha": "472e1b7f5fa3",
+     "durationSeconds": 53.2
     },
     {
      "section": 5,
      "file": "R40-s05.mp3",
-     "sha": "2bc311f7b9d0",
-     "durationSeconds": 109.7
+     "sha": "77ba17a7268a",
+     "durationSeconds": 94.9
     },
     {
      "section": 6,
      "file": "R40-s06.mp3",
-     "sha": "0d4c916adadf",
-     "durationSeconds": 78.0
+     "sha": "5ebc393a51e6",
+     "durationSeconds": 62.1
     },
     {
      "section": 7,
      "file": "R40-s07.mp3",
-     "sha": "095dd9815ce8",
-     "durationSeconds": 89.3
+     "sha": "8cc54666b0ef",
+     "durationSeconds": 85.0
     },
     {
      "section": 8,
      "file": "R40-s08.mp3",
-     "sha": "9118f0c0ab35",
-     "durationSeconds": 99.6
+     "sha": "f9f01e24f7ad",
+     "durationSeconds": 90.5
     },
     {
      "section": 9,
      "file": "R40-s09.mp3",
-     "sha": "aa43cd848c14",
-     "durationSeconds": 71.3
+     "sha": "84fa36b995a4",
+     "durationSeconds": 65.0
     },
     {
      "section": 10,
      "file": "R40-s10.mp3",
-     "sha": "88023fa181d9",
-     "durationSeconds": 83.3
+     "sha": "d7f7bd6150b0",
+     "durationSeconds": 68.0
     },
     {
      "section": 11,
      "file": "R40-s11.mp3",
-     "sha": "13f98dff6247",
-     "durationSeconds": 96.2
+     "sha": "31fba6ae2038",
+     "durationSeconds": 91.0
     },
     {
      "section": 12,
      "file": "R40-s12.mp3",
-     "sha": "ced2b492fbc9",
-     "durationSeconds": 42.7
+     "sha": "5d27712ad476",
+     "durationSeconds": 44.4
     },
     {
      "section": 13,
      "file": "R40-s13.mp3",
-     "sha": "2da31c7d8a51",
-     "durationSeconds": 67.5
+     "sha": "8e9af4a758fc",
+     "durationSeconds": 65.5
     }
    ]
   },
@@ -3292,78 +3144,67 @@
     9,
     10
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "R41-s01.mp3",
-     "sha": "a4661d7caf88",
-     "durationSeconds": 94.5
+     "sha": "788543536cf9",
+     "durationSeconds": 92.3
     },
     {
      "section": 2,
      "file": "R41-s02.mp3",
-     "sha": "f2faabee47d8",
-     "durationSeconds": 86.0
+     "sha": "c8bd2fbb8f12",
+     "durationSeconds": 84.9
     },
     {
      "section": 3,
      "file": "R41-s03.mp3",
-     "sha": "c7d4976c397c",
-     "durationSeconds": 98.5
+     "sha": "fd0cea06231d",
+     "durationSeconds": 94.4
     },
     {
      "section": 4,
      "file": "R41-s04.mp3",
-     "sha": "9ef7e6ecb442",
-     "durationSeconds": 104.4
+     "sha": "c47d7374be26",
+     "durationSeconds": 98.9
     },
     {
      "section": 5,
      "file": "R41-s05.mp3",
-     "sha": "7f55b45019e6",
-     "durationSeconds": 75.8
+     "sha": "22493c4b0154",
+     "durationSeconds": 80.5
     },
     {
      "section": 6,
      "file": "R41-s06.mp3",
-     "sha": "8ff575a20197",
-     "durationSeconds": 77.5
+     "sha": "3873c70b0ee1",
+     "durationSeconds": 74.7
     },
     {
      "section": 7,
      "file": "R41-s07.mp3",
-     "sha": "a4883c923174",
-     "durationSeconds": 77.0
+     "sha": "d58424648ea2",
+     "durationSeconds": 75.0
     },
     {
      "section": 8,
      "file": "R41-s08.mp3",
-     "sha": "b94805deff4a",
-     "durationSeconds": 112.9
+     "sha": "3adc84140726",
+     "durationSeconds": 111.7
     },
     {
      "section": 9,
      "file": "R41-s09.mp3",
-     "sha": "f43e75ab29e3",
-     "durationSeconds": 60.9
+     "sha": "75a055203de0",
+     "durationSeconds": 65.4
     },
     {
      "section": 10,
      "file": "R41-s10.mp3",
-     "sha": "dcd2b21b7866",
-     "durationSeconds": 88.8
+     "sha": "6889d9524ce9",
+     "durationSeconds": 76.8
     }
    ]
   },
@@ -3381,7 +3222,73 @@
     9,
     10
    ],
-   "stale": [
+   "stale": [],
+   "files": [
+    {
+     "section": 1,
+     "file": "R42-s01.mp3",
+     "sha": "9e65059f43e4",
+     "durationSeconds": 63.1
+    },
+    {
+     "section": 2,
+     "file": "R42-s02.mp3",
+     "sha": "f4851853a6bc",
+     "durationSeconds": 92.5
+    },
+    {
+     "section": 3,
+     "file": "R42-s03.mp3",
+     "sha": "ac24edd5cb1c",
+     "durationSeconds": 84.1
+    },
+    {
+     "section": 4,
+     "file": "R42-s04.mp3",
+     "sha": "6e132901bfc1",
+     "durationSeconds": 85.8
+    },
+    {
+     "section": 5,
+     "file": "R42-s05.mp3",
+     "sha": "212236d80a88",
+     "durationSeconds": 104.3
+    },
+    {
+     "section": 6,
+     "file": "R42-s06.mp3",
+     "sha": "34d2db36c69b",
+     "durationSeconds": 91.5
+    },
+    {
+     "section": 7,
+     "file": "R42-s07.mp3",
+     "sha": "7f07559f6ec7",
+     "durationSeconds": 91.6
+    },
+    {
+     "section": 8,
+     "file": "R42-s08.mp3",
+     "sha": "4748d59448d2",
+     "durationSeconds": 86.7
+    },
+    {
+     "section": 9,
+     "file": "R42-s09.mp3",
+     "sha": "b6672f79d1f4",
+     "durationSeconds": 49.9
+    },
+    {
+     "section": 10,
+     "file": "R42-s10.mp3",
+     "sha": "89344b563e82",
+     "durationSeconds": 68.0
+    }
+   ]
+  },
+  "R43": {
+   "voice": "edge-tts",
+   "sections": [
     1,
     2,
     3,
@@ -3391,149 +3298,83 @@
     7,
     8,
     9,
-    10
-   ],
-   "files": [
-    {
-     "section": 1,
-     "file": "R42-s01.mp3",
-     "sha": "307cd3853646",
-     "durationSeconds": 64.0
-    },
-    {
-     "section": 2,
-     "file": "R42-s02.mp3",
-     "sha": "5d507202f17d",
-     "durationSeconds": 95.7
-    },
-    {
-     "section": 3,
-     "file": "R42-s03.mp3",
-     "sha": "0ece3dd2c9cb",
-     "durationSeconds": 86.7
-    },
-    {
-     "section": 4,
-     "file": "R42-s04.mp3",
-     "sha": "07b08e780a01",
-     "durationSeconds": 91.3
-    },
-    {
-     "section": 5,
-     "file": "R42-s05.mp3",
-     "sha": "0c2b641a69b0",
-     "durationSeconds": 113.4
-    },
-    {
-     "section": 6,
-     "file": "R42-s06.mp3",
-     "sha": "4d8b263bb348",
-     "durationSeconds": 101.8
-    },
-    {
-     "section": 7,
-     "file": "R42-s07.mp3",
-     "sha": "c3c1503904c4",
-     "durationSeconds": 102.1
-    },
-    {
-     "section": 8,
-     "file": "R42-s08.mp3",
-     "sha": "763acbc82769",
-     "durationSeconds": 89.8
-    },
-    {
-     "section": 9,
-     "file": "R42-s09.mp3",
-     "sha": "52066ccbd996",
-     "durationSeconds": 73.4
-    },
-    {
-     "section": 10,
-     "file": "R42-s10.mp3",
-     "sha": "cc725c1b352e",
-     "durationSeconds": 73.6
-    }
-   ]
-  },
-  "R43": {
-   "voice": "edge-tts",
-   "sections": [
-    2,
-    3,
-    5,
-    6,
-    7,
-    8,
-    9,
     10,
     11,
     12
    ],
-   "stale": [
-    1,
-    4
-   ],
+   "stale": [],
    "files": [
+    {
+     "section": 1,
+     "file": "R43-s01.mp3",
+     "sha": "e10c65d7592c",
+     "durationSeconds": 133.1
+    },
     {
      "section": 2,
      "file": "R43-s02.mp3",
-     "sha": "0e9084a61fce",
-     "durationSeconds": 121.0
+     "sha": "0ce1c464a26c",
+     "durationSeconds": 110.8
     },
     {
      "section": 3,
      "file": "R43-s03.mp3",
-     "sha": "a22ad3d6010e",
-     "durationSeconds": 77.8
+     "sha": "9735d9c9fdbb",
+     "durationSeconds": 83.4
+    },
+    {
+     "section": 4,
+     "file": "R43-s04.mp3",
+     "sha": "41ba4d532038",
+     "durationSeconds": 99.9
     },
     {
      "section": 5,
      "file": "R43-s05.mp3",
-     "sha": "05e5832ad916",
-     "durationSeconds": 85.2
+     "sha": "0bc1dcb1563c",
+     "durationSeconds": 80.9
     },
     {
      "section": 6,
      "file": "R43-s06.mp3",
-     "sha": "b81ab201f409",
-     "durationSeconds": 97.9
+     "sha": "8d0e98f85431",
+     "durationSeconds": 88.6
     },
     {
      "section": 7,
      "file": "R43-s07.mp3",
-     "sha": "35a9246250ed",
-     "durationSeconds": 118.3
+     "sha": "0e0be9252144",
+     "durationSeconds": 113.9
     },
     {
      "section": 8,
      "file": "R43-s08.mp3",
-     "sha": "2e22e3877d6b",
-     "durationSeconds": 76.6
+     "sha": "b620350a19da",
+     "durationSeconds": 85.3
     },
     {
      "section": 9,
      "file": "R43-s09.mp3",
-     "sha": "48cf2d46deed",
-     "durationSeconds": 114.8
+     "sha": "6f10cd39f1e3",
+     "durationSeconds": 109.4
     },
     {
      "section": 10,
      "file": "R43-s10.mp3",
-     "sha": "a59ed3bf55ad",
-     "durationSeconds": 98.4
+     "sha": "3a4598b4d559",
+     "durationSeconds": 96.3
     },
     {
      "section": 11,
      "file": "R43-s11.mp3",
-     "sha": "44d1b1743397",
-     "durationSeconds": 67.8
+     "sha": "7884ba12e04d",
+     "durationSeconds": 71.6
     },
     {
      "section": 12,
      "file": "R43-s12.mp3",
-     "sha": "6b7e26300c35",
-     "durationSeconds": 55.7
+     "sha": "ed4055596908",
+     "durationSeconds": 43.2
     }
    ]
   },
@@ -3547,50 +3388,43 @@
     5,
     6
    ],
-   "stale": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "R44-s01.mp3",
-     "sha": "fa2e277b6ffe",
-     "durationSeconds": 119.4
+     "sha": "42c475c65d09",
+     "durationSeconds": 121.9
     },
     {
      "section": 2,
      "file": "R44-s02.mp3",
-     "sha": "5f855e9b7274",
-     "durationSeconds": 143.8
+     "sha": "baadb2636702",
+     "durationSeconds": 137.0
     },
     {
      "section": 3,
      "file": "R44-s03.mp3",
-     "sha": "404b855f37fd",
-     "durationSeconds": 141.8
+     "sha": "b2792b5da5fb",
+     "durationSeconds": 133.8
     },
     {
      "section": 4,
      "file": "R44-s04.mp3",
-     "sha": "a7729fcf930a",
-     "durationSeconds": 131.6
+     "sha": "8791b0a573ea",
+     "durationSeconds": 124.5
     },
     {
      "section": 5,
      "file": "R44-s05.mp3",
-     "sha": "0dcb86453973",
-     "durationSeconds": 176.4
+     "sha": "c2c8cb95734d",
+     "durationSeconds": 169.1
     },
     {
      "section": 6,
      "file": "R44-s06.mp3",
-     "sha": "2ce3e1669ec2",
-     "durationSeconds": 171.7
+     "sha": "cf01a53c76d3",
+     "durationSeconds": 141.2
     }
    ]
   },
@@ -3599,6 +3433,7 @@
    "sections": [
     1,
     2,
+    3,
     4,
     5,
     6,
@@ -3609,75 +3444,79 @@
     11,
     12
    ],
-   "stale": [
-    3
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "R45-s01.mp3",
-     "sha": "86cbc5c35963",
-     "durationSeconds": 139.4
+     "sha": "bc6bcd1c34dc",
+     "durationSeconds": 117.3
     },
     {
      "section": 2,
      "file": "R45-s02.mp3",
-     "sha": "809a1a77ff4e",
-     "durationSeconds": 139.4
+     "sha": "c4684435d580",
+     "durationSeconds": 134.7
+    },
+    {
+     "section": 3,
+     "file": "R45-s03.mp3",
+     "sha": "3489fe4391ff",
+     "durationSeconds": 140.2
     },
     {
      "section": 4,
      "file": "R45-s04.mp3",
-     "sha": "7cdcff8972f5",
-     "durationSeconds": 123.6
+     "sha": "e92ed5ab2572",
+     "durationSeconds": 122.8
     },
     {
      "section": 5,
      "file": "R45-s05.mp3",
-     "sha": "694014a80e78",
-     "durationSeconds": 111.6
+     "sha": "3d612a5fdcd3",
+     "durationSeconds": 110.7
     },
     {
      "section": 6,
      "file": "R45-s06.mp3",
-     "sha": "302fa7073798",
-     "durationSeconds": 113.6
+     "sha": "e1a1ef5ecc6f",
+     "durationSeconds": 118.0
     },
     {
      "section": 7,
      "file": "R45-s07.mp3",
-     "sha": "124fdd426618",
-     "durationSeconds": 101.3
+     "sha": "e9d2c448b863",
+     "durationSeconds": 104.5
     },
     {
      "section": 8,
      "file": "R45-s08.mp3",
-     "sha": "61799456f05d",
-     "durationSeconds": 117.5
+     "sha": "e0959a9fe91d",
+     "durationSeconds": 118.5
     },
     {
      "section": 9,
      "file": "R45-s09.mp3",
-     "sha": "ab5c558e151b",
-     "durationSeconds": 119.9
+     "sha": "42a12737f4ad",
+     "durationSeconds": 108.6
     },
     {
      "section": 10,
      "file": "R45-s10.mp3",
-     "sha": "97f8d5c95300",
-     "durationSeconds": 125.6
+     "sha": "6c3b437666f3",
+     "durationSeconds": 125.2
     },
     {
      "section": 11,
      "file": "R45-s11.mp3",
-     "sha": "e8b4b96090bb",
-     "durationSeconds": 109.9
+     "sha": "b972eb6a3401",
+     "durationSeconds": 109.8
     },
     {
      "section": 12,
      "file": "R45-s12.mp3",
-     "sha": "87cac577f66a",
-     "durationSeconds": 99.3
+     "sha": "3c6cdce3323d",
+     "durationSeconds": 108.8
     }
    ]
   },

@@ -106,9 +106,9 @@
    "arabicShare": 0.7816,
    "audio": {
     "file": "R37-s01.mp3",
-    "sha": "8f41134f2275",
-    "durationSeconds": 83.7,
-    "bytes": 335373
+    "sha": "dce903f520ea",
+    "durationSeconds": 84.9,
+    "bytes": 340269
    }
   },
   {
@@ -243,9 +243,9 @@
    "arabicShare": 0.7096,
    "audio": {
     "file": "R37-s02.mp3",
-    "sha": "2bcfe4661e1f",
-    "durationSeconds": 163.8,
-    "bytes": 655533
+    "sha": "7de04b02e190",
+    "durationSeconds": 161.4,
+    "bytes": 646029
    }
   },
   {
@@ -318,9 +318,9 @@
    "arabicShare": 0.9015,
    "audio": {
     "file": "R37-s03.mp3",
-    "sha": "b7272068cbde",
-    "durationSeconds": 64.4,
-    "bytes": 257901
+    "sha": "e87aabe268ba",
+    "durationSeconds": 62.8,
+    "bytes": 251757
    }
   },
   {
@@ -417,7 +417,12 @@
     }
    ],
    "arabicShare": 0.7576,
-   "audio": null
+   "audio": {
+    "file": "R37-s04.mp3",
+    "sha": "f2aa5c0229c0",
+    "durationSeconds": 107.1,
+    "bytes": 428685
+   }
   },
   {
    "title": "Blood supply of the uterus and tubes",
@@ -484,9 +489,9 @@
    "arabicShare": 0.8105,
    "audio": {
     "file": "R37-s05.mp3",
-    "sha": "3188828567f5",
-    "durationSeconds": 75.1,
-    "bytes": 300813
+    "sha": "8cf9bf33938c",
+    "durationSeconds": 68.2,
+    "bytes": 273453
    }
   },
   {
@@ -598,9 +603,9 @@
    "arabicShare": 0.7309,
    "audio": {
     "file": "R37-s06.mp3",
-    "sha": "f97ff10abb7c",
-    "durationSeconds": 149.8,
-    "bytes": 599661
+    "sha": "eb1dfce354fd",
+    "durationSeconds": 142.8,
+    "bytes": 571629
    }
   },
   {
@@ -686,9 +691,9 @@
    "arabicShare": 0.8293,
    "audio": {
     "file": "R37-s07.mp3",
-    "sha": "65896f723e15",
-    "durationSeconds": 88.0,
-    "bytes": 352653
+    "sha": "da8f871029c7",
+    "durationSeconds": 79.5,
+    "bytes": 318285
    }
   },
   {
@@ -779,9 +784,9 @@
    "arabicShare": 0.7545,
    "audio": {
     "file": "R37-s08.mp3",
-    "sha": "1926f268d7d4",
-    "durationSeconds": 113.6,
-    "bytes": 454701
+    "sha": "92288be964bb",
+    "durationSeconds": 110.9,
+    "bytes": 443949
    }
   },
   {
@@ -880,9 +885,9 @@
    "arabicShare": 0.7409,
    "audio": {
     "file": "R37-s09.mp3",
-    "sha": "25fa6d0cb974",
-    "durationSeconds": 109.5,
-    "bytes": 438381
+    "sha": "3e72a80ac22a",
+    "durationSeconds": 106.5,
+    "bytes": 426381
    }
   },
   {
@@ -981,9 +986,9 @@
    "arabicShare": 0.7384,
    "audio": {
     "file": "R37-s10.mp3",
-    "sha": "6203a2e3951b",
-    "durationSeconds": 108.6,
-    "bytes": 435021
+    "sha": "3da4c5ce4b53",
+    "durationSeconds": 108.4,
+    "bytes": 434157
    }
   },
   {
@@ -1082,9 +1087,9 @@
    "arabicShare": 0.7521,
    "audio": {
     "file": "R37-s11.mp3",
-    "sha": "a3f1968c21b4",
-    "durationSeconds": 116.2,
-    "bytes": 465453
+    "sha": "4f34d21aa1bb",
+    "durationSeconds": 111.9,
+    "bytes": 448077
    }
   },
   {
@@ -1183,9 +1188,9 @@
    "arabicShare": 0.8316,
    "audio": {
     "file": "R37-s12.mp3",
-    "sha": "978b9d345250",
-    "durationSeconds": 94.9,
-    "bytes": 380109
+    "sha": "4d37130f4b5c",
+    "durationSeconds": 94.6,
+    "bytes": 378765
    }
   }
  ],
