@@ -115,7 +115,8 @@
      "answer": "No. It only stores and releases ADH and oxytocin made in the hypothalamus.",
      "page": 1
     }
-   ]
+   ],
+   "arabicShare": 0.8529
   },
   {
    "title": "آلية عمل ال ADH وتنظيم إفرازه",
@@ -238,7 +239,8 @@
      "answer": "A rise in plasma osmolarity, and a fall in extracellular fluid volume and blood pressure.",
      "page": 2
     }
-   ]
+   ],
+   "arabicShare": 0.8755
   },
   {
    "title": "مرض السكري الكاذب وزيادة إفراز ال ADH",
@@ -246,12 +248,7 @@
     3
    ],
    "blocks": [],
-   "audio": {
-    "file": "L06-s03.mp3",
-    "sha": "1025d121e53b",
-    "durationSeconds": 119.6,
-    "bytes": 957741
-   },
+   "audio": null,
    "turns": [
     {
      "speaker": "teacher",
@@ -279,7 +276,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "أربعة أساسية وخامسة بتتنسى. الأولى polyuria، يعني زيادة حجم البول اليومي، من عشرة لخمستاشر لتر في اليوم، والبول عديم اللون وكثافته النوعية منخفضة جداً وقريبة من كثافة الماء. والتانية polydipsia، يعني شرب كميات كبيرة من الماء. والتالتة dehydration، يعني جفاف الجلد والأغشية المخاطية.",
+     "text": "أربعة أساسية وخامسة بتتنسى. الأولى polyuria، يعني زيادة حجم البول اليومي، من عشرة لخمستاشر لتر في اليوم، والبول عديم اللون، وكثافته النوعية من 1001 لـ 1004، يعني قريبة جدا من كثافة الماء.",
      "page": 3,
      "lang": "ar"
     },
@@ -303,7 +300,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "زيادة الإفراز اسمها syndrome of inappropriate ADH secretion، ويختصر SIADH. وأسبابه على السلايد اتنين: ورم بيفرز ADH وموجود في المنطقة القاعدية من المخ، وأورام خبيثة في أعضاء تانية زي الرئة بتفرز مستويات عالية من ADH.",
+     "text": "زيادة الإفراز اسمها syndrome of inappropriate ADH secretion، ويختصر SIADH. وأسبابه اتنين: ورم بيفرز ADH وموجود في المنطقة القاعدية من المخ، وأورام خ",
      "page": 3,
      "lang": "ar"
     },
@@ -336,7 +333,8 @@
      "answer": "A tumour in the basal region of the brain that secretes ADH, and malignancies of other organs such as the lung.",
      "page": 3
     }
-   ]
+   ],
+   "arabicShare": 0.8964
   },
   {
    "title": "مظاهر ال SIADH ومخطط تنظيم إفراز ال ADH",
@@ -344,12 +342,7 @@
     4
    ],
    "blocks": [],
-   "audio": {
-    "file": "L06-s04.mp3",
-    "sha": "df7fbf1d4e1f",
-    "durationSeconds": 120.1,
-    "bytes": 961581
-   },
+   "audio": null,
    "turns": [
     {
      "speaker": "teacher",
@@ -401,7 +394,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "بيوصلوا لل osmoreceptors في hypothalamus. ودي بتنبّه neurosecretory cells اللي بتصنع ADH، فال ADH بيتفرز من posterior pituitary gland للدم.",
+     "text": "بيوصلوا لل hypothalamus، لكن من مدخلين مختلفين: مسار الأسموزية عن طريق osmoreceptors، ومسار الحجم والضغط عن طريق المستقبلات الأذينية ومستقبلات الضغط العالي اللي بترفع تثبيطها عن النوى.",
      "page": 4,
      "lang": "ar"
     },
@@ -446,7 +439,8 @@
      "answer": "One through osmoreceptors and water retention lowering osmolarity, and one through low volume and pressure raising ADH, causing water retention and vasoconstriction that restore pressure.",
      "page": 4
     }
-   ]
+   ],
+   "arabicShare": 0.9095
   },
   {
    "title": "هرمون ال oxytocin وتنظيم إفرازه",
@@ -564,7 +558,8 @@
      "answer": "It rises at ejaculation and contracts the smooth muscle of the vas deferens, pushing sperm into the urethra.",
      "page": 5
     }
-   ]
+   ],
+   "arabicShare": 0.8815
   },
   {
    "title": "منعكس المص والمنعكسات الشرطية",
@@ -656,7 +651,8 @@
      "answer": "Stimulation of tactile receptors in the areola around the nipples of the lactating breast.",
      "page": 6
     }
-   ]
+   ],
+   "arabicShare": 0.9112
   }
  ],
  "terms": [
@@ -665,14 +661,14 @@
    "ar": "قشرة المخ",
    "simpleDefinition": "The outer layer of the brain responsible for higher functions like learning and conditioned reflexes.",
    "confidence": "high",
-   "page": 6
+   "page": 1
   },
   {
    "en": "ECF volume",
    "ar": "حجم السائل خارج الخلايا",
    "simpleDefinition": "The amount of fluid outside of cells in the body.",
    "confidence": "high",
-   "page": 4
+   "page": 2
   },
   {
    "en": "myometrium",
@@ -683,7 +679,7 @@
   },
   {
    "en": "neuroendocrine reflex",
-   "ar": "منعكس عصبي صمراوي",
+   "ar": "منعكس عصبي صماوي",
    "simpleDefinition": "A reflex where a neural stimulus causes a hormone release from an endocrine gland.",
    "confidence": "high",
    "page": 6
@@ -735,203 +731,203 @@
    "ar": "امتصاص الماء الاختياري",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "V2 receptors",
    "ar": "مستقبلات في-2",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "late distal tubules",
    "ar": "الأنابيب الملتقوية البعيدة المتأخرة",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "collecting tubules",
    "ar": "الأنابيب الجامعة",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "adenylate cyclase",
-   "ar": "أديناجيل سيكلاز",
+   "ar": "أدينيلات سيكلاز",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "cAMP",
    "ar": "حلقي أدينوسين أحادي الفوسفات",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "aquaporins",
    "ar": "قنوات الماء",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "urea reabsorption",
    "ar": "امتصاص اليوريا",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "medullary collecting tubules",
    "ar": "الأنابيب الجامعة النخاعية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "V1 receptors",
    "ar": "مستقبلات في-1",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "vascular smooth muscle",
    "ar": "العضلات الملساء الوعائية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "vasoconstriction",
    "ar": "تضيق الأوعية الدموية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "blood pressure",
    "ar": "ضغط الدم",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "plasma osmolarity",
    "ar": "الاسموزية البلازمية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "dehydration",
    "ar": "الجفاف",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "osmoreceptors",
    "ar": "مستقبلات الاسموزية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "blood volume",
    "ar": "حجم الدم",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "atrial receptors",
    "ar": "المستقبلات الأذينية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "diabetes insipidus",
    "ar": "السكري الكاذب",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "neurogenic",
    "ar": "منشأ عصبي",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "nephrogenic",
    "ar": "منشأ كلوي",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "polyuria",
    "ar": "بوال",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "polydipsia",
    "ar": "عطش شديد",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "hypersecretion",
    "ar": "فرط الإفراز",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "SIADH",
    "ar": "متلازمة الإفراز الغير مناسب للهرمون المضاد لإدرار البول",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "brain tumors",
    "ar": "أورام المخ",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "lung malignancies",
    "ar": "أورام الرئة الخبيثة",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "water retention",
    "ar": "احتباس الماء",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "dilutional hyponatremia",
    "ar": "نقص صوديوم الدم التخفيفي",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "neuropeptide",
@@ -945,98 +941,98 @@
    "ar": "عودة الرحم لحجمه الطبيعي",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 5
   },
   {
    "en": "coitus",
    "ar": "الجماع",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 5
   },
   {
    "en": "myoepithelial cells",
    "ar": "خلايا عضلية ظرفية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 5
   },
   {
    "en": "milk ejection",
    "ar": "قذف الحليب",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 5
   },
   {
    "en": "lactation",
    "ar": "الرضاعة",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 5
   },
   {
    "en": "ejaculation",
    "ar": "القذف",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 5
   },
   {
    "en": "vas deferens",
    "ar": "الأسهر",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 5
   },
   {
    "en": "uterine cervix",
    "ar": "عنق الرحم",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 5
   },
   {
    "en": "suckling reflex",
    "ar": "منعكس الرضاعة",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 6
   },
   {
    "en": "tactile receptors",
    "ar": "مستقبلات اللمس",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 6
   },
   {
    "en": "areola",
    "ar": "هالة الثدي",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 6
   },
   {
    "en": "spinal cord",
    "ar": "الحبل الشوكي",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 6
   },
   {
    "en": "positive feedback loop",
    "ar": "حلقة التلقيم الراجع الإيجابي",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 6
   },
   {
    "en": "conditioned reflexes",
    "ar": "منعكسات مشروطة",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 6
   }
  ],
  "warnings": [],
