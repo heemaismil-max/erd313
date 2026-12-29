@@ -53,7 +53,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 1,
-     "text": "عنوانها في كتالوج الموقع Placenta and the physiology of pregnancy، يعني المشيمة وفسيولوجيا الحمل، والاسم ده بيقولك إن المحاضرة ليها جزئين: وظايف ال placenta، وبعدها التغيرات الفسيولوجية في أجهزة الجسم أثناء الحمل."
+     "text": "عنوانها في كتالوج الموقع Placenta and the physiology of pregnancy، يعني المشيمة وفسيولوجيا الحمل، والاسم ده بيقولك إن المحاضرة ليها جزئين: وظايف placenta، وبعدها التغيرات الفسيولوجية في أجهزة الجسم أثناء الحمل."
     },
     {
      "speaker": "student",
@@ -77,7 +77,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 1,
-     "text": "أيوه. والصفحة التانية بتبدأ ببوكس ال objectives، فتبص عليه الأول وتعرف إن المحاضرة ماشية في خطين: وظايف المشيمة، والتغيرات في الأجهزة."
+     "text": "أيوه. والصفحة التانية بتبدأ ببوكس objectives، فتبص عليه الأول وتعرف إن المحاضرة ماشية في خطين: وظايف المشيمة، والتغيرات في الأجهزة."
     }
    ],
    "keyPoints": [
@@ -110,7 +110,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 2,
-     "text": "الصفحة دي فيها بوكس الأهداف: تعرف وظايف ال placenta، وتوصف التغيرات الفسيولوجية في أجهزة الجسم المختلفة أثناء الحمل."
+     "text": "الصفحة دي فيها بوكس الأهداف: تعرف وظايف placenta، وتوصف التغيرات الفسيولوجية في أجهزة الجسم المختلفة أثناء الحمل."
     },
     {
      "speaker": "student",
@@ -122,7 +122,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 2,
-     "text": "بالتنفس. أول وظيفة diffusion of oxygen من دم الأم لدم الجنين، وقرب آخر الحمل ال PO2 في دم الأم 50 مم زئبق وفي دم الجنين 30 مم زئبق، يعني فرق الضغط اللي بيدفع الأكسجين حوالي 20 مم زئبق."
+     "text": "بالتنفس. أول وظيفة diffusion of oxygen من دم الأم لدم الجنين، وقرب آخر الحمل PO2 في دم الأم 50 مم زئبق وفي دم الجنين 30 مم زئبق، يعني فرق الضغط اللي بيدفع الأكسجين حوالي 20 مم زئبق."
     },
     {
      "speaker": "student",
@@ -146,19 +146,19 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 2,
-     "text": "تركيز الهيموجلوبين في الدم الجنيني أعلى من تركيزه عند الأم بحوالي 50 في المية، فحتى لو ال PO2 واطي، كمية الأكسجين اللي الدم شايلها أكبر."
+     "text": "تركيز الهيموجلوبين في الدم الجنيني أعلى من تركيزه عند الأم بحوالي 50 في المية، فحتى لو PO2 واطي، كمية الأكسجين اللي الدم شايلها أكبر."
     },
     {
      "speaker": "student",
      "lang": "ar",
      "page": 2,
-     "text": "وتالت حاجة ال Bohr effect؟"
+     "text": "وتالت حاجة Bohr effect؟"
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 2,
-     "text": "أيوه. الدم الجنيني داخل المشيمة شايل كمية CO2 أكبر، ولما يفقد ال CO2 بيبقى أكثر قلوية، فقدرة الهيموجلوبين على الاتحاد بالأكسجين بتزيد. والعكس في دم الأم: زيادة ال CO2 بتخليه أكثر حمضية، فقدرة الهيموجلوبين بتقل، فالأكسجين بيتسلم للجنين. يعني نفس الغاز بيفتح الاتجاه في الجهتين."
+     "text": "أيوه. الدم الجنيني داخل المشيمة شايل كمية CO2 أكبر، ولما يفقد CO2 بيبقى أكثر قلوية، فقدرة الهيموجلوبين على الاتحاد بالأكسجين بتزيد. والعكس في دم الأم: زيادة CO2 بتخليه أكثر حمضية، فقدرة الهيموجلوبين بتقل، فالأكسجين بيتسلم للجنين. يعني نفس الغاز بيفتح الاتجاه في الجهتين."
     },
     {
      "speaker": "student",
@@ -258,7 +258,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 3,
-     "text": "أطول جزء في الصفحة. أول هرمون هو hCG، human chorionic gonadotropin، glycoprotein بيتفرز من ال trophoblast بعد 14 يوم من التلقيح، وأعلى إفراز له بيحصل حوالي الأسبوع التامن."
+     "text": "أطول جزء في الصفحة. أول هرمون هو hCG، human chorionic gonadotropin، glycoprotein بيتفرز من trophoblast بعد 14 يوم من التلقيح، وأعلى إفراز له بيحصل حوالي الأسبوع التامن."
     },
     {
      "speaker": "student",
@@ -282,7 +282,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 3,
-     "text": "تلاتة. الأولى إنه يحافظ على وظيفة ال corpus luteum، فيمنع ضموره ويحفزه يفرز estrogen و progesterone، والاتنين بيكملوا نمو بطانة الرحم."
+     "text": "تلاتة. الأولى إنه يحافظ على وظيفة corpus luteum، فيمنع ضموره ويحفزه يفرز estrogen و progesterone، والاتنين بيكملوا نمو بطانة الرحم."
     },
     {
      "speaker": "student",
@@ -294,7 +294,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 3,
-     "text": "التانية إنه بيساعد الانغراس ونمو ال trophoblasts وتطور المشيمة. والتالتة إنه بيحفز خلايا Leydig في الجنين الذكر فتفرز testosterone، وده اللي بيساعد تطور الأعضاء الجنسية الذكرية."
+     "text": "التانية إنه بيساعد الانغراس ونمو trophoblasts وتطور المشيمة. والتالتة إنه بيحفز خلايا Leydig في الجنين الذكر فتفرز testosterone، وده اللي بيساعد تطور الأعضاء الجنسية الذكرية."
     }
    ],
    "keyPoints": [
@@ -340,13 +340,13 @@
      "speaker": "student",
      "lang": "ar",
      "page": 4,
-     "text": "وبعدها نبدأ ال estrogen؟"
+     "text": "وبعدها نبدأ estrogen؟"
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 4,
-     "text": "أيوه، والسلايد بيقولها صريحة: المشيمة مش قادرة تصنع estrogen لوحدها، وتصنيع ال estrogen محتاج تفاعل معقد بين المشيمة والجنين، وبما إن النسيجين بيشاركوا في المسار، ال estrogen بيتقال عليه إنه من ال fetoplacental unit."
+     "text": "أيوه، والسلايد بيقولها صريحة: المشيمة مش قادرة تصنع estrogen لوحدها، وتصنيع estrogen محتاج تفاعل معقد بين المشيمة والجنين، وبما إن النسيجين بيشاركوا في المسار، estrogen بيتقال عليه إنه من fetoplacental unit."
     },
     {
      "speaker": "student",
@@ -364,13 +364,13 @@
      "speaker": "student",
      "lang": "ar",
      "page": 4,
-     "text": "وال estrogen الأساسي هنا إيه؟"
+     "text": "و estrogen الأساسي هنا إيه؟"
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 4,
-     "text": "estriol. وده الفرق اللي لازم تمسكه: ال estrogen الأساسي في الحمل estriol، وال estrogen الأساسي في المبيض estradiol. يعني العيلة واحدة، لكن النوع اللي بيغلب بيتغير حسب المصدر."
+     "text": "estriol. وده الفرق اللي لازم تمسكه: estrogen الأساسي في الحمل estriol، و estrogen الأساسي في المبيض estradiol. يعني العيلة واحدة، لكن النوع اللي بيغلب بيتغير حسب المصدر."
     },
     {
      "speaker": "student",
@@ -382,7 +382,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 4,
-     "text": "Fig. 9 اسمه Fetoplacental unit، ومقسم لجزئين. على الشمال المشيمة، وفيها cholesterol بيتحول ل pregnenolone، وال pregnenolone بيتحول ل progesterone. وعلى اليمين الغدة الكظرية الجنينية، وفيها DHEAS و 16-OHDHEAS و cortisol و corticosteroid."
+     "text": "Fig. 9 اسمه Fetoplacental unit، ومقسم لجزئين. على الشمال المشيمة، وفيها cholesterol بيتحول ل pregnenolone، و pregnenolone بيتحول ل progesterone. وعلى اليمين الغدة الكظرية الجنينية، وفيها DHEAS و 16-OHDHEAS و cortisol و corticosteroid."
     },
     {
      "speaker": "student",
@@ -446,19 +446,19 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 5,
-     "text": "وظايف ال estrogen في الحمل تلاتة: تكبير رحم الأم والأعضاء التناسلية الخارجية، وتطوير القنوات اللبنية في ثدي الأم، وإرخاء أربطة الحوض لتسهيل الولادة."
+     "text": "وظايف estrogen في الحمل تلاتة: تكبير رحم الأم والأعضاء التناسلية الخارجية، وتطوير القنوات اللبنية في ثدي الأم، وإرخاء أربطة الحوض لتسهيل الولادة."
     },
     {
      "speaker": "student",
      "lang": "ar",
      "page": 5,
-     "text": "وال progesterone؟"
+     "text": "و progesterone؟"
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 5,
-     "text": "في حالة ال progesterone المشيمة قادرة تصنعه، والسلايد بيقول إنها بتصنعه قريب بعد الانغراس. يعني على عكس ال estrogen، ده هرمون المشيمة بتعمله لوحدها."
+     "text": "في حالة progesterone المشيمة قادرة تصنعه، والسلايد بيقول إنها بتصنعه قريب بعد الانغراس. يعني على عكس estrogen، ده هرمون المشيمة بتعمله لوحدها."
     },
     {
      "speaker": "student",
@@ -482,7 +482,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 5,
-     "text": "تكوين decidual cells في بطانة الرحم، وال decidual cells دي بتساعد الانغراس وتغذية الجنين المبكر."
+     "text": "تكوين decidual cells في بطانة الرحم، و decidual cells دي بتساعد الانغراس وتغذية الجنين المبكر."
     },
     {
      "speaker": "student",
@@ -518,13 +518,13 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 5,
-     "text": "تطوير ال lobule-alveolar system في الثدي، يعني بيجهز الثدي للرضاعة."
+     "text": "تطوير lobule-alveolar system في الثدي، يعني بيجهز الثدي للرضاعة."
     },
     {
      "speaker": "student",
      "lang": "ar",
      "page": 5,
-     "text": "وبعد ال progesterone يجي إيه؟"
+     "text": "وبعد progesterone يجي إيه؟"
     },
     {
      "speaker": "teacher",
@@ -606,7 +606,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 6,
-     "text": "أيوه، القسم التاني اسمه Physiological changes in different body systems during pregnancy. وأول واحد osmoregulation: الحمل chronic volume overload، وله ملامح شبه congestive heart failure، منها ال edema وال polyuria."
+     "text": "أيوه، القسم التاني اسمه Physiological changes in different body systems during pregnancy. وأول واحد osmoregulation: الحمل chronic volume overload، وله ملامح شبه congestive heart failure، منها edema و polyuria."
     },
     {
      "speaker": "student",
@@ -630,7 +630,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 6,
-     "text": "وضع الجنين بيقلل سعة المثانة، فبيزيد التبول المتكرر وممكن يحصل incontinence. وال volume overload بيخفف تركيز BUN والكرياتينين وحمض اليوريك في الدم، وبيزود effective renal plasma flow و GFR، وبيزود قدرة الأنابيب الكلوية على إعادة الامتصاص."
+     "text": "وضع الجنين بيقلل سعة المثانة، فبيزيد التبول المتكرر وممكن يحصل incontinence. و volume overload بيخفف تركيز BUN والكرياتينين وحمض اليوريك في الدم، وبيزود effective renal plasma flow و GFR، وبيزود قدرة الأنابيب الكلوية على إعادة الامتصاص."
     },
     {
      "speaker": "student",
@@ -642,19 +642,19 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 6,
-     "text": "لأن ال blood pressure بينزل بسبب progesterone اللي بيأثر على العضلة الملساء فيقلل systemic vascular resistance، وبحلول التلت التالت بيرجع لقيمته الأساسية. فالانخفاض هنا نتيجة مباشرة لاسترخاء الأوعية، مش زيادة في الدم."
+     "text": "لأن blood pressure بينزل بسبب progesterone اللي بيأثر على العضلة الملساء فيقلل systemic vascular resistance، وبحلول التلت التالت بيرجع لقيمته الأساسية. فالانخفاض هنا نتيجة مباشرة لاسترخاء الأوعية، مش زيادة في الدم."
     },
     {
      "speaker": "student",
      "lang": "ar",
      "page": 6,
-     "text": "وال cardiac output؟"
+     "text": "و cardiac output؟"
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 6,
-     "text": "زيادة ال heart rate وال stroke volume بتعمل زيادة 30 لـ 50 في المية في cardiac output. وال peripheral venous distension بيزيد تدريجياً لحد نهاية الحمل."
+     "text": "زيادة heart rate و stroke volume بتعمل زيادة 30 لـ 50 في المية في cardiac output. و peripheral venous distension بيزيد تدريجياً لحد نهاية الحمل."
     }
    ],
    "keyPoints": [
@@ -705,7 +705,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 7,
-     "text": "ال blood volume بيزيد حوالي 50 في المية، وال plasma بيتمدد قبل كتلة كرات الدم الحمراء، والترتيب ده هو اللي بيعجل physiologic anemia، لأن السائل زاد قبل الخلايا."
+     "text": "blood volume بيزيد حوالي 50 في المية، و plasma بيتمدد قبل كتلة كرات الدم الحمراء، والترتيب ده هو اللي بيعجل physiologic anemia، لأن السائل زاد قبل الخلايا."
     },
     {
      "speaker": "student",
@@ -717,43 +717,43 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 7,
-     "text": "زيادة ال fibrinogen بتخلي الأم في hypercoagulable state، يعني الدم بيميل للتجلط أكتر من العادي."
+     "text": "زيادة fibrinogen بتخلي الأم في hypercoagulable state، يعني الدم بيميل للتجلط أكتر من العادي."
     },
     {
      "speaker": "student",
      "lang": "ar",
      "page": 7,
-     "text": "وال respiratory system؟"
+     "text": "و respiratory system؟"
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 7,
-     "text": "ارتفاع الحجاب الحاجز بيقلل residual volume. وال total lung capacity بيقل قليل جداً، لكن inspiratory capacity بتزيد. وال tidal volume بتزيد عشان تزود minute ventilation وتحصل chronic hyperventilation، وال vital capacity ثابتة مش بتتغير."
+     "text": "ارتفاع الحجاب الحاجز بيقلل residual volume. و total lung capacity بيقل قليل جداً، لكن inspiratory capacity بتزيد. و tidal volume بتزيد عشان تزود minute ventilation وتحصل chronic hyperventilation، و vital capacity ثابتة مش بتتغير."
     },
     {
      "speaker": "student",
      "lang": "ar",
      "page": 7,
-     "text": "وال digestive system؟"
+     "text": "و digestive system؟"
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 7,
-     "text": "معظم تغيراته side effects لل hemodilution وال estrogen وال progesterone. الألبومين والبروتين الكلي بيبانوا أقل بسبب volume overload، وامتصاص الصوديوم والمياه في القولون الكبير بيزيد."
+     "text": "معظم تغيراته side effects لل hemodilution و estrogen و progesterone. الألبومين والبروتين الكلي بيبانوا أقل بسبب volume overload، وامتصاص الصوديوم والمياه في القولون الكبير بيزيد."
     },
     {
      "speaker": "student",
      "lang": "ar",
      "page": 7,
-     "text": "وال constipation؟"
+     "text": "و constipation؟"
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 7,
-     "text": "ال progesterone بيقلل sphincter tone ويقلل حركة الأمعاء الدقيقة، فالنتيجة constipation. وبيأخر كمان تفريغ المرارة، وال estrogen وال progesterone بيعملوا تشبع لل bile بالكوليسترول، فده بيسهل تكوين حصوات المرارة."
+     "text": "progesterone بيقلل sphincter tone ويقلل حركة الأمعاء الدقيقة، فالنتيجة constipation. وبيأخر كمان تفريغ المرارة، و estrogen و progesterone بيعملوا تشبع لل bile بالكوليسترول، فده بيسهل تكوين حصوات المرارة."
     },
     {
      "speaker": "student",
@@ -765,7 +765,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 7,
-     "text": "استرخاء العضلة الملساء في ال lower esophageal sphincter بيعمل gastroesophageal reflux و nausea، وده نفس سبب بسيط: العضلة اللي بتقفل بقت مرتخية."
+     "text": "استرخاء العضلة الملساء في lower esophageal sphincter بيعمل gastroesophageal reflux و nausea، وده نفس سبب بسيط: العضلة اللي بتقفل بقت مرتخية."
     }
    ],
    "keyPoints": [
@@ -805,7 +805,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 8,
-     "text": "سادس جهاز هو endocrine system: ال human placental lactogen بيعمل maternal insulin resistance عشان يضمن استمرار نقل المواد الغذائية من الأم للجنين."
+     "text": "سادس جهاز هو endocrine system: human placental lactogen بيعمل maternal insulin resistance عشان يضمن استمرار نقل المواد الغذائية من الأم للجنين."
     },
     {
      "speaker": "student",
@@ -841,7 +841,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 8,
-     "text": "ال triglycerides وال HDL وال LDL والكوليسترول الكلي كلهم بيزيدوا في الحمل، والسلايد بيقول إنهم precursors ضرورية لتصنيع الستيرويد في الغدة الكظرية للأم."
+     "text": "triglycerides و HDL و LDL والكوليسترول الكلي كلهم بيزيدوا في الحمل، والسلايد بيقول إنهم precursors ضرورية لتصنيع الستيرويد في الغدة الكظرية للأم."
     },
     {
      "speaker": "student",
@@ -865,7 +865,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 8,
-     "text": "ال progesterone بيقلل الاستجابة المناعية عشان يمنع إن جسم الأم يرفض الجنين اللي بالنسبة ليها جسم غريب، والرحم في الحمل بيستخدم ميكانيزمات متطورة لتقبل الجنين. وال estrogen وال cortisol بيعملوا زيادة تدريجية في عدد كرات الدم البيضاء، وأكترها polymorphonuclear leucocytes."
+     "text": "progesterone بيقلل الاستجابة المناعية عشان يمنع إن جسم الأم يرفض الجنين اللي بالنسبة ليها جسم غريب، والرحم في الحمل بيستخدم ميكانيزمات متطورة لتقبل الجنين. و estrogen و cortisol بيعملوا زيادة تدريجية في عدد كرات الدم البيضاء، وأكترها polymorphonuclear leucocytes."
     },
     {
      "speaker": "student",
@@ -877,7 +877,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 8,
-     "text": "أيوه، بعدها مفيش صفحات. فالمحاضرة سبع وظايف للمشيمة وسبع أجهزة في الحمل، وكل تغير فيها مربوط بهرمون: progesterone للاسترخاء والاحتفاظ بالحمل، و hPL للأيض والجلوكوز، و hCG لتثبيت ال corpus luteum في الأول، و estrogen و relaxin للحوض والولادة."
+     "text": "أيوه، بعدها مفيش صفحات. فالمحاضرة سبع وظايف للمشيمة وسبع أجهزة في الحمل، وكل تغير فيها مربوط بهرمون: progesterone للاسترخاء والاحتفاظ بالحمل، و hPL للأيض والجلوكوز، و hCG لتثبيت corpus luteum في الأول، و estrogen و relaxin للحوض والولادة."
     }
    ],
    "keyPoints": [

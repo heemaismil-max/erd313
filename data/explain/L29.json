@@ -40,13 +40,13 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "المحاضرة دي اسمها تأثير اضطراب ال insulin على وظايف الجسم، والموضوع كله مبني على سؤال واحد: إيه اللي بيحصل لما ال insulin يقل أو لما الأنسجة تبقى مش حاسة بيه؟",
+     "text": "المحاضرة دي اسمها تأثير اضطراب insulin على وظايف الجسم، والموضوع كله مبني على سؤال واحد: إيه اللي بيحصل لما insulin يقل أو لما الأنسجة تبقى مش حاسة بيه؟",
      "page": 1
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والسلايد بيبدأ بتعريف مهم: ال diabetes mellitus مش مرض واحد، هو syndrome، يعني مجموعة أعراض وعلامات سببها إما نقص أو غياب إفراز ال insulin، أو قلة حساسية الأنسجة للهرمون.",
+     "text": "والسلايد بيبدأ بتعريف مهم: diabetes mellitus مش مرض واحد، هو syndrome، يعني مجموعة أعراض وعلامات سببها إما نقص أو غياب إفراز insulin، أو قلة حساسية الأنسجة للهرمون.",
      "page": 1
     },
     {
@@ -64,7 +64,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والنوع الأول اسمه type 1 DM، أو juvenile onset، أو IDDM، يعني insulin dependent. سببه مرض مناعة ذاتية، فيه antibodies ضد ال beta cells، فالخلايا بتتدمر، والهرمون بيقل لحد ما يختفي.",
+     "text": "والنوع الأول اسمه type 1 DM، أو juvenile onset، أو IDDM، يعني insulin dependent. سببه مرض مناعة ذاتية، فيه antibodies ضد beta cells، فالخلايا بتتدمر، والهرمون بيقل لحد ما يختفي.",
      "page": 1
     },
     {
@@ -82,7 +82,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والنوع التاني اسمه type 2 DM، أو maturity onset، أو NIDDM، وهو أشيع من الأول. المشكلة فيه insulin resistance، يعني قلة حساسية الأنسجة، والسبب قلة عدد ال insulin receptors الطبيعية على سطح الخلية، والسن عادة أكبر.",
+     "text": "والنوع التاني اسمه type 2 DM، أو maturity onset، أو NIDDM، وهو أشيع من الأول. المشكلة فيه insulin resistance، يعني قلة حساسية الأنسجة، والسبب قلة عدد insulin receptors الطبيعية على سطح الخلية، والسن عادة أكبر.",
      "page": 1
     },
     {
@@ -106,7 +106,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والفرق في الخطورة مش عشوائي: في type 1 مفيش insulin خالص، فمفيش هرمون يوقف lipolysis، فالدهون بتتحرك بسرعة وال ketone bodies بتطلع، وعشان كده النوع الأول هو اللي بيعمل ketosis.",
+     "text": "والفرق في الخطورة مش عشوائي: في type 1 مفيش insulin خالص، فمفيش هرمون يوقف lipolysis، فالدهون بتتحرك بسرعة و ketone bodies بتطلع، وعشان كده النوع الأول هو اللي بيعمل ketosis.",
      "page": 1
     }
    ],
@@ -127,7 +127,7 @@
      "page": 1
     }
    ],
-   "arabicShare": 1.0,
+   "arabicShare": 0.8977,
    "audio": {
     "file": "L29-s01.mp3",
     "sha": "f69031fd5310",
@@ -169,7 +169,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والتاني diabetes بسبب أمراض الغدد التانية، والسلايد بيسمي اتنين: ال GH وال cortisol. الاتنين هرمونات مضادة لعمل ال insulin، فزيادتهم بتعمل hyperglycaemia.",
+     "text": "والتاني diabetes بسبب أمراض الغدد التانية، والسلايد بيسمي اتنين: GH و cortisol. الاتنين هرمونات مضادة لعمل insulin، فزيادتهم بتعمل hyperglycaemia.",
      "page": 1
     },
     {
@@ -214,7 +214,7 @@
      "page": 1
     }
    ],
-   "arabicShare": 0.879,
+   "arabicShare": 0.8699,
    "audio": {
     "file": "L29-s02.mp3",
     "sha": "50819aa0fb7e",
@@ -232,31 +232,31 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "دلوقتي ال manifestations، وهي مش قائمة أعراض، هي سلسلة سبب ونتيجة، ولو فهمت السلسلة مش هتحتاج تحفظ.",
+     "text": "دلوقتي manifestations، وهي مش قائمة أعراض، هي سلسلة سبب ونتيجة، ولو فهمت السلسلة مش هتحتاج تحفظ.",
      "page": 2
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "البداية hyperglycaemia، والسلايد بيحددها برقم صايم: فوق مية وستة وعشرين milligram في ال deciliter. الرقم ده هو حد التشخيص، مش مجرد وصف.",
+     "text": "البداية hyperglycaemia، والسلايد بيحددها برقم صايم: فوق مية وستة وعشرين milligram في deciliter. الرقم ده هو حد التشخيص، مش مجرد وصف.",
      "page": 2
     },
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "وال polyuria جاية منين؟",
+     "text": "و polyuria جاية منين؟",
      "page": 2
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "من osmotic diuresis. السكر لما يعدي renal reabsorption capacity، بيفضل في ال tubule ويسحب معاه مية، فالبول بيزيد في الكمية، والمريض بيتبول كتير.",
+     "text": "من osmotic diuresis. السكر لما يعدي renal reabsorption capacity، بيفضل في tubule ويسحب معاه مية، فالبول بيزيد في الكمية، والمريض بيتبول كتير.",
      "page": 2
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وده بيفسر إن ال polyuria مش مجرد عرض مزعج، هي سبب الجفاف، وسبب إن المريض بيصحى كذا مرة بالليل.",
+     "text": "وده بيفسر إن polyuria مش مجرد عرض مزعج، هي سبب الجفاف، وسبب إن المريض بيصحى كذا مرة بالليل.",
      "page": 2
     },
     {
@@ -268,7 +268,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "بالظبط، لأن فقد المية بيرفع plasma osmolarity، وال osmoreceptors في ال anterior hypothalamus بتتنبه، فبتحفز thirst centre، والمريض بيشرب كتير، وده ال polyuria مع ال polydipsia في دايرة واحدة.",
+     "text": "بالظبط، لأن فقد المية بيرفع plasma osmolarity، و osmoreceptors في anterior hypothalamus بتتنبه، فبتحفز thirst centre، والمريض بيشرب كتير، وده polyuria مع polydipsia في دايرة واحدة.",
      "page": 2
     },
     {
@@ -295,7 +295,7 @@
      "page": 2
     }
    ],
-   "arabicShare": 0.787,
+   "arabicShare": 0.876,
    "audio": {
     "file": "L29-s03.mp3",
     "sha": "0b7762bf3c08",
@@ -313,13 +313,13 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والعرض التالت هو ال polyphagia، يعني الأكل الزايد، وهو أكتر عرض بيستغربوه الطلبة، لأن المريض بيزيد سكر وبيزيد أكل في نفس الوقت.",
+     "text": "والعرض التالت هو polyphagia، يعني الأكل الزايد، وهو أكتر عرض بيستغربوه الطلبة، لأن المريض بيزيد سكر وبيزيد أكل في نفس الوقت.",
      "page": 2
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والسبب إن استهلاك الجلوكوز في الجهاز العصبي المركزي مستقل عن ال insulin، يعني المخ بياخد سكره من غير إذن الهرمون.",
+     "text": "والسبب إن استهلاك الجلوكوز في الجهاز العصبي المركزي مستقل عن insulin، يعني المخ بياخد سكره من غير إذن الهرمون.",
      "page": 2
     },
     {
@@ -331,19 +331,19 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "لأن الحكاية مش في glucose utilisation كطاقة، الحكاية في satiety centre. في مناطق في المخ، ومنها ال hypothalamus، فيها insulin receptors، والهرمون بيلعب دور في appetite control.",
+     "text": "لأن الحكاية مش في glucose utilisation كطاقة، الحكاية في satiety centre. في مناطق في المخ، ومنها hypothalamus، فيها insulin receptors، والهرمون بيلعب دور في appetite control.",
      "page": 2
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والنقطة الميكانيكية اللي في السلايد: خلايا مركز الشبع في ال hypothalamus بتزود معدل إطلاقها لما ال insulin يشتغل، فبتوقف مركز الأكل.",
+     "text": "والنقطة الميكانيكية اللي في السلايد: خلايا مركز الشبع في hypothalamus بتزود معدل إطلاقها لما insulin يشتغل، فبتوقف مركز الأكل.",
      "page": 2
     },
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "والعكس لما ال insulin يقل؟",
+     "text": "والعكس لما insulin يقل؟",
      "page": 2
     },
     {
@@ -355,7 +355,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والفرق ده مهم في الفهم: ال polyphagia مش شراهة، هي إشارة عصبية غلط بسبب نقص ال insulin، وده اللي بيفسر إن الوزن ممكن يقل في النوع الأول رغم الأكل الزايد.",
+     "text": "والفرق ده مهم في الفهم: polyphagia مش شراهة، هي إشارة عصبية غلط بسبب نقص insulin، وده اللي بيفسر إن الوزن ممكن يقل في النوع الأول رغم الأكل الزايد.",
      "page": 2
     }
    ],
@@ -371,7 +371,7 @@
      "page": 2
     }
    ],
-   "arabicShare": 0.831,
+   "arabicShare": 0.8882,
    "audio": {
     "file": "L29-s04.mp3",
     "sha": "99d5657037d9",
@@ -395,7 +395,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "ال glucosuria بتبان لما سكر الدم يعدي حد إعادة الامتصاص في الكلية، والسلايد بيحدده بمية وتمانين milligram في كل مية milliliter، وهو نفس الرقم اللي بيفسر بداية ال polyuria.",
+     "text": "glucosuria بتبان لما سكر الدم يعدي حد إعادة الامتصاص في الكلية، والسلايد بيحدده بمية وتمانين milligram في كل مية milliliter، وهو نفس الرقم اللي بيفسر بداية polyuria.",
      "page": 3
     },
     {
@@ -407,7 +407,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "ال lipolysis بتزيد، فال free fatty acids بتطلع من المخزون، وال plasma cholesterol بيعلى، لأن الكبد بياخد الأحماض الدهنية ويصنع منها كوليسترول ودهون تانية.",
+     "text": "lipolysis بتزيد، فال free fatty acids بتطلع من المخزون، و plasma cholesterol بيعلى، لأن الكبد بياخد الأحماض الدهنية ويصنع منها كوليسترول ودهون تانية.",
      "page": 3
     },
     {
@@ -419,13 +419,13 @@
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "وال ketosis حكايتها إيه؟",
+     "text": "و ketosis حكايتها إيه؟",
      "page": 3
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "في نقص ال insulin جزء من ال acetoacetic acid بيتحول ل beta-hydroxybutyric acid و acetone، والاتنين اسمهم ketone bodies، ولما يزيدوا في الدم الحالة اسمها ketosis، ومع ال acidosis بتبقى ketoacidosis.",
+     "text": "في نقص insulin جزء من acetoacetic acid بيتحول ل beta-hydroxybutyric acid و acetone، والاتنين اسمهم ketone bodies، ولما يزيدوا في الدم الحالة اسمها ketosis، ومع acidosis بتبقى ketoacidosis.",
      "page": 3
     },
     {
@@ -437,19 +437,19 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال ketosis بتزيد لما نقص ال insulin يبقى شديد، لأن ال insulin هو اللي بيكبت lipolysis، فلما يختفي مفيش فرامل على تحلل الدهون، والكبد بيصنع ketone bodies بسرعة.",
+     "text": "و ketosis بتزيد لما نقص insulin يبقى شديد، لأن insulin هو اللي بيكبت lipolysis، فلما يختفي مفيش فرامل على تحلل الدهون، والكبد بيصنع ketone bodies بسرعة.",
      "page": 3
     },
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "فال acidosis وال ketosis مش حاجتين منفصلتين؟",
+     "text": "فال acidosis و ketosis مش حاجتين منفصلتين؟",
      "page": 3
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "لأ، هما وجهين لنفس الزيادة، وال ketone bodies هي اللي بتعمل ال acidosis، فمفيش حالة ketosis من غير حمضية.",
+     "text": "لأ، هما وجهين لنفس الزيادة، و ketone bodies هي اللي بتعمل acidosis، فمفيش حالة ketosis من غير حمضية.",
      "page": 3
     }
    ],
@@ -470,7 +470,7 @@
      "page": 3
     }
    ],
-   "arabicShare": 0.851,
+   "arabicShare": 0.8492,
    "audio": {
     "file": "L29-s05.mp3",
     "sha": "0ad0a9620eb7",
@@ -501,13 +501,13 @@
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "وال complications بتبدأ من ال ketoacidosis؟",
+     "text": "و complications بتبدأ من ketoacidosis؟",
      "page": 3
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "أيوه، ketoacidosis هي المضافعة الحادة اللي بتموت، وبعدها السلايد بيمشي على الدهون: ال hypercholesterolaemia بتعمل thrombosis و embolism، وده اللي بيوصل ل coronary heart disease و cerebrovascular accidents.",
+     "text": "أيوه، ketoacidosis هي المضافعة الحادة اللي بتموت، وبعدها السلايد بيمشي على الدهون: hypercholesterolaemia بتعمل thrombosis و embolism، وده اللي بيوصل ل coronary heart disease و cerebrovascular accidents.",
      "page": 4
     },
     {
@@ -531,7 +531,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "واللي يخرج من السلايد: المضاعفات مش نتائج بعيدة، هي نفس ال hyperglycaemia مستمرة سنين، وعشان كده التحكم في السكر هو اللي بيحددها.",
+     "text": "واللي يخرج من السلايد: المضاعفات مش نتائج بعيدة، هي نفس hyperglycaemia مستمرة سنين، وعشان كده التحكم في السكر هو اللي بيحددها.",
      "page": 4
     }
    ],
@@ -553,7 +553,7 @@
      "page": 4
     }
    ],
-   "arabicShare": 0.732,
+   "arabicShare": 0.8267,
    "audio": {
     "file": "L29-s06.mp3",
     "sha": "8dba9de346de",
@@ -578,7 +578,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والأسباب في السلايد أربعة: جرعة زيادة من ال insulin أو من دوا زي sulfonylureas، ونقص glucose production بسبب adrenal insufficiency أو hepatic failure أو renal failure، وزيادة insulin secretion من insulinoma في البنكرياس، ونقص ال glucagon.",
+     "text": "والأسباب في السلايد أربعة: جرعة زيادة من insulin أو من دوا زي sulfonylureas، ونقص glucose production بسبب adrenal insufficiency أو hepatic failure أو renal failure، وزيادة insulin secretion من insulinoma في البنكرياس، ونقص glucagon.",
      "page": 4
     },
     {
@@ -614,7 +614,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وفي الحالات الشديدة بيحصل فقدان وعي وغيبوبة، لأن نقص إمداد المخ بالجلوكوز بيعمل تلف دائم في المخ وممكن يموت. وعشان كده ال hypoglycaemia طوارئ مش عرض بسيط.",
+     "text": "وفي الحالات الشديدة بيحصل فقدان وعي وغيبوبة، لأن نقص إمداد المخ بالجلوكوز بيعمل تلف دائم في المخ وممكن يموت. وعشان كده hypoglycaemia طوارئ مش عرض بسيط.",
      "page": 5
     },
     {
@@ -641,7 +641,7 @@
      "page": 5
     }
    ],
-   "arabicShare": 0.567,
+   "arabicShare": 0.8757,
    "audio": {
     "file": "L29-s07.mp3",
     "sha": "2ee80ecdb65f",
@@ -660,19 +660,19 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "بعد ال hypoglycaemia يجي الهرمون اللي بيحمي منها: ال glucagon.",
+     "text": "بعد hypoglycaemia يجي الهرمون اللي بيحمي منها: glucagon.",
      "page": 5
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "ال glucagon polypeptide، وبيتفرز من ال alpha cells في البنكرياس لما سكر الدم ينزل، والعضو الأساسي اللي بيشتغل عليه هو الكبد.",
+     "text": "glucagon polypeptide، وبيتفرز من alpha cells في البنكرياس لما سكر الدم ينزل، والعضو الأساسي اللي بيشتغل عليه هو الكبد.",
      "page": 5
     },
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "فعلى عكس ال insulin في كل حاجة؟",
+     "text": "فعلى عكس insulin في كل حاجة؟",
      "page": 5
     },
     {
@@ -708,7 +708,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والقاعدة اللي تربط: أي هرمون بيعمل عكس ال insulin بيرفع السكر بزيادة الإنتاج مش بزيادة الدخول للخلايا.",
+     "text": "والقاعدة اللي تربط: أي هرمون بيعمل عكس insulin بيرفع السكر بزيادة الإنتاج مش بزيادة الدخول للخلايا.",
      "page": 6
     }
    ],
@@ -730,7 +730,7 @@
      "page": 6
     }
    ],
-   "arabicShare": 0.711,
+   "arabicShare": 0.7808,
    "audio": {
     "file": "L29-s08.mp3",
     "sha": "e8c52231a00d",
@@ -748,7 +748,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والتحكم في ال glucagon منطقي جدًا لو بصيت على وظيفته: أي حاجة معناها الجوع أو احتياج الطاقة بتزوده، وأي حاجة معناها الشبع بتقلله.",
+     "text": "والتحكم في glucagon منطقي جدًا لو بصيت على وظيفته: أي حاجة معناها الجوع أو احتياج الطاقة بتزوده، وأي حاجة معناها الشبع بتقلله.",
      "page": 6
     },
     {
@@ -766,13 +766,13 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "ال somatostatin وال insulin وال hyperglycaemia. والمنطق إن ال insulin بعد الأكل هو اللي بيقفل ال glucagon، فالهرمونين counter-regulatory لبعض في نفس الوقت.",
+     "text": "somatostatin و insulin و hyperglycaemia. والمنطق إن insulin بعد الأكل هو اللي بيقفل glucagon، فالهرمونين counter-regulatory لبعض في نفس الوقت.",
      "page": 6
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وفي ملاحظة في السلايد تستاهل وقفة: الوجبة الغنية بالبروتين بتحفز إفراز ال glucagon، وده يبان غريب لأن الوجبة بترفع السكر أصلًا.",
+     "text": "وفي ملاحظة في السلايد تستاهل وقفة: الوجبة الغنية بالبروتين بتحفز إفراز glucagon، وده يبان غريب لأن الوجبة بترفع السكر أصلًا.",
      "page": 6
     },
     {
@@ -784,7 +784,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "لأن alpha cells بترد مباشرة على زيادة amino acids زي arginine و alanine، وال glucagon الزيادة دي بتهيئ liver إنه يستخدم amino acids الزايدة في gluconeogenesis، فال protein meal متعملش hypoglycaemia.",
+     "text": "لأن alpha cells بترد مباشرة على زيادة amino acids زي arginine و alanine، و glucagon الزيادة دي بتهيئ liver إنه يستخدم amino acids الزايدة في gluconeogenesis، فال protein meal متعملش hypoglycaemia.",
      "page": 6
     },
     {
@@ -796,7 +796,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والاتنين مع بعض زوج counter-regulatory: ال insulin بيبني المخزون بعد الأكل، وال glucagon بيفرغه في الصيام، وأي خلل في واحد بيظهر على التاني.",
+     "text": "والاتنين مع بعض زوج counter-regulatory: insulin بيبني المخزون بعد الأكل، و glucagon بيفرغه في الصيام، وأي خلل في واحد بيظهر على التاني.",
      "page": 6
     }
    ],
@@ -817,7 +817,7 @@
      "page": 6
     }
    ],
-   "arabicShare": 0.57,
+   "arabicShare": 0.8289,
    "audio": {
     "file": "L29-s09.mp3",
     "sha": "8a5fc9b42250",
@@ -835,13 +835,13 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "آخر سلايد في المحاضرة عن ال somatostatin، وهو الهرمون اللي بيلعب دور الفرامل في الجزيرة كلها.",
+     "text": "آخر سلايد في المحاضرة عن somatostatin، وهو الهرمون اللي بيلعب دور الفرامل في الجزيرة كلها.",
      "page": 7
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "ال somatostatin polypeptide، وبيتفرز من ال delta cells في البنكرياس، وفعله الأول إنه يثبط إفراز ال insulin وال glucagon.",
+     "text": "somatostatin polypeptide، وبيتفرز من delta cells في البنكرياس، وفعله الأول إنه يثبط إفراز insulin و glucagon.",
      "page": 7
     },
     {
@@ -865,7 +865,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والربط بين المحاضرتين مفيد: نفس الهرمون اللي بيثبط الجزيرة هنا، نظيره الصناعي زي octreotide بيستخدم في محاضرة الأدوية لعلاج acromegaly وأعراض ال tumours.",
+     "text": "والربط بين المحاضرتين مفيد: نفس الهرمون اللي بيثبط الجزيرة هنا، نظيره الصناعي زي octreotide بيستخدم في محاضرة الأدوية لعلاج acromegaly وأعراض tumours.",
      "page": 7
     },
     {
@@ -898,7 +898,7 @@
      "page": 7
     }
    ],
-   "arabicShare": 1.0,
+   "arabicShare": 0.8346,
    "audio": {
     "file": "L29-s10.mp3",
     "sha": "c56a4c3ad59d",

@@ -41,7 +41,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "محاضرة اتنين، ال endocrine glands وال pituitary، وهي محاضرة histology. والسلايد التالتة فيها سبعة أهداف مرقّمة، وخلينا نقولهم بالترتيب: الأول إنك تتعرف على المبادئ العامة والخصائص الأساسية للغدد الصماء. والتاني إنك تحدد أجزاء ال pituitary gland. والتالت إنك توصف التركيب الميكروسكوبي لل anterior pituitary gland. والرابع إنك توصف التركيب الميكروسكوبي لل posterior pituitary gland. والخامس إنك تعرف أهمية ال hypothalamic-hypophyseal tract وال portal system. والسادس إنك تحدد ال diffuse endocrine cells وتعدّد أماكنها. والسابع إنك تحدد ال pineal gland. وسبعة أهداف في محاضرة واحدة معناهم إن كل جزء من المحاضرة له هدف، ومفيش جزء بيتشرح من غير ما يكون له هدف.",
+     "text": "محاضرة اتنين، endocrine glands و pituitary، وهي محاضرة histology. والسلايد التالتة فيها سبعة أهداف مرقّمة، وخلينا نقولهم بالترتيب: الأول إنك تتعرف على المبادئ العامة والخصائص الأساسية للغدد الصماء. والتاني إنك تحدد أجزاء pituitary gland. والتالت إنك توصف التركيب الميكروسكوبي لل anterior pituitary gland. والرابع إنك توصف التركيب الميكروسكوبي لل posterior pituitary gland. والخامس إنك تعرف أهمية hypothalamic-hypophyseal tract و portal system. والسادس إنك تحدد diffuse endocrine cells وتعدّد أماكنها. والسابع إنك تحدد pineal gland. وسبعة أهداف في محاضرة واحدة معناهم إن كل جزء من المحاضرة له هدف، ومفيش جزء بيتشرح من غير ما يكون له هدف.",
      "page": 2,
      "lang": "ar",
      "arabicWords": 81,
@@ -59,7 +59,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "لأن ال pituitary مش غدة عادية، هي غدة بتشتغل على غدد تانية. فلو فهمت إزاي الغدة الصماء بتفرز وتوصل هرمونها، تفهم ليه ال pituitary محتاجة نظام نقل خاص، وليه خلاياها مختلفة عن أي غدة تانية. المبادئ الأول، بعدها التفاصيل.",
+     "text": "لأن pituitary مش غدة عادية، هي غدة بتشتغل على غدد تانية. فلو فهمت إزاي الغدة الصماء بتفرز وتوصل هرمونها، تفهم ليه pituitary محتاجة نظام نقل خاص، وليه خلاياها مختلفة عن أي غدة تانية. المبادئ الأول، بعدها التفاصيل.",
      "page": 3,
      "lang": "ar",
      "arabicWords": 37,
@@ -77,7 +77,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "تلاتة: الغدد الصماء كمبدأ، وال pituitary كغدة رئيسية، وال pineal كغدة صغيرة لكنها بتظهر في الامتحان. والربط بينهم إن التلاتة بيفرزوا في الدم مش في قناة، وكلهم بيعتمدوا على الشعيرات المثقبة عشان الهرمون يوصل بسرعة.",
+     "text": "تلاتة: الغدد الصماء كمبدأ، و pituitary كغدة رئيسية، و pineal كغدة صغيرة لكنها بتظهر في الامتحان. والربط بينهم إن التلاتة بيفرزوا في الدم مش في قناة، وكلهم بيعتمدوا على الشعيرات المثقبة عشان الهرمون يوصل بسرعة.",
      "page": 3,
      "lang": "ar",
      "arabicWords": 33,
@@ -108,7 +108,7 @@
     "durationSeconds": 131.4,
     "bytes": 525933
    },
-   "arabicShare": 0.871,
+   "arabicShare": 0.8659,
    "estSeconds": 77.5
   },
   {
@@ -143,7 +143,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "تلاتة: endocrine، و paracrine، و autocrine. ال endocrine بيفرز في الدم ويأثر على عضو بعيد. وال paracrine بيفرز ويأثر على خلايا مجاورة من غير ما يدخل الدم. وال autocrine بيأثر على نفس الخلية اللي أفرزت. والفرق بينهم في المسافة مش في الهرمون نفسه.",
+     "text": "تلاتة: endocrine، و paracrine، و autocrine. endocrine بيفرز في الدم ويأثر على عضو بعيد. و paracrine بيفرز ويأثر على خلايا مجاورة من غير ما يدخل الدم. و autocrine بيأثر على نفس الخلية اللي أفرزت. والفرق بينهم في المسافة مش في الهرمون نفسه.",
      "page": 5,
      "lang": "ar",
      "arabicWords": 39,
@@ -161,7 +161,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "لأنها بتفرز في الدم مباشرة، فمحتاجة شعيرات مثقبة، مش قناة. والقناة موجودة في الغدد الخارجية زي ال sweat glands، لأن إفرازها لازم يوصل لسطح. والقاعدة: غدة صماء يعني شعيرات مثقبة، وغدة خارجية يعني قناة. ولو شوفت غدة مفيهاش قناة وفيها شعيرات مثقبة، فهي صماء من غير نقاش.",
+     "text": "لأنها بتفرز في الدم مباشرة، فمحتاجة شعيرات مثقبة، مش قناة. والقناة موجودة في الغدد الخارجية زي sweat glands، لأن إفرازها لازم يوصل لسطح. والقاعدة: غدة صماء يعني شعيرات مثقبة، وغدة خارجية يعني قناة. ولو شوفت غدة مفيهاش قناة وفيها شعيرات مثقبة، فهي صماء من غير نقاش.",
      "page": 7,
      "lang": "ar",
      "arabicWords": 46,
@@ -179,7 +179,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "ال parenchyma بتيجي في صورة cords أو follicles. ال cords زي الحبال اللي خلاياها مصطفة في صفوف بينها شعيرات، زي ال pituitary وال parathyroid. وال follicles زي الكيس اللي خلاياه حوالين تجويف فيه إفراز مخزّن، زي ال thyroid. والشكل ده مش تفصيلة، هو اللي بيقولك إفراز مستمر ولا مخزّن.",
+     "text": "parenchyma بتيجي في صورة cords أو follicles. cords زي الحبال اللي خلاياها مصطفة في صفوف بينها شعيرات، زي pituitary و parathyroid. و follicles زي الكيس اللي خلاياه حوالين تجويف فيه إفراز مخزّن، زي thyroid. والشكل ده مش تفصيلة، هو اللي بيقولك إفراز مستمر ولا مخزّن.",
      "page": 8,
      "lang": "ar",
      "arabicWords": 41,
@@ -197,7 +197,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "الهرمونات الببتيدية بتتصنع على ال ribosomes وتتخزن في حبيبات، فالخلية بتبان فيها granules. والهرمونات الأمينية زي الكاتيكولامينات بتتصنع من أحماض أمينية وبتتخزن برضه. والستيرويدية بتتصنع على ال smooth endoplasmic reticulum ومش بتتخزن، لأنها دهنية وبتعدي الغشاء، فالخلية بتبان فيها vacuoles مش granules. والقاعدة دي بتخليك تعرف نوع الغدة من شكل الخلية.",
+     "text": "الهرمونات الببتيدية بتتصنع على ribosomes وتتخزن في حبيبات، فالخلية بتبان فيها granules. والهرمونات الأمينية زي الكاتيكولامينات بتتصنع من أحماض أمينية وبتتخزن برضه. والستيرويدية بتتصنع على smooth endoplasmic reticulum ومش بتتخزن، لأنها دهنية وبتعدي الغشاء، فالخلية بتبان فيها vacuoles مش granules. والقاعدة دي بتخليك تعرف نوع الغدة من شكل الخلية.",
      "page": 8,
      "lang": "ar",
      "arabicWords": 44,
@@ -215,7 +215,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "غدد صماء كاملة زي ال thyroid وال adrenal وال pituitary، وخلايا صماء متفرقة جوه أعضاء تانية زي خلايا ال DNES في الجهاز الهضمي والرئة. والنوع التاني هو اللي بيتنسى، مع إنه موجود في كل حاجة تقريبًا، وهنشوفه في آخر المحاضرة.",
+     "text": "غدد صماء كاملة زي thyroid و adrenal و pituitary، وخلايا صماء متفرقة جوه أعضاء تانية زي خلايا DNES في الجهاز الهضمي والرئة. والنوع التاني هو اللي بيتنسى، مع إنه موجود في كل حاجة تقريبًا، وهنشوفه في آخر المحاضرة.",
      "page": 6,
      "lang": "ar",
      "arabicWords": 37,
@@ -233,7 +233,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "إن الطالب يفتكر إن كل غدة مفيهاش قناة هي غدة صماء بالمبدأ ده وبس. الصح إن لازم يكون فيها شعيرات مثقبة وترتيب نسيجي مناسب. والغلطة التانية إنه يخلط بين ال paracrine وال autocrine، والفرق إن الأولى بتأثر على جار والثانية على نفسها.",
+     "text": "إن الطالب يفتكر إن كل غدة مفيهاش قناة هي غدة صماء بالمبدأ ده وبس. الصح إن لازم يكون فيها شعيرات مثقبة وترتيب نسيجي مناسب. والغلطة التانية إنه يخلط بين paracrine و autocrine، والفرق إن الأولى بتأثر على جار والثانية على نفسها.",
      "page": 7,
      "lang": "ar",
      "arabicWords": 41,
@@ -266,7 +266,7 @@
     "durationSeconds": 152.6,
     "bytes": 610893
    },
-   "arabicShare": 0.9255,
+   "arabicShare": 0.9228,
    "estSeconds": 134.0
   },
   {
@@ -289,7 +289,7 @@
     },
     {
      "speaker": "student",
-     "text": "وال protein secreting cells شكلها إيه؟",
+     "text": "و protein secreting cells شكلها إيه؟",
      "page": 10,
      "lang": "ar",
      "arabicWords": 3,
@@ -298,7 +298,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "ال RER وال Golgi متطورين جدًا، والحبيبات بتتجمع في قمة الخلية، وده اللي بنسميه apical secretory granules. والمثال اللي في السلايد هو ال thyroid follicular cells.",
+     "text": "RER و Golgi متطورين جدًا، والحبيبات بتتجمع في قمة الخلية، وده اللي بنسميه apical secretory granules. والمثال اللي في السلايد هو thyroid follicular cells.",
      "page": 10,
      "lang": "ar",
      "arabicWords": 18,
@@ -307,7 +307,7 @@
     },
     {
      "speaker": "student",
-     "text": "وليه ال RER متطور للدرجة دي؟",
+     "text": "وليه RER متطور للدرجة دي؟",
      "page": 10,
      "lang": "ar",
      "arabicWords": 5,
@@ -316,7 +316,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "لأن الهرمون بروتيني، فبيترجم على ال ribosomes، والخلية محتاجة RER كتير عشان تنتجه. وبعد الترجمة ال Golgi بيغلّفه في حبيبات، والحبيبات بتتخزن في القمة لحد الإفراز.",
+     "text": "لأن الهرمون بروتيني، فبيترجم على ribosomes، والخلية محتاجة RER كتير عشان تنتجه. وبعد الترجمة Golgi بيغلّفه في حبيبات، والحبيبات بتتخزن في القمة لحد الإفراز.",
      "page": 10,
      "lang": "ar",
      "arabicWords": 24,
@@ -325,7 +325,7 @@
     },
     {
      "speaker": "student",
-     "text": "وال peptide secreting cells؟",
+     "text": "و peptide secreting cells؟",
      "page": 11,
      "lang": "ar",
      "arabicWords": 2,
@@ -334,7 +334,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "نفس الفكرة بس أخف، RER و Golgi متوسطين، والحبيبات منتشرة في السيتوبلازم كله مش مجمعة في القمة. والمثال هو ال C cell في ال thyroid اللي بتفرز calcitonin.",
+     "text": "نفس الفكرة بس أخف، RER و Golgi متوسطين، والحبيبات منتشرة في السيتوبلازم كله مش مجمعة في القمة. والمثال هو C cell في thyroid اللي بتفرز calcitonin.",
      "page": 11,
      "lang": "ar",
      "arabicWords": 22,
@@ -343,7 +343,7 @@
     },
     {
      "speaker": "student",
-     "text": "وال steroid secreting cells مختلفة ليه؟",
+     "text": "و steroid secreting cells مختلفة ليه؟",
      "page": 11,
      "lang": "ar",
      "arabicWords": 3,
@@ -352,7 +352,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "لأن الهرمون دهني مش بروتيني، فمفيش حبيبات تتخزن فيها. الخلية فيها SER كتير، و lipid droplets كتير، و mitochondria كتير، والمثال هو خلايا ال adrenal cortex.",
+     "text": "لأن الهرمون دهني مش بروتيني، فمفيش حبيبات تتخزن فيها. الخلية فيها SER كتير، و lipid droplets كتير، و mitochondria كتير، والمثال هو خلايا adrenal cortex.",
      "page": 11,
      "lang": "ar",
      "arabicWords": 20,
@@ -370,7 +370,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "بترسم خلية steroid secreting وتوريك التلاتة مع بعض، SER كتير، و lipid droplets، و mitochondria كتير. والقاعدة اللي تخرج بيها إن ال protein و peptide ليهم RER و granules، وال steroid ليه SER و lipid، وال mitochondria بتزيد فيه عشان الطاقة.",
+     "text": "بترسم خلية steroid secreting وتوريك التلاتة مع بعض، SER كتير، و lipid droplets، و mitochondria كتير. والقاعدة اللي تخرج بيها إن protein و peptide ليهم RER و granules، و steroid ليه SER و lipid، و mitochondria بتزيد فيه عشان الطاقة.",
      "page": 12,
      "lang": "ar",
      "arabicWords": 30,
@@ -388,7 +388,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "يبقى steroid secreting، مش protein. واللي بيفرق بين ال protein و peptide في الشكل هو درجة تطور ال RER وال Golgi ومكان الحبيبات، مش نوع الحبيبات نفسها.",
+     "text": "يبقى steroid secreting، مش protein. واللي بيفرق بين protein و peptide في الشكل هو درجة تطور RER و Golgi ومكان الحبيبات، مش نوع الحبيبات نفسها.",
      "page": 12,
      "lang": "ar",
      "arabicWords": 21,
@@ -420,7 +420,7 @@
     "durationSeconds": 171.7,
     "bytes": 687309
    },
-   "arabicShare": 0.7878,
+   "arabicShare": 0.7778,
    "estSeconds": 102.1
   },
   {
@@ -436,7 +436,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "الصفحة دي عن ال pituitary: تقسيمها وعلاقاتها. وهي غدة صغيرة بس أعقد غدة في الجسم، لأنها في الحقيقة غدتين في غدة واحدة، أصلهم مختلف ووظيفتهم مختلفة.",
+     "text": "الصفحة دي عن pituitary: تقسيمها وعلاقاتها. وهي غدة صغيرة بس أعقد غدة في الجسم، لأنها في الحقيقة غدتين في غدة واحدة، أصلهم مختلف ووظيفتهم مختلفة.",
      "page": 13,
      "lang": "ar",
      "arabicWords": 25,
@@ -454,7 +454,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "ال adenohypophysis أصلها ظهاري، من نتوء في سقف الفم الجنيني، وبتقسم لتلات أجزاء: pars distalis، و pars tuberalis، و pars intermedia. وال neurohypophysis أصلها عصبي، من تحت ال hypothalamus، وبتقسم ل pars nervosa و infundibulum. فالنص الأول غدة حقيقية بتصنع، والنص التاني امتداد عصبي بيخزن ويفرز.",
+     "text": "adenohypophysis أصلها ظهاري، من نتوء في سقف الفم الجنيني، وبتقسم لتلات أجزاء: pars distalis، و pars tuberalis، و pars intermedia. و neurohypophysis أصلها عصبي، من تحت hypothalamus، وبتقسم ل pars nervosa و infundibulum. فالنص الأول غدة حقيقية بتصنع، والنص التاني امتداد عصبي بيخزن ويفرز.",
      "page": 16,
      "lang": "ar",
      "arabicWords": 37,
@@ -463,7 +463,7 @@
     },
     {
      "speaker": "student",
-     "text": "وال pars intermedia؟",
+     "text": "و pars intermedia؟",
      "page": 25,
      "lang": "en",
      "arabicWords": 2,
@@ -490,7 +490,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "الغدة قاعدة في ال sella turcica فوقها ال diaphragm sellae، وفوقها ال hypothalamus متصل بيها بال infundibulum. وجنبها ال cavernous sinus وال internal carotid، وده مهم سريريًا: أي ورم بيكبر لفوق بيضغط على ال optic chiasma فيعمل مشاكل في الرؤية، ولو كبر للجنب بيأثر على الأعصاب والشرايين اللي في ال cavernous sinus.",
+     "text": "الغدة قاعدة في sella turcica فوقها diaphragm sellae، وفوقها hypothalamus متصل بيها بال infundibulum. وجنبها cavernous sinus و internal carotid، وده مهم سريريًا: أي ورم بيكبر لفوق بيضغط على optic chiasma فيعمل مشاكل في الرؤية، ولو كبر للجنب بيأثر على الأعصاب والشرايين اللي في cavernous sinus.",
      "page": 13,
      "lang": "ar",
      "arabicWords": 40,
@@ -541,7 +541,7 @@
     "durationSeconds": 97.6,
     "bytes": 390669
    },
-   "arabicShare": 0.8826,
+   "arabicShare": 0.8775,
    "estSeconds": 88.8
   },
   {
@@ -557,7 +557,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "الصفحة دي عن خلايا ال pars distalis، وهي صفحة بتتسأل بالنسب وبالألوان. واللي يهمك فيها إن كل خلية ليها هرمون، والهرمون ليه وظيفة، والوظيفة بتظهر في العيادة.",
+     "text": "الصفحة دي عن خلايا pars distalis، وهي صفحة بتتسأل بالنسب وبالألوان. واللي يهمك فيها إن كل خلية ليها هرمون، والهرمون ليه وظيفة، والوظيفة بتظهر في العيادة.",
      "page": 17,
      "lang": "ar",
      "arabicWords": 26,
@@ -575,7 +575,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "لقسمين كبار: chromophils، و chromophobes. ال chromophils هي اللي فيها حبيبات وبتتصبغ، وبتتقسم ل acidophils و basophils حسب الصبغة. وال chromophobes مش فيها حبيبات، ودي إما خلايا جذعية أو خلايا أفرزت كل حبيباتها. فالنوع التالت مش نوع مختلف، هو حالة وظيفية.",
+     "text": "لقسمين كبار: chromophils، و chromophobes. chromophils هي اللي فيها حبيبات وبتتصبغ، وبتتقسم ل acidophils و basophils حسب الصبغة. و chromophobes مش فيها حبيبات، ودي إما خلايا جذعية أو خلايا أفرزت كل حبيباتها. فالنوع التالت مش نوع مختلف، هو حالة وظيفية.",
      "page": 19,
      "lang": "ar",
      "arabicWords": 36,
@@ -584,7 +584,7 @@
     },
     {
      "speaker": "student",
-     "text": "وال acidophils بتفرز إيه؟",
+     "text": "و acidophils بتفرز إيه؟",
      "page": 21,
      "lang": "ar",
      "arabicWords": 3,
@@ -611,7 +611,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "بالصبغة، وبالنسبة، وبالشكل. ال acidophils حبيباتها حمراء أو برتقالية، وال basophils حبيباتها زرقاء أو بنفسجية. وفي ال H and E العادي الشكل بيبان، لكن التفريق الدقيق محتاج صبغات خاصة. ولاحظ إن الاسم نفسه جاي من سلوك الصبغة، مش من الوظيفة، فمتحفظش الاسم على إنه وظيفة.",
+     "text": "بالصبغة، وبالنسبة، وبالشكل. acidophils حبيباتها حمراء أو برتقالية، و basophils حبيباتها زرقاء أو بنفسجية. وفي H and E العادي الشكل بيبان، لكن التفريق الدقيق محتاج صبغات خاصة. ولاحظ إن الاسم نفسه جاي من سلوك الصبغة، مش من الوظيفة، فمتحفظش الاسم على إنه وظيفة.",
      "page": 20,
      "lang": "ar",
      "arabicWords": 40,
@@ -629,7 +629,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "لأن الأورام بتاخد اسم الخلية. ورم من ال somatotrophs بيعمل زيادة growth hormone، فبيبان في الطفل كعملقة وفي البالغ كتضخم في الأطراف. وورم من ال lactotrophs بيعمل زيادة prolactin، فبيبان عند الست كغياب دورة وإفراز لبن، وعند الرجل كضعف جنسي. فالشريحة بتشرح المرض.",
+     "text": "لأن الأورام بتاخد اسم الخلية. ورم من somatotrophs بيعمل زيادة growth hormone، فبيبان في الطفل كعملقة وفي البالغ كتضخم في الأطراف. وورم من lactotrophs بيعمل زيادة prolactin، فبيبان عند الست كغياب دورة وإفراز لبن، وعند الرجل كضعف جنسي. فالشريحة بتشرح المرض.",
      "page": 21,
      "lang": "ar",
      "arabicWords": 40,
@@ -662,7 +662,7 @@
     "durationSeconds": 101.7,
     "bytes": 407181
    },
-   "arabicShare": 0.8934,
+   "arabicShare": 0.8901,
    "estSeconds": 82.0
   },
   {
@@ -676,7 +676,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "السلايد دي عن ال basophils، وهي أقل عدد من ال acidophils، بس أكبر في الحجم، وحبيباتها بتتصبغ بالأصباغ القاعدية.",
+     "text": "السلايد دي عن basophils، وهي أقل عدد من acidophils، بس أكبر في الحجم، وحبيباتها بتتصبغ بالأصباغ القاعدية.",
      "page": 22,
      "lang": "ar",
      "arabicWords": 19,
@@ -685,7 +685,7 @@
     },
     {
      "speaker": "student",
-     "text": "وال basophils بتفرز إيه؟",
+     "text": "و basophils بتفرز إيه؟",
      "page": 22,
      "lang": "ar",
      "arabicWords": 3,
@@ -694,7 +694,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "تلات خلايا. ال thyrotrophs بتفرز TSH، و ال gonadotrophs بتفرز FSH و LH، و ال corticotrophs بتفرز ACTH و معاها beta lipotropin و alpha MSH و beta endorphin. وال ACTH هو اللي بيشغل ال adrenal cortex.",
+     "text": "تلات خلايا. thyrotrophs بتفرز TSH، و gonadotrophs بتفرز FSH و LH، و corticotrophs بتفرز ACTH و معاها beta lipotropin و alpha MSH و beta endorphin. و ACTH هو اللي بيشغل adrenal cortex.",
      "page": 22,
      "lang": "ar",
      "arabicWords": 22,
@@ -712,7 +712,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "بيقارن ال acidophils و ال basophils في الحجم والصبغة والهرمون. ال acidophils أصغر، وحبيباتها حمضية، وبتفرز protein hormones، فبتطلع PAS negative. وال basophils أكبر، وحبيباتها قاعدية، وبتفرز glycoprotein hormones، فبتطلع PAS positive.",
+     "text": "بيقارن acidophils و basophils في الحجم والصبغة والهرمون. acidophils أصغر، وحبيباتها حمضية، وبتفرز protein hormones، فبتطلع PAS negative. و basophils أكبر، وحبيباتها قاعدية، وبتفرز glycoprotein hormones، فبتطلع PAS positive.",
      "page": 23,
      "lang": "ar",
      "arabicWords": 22,
@@ -748,7 +748,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "بالصبغة والشكل. ال acidophils حبيباتها حمراء أو برتقالية، وال basophils حبيباتها زرقاء أو بنفسجية، وال chromophobes مش بتتصبغ خالص. والاسم نفسه جاي من سلوك الصبغة، مش من الوظيفة، فمتحفظش الاسم على إنه وظيفة.",
+     "text": "بالصبغة والشكل. acidophils حبيباتها حمراء أو برتقالية، و basophils حبيباتها زرقاء أو بنفسجية، و chromophobes مش بتتصبغ خالص. والاسم نفسه جاي من سلوك الصبغة، مش من الوظيفة، فمتحفظش الاسم على إنه وظيفة.",
      "page": 24,
      "lang": "ar",
      "arabicWords": 30,
@@ -757,7 +757,7 @@
     },
     {
      "speaker": "student",
-     "text": "وال chromophobes دول نوع تالت؟",
+     "text": "و chromophobes دول نوع تالت؟",
      "page": 24,
      "lang": "ar",
      "arabicWords": 4,
@@ -798,7 +798,7 @@
     "durationSeconds": 175.1,
     "bytes": 700749
    },
-   "arabicShare": 0.8263,
+   "arabicShare": 0.8193,
    "estSeconds": 108.0
   },
   {
@@ -814,7 +814,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "الفص الخلفي، أو ال pars nervosa، نسيج عصبي مش غدة. فيه axons غير ميلينية، و Herring bodies، وشعيرات مثقبة، و pituicytes.",
+     "text": "الفص الخلفي، أو pars nervosa، نسيج عصبي مش غدة. فيه axons غير ميلينية، و Herring bodies، وشعيرات مثقبة، و pituicytes.",
      "page": 26,
      "lang": "ar",
      "arabicWords": 17,
@@ -832,7 +832,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "لأن ال axons دي جاية من ال hypothalamus. الخلايا الكبيرة في ال supraoptic و paraventricular nuclei بتصنع ال ADH و ال oxytocin، وبتحطهم في neurosecretory granules، وبتمشي في ال axons لحد ال pars nervosa.",
+     "text": "لأن axons دي جاية من hypothalamus. الخلايا الكبيرة في supraoptic و paraventricular nuclei بتصنع ADH و oxytocin، وبتحطهم في neurosecretory granules، وبتمشي في axons لحد pars nervosa.",
      "page": 26,
      "lang": "ar",
      "arabicWords": 24,
@@ -850,7 +850,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "في ال hypothalamus، مش في ال pituitary. وال pituitary بتخزن وتفرز بس. ولو سألوك فين بيتصنع ال ADH، الإجابة هي ال hypothalamus، ولو سألوك فين بيتخزن، الإجابة ال Herring bodies في ال pars nervosa.",
+     "text": "في hypothalamus، مش في pituitary. و pituitary بتخزن وتفرز بس. ولو سألوك فين بيتصنع ADH، الإجابة هي hypothalamus، ولو سألوك فين بيتخزن، الإجابة Herring bodies في pars nervosa.",
      "page": 26,
      "lang": "ar",
      "arabicWords": 28,
@@ -859,7 +859,7 @@
     },
     {
      "speaker": "student",
-     "text": "وال hypothalamic hypophyseal tract؟",
+     "text": "و hypothalamic hypophyseal tract؟",
      "page": 27,
      "lang": "ar",
      "arabicWords": 2,
@@ -868,7 +868,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "ده المسار العصبي اللي بتمشي فيه ال axons من ال hypothalamus لل pars nervosa. وخد بالك إن في نظامين مش نظام واحد، tract عصبي لل posterior، و portal system وعائي لل anterior. واحد للنقل العصبي وواحد للنقل الهرموني.",
+     "text": "ده المسار العصبي اللي بتمشي فيه axons من hypothalamus لل pars nervosa. وخد بالك إن في نظامين مش نظام واحد، tract عصبي لل posterior، و portal system وعائي لل anterior. واحد للنقل العصبي وواحد للنقل الهرموني.",
      "page": 27,
      "lang": "ar",
      "arabicWords": 30,
@@ -886,7 +886,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "لأن النصين مختلفين في الأصل. ال pars nervosa هي الجزء العصبي، فبتستقبل ال axons مباشرة. وال adenohypophysis نسيج ظهاري، فمحتاج هرموناته توصله في الدم عن طريق ال portal system.",
+     "text": "لأن النصين مختلفين في الأصل. pars nervosa هي الجزء العصبي، فبتستقبل axons مباشرة. و adenohypophysis نسيج ظهاري، فمحتاج هرموناته توصله في الدم عن طريق portal system.",
      "page": 27,
      "lang": "ar",
      "arabicWords": 23,
@@ -895,7 +895,7 @@
     },
     {
      "speaker": "student",
-     "text": "وال Herring bodies؟",
+     "text": "و Herring bodies؟",
      "page": 28,
      "lang": "ar",
      "arabicWords": 2,
@@ -904,7 +904,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "انتفاخات في ال axons بتخزن هرمونات ال posterior pituitary. ووجودها بيفسر إن الهرمون بيتخزن في النهاية العصبية مش في خلية غدية، وفي الشريحة بتبان كتل وردية كبيرة.",
+     "text": "انتفاخات في axons بتخزن هرمونات posterior pituitary. ووجودها بيفسر إن الهرمون بيتخزن في النهاية العصبية مش في خلية غدية، وفي الشريحة بتبان كتل وردية كبيرة.",
      "page": 28,
      "lang": "ar",
      "arabicWords": 24,
@@ -913,7 +913,7 @@
     },
     {
      "speaker": "student",
-     "text": "وال pituicytes؟",
+     "text": "و pituicytes؟",
      "page": 29,
      "lang": "ar",
      "arabicWords": 2,
@@ -922,7 +922,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "خلايا دعم عصبية معدلة ومتفرعة، زي ال glial cells، ووظيفتها دعم وتغذية ال axons، مش إفراز. وده مثال على إن أكبر خلية في الصورة مش بالضرورة هي اللي بتشتغل.",
+     "text": "خلايا دعم عصبية معدلة ومتفرعة، زي glial cells، ووظيفتها دعم وتغذية axons، مش إفراز. وده مثال على إن أكبر خلية في الصورة مش بالضرورة هي اللي بتشتغل.",
      "page": 29,
      "lang": "ar",
      "arabicWords": 28,
@@ -940,7 +940,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "رسمة بتجمع كل حاجة مع بعض، ال pars intermedia، و ال non myelinated fibres، و ال pituicytes، و ال Herring bodies، وجنبهم ال pars distalis بخلاياها. وهي اللي بتثبت إن الفصين نسيجين مختلفين في الأصل وفي الشكل.",
+     "text": "رسمة بتجمع كل حاجة مع بعض، pars intermedia، و non myelinated fibres، و pituicytes، و Herring bodies، وجنبهم pars distalis بخلاياها. وهي اللي بتثبت إن الفصين نسيجين مختلفين في الأصل وفي الشكل.",
      "page": 30,
      "lang": "ar",
      "arabicWords": 31,
@@ -972,7 +972,7 @@
     "durationSeconds": 179.9,
     "bytes": 719949
    },
-   "arabicShare": 0.8297,
+   "arabicShare": 0.8105,
    "estSeconds": 115.0
   },
   {
@@ -986,7 +986,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "السلايد دي عن ال blood supply، وهي اللي بتفسر ليه في نظامين للنقل. ال internal carotid بيدي تلات شرايين، superior و middle و inferior hypophyseal arteries.",
+     "text": "السلايد دي عن blood supply، وهي اللي بتفسر ليه في نظامين للنقل. internal carotid بيدي تلات شرايين، superior و middle و inferior hypophyseal arteries.",
      "page": 31,
      "lang": "ar",
      "arabicWords": 18,
@@ -1004,7 +1004,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "ال middle و ال inferior بيروحوا لل pars nervosa، بشبكة شعيرات واحدة. وال superior بيروح لل pars tuberalis ويعمل primary plexus، وبعدها portal vein بيمشي في ال pituitary stalk، ويعمل secondary plexus حوالين خلايا ال pars distalis.",
+     "text": "middle و inferior بيروحوا لل pars nervosa، بشبكة شعيرات واحدة. و superior بيروح لل pars tuberalis ويعمل primary plexus، وبعدها portal vein بيمشي في pituitary stalk، ويعمل secondary plexus حوالين خلايا pars distalis.",
      "page": 31,
      "lang": "ar",
      "arabicWords": 23,
@@ -1022,7 +1022,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "عن طريق hypophyseal veins اللي بتفتح في ال cavernous sinus. والمهم إن الفصين ليهم تغذية مختلفة، وده اللي بيفسر ليه كل واحد ليه نظام نقل خاص بيه.",
+     "text": "عن طريق hypophyseal veins اللي بتفتح في cavernous sinus. والمهم إن الفصين ليهم تغذية مختلفة، وده اللي بيفسر ليه كل واحد ليه نظام نقل خاص بيه.",
      "page": 31,
      "lang": "ar",
      "arabicWords": 23,
@@ -1040,7 +1040,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "بتوضح ال portal system كله مع بعض، خلايا ال hypothalamus اللي بتفرز ال releasing و ال inhibiting hormones، وال superior hypophyseal artery، وال portal venules، وخلايا ال anterior lobe، وجنبهم ال posterior lobe بتغذيتها المباشرة.",
+     "text": "بتوضح portal system كله مع بعض، خلايا hypothalamus اللي بتفرز releasing و inhibiting hormones، و superior hypophyseal artery، و portal venules، وخلايا anterior lobe، وجنبهم posterior lobe بتغذيتها المباشرة.",
      "page": 32,
      "lang": "ar",
      "arabicWords": 24,
@@ -1058,7 +1058,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "لأن الدم بيمر في شبكتين شعريتين ورا بعض قبل ما يرجع. فالهرمون اللي بيتفرز في ال hypothalamus بيوصل للغدة بتركيز عالي، من غير ما يتخفف في الدورة كلها. ولو راح للقلب الأول، كان التركيز قل خالص والغدة مش هتستجيب.",
+     "text": "لأن الدم بيمر في شبكتين شعريتين ورا بعض قبل ما يرجع. فالهرمون اللي بيتفرز في hypothalamus بيوصل للغدة بتركيز عالي، من غير ما يتخفف في الدورة كلها. ولو راح للقلب الأول، كان التركيز قل خالص والغدة مش هتستجيب.",
      "page": 33,
      "lang": "ar",
      "arabicWords": 38,
@@ -1076,7 +1076,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "أهميته إنه بينظم وظيفة ال anterior pituitary. ال fibres العصبية من ال hypothalamus بتخلص على شعيرات ال pars tuberalis، وتفرز ال releasing factors، والدم بيوصلها لل pars distalis، وهناك بتتحكم في نشاط الخلايا وإفرازها.",
+     "text": "أهميته إنه بينظم وظيفة anterior pituitary. fibres العصبية من hypothalamus بتخلص على شعيرات pars tuberalis، وتفرز releasing factors، والدم بيوصلها لل pars distalis، وهناك بتتحكم في نشاط الخلايا وإفرازها.",
      "page": 33,
      "lang": "ar",
      "arabicWords": 27,
@@ -1108,7 +1108,7 @@
     "durationSeconds": 131.6,
     "bytes": 526797
    },
-   "arabicShare": 0.788,
+   "arabicShare": 0.7677,
    "estSeconds": 90.3
   },
   {
@@ -1123,7 +1123,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "الصفحة دي بتجمع التلات معلومات اللي بتتسأل عن ال pineal في سؤال واحد.",
+     "text": "الصفحة دي بتجمع التلات معلومات اللي بتتسأل عن pineal في سؤال واحد.",
      "page": 34,
      "lang": "ar",
      "arabicWords": 12,
@@ -1141,7 +1141,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "الأولى: الغدة مغطاة بال pia mater، وال pinealocytes مرتبة في حبال. والتانية: ال pinealocytes بتفرز melatonin بإيقاع يومي. والتالتة: ال brain sand كتل كالسيوم بتزيد مع السن. تلاتة، وخلاص.",
+     "text": "الأولى: الغدة مغطاة بال pia mater، و pinealocytes مرتبة في حبال. والتانية: pinealocytes بتفرز melatonin بإيقاع يومي. والتالتة: brain sand كتل كالسيوم بتزيد مع السن. تلاتة، وخلاص.",
      "page": 35,
      "lang": "ar",
      "arabicWords": 23,
@@ -1159,7 +1159,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "الضوء بيوصل للشبكية، والإشارة بتمشي لمراكز في ال hypothalamus، وبعدها لل pineal عن طريق ال sympathetic. فالنهار ال melatonin بيقل، والليل بيزيد. وده يفسر ليه الغدة بتتربط بالنوم، وليه الشغل بالليل بيأثر على الإيقاع.",
+     "text": "الضوء بيوصل للشبكية، والإشارة بتمشي لمراكز في hypothalamus، وبعدها لل pineal عن طريق sympathetic. فالنهار melatonin بيقل، والليل بيزيد. وده يفسر ليه الغدة بتتربط بالنوم، وليه الشغل بالليل بيأثر على الإيقاع.",
      "page": 36,
      "lang": "ar",
      "arabicWords": 31,
@@ -1177,7 +1177,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "واللي عايز تحمله معاك إنها غدة صغيرة بإيقاع، وعلامتها المميزة في الشريحة هي ال brain sand.",
+     "text": "واللي عايز تحمله معاك إنها غدة صغيرة بإيقاع، وعلامتها المميزة في الشريحة هي brain sand.",
      "page": 37,
      "lang": "ar",
      "arabicWords": 14,
@@ -1208,7 +1208,7 @@
     "durationSeconds": 51.9,
     "bytes": 416109
    },
-   "arabicShare": 0.8824,
+   "arabicShare": 0.8737,
    "estSeconds": 42.5
   },
   {
@@ -1224,7 +1224,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "الصفحة دي عن ال diffuse neuroendocrine system، وهي فكرة بتتلخبط مع الغدد الصماء العادية. والفرق إن الخلايا دي مش مجتمعة في غدة، هي متفرقة جوه أعضاء تانية.",
+     "text": "الصفحة دي عن diffuse neuroendocrine system، وهي فكرة بتتلخبط مع الغدد الصماء العادية. والفرق إن الخلايا دي مش مجتمعة في غدة، هي متفرقة جوه أعضاء تانية.",
      "page": 38,
      "lang": "ar",
      "arabicWords": 25,
@@ -1242,7 +1242,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "يعني خلايا بتفرز هرمونات، لكنها موجودة واحدة واحدة أو في مجموعات صغيرة جوه عضو مش غدة. ووظيفتها إما endocrine أو paracrine. وأشهر مكان ليها هو الجهاز الهضمي، وفيها ال enteroendocrine cells اللي بتفرز في الناحية القاعدية، وبتتصبغ بالفضة فبتتسمى argentaffin positive.",
+     "text": "يعني خلايا بتفرز هرمونات، لكنها موجودة واحدة واحدة أو في مجموعات صغيرة جوه عضو مش غدة. ووظيفتها إما endocrine أو paracrine. وأشهر مكان ليها هو الجهاز الهضمي، وفيها enteroendocrine cells اللي بتفرز في الناحية القاعدية، وبتتصبغ بالفضة فبتتسمى argentaffin positive.",
      "page": 40,
      "lang": "ar",
      "arabicWords": 35,
@@ -1260,7 +1260,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "بتنظم الهضم نفسه: gastrin من ال G cells بيحفز إفراز الحمض، و secretin من ال S cells بينظم إفراز البيكربونات، و cholecystokinin من ال I cells بيحفز إفراز الإنزيمات وحركة المرارة. فكل هرمون بيرجع لخلية معينة، والخلية اسمها بيرجع لحرف، وده اللي بيتسأل.",
+     "text": "بتنظم الهضم نفسه: gastrin من G cells بيحفز إفراز الحمض، و secretin من S cells بينظم إفراز البيكربونات، و cholecystokinin من I cells بيحفز إفراز الإنزيمات وحركة المرارة. فكل هرمون بيرجع لخلية معينة، والخلية اسمها بيرجع لحرف، وده اللي بيتسأل.",
      "page": 41,
      "lang": "ar",
      "arabicWords": 34,
@@ -1278,7 +1278,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "أيوه: ال respiratory epithelium، وال heart، وال kidney. وفي القلب فيه خلايا بتفرز هرمونات بتأثر على الأوعية والصوديوم، ووجودها بيفسر إن القلب عضو صماء بجانب كونه مضخة. والفكرة إن أي عضو ممكن يكون فيه خلايا صماء متفرقة، واللي بيفرق هو الشكل والموقع.",
+     "text": "أيوه: respiratory epithelium، و heart، و kidney. وفي القلب فيه خلايا بتفرز هرمونات بتأثر على الأوعية والصوديوم، ووجودها بيفسر إن القلب عضو صماء بجانب كونه مضخة. والفكرة إن أي عضو ممكن يكون فيه خلايا صماء متفرقة، واللي بيفرق هو الشكل والموقع.",
      "page": 42,
      "lang": "ar",
      "arabicWords": 40,
@@ -1310,7 +1310,7 @@
     "durationSeconds": 76.7,
     "bytes": 307149
    },
-   "arabicShare": 0.8848,
+   "arabicShare": 0.8805,
    "estSeconds": 68.6
   },
   {

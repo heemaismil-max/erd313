@@ -324,10 +324,10 @@
     }
    ],
    "audio": {
-     "file": "P02-s01.mp3",
-     "sha": "6bd051016df5",
-     "durationSeconds": 66.9,
-     "bytes": 536109
+    "file": "P02-s01.mp3",
+    "sha": "6bd051016df5",
+    "durationSeconds": 66.9,
+    "bytes": 536109
    },
    "keyPoints": [
     "The thyroid sits in the neck in front of the trachea, below the larynx, as two lobes joined by an isthmus.",
@@ -352,7 +352,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "نبدأ بحالة: راجل عنده أربعة وعشرين سنة، عنده نزول في الوزن، ونشاط زيادة، وإسهال، وتعصب من الحر. التحاليل طلعت T3 و T4 عاليين، و TSH واطي، وال radioactive iodine uptake نتيجته سلبية، والراجل مش عنده وجع لما تلمس الغدة. السؤال: تتوقع إيه؟",
+     "text": "نبدأ بحالة: راجل عنده أربعة وعشرين سنة، عنده نزول في الوزن، ونشاط زيادة، وإسهال، وتعصب من الحر. التحاليل طلعت T3 و T4 عاليين، و TSH واطي، و radioactive iodine uptake نتيجته سلبية، والراجل مش عنده وجع لما تلمس الغدة. السؤال: تتوقع إيه؟",
      "page": 2
     },
     {
@@ -364,7 +364,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "بالظبط. لما الهرمون في الدم يزيد، ال feedback السلبي بيقفل الغدة النخامية، فال TSH بينزل. بس فيه حاجة مش ماشية مع التفسير ده: الغدة مش بتاخد اليود، وال uptake سلبية.",
+     "text": "بالظبط. لما الهرمون في الدم يزيد، feedback السلبي بيقفل الغدة النخامية، فال TSH بينزل. بس فيه حاجة مش ماشية مع التفسير ده: الغدة مش بتاخد اليود، و uptake سلبية.",
      "page": 2
     },
     {
@@ -412,7 +412,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "المواد الخام بسيطة: iodine و tyrosine. أول خطوة، اليود بيتسحب جوه الغدة بال sodium-iodide symporter. تاني خطوة، يتأكسد بال thyroidal peroxidase ويبقى iodine نشط. تالت خطوة، ال tyrosine اللي جوه thyroglobulin بيتيودن ويكون MIT و DIT. رابع خطوة، ارتباط الاتنين: MIT مع DIT بيدي T3، و DIT مع DIT بيدي T4. خامس خطوة، التخزين جوه الحويصلة. سادس خطوة، الإفراز بال proteolysis.",
+     "text": "المواد الخام بسيطة: iodine و tyrosine. أول خطوة، اليود بيتسحب جوه الغدة بال sodium-iodide symporter. تاني خطوة، يتأكسد بال thyroidal peroxidase ويبقى iodine نشط. تالت خطوة، tyrosine اللي جوه thyroglobulin بيتيودن ويكون MIT و DIT. رابع خطوة، ارتباط الاتنين: MIT مع DIT بيدي T3، و DIT مع DIT بيدي T4. خامس خطوة، التخزين جوه الحويصلة. سادس خطوة، الإفراز بال proteolysis.",
      "page": 2
     },
     {
@@ -424,7 +424,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "ال thioamide drugs بتوقف الخطوة التانية، يعني الأكسدة، فالتصنيع كله يقف من أوله. وفيه أدوية تانية بتوقف النقل من أول خطوة، وأدوية بتوقف الإفراز في آخر خطوة، وهنشوفهم بالترتيب.",
+     "text": "thioamide drugs بتوقف الخطوة التانية، يعني الأكسدة، فالتصنيع كله يقف من أوله. وفيه أدوية تانية بتوقف النقل من أول خطوة، وأدوية بتوقف الإفراز في آخر خطوة، وهنشوفهم بالترتيب.",
      "page": 2
     },
     {
@@ -435,10 +435,10 @@
     }
    ],
    "audio": {
-     "file": "P02-s02.mp3",
-     "sha": "6bbeeb27a0a7",
-     "durationSeconds": 172.8,
-     "bytes": 1383021
+    "file": "P02-s02.mp3",
+    "sha": "6bbeeb27a0a7",
+    "durationSeconds": 172.8,
+    "bytes": 1383021
    },
    "keyPoints": [
     "Hyperthyroid symptoms with high T3 and T4, low TSH, a negative uptake scan and no tenderness: the hormone is coming from outside the gland.",
@@ -470,7 +470,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "المحور بيمشي من فوق لتحت: hypothalamus بيفرز TRH، وال TRH بيحفز pituitary تفرز TSH، وال TSH بيحفز الغدة الدرقية تفرز T3 و T4، والهرمونات دي بتروح على الأنسجة.",
+     "text": "المحور بيمشي من فوق لتحت: hypothalamus بيفرز TRH، و TRH بيحفز pituitary تفرز TSH، و TSH بيحفز الغدة الدرقية تفرز T3 و T4، والهرمونات دي بتروح على الأنسجة.",
      "page": 3
     },
     {
@@ -482,7 +482,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "دول ال feedback السلبي. الهرمونات الزيادة بترجع تقلل ال TRH من hypothalamus وتقلل TSH من pituitary. والفكرة دي هي أساس إنك تقرا أي تحليل بتشوفه، لأن TSH هو مرآة الهرمون في الدم.",
+     "text": "دول feedback السلبي. الهرمونات الزيادة بترجع تقلل TRH من hypothalamus وتقلل TSH من pituitary. والفكرة دي هي أساس إنك تقرا أي تحليل بتشوفه، لأن TSH هو مرآة الهرمون في الدم.",
      "page": 3
     },
     {
@@ -535,10 +535,10 @@
     }
    ],
    "audio": {
-     "file": "P02-s03.mp3",
-     "sha": "f2267fd49f00",
-     "durationSeconds": 92.8,
-     "bytes": 743085
+    "file": "P02-s03.mp3",
+    "sha": "f2267fd49f00",
+    "durationSeconds": 92.8,
+    "bytes": 743085
    },
    "keyPoints": [
     "Hypothalamic TRH drives pituitary TSH, TSH drives thyroid T3 and T4, and the hormones feed back negatively on both.",
@@ -569,7 +569,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "أول طريقة في العلاج: توقف التصنيع بال thioamides، وأهمهم propylthiouracil اللي بنسميه PTU، و methimazole. الدوايين دول بيتركزوا جوه الغدة، وبيوقفوا العمليات التأكسدية اللي محتاجة لتيودن ال tyrosine، وبيوقفوا كمان ارتباط ال iodotyrosines اللي بيعمل T3 و T4.",
+     "text": "أول طريقة في العلاج: توقف التصنيع بال thioamides، وأهمهم propylthiouracil اللي بنسميه PTU، و methimazole. الدوايين دول بيتركزوا جوه الغدة، وبيوقفوا العمليات التأكسدية اللي محتاجة لتيودن tyrosine، وبيوقفوا كمان ارتباط iodotyrosines اللي بيعمل T3 و T4.",
      "page": 4
     },
     {
@@ -593,7 +593,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "لأ، لأن الدوا مش بيأثر على ال thyroglobulin المخزن. الأثر في المريض بيستنى لحد ما المخزون يخلص، وده اللي بيفسر التأخير اللي بيتكلم عنه أي مريض في أول أسبوعين.",
+     "text": "لأ، لأن الدوا مش بيأثر على thyroglobulin المخزن. الأثر في المريض بيستنى لحد ما المخزون يخلص، وده اللي بيفسر التأخير اللي بيتكلم عنه أي مريض في أول أسبوعين.",
      "page": 4
     },
     {
@@ -611,7 +611,7 @@
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "وال thyroid storm بيتعالج بإيه؟",
+     "text": "و thyroid storm بيتعالج بإيه؟",
      "page": 4
     },
     {
@@ -629,19 +629,19 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "لأن كل واحد بيقفل باب مختلف: ال beta-blocker بيكتم الأعراض، وال PTU بيوقف التصنيع والتحويل، وال iodide بيوقف الإفراز، وال glucocorticoid بيحمي من الصدمة. الأربعة مع بعض بيسدوا كل الأبواب في نفس الوقت.",
+     "text": "لأن كل واحد بيقفل باب مختلف: beta-blocker بيكتم الأعراض، و PTU بيوقف التصنيع والتحويل، و iodide بيوقف الإفراز، و glucocorticoid بيحمي من الصدمة. الأربعة مع بعض بيسدوا كل الأبواب في نفس الوقت.",
      "page": 4
     },
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "وال iodides بتشتغل إزاي؟",
+     "text": "و iodides بتشتغل إزاي؟",
      "page": 4
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "بجرعة دوائية، ال iodide بيمنع التيودن، وده اسمه acute Wolff-Chaikoff effect، وبيمنع كمان إفراز الهرمون، وبيقلل الدم في الغدة بسرعة، وعشان كده بيتاخد قبل الجراحة. لكن أثره مؤقت، أيام قليلة، وبعدها الغدة بتفلت من التثبيط.",
+     "text": "بجرعة دوائية، iodide بيمنع التيودن، وده اسمه acute Wolff-Chaikoff effect، وبيمنع كمان إفراز الهرمون، وبيقلل الدم في الغدة بسرعة، وعشان كده بيتاخد قبل الجراحة. لكن أثره مؤقت، أيام قليلة، وبعدها الغدة بتفلت من التثبيط.",
      "page": 4
     },
     {
@@ -653,7 +653,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وجع في الفم والزور، وتورم في اللسان أو الحنجرة، وطفح، وتقرحات في الأغشية المخاطية، وطعم معدني في الفم. وهي أخف من ال agranulocytosis، لكن مش معناها إننا نسهل فيها، خصوصًا لو المريض عنده حساسية يود.",
+     "text": "وجع في الفم والزور، وتورم في اللسان أو الحنجرة، وطفح، وتقرحات في الأغشية المخاطية، وطعم معدني في الفم. وهي أخف من agranulocytosis، لكن مش معناها إننا نسهل فيها، خصوصًا لو المريض عنده حساسية يود.",
      "page": 4
     },
     {
@@ -670,10 +670,10 @@
     }
    ],
    "audio": {
-     "file": "P02-s04.mp3",
-     "sha": "8ff17ee917bb",
-     "durationSeconds": 168.6,
-     "bytes": 1349805
+    "file": "P02-s04.mp3",
+    "sha": "8ff17ee917bb",
+    "durationSeconds": 168.6,
+    "bytes": 1349805
    },
    "keyPoints": [
     "Thioamides concentrate in the thyroid, block the oxidative steps of iodination and the coupling of iodotyrosines; PTU also blocks conversion of T4 to T3 in the periphery.",
@@ -706,7 +706,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "قبل ما نتكلم عن الأدوية بالتفصيل، لازم نعرف الهرمون نفسه بيشتغل إزاي. T4 بيسيب ال thyroxine binding globulin في البلازما قبل ما يدخل الخلية، يعني الارتباط بالبروتين مش نهاية الطريق، ده مخزن ومشوار.",
+     "text": "قبل ما نتكلم عن الأدوية بالتفصيل، لازم نعرف الهرمون نفسه بيشتغل إزاي. T4 بيسيب thyroxine binding globulin في البلازما قبل ما يدخل الخلية، يعني الارتباط بالبروتين مش نهاية الطريق، ده مخزن ومشوار.",
      "page": 5
     },
     {
@@ -718,7 +718,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "جوه الخلية بيتحول ل T3 بإنزيم، وال T3 بيدخل النواة ويرتبط بمستقبلات معينة، والمستقبلات دي بتحفز تصنيع البروتين. يعني الهرمون بيشتغل على مستوى الجينات، وده اللي بيفسر إن تأثيره واسع في كل الجسم.",
+     "text": "جوه الخلية بيتحول ل T3 بإنزيم، و T3 بيدخل النواة ويرتبط بمستقبلات معينة، والمستقبلات دي بتحفز تصنيع البروتين. يعني الهرمون بيشتغل على مستوى الجينات، وده اللي بيفسر إن تأثيره واسع في كل الجسم.",
      "page": 5
     },
     {
@@ -742,7 +742,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "خمس مجموعات. ionic inhibitors زي ال perchlorates و thiocyanates، ودي بتوقف دخول اليود، ومش مستخدمة دلوقتي لأنها بتعمل aplastic anemia. و thioamides زي propylthiouracil و methimazole و carbimazole، ودي بتوقف التصنيع. و iodides زي KI و NaI، ودي بتوقف التصنيع والإفراز. و radioactive iodine للتدمير. و beta-adrenoceptor blockers زي propranolol للأعراض.",
+     "text": "خمس مجموعات. ionic inhibitors زي perchlorates و thiocyanates، ودي بتوقف دخول اليود، ومش مستخدمة دلوقتي لأنها بتعمل aplastic anemia. و thioamides زي propylthiouracil و methimazole و carbimazole، ودي بتوقف التصنيع. و iodides زي KI و NaI، ودي بتوقف التصنيع والإفراز. و radioactive iodine للتدمير. و beta-adrenoceptor blockers زي propranolol للأعراض.",
      "page": 5
     },
     {
@@ -760,7 +760,7 @@
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "وال ionic inhibitors اتسابت ليه؟",
+     "text": "و ionic inhibitors اتسابت ليه؟",
      "page": 5
     },
     {
@@ -771,10 +771,10 @@
     }
    ],
    "audio": {
-     "file": "P02-s05.mp3",
-     "sha": "9db0ac1b2a3a",
-     "durationSeconds": 105.6,
-     "bytes": 845805
+    "file": "P02-s05.mp3",
+    "sha": "9db0ac1b2a3a",
+    "durationSeconds": 105.6,
+    "bytes": 845805
    },
    "keyPoints": [
     "T4 leaves thyroxine binding globulin in plasma, enters the cell and is deiodinated to T3, which enters the nucleus and binds receptors that promote protein synthesis.",
@@ -816,7 +816,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "ال SCN و ال ClO4، يعني thiocyanate و perchlorate، وبيتنافسوا مع اليود على النقل. فاليود ما يدخلش، والتصنيع كله يقف من أول خطوة.",
+     "text": "SCN و ClO4، يعني thiocyanate و perchlorate، وبيتنافسوا مع اليود على النقل. فاليود ما يدخلش، والتصنيع كله يقف من أول خطوة.",
      "page": 6
     },
     {
@@ -828,19 +828,19 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "ال peroxidase بيأكسد اليود، وال thioamides بتوقف الخطوة دي. بعدها اليود النشط بيرتبط بال thyroglobulin ويكون MIT و DIT، وبعدها T3 و T4.",
+     "text": "peroxidase بيأكسد اليود، و thioamides بتوقف الخطوة دي. بعدها اليود النشط بيرتبط بال thyroglobulin ويكون MIT و DIT، وبعدها T3 و T4.",
      "page": 6
     },
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "وال iodides بتوقف إيه؟",
+     "text": "و iodides بتوقف إيه؟",
      "page": 6
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "بجرعة عالية بتوقف التيودن، وبتمنع كمان ال proteolysis اللي بيطلع الهرمون من المخزون للدم. يعني بتقفل البابين: التصنيع والإفراز، وده اللي بيخليها سريعة.",
+     "text": "بجرعة عالية بتوقف التيودن، وبتمنع كمان proteolysis اللي بيطلع الهرمون من المخزون للدم. يعني بتقفل البابين: التصنيع والإفراز، وده اللي بيخليها سريعة.",
      "page": 6
     },
     {
@@ -852,7 +852,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "هناك التحويل من T4 ل T3، وده بتوقفه ال beta-blockers و corticosteroids. يعني الدوا هنا مش على الغدة، على التحويل اللي بيحصل بره.",
+     "text": "هناك التحويل من T4 ل T3، وده بتوقفه beta-blockers و corticosteroids. يعني الدوا هنا مش على الغدة، على التحويل اللي بيحصل بره.",
      "page": 6
     },
     {
@@ -869,10 +869,10 @@
     }
    ],
    "audio": {
-     "file": "P02-s06.mp3",
-     "sha": "75fd33e3c316",
-     "durationSeconds": 76.5,
-     "bytes": 612525
+    "file": "P02-s06.mp3",
+    "sha": "75fd33e3c316",
+    "durationSeconds": 76.5,
+    "bytes": 612525
    },
    "keyPoints": [
     "Thiocyanate and perchlorate compete with iodine for the transporter and block the first step.",
@@ -926,7 +926,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "كلهم بيوقفوا التيودن اللي بيحصل بال peroxidase، وبيوقفوا ارتباط ال iodotyrosines اللي بيعمل T3 و T4. وزي ما قلنا، PTU كمان بيوقف تحويل T4 ل T3 في الأطراف.",
+     "text": "كلهم بيوقفوا التيودن اللي بيحصل بال peroxidase، وبيوقفوا ارتباط iodotyrosines اللي بيعمل T3 و T4. وزي ما قلنا، PTU كمان بيوقف تحويل T4 ل T3 في الأطراف.",
      "page": 7
     },
     {
@@ -979,10 +979,10 @@
     }
    ],
    "audio": {
-     "file": "P02-s07.mp3",
-     "sha": "24c8fbff3d3f",
-     "durationSeconds": 103.1,
-     "bytes": 825069
+    "file": "P02-s07.mp3",
+    "sha": "24c8fbff3d3f",
+    "durationSeconds": 103.1,
+    "bytes": 825069
    },
    "keyPoints": [
     "Propylthiouracil, methimazole and carbimazole share a sulphur containing nucleus; carbimazole is a prodrug converted to methimazole.",
@@ -1031,7 +1031,7 @@
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "وال agranulocytosis بيتكشف إزاي؟",
+     "text": "و agranulocytosis بيتكشف إزاي؟",
      "page": 8
     },
     {
@@ -1043,7 +1043,7 @@
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "طيب وال iodides؟",
+     "text": "طيب و iodides؟",
      "page": 8
     },
     {
@@ -1073,7 +1073,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "acneiform rash، و iodism وده تورم في الغدد اللعابية وتقرحات في الأغشية المخاطية. وال iodism بيروح لما توقف الدوا، لكنه بيمنع الاستخدام الطويل.",
+     "text": "acneiform rash، و iodism وده تورم في الغدد اللعابية وتقرحات في الأغشية المخاطية. و iodism بيروح لما توقف الدوا، لكنه بيمنع الاستخدام الطويل.",
      "page": 8
     },
     {
@@ -1090,10 +1090,10 @@
     }
    ],
    "audio": {
-     "file": "P02-s08.mp3",
-     "sha": "0be2ddc1cc37",
-     "durationSeconds": 102.0,
-     "bytes": 816429
+    "file": "P02-s08.mp3",
+    "sha": "0be2ddc1cc37",
+    "durationSeconds": 102.0,
+    "bytes": 816429
    },
    "keyPoints": [
     "Uses of thioamides: mild hyperthyroidism, when radioiodine is not permitted, preparation for surgery, and thyroid crisis with PTU.",
@@ -1184,10 +1184,10 @@
     }
    ],
    "audio": {
-     "file": "P02-s09.mp3",
-     "sha": "2b34b4e8520f",
-     "durationSeconds": 79.0,
-     "bytes": 632301
+    "file": "P02-s09.mp3",
+    "sha": "2b34b4e8520f",
+    "durationSeconds": 79.0,
+    "bytes": 632301
    },
    "keyPoints": [
     "The product is an outer cylinder with an amber dropper bottle inside; the amber glass protects iodine from light.",

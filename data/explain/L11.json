@@ -1,1272 +1,1272 @@
 {
-  "schemaVersion": "2.0",
-  "lecture": {
-    "id": "L11",
-    "title": "Histology of thyroid and parathyroid",
-    "subject": "Histology",
-    "sourceFile": "8 slide images from slides/L11",
-    "sourceKind": "images",
-    "pages": 8,
-    "sha256": "effcd6b11f057fd14ecb4892ea316fe312287a699ad5198dc3d81689d74808f0",
-    "mode": "mastery",
-    "format": "dialogue",
-    "language": "en",
-    "doctor": "Prof. Manal M. Shehata",
-    "number": 11
+ "schemaVersion": "2.0",
+ "lecture": {
+  "id": "L11",
+  "title": "Histology of thyroid and parathyroid",
+  "subject": "Histology",
+  "sourceFile": "8 slide images from slides/L11",
+  "sourceKind": "images",
+  "pages": 8,
+  "sha256": "effcd6b11f057fd14ecb4892ea316fe312287a699ad5198dc3d81689d74808f0",
+  "mode": "mastery",
+  "format": "dialogue",
+  "language": "en",
+  "doctor": "Prof. Manal M. Shehata",
+  "number": 11
+ },
+ "generated": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "promptVersions": {
+   "explain": "explain.v13.md",
+   "synthesize": "synthesize.v1.md"
   },
-  "generated": {
-    "provider": "gemini",
-    "model": "gemini-3.5-flash-lite",
-    "promptVersions": {
-      "explain": "explain.v13.md",
-      "synthesize": "synthesize.v1.md"
-    },
-    "finishedAt": "2026-12-27T19:40:16.401Z",
-    "requests": 4,
-    "usage": {
-      "inputTokens": 14389,
-      "outputTokens": 7819,
-      "thoughtTokens": 0
-    }
-  },
-  "sections": [
-    {
-      "title": "Introduction and Objectives",
-      "pages": [
-        1
-      ],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "أهلاً يا دكاترة في محاضرة الهستولوجي الحادية عشرة عن الغدة الدرقية والغدد جار الدرقية.",
-          "page": 1
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "النهارده هنركز تماماً في أول جزء على ال thyroid follicles وتفاصيلها الدقيقة.",
-          "page": 1
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "سؤال مهم للامتحان، لازم نعرف التركيب المجهري لل thyroid follicles كويس جداً.",
-          "page": 1
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "وتاني هدف معانا إننا نعد ونذكر كل أنواع الخلايا الموجودة جوه ال thyroid follicles دي.",
-          "page": 1
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "وعشان نفهم الميكانيزم، الخلايا دي بتفرز هرمونات بتخزن جوه في صورة معينة لازم نميزها.",
-          "page": 1
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "بعد ما نخلص الدرقية، هنبص على الغدة التانية اللي معانا النهاردة.",
-          "page": 1
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "هدفنا التالت والأخير هو إننا نتعرف على التركيب المجهري وخلايا ال parathyroid gland بالتفصيل.",
-          "page": 1
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "ركزوا كويس عشان الأسئلة بتيجي مقارنة واضحة بين الخلايا هنا وهناك في الامتحان.",
-          "page": 1
-        }
-      ],
-      "keyPoints": [
-        "Histology of thyroid and parathyroid glands",
-        "Microscopic structure of thyroid follicles",
-        "Cell types in thyroid and parathyroid glands"
-      ],
-      "questions": [
-        {
-          "question": "What are the main topics of this lecture?",
-          "answer": "Thyroid gland structure, thyroid follicle cells, and parathyroid gland histology.",
-          "page": 1
-        }
-      ],
-      "audio": {
-        "file": "L11-s01.mp3",
-        "sha": "545d47031917",
-        "durationSeconds": 49.0,
-        "bytes": 392685
-      },
-      "blocks": []
-    },
-    {
-      "title": "Thyroid Gland General Architecture",
-      "pages": [
-        2
-      ],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "ركزوا يا شباب، الغدة الدرقية بتتكون من كام فص؟ فصين، وبيربط بينهم حاجة اسمها isthmus.",
-          "page": 2
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "سؤال امتحان مهم، إيه اللي بيغلف الغدة من بره؟ fibrous capsule.",
-          "page": 2
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الكبسولة دي بتطلع فواصل جوا الغدة اسمها septa ، تقسمها ل lobules.",
-          "page": 2
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "جوة الفصوص دي بقى، الهيستولوجي بيبان مليان كور دائرية اسمها thyroid follicles.",
-          "page": 2
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "ال follicles دي جواها مادة جيلاتينية بتشد الصبغة الحامضية، اسمها colloid.",
-          "page": 2
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "ليه ال colloid ده مهم أوي كإكلينيكال؟ عشان مليان glycoprotein اسمه thyroglobulin.",
-          "page": 2
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "المادة دي هي ال precursor الأساسي اللي بنصنع منه thyroid hormones بعد كده.",
-          "page": 2
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "لو جابلك صبغة H and E في الامتحان وقال لك الأسهم بتشاور على إيه؟",
-          "page": 2
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الأسهم بتشاور على ال follicular cells اللي مبطنة الفوليكل من جوه.",
-          "page": 2
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "وفيه كمان capillary ماشي في ال sparse connective tissue اللي موجود بينهم.",
-          "page": 2
-        }
-      ],
-      "keyPoints": [
-        "Two lobes united by an isthmus",
-        "Fibrous capsule and septa forming lobules",
-        "Thyroid follicles filled with acidophilic colloid",
-        "Colloid contains thyroglobulin"
-      ],
-      "questions": [
-        {
-          "question": "What is the main substance inside the follicular lumen?",
-          "answer": "Gelatinous acidophilic colloid, mainly composed of thyroglobulin.",
-          "page": 2
-        }
-      ],
-      "audio": {
-        "file": "L11-s02.mp3",
-        "sha": "184b3f75af19",
-        "durationSeconds": 54.0,
-        "bytes": 433005
-      },
-      "blocks": []
-    },
-    {
-      "title": "Thyroid Follicular Cells Structure and Function",
-      "pages": [
-        3
-      ],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "تعالوا نتكلم عن follicular cells اللي بنسميها thyrocytes ، ودي الخلايا الأساسية اللي بتعمل إبثيليوم يغطي ال thyroid follicles.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "لو بصينا بال light microscope ، هنلاقي الخلايا دي cuboidal وعنده round central nuclei و basophilic cytoplasm.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "ركز بقى في الحتة دي عشان الامتحان، شكل الخلايا مش ثابت، بيتحول من squamous لو low columnar حسب نشاط الغدة.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "بال electron microscope ، بنلاقي العضيات بتدل إن في active protein synthesis وسكريشن و phagocytosis كمان.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "علشان الشغل ده كله، هنلاقي abundant rough endoplasmic reticulum و well-developed Golgi bodies و secretory granules.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "وزود عليهم كمان numerous lysosomes و apical microvilli علشان تكتمل صورة الخلية النشطة.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "نيجي بقى للمهم، ازاي الخلية بتصنع hormones اللي هما T three و T four بطريقة مميزة؟",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "أول خطوة، الخلية بتصنع glycoprotein اللي هو thyroglobulin من amino acid اللي اسمه tyrosine.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "تصنيع البروتين بيحصل في rough endoplasmic reticulum ، وبعدين بيتحصل له modification في Golgi bodies وبيتعبى في secretory granules.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "بعد كده thyroglobulin بيخرج ويروح لل lumen عشان يتخزن في ال colloid.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "وفي نفس الوقت، follicular cells بتسحب iodide من الدم في capillaries القريبة من basal surface.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الخلية بتعدي iodide ده وتطلعه من apical surface لحد ما يوصل لل lumen.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "هناك بيحصل oxidation ل iodide يتحول ل iodine ، وبعدين iodination لل thyroglobulin جوه ال lumen.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الخطوة اللي بعد كده، follicular cells بتعمل phagocytosis لل iodinated thyroglobulin من ال lumen.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "وجوه الخلية، lysosomes بتهضم thyroglobulin ده عشان تطلع ال active hormones اللي هما T three و T four.",
-          "page": 3
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "وفي الآخر، T three و T four بيتعمل لهم transport بره follicular cells عشان يوصلوا للدم مباشرة.",
-          "page": 3
-        }
-      ],
-      "keyPoints": [
-        "Thyrocytes vary from squamous to columnar based on activity",
-        "EM shows features of intense protein synthesis and secretion",
-        "Hormone synthesis involves thyroglobulin production, iodide uptake, and iodination in the lumen",
-        "Hormones are released after lysosomal digestion of stored colloid"
-      ],
-      "questions": [
-        {
-          "question": "Where does iodination of thyroglobulin take place?",
-          "answer": "In the follicular lumen after iodide is oxidized to iodine.",
-          "page": 3
-        }
-      ],
-      "audio": {
-        "file": "L11-s03.mp3",
-        "sha": "27c4fe31c2e2",
-        "durationSeconds": 114.5,
-        "bytes": 916461
-      },
-      "blocks": []
-    },
-    {
-      "title": "Parafollicular Cells and Synthesis Diagram",
-      "pages": [
-        4
-      ],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "ركزوا معايا يا دكاترة عشان نفهم تفاصيل ال parafollicular cells كويس.",
-          "page": 4
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الخلية دي ليها اسم تاني مهم جدا وهو C cells.",
-          "page": 4
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "سؤال امتحان مهم جه منين أصل الخلايا دي تكوينيا؟",
-          "page": 4
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "المنشأ الجنيني بتاعها بيبقى من ال neural crest.",
-          "page": 4
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "إيه بقى الوظيفة الأساسية لل cells دي يا شباب؟",
-          "page": 4
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "بتصنع وتفرز ال peptide hormone اللي اسمه calcitonin.",
-          "page": 4
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "مكانها فين بالضبط جوه الغدة بالنسبة لل follicles ؟",
-          "page": 4
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "قاعدة في ال epithelium بين ال follicular cells وال basement membrane.",
-          "page": 4
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "ركزوا في النقطة دي، الجزء القمي أو ال apical بتاعها مش بيوصل أبدا لل follicular lumen.",
-          "page": 4
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "طيب لو بصينا عليها تحت الميكروسكوب مقارنة بال follicular cells العادية؟",
-          "page": 4
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "بنلاقي حجمها أكبر بكتير وبتصبغ بلون باهت أكتر.",
-          "page": 4
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "ولو دخلنا جوه السيتوبلازم هنلاقي إيه؟",
-          "page": 4
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "مليان small secretory granules مليانة بال calcitonin.",
-          "page": 4
-        }
-      ],
-      "keyPoints": [
-        "Diagram shows left side synthesis and right side reabsorption",
-        "Parafollicular cells derive from neural crest",
-        "C cells secrete calcitonin",
-        "Located between follicular cells and basement membrane, not reaching the lumen"
-      ],
-      "questions": [
-        {
-          "question": "What hormone do parafollicular cells secrete and what is its origin?",
-          "answer": "They secrete calcitonin and are derived from the neural crest.",
-          "page": 4
-        }
-      ],
-      "audio": {
-        "file": "L11-s04.mp3",
-        "sha": "f7e4a74aa8e0",
-        "durationSeconds": 54.8,
-        "bytes": 439341
-      },
-      "blocks": []
-    },
-    {
-      "title": "Comparison of Follicular and Parafollicular Cells",
-      "pages": [
-        5
-      ],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "ركزوا يا شباب عشان المقارنة بين نوعين الخلايا دي مهمة جدا في الامتحان.",
-          "page": 5
-        },
-        {
-          "speaker": "student",
-          "lang": "ar",
-          "text": "إيه هما يا دكتور النوعين اللي بنقارن بينهم؟",
-          "page": 5
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "عندنا follicular cells ودي بتمثل النسيج الأساسي، و para-follicular cells اللي بتكون متفرقة لوحدها.",
-          "page": 5
-        },
-        {
-          "speaker": "student",
-          "lang": "ar",
-          "text": "تمام، وبالنسبة للوظيفة وكل خلايا بتفرز إيه؟",
-          "page": 5
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "follicular cells بتطلع hormones اسمها T3 و T4.",
-          "page": 5
-        },
-        {
-          "speaker": "student",
-          "lang": "ar",
-          "text": "والتانية بتفرز إيه عشان الامتحان؟",
-          "page": 5
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "para-follicular cells بتفرز calcitonin وده وظيفته الأساسية إنه يقلل نسبة calcium في الدم.",
-          "page": 5
-        },
-        {
-          "speaker": "student",
-          "lang": "ar",
-          "text": "ممتاز، وإيه الفرق في مكانهم بالنسبة لل lumen ؟",
-          "page": 5
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "follicular cells بتوصل لل lumen ، لكن para-follicular cells مش بتوصل لل lumen خالص.",
-          "page": 5
-        },
-        {
-          "speaker": "student",
-          "lang": "ar",
-          "text": "وعشان الصبغة وشكلهم تحت المجهر؟",
-          "page": 5
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "follicular cells بيكون السيتوبلازم بتاعها basophilic ، وعن para-follicular cells فهي أكبر حجماً.",
-          "page": 5
-        },
-        {
-          "speaker": "student",
-          "lang": "ar",
-          "text": "وفي السيتوبلازم بتاع para-follicular cells فيه إيه مميز؟",
-          "page": 5
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "السيتوبلازم بتاعها بيكون lightly stained وبيحتوي على dense granules تظهر تحت الفحص.",
-          "page": 5
-        }
-      ],
-      "keyPoints": [
-        "Follicular cells secrete T3 and T4 and reach the lumen",
-        "Parafollicular cells secrete calcitonin and do not reach the lumen",
-        "Follicular cells are cuboidal/columnar/squamous with basophilic cytoplasm",
-        "Parafollicular cells are larger with lightly stained cytoplasm and dense granules"
-      ],
-      "questions": [
-        {
-          "question": "What is the primary function of calcitonin secreted by C cells?",
-          "answer": "It lowers blood calcium levels.",
-          "page": 5
-        }
-      ],
-      "audio": {
-        "file": "L11-s05.mp3",
-        "sha": "a1d4900aae23",
-        "durationSeconds": 58.0,
-        "bytes": 464685
-      },
-      "blocks": []
-    },
-    {
-      "title": "Parathyroid Glands",
-      "pages": [
-        6
-      ],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "ركزوا يا شباب في الغدد جار الدرقية، هل هي جزء من الغدة الدرقية عشان لازقين فيها؟ أبدًا، دول أربع غدد صغيرة ومنفصلة خالص وموجودين في الظهر ورا الدرقية.",
-          "page": 6
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "التركيب بقى إيه؟ كل غدة متغطية بكبسولة من connective tissue ، وجواها نوعين أساسيين من الخلايا، هما chief cells و oxyphil cells.",
-          "page": 6
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "نيجي بقى لسؤال الامتحان المهم، إيه مواصفات chief cells تحت الميكروسكوب؟ دي الخلايا الأساسية والأكتر جوه الغدة.",
-          "page": 6
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "شكلها polygonal صغيرة ومتصممة في شكل cords وبيفصل بينهم fenestrated capillaries عشان الدم يوصل كويس.",
-          "page": 6
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "تحت الصبغة بتلاقي عندهم round nuclei ، والسايتوبلازم بتاعهم pale وبيظهر فيه شوية secretory granules.",
-          "page": 6
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الجرانولز دي بتطلع إيه في الدم؟ بتفرز polypeptide hormone اسمه parathyroid hormone ، أو المعروف ب PTH أو parathormone.",
-          "page": 6
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "تعالوا بقى نطبق على الرسمة اللي قدامنا دي عشان OSCE ، فوق على الشمال رقم واحد بيشاور على thyroid tissue ، وتحته رقم اتنين connective tissue capsule.",
-          "page": 6
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "ورقم تلاتة هو مكان ال parathyroid gland نفسها، الناحية التانية بقى عندك رقم أربعة وخمسة بيشاوروا على thyroid follicles ومعاها colloid و follicular cells.",
-          "page": 6
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "ننزل تحت على اليمين، رقم ستة ده connective tissue trabeculae ، ورقم سبعة بيشاور على chief cells أو زي ما بنسميها principal cells.",
-          "page": 6
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "وآخر حاجة رقم ثمانية بيوريك blood vessel ، ورقم تسعة ال capillaries ، ورقم عشرة بوضوح هي ال oxyphil cells.",
-          "page": 6
-        }
-      ],
-      "keyPoints": [
-        "Parathyroid glands are four small glands on the posterior surface of the thyroid gland.",
-        "They contain chief cells and oxyphil cells.",
-        "Chief cells are the predominant cells and secrete parathormone."
-      ],
-      "questions": [
-        {
-          "question": "What is the primary function of chief cells?",
-          "answer": "They secrete parathyroid hormone.",
-          "page": 6
-        }
-      ],
-      "audio": {
-        "file": "L11-s06.mp3",
-        "sha": "ac4bac44efc3",
-        "durationSeconds": 87.4,
-        "bytes": 700269
-      },
-      "blocks": []
-    },
-    {
-      "title": "Oxyphil Cells and References",
-      "pages": [
-        7
-      ],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "ركز يا دكتور في البايولوجي بتاع oxyphil cells عشان بتيجي في الامتحانات.",
-          "page": 7
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "عددهم أقل بكتير مقارنة ب chief cells في parathyroid gland.",
-          "page": 7
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "سؤال امتحان مهم، بنشوفهم أكتر في الكبار في العمر.",
-          "page": 7
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "نيجي بقى للفرق في الميكروسكوب، حجمهم أكبر وبيبقوا موجودين في clusters.",
-          "page": 7
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "ليه السيتوبلازم بيبقى acidophilic قوي كده؟ عشان مليان mitochondria.",
-          "page": 7
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "هل بيفرزوا hormones ؟ لا، دول غالبا chief cells حصلها modification وفقدت القدرة دي.",
-          "page": 7
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "لحد دلوقتي وظيفتهم لسه unknown بالنسبة لنا.",
-          "page": 7
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "لو بصينا على الشريحة، في الناحية الشمال label a بتورينا low magnification.",
-          "page": 7
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "شايف parathyroid gland جنب thyroid follicle.",
-          "page": 7
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "أما في الناحية اليمين label a لا دي label b.",
-          "page": 7
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "دي high magnification وبتصبغ ب H and E stain.",
-          "page": 7
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "هناك هتشوف pale chief cells جنب darker oxyphil cells بوضوح.",
-          "page": 7
-        }
-      ],
-      "keyPoints": [
-        "Oxyphil cells are larger, less numerous, and increase with age.",
-        "They feature acidophilic cytoplasm packed with mitochondria.",
-        "Their function is currently unknown."
-      ],
-      "questions": [
-        {
-          "question": "Why do oxyphil cells show strong acidophilia?",
-          "answer": "Due to their high content of mitochondria.",
-          "page": 7
-        }
-      ],
-      "audio": {
-        "file": "L11-s07.mp3",
-        "sha": "4d7cb15a6db8",
-        "durationSeconds": 51.8,
-        "bytes": 415149
-      },
-      "blocks": []
-    },
-    {
-      "title": "Self Assessment",
-      "pages": [
-        8
-      ],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "السؤال الاول. فين يا جماعة بيحصل افراز وتعديل وتخزين وهضم للبروتين جوه خلايا الغدد الصماء؟",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الاختيار الاول اي، Parathyroid gland.",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الاختيار بي، Thyroid gland.",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الاختيار سي، Pituitary gland.",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الاختيار دي، Pineal gland.",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الاجابة الصح هي سي، والسبب حسب فهمنا للدرس ان الغدة النخامية هي المكان المناسب للعمليات دي.",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "السؤال التاني. ايه هي صفات خلايا Parafollicular cells بالظبط؟",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الاختيار اي، Highly acidophilic cells.",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الاختيار بي، Smaller than follicular cells.",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الاختيار سي، Of unknown function.",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الاختيار دي، Derived from the neural crest.",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الاجابة الصح هي دي، لان الشرح بيقول ان اصلها جاي من القمة العصبية.",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "السؤال التالت. الغدة الجار درقية Parathyroid gland متكونة من ايه؟",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الاختيار اي، Chief and C cells.",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الاختيار بي، Principal and oxyphil cells.",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الاختيار سي، Follicular and parafollicular cells.",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الاختيار دي، Chromophobes and chromophils.",
-          "page": 8
-        },
-        {
-          "speaker": "teacher",
-          "lang": "ar",
-          "text": "الاجابة الصح هي بي، بناء على تفاصيل الشرح اللي بتقول انها بتتكون من الخلايا الرئيسية والاوكسيفيل.",
-          "page": 8
-        }
-      ],
-      "keyPoints": [
-        "Thyroid gland stores protein extracellularly as colloid.",
-        "Parafollicular cells secrete calcitonin.",
-        "Parathyroid glands consist of chief and oxyphil cells."
-      ],
-      "questions": [
-        {
-          "question": "What cell types form the parathyroid gland?",
-          "answer": "Principal and oxyphil cells.",
-          "page": 8
-        }
-      ],
-      "audio": {
-        "file": "L11-s08.mp3",
-        "sha": "760301901e56",
-        "durationSeconds": 79.6,
-        "bytes": 637485
-      },
-      "blocks": []
-    }
-  ],
-  "terms": [
-    {
-      "en": "calcitonin",
-      "ar": "هرمون الكالسيتونين",
-      "simpleDefinition": "A hormone produced by C cells that lowers blood calcium.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "colloid",
-      "ar": "الغرواني",
-      "simpleDefinition": "The gel-like material inside thyroid follicles storing hormone precursors.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "isthmus",
-      "ar": "البرزخ",
-      "simpleDefinition": "The narrow tissue bridge connecting the two thyroid lobes.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "microvilli",
-      "ar": "الزغيبات القمية",
-      "simpleDefinition": "Small cell surface projections increasing absorption area.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "mitochondria",
-      "ar": "الميتوكوندريا",
-      "simpleDefinition": "Cellular organelles that generate chemical energy.",
-      "confidence": "high",
-      "page": 7
-    },
-    {
-      "en": "parathyroid glands",
-      "ar": "الغدد جار الدرقية",
-      "simpleDefinition": "Four small endocrine glands situated behind the thyroid gland.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "thyrocytes",
-      "ar": "الخلايا الدرقية",
-      "simpleDefinition": "The main epithelial cells forming the thyroid follicles.",
-      "confidence": "high",
-      "page": 3
-    }
-  ],
-  "warnings": [],
-  "synthesis": {
-    "overview": "This lecture covers the micro-anatomy and histology of the thyroid and parathyroid glands. It details the thyroid's architecture, including lobes, the isthmus, lobules, and colloid-filled follicles lined by thyrocytes. It contrasts follicular cells (secreting T3/T4) with neural crest-derived parafollicular C cells (secreting calcitonin). Finally, it examines the four parathyroid glands, their connective tissue capsules, and their cellular components: chief cells, which secrete parathormone, and oxyphil cells, which are rich in mitochondria.",
-    "mindMap": "- Thyroid Gland Structure\n  - Lobes united by isthmus\n  - Fibrous capsule and septa forming lobules\n  - Thyroid follicles with acidophilic colloid\n  - Colloid composed of thyroglobulin\n- Thyroid Cell Types\n  - Follicular Cells (Thyrocytes)\n    - Squamous to low columnar depending on activity\n    - Apical microvilli and RER for protein synthesis\n    - Synthesize T3 and T4 via iodination and lysosomal digestion\n  - Parafollicular Cells (C Cells)\n    - Neural crest derived\n    - Located between follicular cells and basement membrane\n    - Secrete calcitonin to lower blood calcium\n- Parathyroid Glands\n  - Four small glands on posterior thyroid\n  - Chief Cells\n    - Predominant, polygonal, pale-staining\n    - Secrete parathyroid hormone (PTH)\n  - Oxyphil Cells\n    - Larger, less numerous, increase with age\n    - Acidophilic cytoplasm due to abundant mitochondria\n    - Unknown exact function",
-    "glossary": [
-      {
-        "en": "calcitonin",
-        "ar": "هرمون الكالسيتونين",
-        "simpleDefinition": "A hormone produced by C cells that lowers blood calcium.",
-        "confidence": "high",
-        "pages": [
-          4,
-          5,
-          8
-        ]
-      },
-      {
-        "en": "colloid",
-        "ar": "الغرواني",
-        "simpleDefinition": "The gel-like material inside thyroid follicles storing hormone precursors.",
-        "confidence": "high",
-        "pages": [
-          2,
-          6,
-          8
-        ]
-      },
-      {
-        "en": "isthmus",
-        "ar": "البرزخ",
-        "simpleDefinition": "The narrow tissue bridge connecting the two thyroid lobes.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "microvilli",
-        "ar": "الزغيبات القمية",
-        "simpleDefinition": "Small cell surface projections increasing absorption area.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "mitochondria",
-        "ar": "الميتوكوندريا",
-        "simpleDefinition": "Cellular organelles that generate chemical energy.",
-        "confidence": "high",
-        "pages": [
-          7
-        ]
-      },
-      {
-        "en": "parathyroid glands",
-        "ar": "الغدد جار الدرقية",
-        "simpleDefinition": "Four small endocrine glands situated behind the thyroid gland.",
-        "confidence": "high",
-        "pages": [
-          1,
-          6,
-          7
-        ]
-      },
-      {
-        "en": "thyrocytes",
-        "ar": "الخلايا الدرقية",
-        "simpleDefinition": "The main epithelial cells forming the thyroid follicles.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      }
-    ],
-    "flashcards": [
-      {
-        "front": "What connects the two lobes of the thyroid gland?",
-        "back": "The isthmus.",
-        "page": 2
-      },
-      {
-        "front": "What is the major constituent of the thyroid colloid?",
-        "back": "Thyroglobulin.",
-        "page": 2
-      },
-      {
-        "front": "What determines the shape of thyroid follicular cells?",
-        "back": "The activity level of the gland (ranging from squamous to low columnar).",
-        "page": 3
-      },
-      {
-        "front": "Where does the iodination of thyroglobulin take place?",
-        "back": "In the follicular lumen after iodide is oxidized to iodine.",
-        "page": 3
-      },
-      {
-        "front": "How are active T3 and T4 released from the colloid?",
-        "back": "By phagocytosis of iodinated thyroglobulin followed by lysosomal digestion.",
-        "page": 3
-      },
-      {
-        "front": "What is the embryological origin of parafollicular cells?",
-        "back": "Neural crest.",
-        "page": 4
-      },
-      {
-        "front": "Do parafollicular cells reach the follicular lumen?",
-        "back": "No, they lie between the follicular cells and the basement membrane.",
-        "page": 4
-      },
-      {
-        "front": "What hormone do parafollicular cells secrete?",
-        "back": "Calcitonin.",
-        "page": 4
-      },
-      {
-        "front": "What is the main physiological effect of calcitonin?",
-        "back": "It lowers blood calcium levels.",
-        "page": 5
-      },
-      {
-        "front": "Where are the parathyroid glands anatomically located?",
-        "back": "On the posterior aspect of the thyroid gland.",
-        "page": 6
-      },
-      {
-        "front": "What are the two main cell populations in the parathyroid gland?",
-        "back": "Chief cells and oxyphil cells.",
-        "page": 6
-      },
-      {
-        "front": "What hormone do chief cells secrete?",
-        "back": "Parathyroid hormone (parathormone or PTH).",
-        "page": 6
-      },
-      {
-        "front": "Why do oxyphil cells exhibit strong acidophilia?",
-        "back": "Due to their high content of mitochondria.",
-        "page": 7
-      },
-      {
-        "front": "How do oxyphil cell populations change with age?",
-        "back": "They become more frequently observed in older individuals.",
-        "page": 7
-      },
-      {
-        "front": "What is the primary feature that distinguishes the thyroid gland storage mechanism?",
-        "back": "Unique extracellular storage of protein as colloid.",
-        "page": 8
-      }
-    ],
-    "mcqs": [
-      {
-        "question": "A researcher is analyzing the ultrastructure of a thyrocyte. Which of the following features is most indicative of active thyroid hormone synthesis?",
-        "options": [
-          "Abundant rough endoplasmic reticulum and apical microvilli",
-          "Sparse smooth endoplasmic reticulum and dense lipid droplets",
-          "Large intracellular glycogen stores and few mitochondria",
-          "A prominent keratinized cell membrane layer"
-        ],
-        "correctIndex": 0,
-        "explanation": "Thyrocytes are active protein-synthesizing cells characterized by an abundant rough endoplasmic reticulum, well-developed Golgi bodies, and apical microvilli.",
-        "page": 3
-      },
-      {
-        "question": "During a histological examination of the thyroid gland, a cell is identified located between the follicular cells and the basement membrane, without reaching the lumen. What is its likely secretion?",
-        "options": [
-          "Thyroglobulin",
-          "Calcitonin",
-          "Parathyroid hormone",
-          "Thyroxine (T4)"
-        ],
-        "correctIndex": 1,
-        "explanation": "Parafollicular (C) cells lie between follicular cells and the basement membrane, do not reach the lumen, and secrete calcitonin.",
-        "page": 4
-      },
-      {
-        "question": "What is the functional role of the colloid found within the thyroid follicles?",
-        "options": [
-          "To provide lubrication for glandular movement",
-          "To store protein precursors extracellularly as thyroglobulin",
-          "To act as a physical cushion against blood vessel expansion",
-          "To supply direct lymphatic drainage to the lobes"
-        ],
-        "correctIndex": 1,
-        "explanation": "The thyroid follicles hold an acidophilic colloid whose major constituent is thyroglobulin, serving as an extracellular storage form for hormone precursors.",
-        "page": 2
-      },
-      {
-        "question": "A tissue section of the parathyroid gland shows clusters of large cells with strongly acidophilic cytoplasm. What organelle is primarily responsible for this staining characteristic?",
-        "options": [
-          "Ribosomes",
-          "Lysosomes",
-          "Mitochondria",
-          "Golgi apparatus"
-        ],
-        "correctIndex": 2,
-        "explanation": "Oxyphil cells contain a high number of mitochondria, which give their cytoplasm a very strong acidophilic appearance.",
-        "page": 7
-      },
-      {
-        "question": "Which of the following cell types is the predominant cell population in the parathyroid glands?",
-        "options": [
-          "Parafollicular cells",
-          "Chief cells",
-          "Oxyphil cells",
-          "Thyrocytes"
-        ],
-        "correctIndex": 1,
-        "explanation": "Chief cells (or principal cells) are the predominant cell population in the parathyroid glands.",
-        "page": 6
-      },
-      {
-        "question": "What is the developmental origin of the cells responsible for calcitonin production in the thyroid area?",
-        "options": [
-          "Endoderm lining",
-          "Mesoderm",
-          "Neural crest",
-          "Surface ectoderm"
-        ],
-        "correctIndex": 2,
-        "explanation": "Parafollicular cells are derived from the neural crest.",
-        "page": 4
-      },
-      {
-        "question": "A patient has a pathology affecting the lysosomal enzymes inside thyroid follicular cells. Which step of thyroid hormone production will be directly impaired?",
-        "options": [
-          "Oxidation of iodide to iodine in the lumen",
-          "Synthesis of thyroglobulin in the rough endoplasmic reticulum",
-          "Digestion of reabsorbed colloid to free T3 and T4",
-          "Uptake of iodide from blood capillaries"
-        ],
-        "correctIndex": 2,
-        "explanation": "Follicular cells engulf iodinated thyroglobulin and digest it with lysosomal enzymes to free T3 and T4.",
-        "page": 3
-      },
-      {
-        "question": "How are the chief cells of the parathyroid gland typically arranged microscopically?",
-        "options": [
-          "In spherical follicles surrounding a fluid lumen",
-          "In cords separated by fenestrated capillaries",
-          "As isolated single cells scattered in loose connective tissue",
-          "In long branching ducts leading to the exterior"
-        ],
-        "correctIndex": 1,
-        "explanation": "Chief cells are small polygonal cells arranged into cords separated by fenestrated capillaries.",
-        "page": 6
-      },
-      {
-        "question": "Which histological feature clearly differentiates follicular cells from parafollicular cells?",
-        "options": [
-          "Follicular cells never have basophilic cytoplasm",
-          "Parafollicular cells reach the follicular lumen",
-          "Follicular cells reach the lumen and have basophilic cytoplasm",
-          "Parafollicular cells are smaller than follicular cells"
-        ],
-        "correctIndex": 2,
-        "explanation": "Follicular cells reach the lumen and have basophilic cytoplasm, whereas parafollicular cells do not reach the lumen and are larger with lightly stained cytoplasm.",
-        "page": 5
-      },
-      {
-        "question": "What happens to the architectural shape of thyrocytes when the thyroid gland becomes highly active?",
-        "options": [
-          "They change from squamous or cuboidal to low columnar",
-          "They transform into oxyphil cells",
-          "They lose their microvilli completely",
-          "They detach and enter the follicular lumen"
-        ],
-        "correctIndex": 0,
-        "explanation": "Thyrocytes change their shape from squamous to low columnar depending on how active the gland is.",
-        "page": 3
-      }
-    ],
-    "clinicalCase": {
-      "stem": "A 58-year-old female undergoes a total thyroidectomy due to a multinodular goiter. During the surgical procedure, the surgeon takes care to preserve the four small endocrine glands attached to the posterior aspect of her thyroid. Histopathological analysis of these preserved posterior glands reveals a population of small polygonal cells arranged in cords, alongside clusters of larger cells packed with numerous mitochondria and showing strong acidophilia.",
-      "questions": [
-        {
-          "question": "What are the four small glands preserved on the posterior aspect of the thyroid called, and what are the two cell types described in the histopathology report?",
-          "answer": "They are the parathyroid glands. The two cell types described are chief (principal) cells and oxyphil cells."
-        },
-        {
-          "question": "What is the main hormone secreted by the predominant cell population of these glands, and what are the structural features of these cells?",
-          "answer": "They secrete parathyroid hormone (parathormone or PTH). They are small polygonal cells arranged into cords separated by fenestrated capillaries, featuring round nuclei and pale-staining cytoplasm containing few secretory granules."
-        }
-      ],
-      "pages": [
-        6,
-        7
-      ],
-      "label": "AI-generated practice case"
-    }
-  },
-  "coverage": {
-    "pages": [
-      {
-        "page": 1,
-        "status": "explained",
-        "sectionTitles": [
-          "Introduction and Objectives"
-        ]
-      },
-      {
-        "page": 2,
-        "status": "explained",
-        "sectionTitles": [
-          "Thyroid Gland General Architecture"
-        ]
-      },
-      {
-        "page": 3,
-        "status": "explained",
-        "sectionTitles": [
-          "Thyroid Follicular Cells Structure and Function"
-        ]
-      },
-      {
-        "page": 4,
-        "status": "explained",
-        "sectionTitles": [
-          "Parafollicular Cells and Synthesis Diagram"
-        ]
-      },
-      {
-        "page": 5,
-        "status": "explained",
-        "sectionTitles": [
-          "Comparison of Follicular and Parafollicular Cells"
-        ]
-      },
-      {
-        "page": 6,
-        "status": "explained",
-        "sectionTitles": [
-          "Parathyroid Glands"
-        ]
-      },
-      {
-        "page": 7,
-        "status": "explained",
-        "sectionTitles": [
-          "Oxyphil Cells and References"
-        ]
-      },
-      {
-        "page": 8,
-        "status": "explained",
-        "sectionTitles": [
-          "Self Assessment"
-        ]
-      }
-    ],
-    "explained": 8,
-    "warned": 0,
-    "missing": 0,
-    "clampedPages": 0,
-    "figureCheck": {
-      "checked": 0,
-      "missingLabels": []
-    },
-    "arabicGloss": {
-      "turns": 100,
-      "glossedTurns": 67,
-      "inBand": true,
-      "arabicSecondsShare": 0.739
-    }
+  "finishedAt": "2026-12-27T19:40:16.401Z",
+  "requests": 4,
+  "usage": {
+   "inputTokens": 14389,
+   "outputTokens": 7819,
+   "thoughtTokens": 0
   }
+ },
+ "sections": [
+  {
+   "title": "Introduction and Objectives",
+   "pages": [
+    1
+   ],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أهلاً يا دكاترة في محاضرة الهستولوجي الحادية عشرة عن الغدة الدرقية والغدد جار الدرقية.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "النهارده هنركز تماماً في أول جزء على thyroid follicles وتفاصيلها الدقيقة.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "سؤال مهم للامتحان، لازم نعرف التركيب المجهري لل thyroid follicles كويس جداً.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وتاني هدف معانا إننا نعد ونذكر كل أنواع الخلايا الموجودة جوه thyroid follicles دي.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وعشان نفهم الميكانيزم، الخلايا دي بتفرز هرمونات بتخزن جوه في صورة معينة لازم نميزها.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بعد ما نخلص الدرقية، هنبص على الغدة التانية اللي معانا النهاردة.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "هدفنا التالت والأخير هو إننا نتعرف على التركيب المجهري وخلايا parathyroid gland بالتفصيل.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ركزوا كويس عشان الأسئلة بتيجي مقارنة واضحة بين الخلايا هنا وهناك في الامتحان.",
+     "page": 1
+    }
+   ],
+   "keyPoints": [
+    "Histology of thyroid and parathyroid glands",
+    "Microscopic structure of thyroid follicles",
+    "Cell types in thyroid and parathyroid glands"
+   ],
+   "questions": [
+    {
+     "question": "What are the main topics of this lecture?",
+     "answer": "Thyroid gland structure, thyroid follicle cells, and parathyroid gland histology.",
+     "page": 1
+    }
+   ],
+   "audio": {
+    "file": "L11-s01.mp3",
+    "sha": "545d47031917",
+    "durationSeconds": 49.0,
+    "bytes": 392685
+   },
+   "blocks": []
+  },
+  {
+   "title": "Thyroid Gland General Architecture",
+   "pages": [
+    2
+   ],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ركزوا يا شباب، الغدة الدرقية بتتكون من كام فص؟ فصين، وبيربط بينهم حاجة اسمها isthmus.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "سؤال امتحان مهم، إيه اللي بيغلف الغدة من بره؟ fibrous capsule.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الكبسولة دي بتطلع فواصل جوا الغدة اسمها septa ، تقسمها ل lobules.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "جوة الفصوص دي بقى، الهيستولوجي بيبان مليان كور دائرية اسمها thyroid follicles.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "follicles دي جواها مادة جيلاتينية بتشد الصبغة الحامضية، اسمها colloid.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ليه colloid ده مهم أوي كإكلينيكال؟ عشان مليان glycoprotein اسمه thyroglobulin.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "المادة دي هي precursor الأساسي اللي بنصنع منه thyroid hormones بعد كده.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لو جابلك صبغة H and E في الامتحان وقال لك الأسهم بتشاور على إيه؟",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الأسهم بتشاور على follicular cells اللي مبطنة الفوليكل من جوه.",
+     "page": 2
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفيه كمان capillary ماشي في sparse connective tissue اللي موجود بينهم.",
+     "page": 2
+    }
+   ],
+   "keyPoints": [
+    "Two lobes united by an isthmus",
+    "Fibrous capsule and septa forming lobules",
+    "Thyroid follicles filled with acidophilic colloid",
+    "Colloid contains thyroglobulin"
+   ],
+   "questions": [
+    {
+     "question": "What is the main substance inside the follicular lumen?",
+     "answer": "Gelatinous acidophilic colloid, mainly composed of thyroglobulin.",
+     "page": 2
+    }
+   ],
+   "audio": {
+    "file": "L11-s02.mp3",
+    "sha": "184b3f75af19",
+    "durationSeconds": 54.0,
+    "bytes": 433005
+   },
+   "blocks": []
+  },
+  {
+   "title": "Thyroid Follicular Cells Structure and Function",
+   "pages": [
+    3
+   ],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "تعالوا نتكلم عن follicular cells اللي بنسميها thyrocytes ، ودي الخلايا الأساسية اللي بتعمل إبثيليوم يغطي thyroid follicles.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لو بصينا بال light microscope ، هنلاقي الخلايا دي cuboidal وعنده round central nuclei و basophilic cytoplasm.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ركز بقى في الحتة دي عشان الامتحان، شكل الخلايا مش ثابت، بيتحول من squamous لو low columnar حسب نشاط الغدة.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بال electron microscope ، بنلاقي العضيات بتدل إن في active protein synthesis وسكريشن و phagocytosis كمان.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "علشان الشغل ده كله، هنلاقي abundant rough endoplasmic reticulum و well-developed Golgi bodies و secretory granules.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وزود عليهم كمان numerous lysosomes و apical microvilli علشان تكتمل صورة الخلية النشطة.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "نيجي بقى للمهم، ازاي الخلية بتصنع hormones اللي هما T three و T four بطريقة مميزة؟",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أول خطوة، الخلية بتصنع glycoprotein اللي هو thyroglobulin من amino acid اللي اسمه tyrosine.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "تصنيع البروتين بيحصل في rough endoplasmic reticulum ، وبعدين بيتحصل له modification في Golgi bodies وبيتعبى في secretory granules.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بعد كده thyroglobulin بيخرج ويروح لل lumen عشان يتخزن في colloid.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفي نفس الوقت، follicular cells بتسحب iodide من الدم في capillaries القريبة من basal surface.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الخلية بتعدي iodide ده وتطلعه من apical surface لحد ما يوصل لل lumen.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "هناك بيحصل oxidation ل iodide يتحول ل iodine ، وبعدين iodination لل thyroglobulin جوه lumen.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الخطوة اللي بعد كده، follicular cells بتعمل phagocytosis لل iodinated thyroglobulin من lumen.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وجوه الخلية، lysosomes بتهضم thyroglobulin ده عشان تطلع active hormones اللي هما T three و T four.",
+     "page": 3
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وفي الآخر، T three و T four بيتعمل لهم transport بره follicular cells عشان يوصلوا للدم مباشرة.",
+     "page": 3
+    }
+   ],
+   "keyPoints": [
+    "Thyrocytes vary from squamous to columnar based on activity",
+    "EM shows features of intense protein synthesis and secretion",
+    "Hormone synthesis involves thyroglobulin production, iodide uptake, and iodination in the lumen",
+    "Hormones are released after lysosomal digestion of stored colloid"
+   ],
+   "questions": [
+    {
+     "question": "Where does iodination of thyroglobulin take place?",
+     "answer": "In the follicular lumen after iodide is oxidized to iodine.",
+     "page": 3
+    }
+   ],
+   "audio": {
+    "file": "L11-s03.mp3",
+    "sha": "27c4fe31c2e2",
+    "durationSeconds": 114.5,
+    "bytes": 916461
+   },
+   "blocks": []
+  },
+  {
+   "title": "Parafollicular Cells and Synthesis Diagram",
+   "pages": [
+    4
+   ],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ركزوا معايا يا دكاترة عشان نفهم تفاصيل parafollicular cells كويس.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الخلية دي ليها اسم تاني مهم جدا وهو C cells.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "سؤال امتحان مهم جه منين أصل الخلايا دي تكوينيا؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "المنشأ الجنيني بتاعها بيبقى من neural crest.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "إيه بقى الوظيفة الأساسية لل cells دي يا شباب؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بتصنع وتفرز peptide hormone اللي اسمه calcitonin.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "مكانها فين بالضبط جوه الغدة بالنسبة لل follicles ؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "قاعدة في epithelium بين follicular cells و basement membrane.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ركزوا في النقطة دي، الجزء القمي أو apical بتاعها مش بيوصل أبدا لل follicular lumen.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "طيب لو بصينا عليها تحت الميكروسكوب مقارنة بال follicular cells العادية؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "بنلاقي حجمها أكبر بكتير وبتصبغ بلون باهت أكتر.",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ولو دخلنا جوه السيتوبلازم هنلاقي إيه؟",
+     "page": 4
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "مليان small secretory granules مليانة بال calcitonin.",
+     "page": 4
+    }
+   ],
+   "keyPoints": [
+    "Diagram shows left side synthesis and right side reabsorption",
+    "Parafollicular cells derive from neural crest",
+    "C cells secrete calcitonin",
+    "Located between follicular cells and basement membrane, not reaching the lumen"
+   ],
+   "questions": [
+    {
+     "question": "What hormone do parafollicular cells secrete and what is its origin?",
+     "answer": "They secrete calcitonin and are derived from the neural crest.",
+     "page": 4
+    }
+   ],
+   "audio": {
+    "file": "L11-s04.mp3",
+    "sha": "f7e4a74aa8e0",
+    "durationSeconds": 54.8,
+    "bytes": 439341
+   },
+   "blocks": []
+  },
+  {
+   "title": "Comparison of Follicular and Parafollicular Cells",
+   "pages": [
+    5
+   ],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ركزوا يا شباب عشان المقارنة بين نوعين الخلايا دي مهمة جدا في الامتحان.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "إيه هما يا دكتور النوعين اللي بنقارن بينهم؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "عندنا follicular cells ودي بتمثل النسيج الأساسي، و para-follicular cells اللي بتكون متفرقة لوحدها.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "تمام، وبالنسبة للوظيفة وكل خلايا بتفرز إيه؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "follicular cells بتطلع hormones اسمها T3 و T4.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والتانية بتفرز إيه عشان الامتحان؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "para-follicular cells بتفرز calcitonin وده وظيفته الأساسية إنه يقلل نسبة calcium في الدم.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "ممتاز، وإيه الفرق في مكانهم بالنسبة لل lumen ؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "follicular cells بتوصل لل lumen ، لكن para-follicular cells مش بتوصل لل lumen خالص.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وعشان الصبغة وشكلهم تحت المجهر؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "follicular cells بيكون السيتوبلازم بتاعها basophilic ، وعن para-follicular cells فهي أكبر حجماً.",
+     "page": 5
+    },
+    {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وفي السيتوبلازم بتاع para-follicular cells فيه إيه مميز؟",
+     "page": 5
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "السيتوبلازم بتاعها بيكون lightly stained وبيحتوي على dense granules تظهر تحت الفحص.",
+     "page": 5
+    }
+   ],
+   "keyPoints": [
+    "Follicular cells secrete T3 and T4 and reach the lumen",
+    "Parafollicular cells secrete calcitonin and do not reach the lumen",
+    "Follicular cells are cuboidal/columnar/squamous with basophilic cytoplasm",
+    "Parafollicular cells are larger with lightly stained cytoplasm and dense granules"
+   ],
+   "questions": [
+    {
+     "question": "What is the primary function of calcitonin secreted by C cells?",
+     "answer": "It lowers blood calcium levels.",
+     "page": 5
+    }
+   ],
+   "audio": {
+    "file": "L11-s05.mp3",
+    "sha": "a1d4900aae23",
+    "durationSeconds": 58.0,
+    "bytes": 464685
+   },
+   "blocks": []
+  },
+  {
+   "title": "Parathyroid Glands",
+   "pages": [
+    6
+   ],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ركزوا يا شباب في الغدد جار الدرقية، هل هي جزء من الغدة الدرقية عشان لازقين فيها؟ أبدًا، دول أربع غدد صغيرة ومنفصلة خالص وموجودين في الظهر ورا الدرقية.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "التركيب بقى إيه؟ كل غدة متغطية بكبسولة من connective tissue ، وجواها نوعين أساسيين من الخلايا، هما chief cells و oxyphil cells.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "نيجي بقى لسؤال الامتحان المهم، إيه مواصفات chief cells تحت الميكروسكوب؟ دي الخلايا الأساسية والأكتر جوه الغدة.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "شكلها polygonal صغيرة ومتصممة في شكل cords وبيفصل بينهم fenestrated capillaries عشان الدم يوصل كويس.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "تحت الصبغة بتلاقي عندهم round nuclei ، والسايتوبلازم بتاعهم pale وبيظهر فيه شوية secretory granules.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الجرانولز دي بتطلع إيه في الدم؟ بتفرز polypeptide hormone اسمه parathyroid hormone ، أو المعروف ب PTH أو parathormone.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "تعالوا بقى نطبق على الرسمة اللي قدامنا دي عشان OSCE ، فوق على الشمال رقم واحد بيشاور على thyroid tissue ، وتحته رقم اتنين connective tissue capsule.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ورقم تلاتة هو مكان parathyroid gland نفسها، الناحية التانية بقى عندك رقم أربعة وخمسة بيشاوروا على thyroid follicles ومعاها colloid و follicular cells.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ننزل تحت على اليمين، رقم ستة ده connective tissue trabeculae ، ورقم سبعة بيشاور على chief cells أو زي ما بنسميها principal cells.",
+     "page": 6
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وآخر حاجة رقم ثمانية بيوريك blood vessel ، ورقم تسعة capillaries ، ورقم عشرة بوضوح هي oxyphil cells.",
+     "page": 6
+    }
+   ],
+   "keyPoints": [
+    "Parathyroid glands are four small glands on the posterior surface of the thyroid gland.",
+    "They contain chief cells and oxyphil cells.",
+    "Chief cells are the predominant cells and secrete parathormone."
+   ],
+   "questions": [
+    {
+     "question": "What is the primary function of chief cells?",
+     "answer": "They secrete parathyroid hormone.",
+     "page": 6
+    }
+   ],
+   "audio": {
+    "file": "L11-s06.mp3",
+    "sha": "ac4bac44efc3",
+    "durationSeconds": 87.4,
+    "bytes": 700269
+   },
+   "blocks": []
+  },
+  {
+   "title": "Oxyphil Cells and References",
+   "pages": [
+    7
+   ],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ركز يا دكتور في البايولوجي بتاع oxyphil cells عشان بتيجي في الامتحانات.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "عددهم أقل بكتير مقارنة ب chief cells في parathyroid gland.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "سؤال امتحان مهم، بنشوفهم أكتر في الكبار في العمر.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "نيجي بقى للفرق في الميكروسكوب، حجمهم أكبر وبيبقوا موجودين في clusters.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "ليه السيتوبلازم بيبقى acidophilic قوي كده؟ عشان مليان mitochondria.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "هل بيفرزوا hormones ؟ لا، دول غالبا chief cells حصلها modification وفقدت القدرة دي.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لحد دلوقتي وظيفتهم لسه unknown بالنسبة لنا.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "لو بصينا على الشريحة، في الناحية الشمال label a بتورينا low magnification.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "شايف parathyroid gland جنب thyroid follicle.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "أما في الناحية اليمين label a لا دي label b.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "دي high magnification وبتصبغ ب H and E stain.",
+     "page": 7
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "هناك هتشوف pale chief cells جنب darker oxyphil cells بوضوح.",
+     "page": 7
+    }
+   ],
+   "keyPoints": [
+    "Oxyphil cells are larger, less numerous, and increase with age.",
+    "They feature acidophilic cytoplasm packed with mitochondria.",
+    "Their function is currently unknown."
+   ],
+   "questions": [
+    {
+     "question": "Why do oxyphil cells show strong acidophilia?",
+     "answer": "Due to their high content of mitochondria.",
+     "page": 7
+    }
+   ],
+   "audio": {
+    "file": "L11-s07.mp3",
+    "sha": "4d7cb15a6db8",
+    "durationSeconds": 51.8,
+    "bytes": 415149
+   },
+   "blocks": []
+  },
+  {
+   "title": "Self Assessment",
+   "pages": [
+    8
+   ],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "السؤال الاول. فين يا جماعة بيحصل افراز وتعديل وتخزين وهضم للبروتين جوه خلايا الغدد الصماء؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاختيار الاول اي، Parathyroid gland.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاختيار بي، Thyroid gland.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاختيار سي، Pituitary gland.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاختيار دي، Pineal gland.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاجابة الصح هي سي، والسبب حسب فهمنا للدرس ان الغدة النخامية هي المكان المناسب للعمليات دي.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "السؤال التاني. ايه هي صفات خلايا Parafollicular cells بالظبط؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاختيار اي، Highly acidophilic cells.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاختيار بي، Smaller than follicular cells.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاختيار سي، Of unknown function.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاختيار دي، Derived from the neural crest.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاجابة الصح هي دي، لان الشرح بيقول ان اصلها جاي من القمة العصبية.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "السؤال التالت. الغدة الجار درقية Parathyroid gland متكونة من ايه؟",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاختيار اي، Chief and C cells.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاختيار بي، Principal and oxyphil cells.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاختيار سي، Follicular and parafollicular cells.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاختيار دي، Chromophobes and chromophils.",
+     "page": 8
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "الاجابة الصح هي بي، بناء على تفاصيل الشرح اللي بتقول انها بتتكون من الخلايا الرئيسية والاوكسيفيل.",
+     "page": 8
+    }
+   ],
+   "keyPoints": [
+    "Thyroid gland stores protein extracellularly as colloid.",
+    "Parafollicular cells secrete calcitonin.",
+    "Parathyroid glands consist of chief and oxyphil cells."
+   ],
+   "questions": [
+    {
+     "question": "What cell types form the parathyroid gland?",
+     "answer": "Principal and oxyphil cells.",
+     "page": 8
+    }
+   ],
+   "audio": {
+    "file": "L11-s08.mp3",
+    "sha": "760301901e56",
+    "durationSeconds": 79.6,
+    "bytes": 637485
+   },
+   "blocks": []
+  }
+ ],
+ "terms": [
+  {
+   "en": "calcitonin",
+   "ar": "هرمون الكالسيتونين",
+   "simpleDefinition": "A hormone produced by C cells that lowers blood calcium.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "colloid",
+   "ar": "الغرواني",
+   "simpleDefinition": "The gel-like material inside thyroid follicles storing hormone precursors.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "isthmus",
+   "ar": "البرزخ",
+   "simpleDefinition": "The narrow tissue bridge connecting the two thyroid lobes.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "microvilli",
+   "ar": "الزغيبات القمية",
+   "simpleDefinition": "Small cell surface projections increasing absorption area.",
+   "confidence": "high",
+   "page": 3
+  },
+  {
+   "en": "mitochondria",
+   "ar": "الميتوكوندريا",
+   "simpleDefinition": "Cellular organelles that generate chemical energy.",
+   "confidence": "high",
+   "page": 7
+  },
+  {
+   "en": "parathyroid glands",
+   "ar": "الغدد جار الدرقية",
+   "simpleDefinition": "Four small endocrine glands situated behind the thyroid gland.",
+   "confidence": "high",
+   "page": 6
+  },
+  {
+   "en": "thyrocytes",
+   "ar": "الخلايا الدرقية",
+   "simpleDefinition": "The main epithelial cells forming the thyroid follicles.",
+   "confidence": "high",
+   "page": 3
+  }
+ ],
+ "warnings": [],
+ "synthesis": {
+  "overview": "This lecture covers the micro-anatomy and histology of the thyroid and parathyroid glands. It details the thyroid's architecture, including lobes, the isthmus, lobules, and colloid-filled follicles lined by thyrocytes. It contrasts follicular cells (secreting T3/T4) with neural crest-derived parafollicular C cells (secreting calcitonin). Finally, it examines the four parathyroid glands, their connective tissue capsules, and their cellular components: chief cells, which secrete parathormone, and oxyphil cells, which are rich in mitochondria.",
+  "mindMap": "- Thyroid Gland Structure\n  - Lobes united by isthmus\n  - Fibrous capsule and septa forming lobules\n  - Thyroid follicles with acidophilic colloid\n  - Colloid composed of thyroglobulin\n- Thyroid Cell Types\n  - Follicular Cells (Thyrocytes)\n    - Squamous to low columnar depending on activity\n    - Apical microvilli and RER for protein synthesis\n    - Synthesize T3 and T4 via iodination and lysosomal digestion\n  - Parafollicular Cells (C Cells)\n    - Neural crest derived\n    - Located between follicular cells and basement membrane\n    - Secrete calcitonin to lower blood calcium\n- Parathyroid Glands\n  - Four small glands on posterior thyroid\n  - Chief Cells\n    - Predominant, polygonal, pale-staining\n    - Secrete parathyroid hormone (PTH)\n  - Oxyphil Cells\n    - Larger, less numerous, increase with age\n    - Acidophilic cytoplasm due to abundant mitochondria\n    - Unknown exact function",
+  "glossary": [
+   {
+    "en": "calcitonin",
+    "ar": "هرمون الكالسيتونين",
+    "simpleDefinition": "A hormone produced by C cells that lowers blood calcium.",
+    "confidence": "high",
+    "pages": [
+     4,
+     5,
+     8
+    ]
+   },
+   {
+    "en": "colloid",
+    "ar": "الغرواني",
+    "simpleDefinition": "The gel-like material inside thyroid follicles storing hormone precursors.",
+    "confidence": "high",
+    "pages": [
+     2,
+     6,
+     8
+    ]
+   },
+   {
+    "en": "isthmus",
+    "ar": "البرزخ",
+    "simpleDefinition": "The narrow tissue bridge connecting the two thyroid lobes.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "microvilli",
+    "ar": "الزغيبات القمية",
+    "simpleDefinition": "Small cell surface projections increasing absorption area.",
+    "confidence": "high",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "en": "mitochondria",
+    "ar": "الميتوكوندريا",
+    "simpleDefinition": "Cellular organelles that generate chemical energy.",
+    "confidence": "high",
+    "pages": [
+     7
+    ]
+   },
+   {
+    "en": "parathyroid glands",
+    "ar": "الغدد جار الدرقية",
+    "simpleDefinition": "Four small endocrine glands situated behind the thyroid gland.",
+    "confidence": "high",
+    "pages": [
+     1,
+     6,
+     7
+    ]
+   },
+   {
+    "en": "thyrocytes",
+    "ar": "الخلايا الدرقية",
+    "simpleDefinition": "The main epithelial cells forming the thyroid follicles.",
+    "confidence": "high",
+    "pages": [
+     3
+    ]
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What connects the two lobes of the thyroid gland?",
+    "back": "The isthmus.",
+    "page": 2
+   },
+   {
+    "front": "What is the major constituent of the thyroid colloid?",
+    "back": "Thyroglobulin.",
+    "page": 2
+   },
+   {
+    "front": "What determines the shape of thyroid follicular cells?",
+    "back": "The activity level of the gland (ranging from squamous to low columnar).",
+    "page": 3
+   },
+   {
+    "front": "Where does the iodination of thyroglobulin take place?",
+    "back": "In the follicular lumen after iodide is oxidized to iodine.",
+    "page": 3
+   },
+   {
+    "front": "How are active T3 and T4 released from the colloid?",
+    "back": "By phagocytosis of iodinated thyroglobulin followed by lysosomal digestion.",
+    "page": 3
+   },
+   {
+    "front": "What is the embryological origin of parafollicular cells?",
+    "back": "Neural crest.",
+    "page": 4
+   },
+   {
+    "front": "Do parafollicular cells reach the follicular lumen?",
+    "back": "No, they lie between the follicular cells and the basement membrane.",
+    "page": 4
+   },
+   {
+    "front": "What hormone do parafollicular cells secrete?",
+    "back": "Calcitonin.",
+    "page": 4
+   },
+   {
+    "front": "What is the main physiological effect of calcitonin?",
+    "back": "It lowers blood calcium levels.",
+    "page": 5
+   },
+   {
+    "front": "Where are the parathyroid glands anatomically located?",
+    "back": "On the posterior aspect of the thyroid gland.",
+    "page": 6
+   },
+   {
+    "front": "What are the two main cell populations in the parathyroid gland?",
+    "back": "Chief cells and oxyphil cells.",
+    "page": 6
+   },
+   {
+    "front": "What hormone do chief cells secrete?",
+    "back": "Parathyroid hormone (parathormone or PTH).",
+    "page": 6
+   },
+   {
+    "front": "Why do oxyphil cells exhibit strong acidophilia?",
+    "back": "Due to their high content of mitochondria.",
+    "page": 7
+   },
+   {
+    "front": "How do oxyphil cell populations change with age?",
+    "back": "They become more frequently observed in older individuals.",
+    "page": 7
+   },
+   {
+    "front": "What is the primary feature that distinguishes the thyroid gland storage mechanism?",
+    "back": "Unique extracellular storage of protein as colloid.",
+    "page": 8
+   }
+  ],
+  "mcqs": [
+   {
+    "question": "A researcher is analyzing the ultrastructure of a thyrocyte. Which of the following features is most indicative of active thyroid hormone synthesis?",
+    "options": [
+     "Abundant rough endoplasmic reticulum and apical microvilli",
+     "Sparse smooth endoplasmic reticulum and dense lipid droplets",
+     "Large intracellular glycogen stores and few mitochondria",
+     "A prominent keratinized cell membrane layer"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thyrocytes are active protein-synthesizing cells characterized by an abundant rough endoplasmic reticulum, well-developed Golgi bodies, and apical microvilli.",
+    "page": 3
+   },
+   {
+    "question": "During a histological examination of the thyroid gland, a cell is identified located between the follicular cells and the basement membrane, without reaching the lumen. What is its likely secretion?",
+    "options": [
+     "Thyroglobulin",
+     "Calcitonin",
+     "Parathyroid hormone",
+     "Thyroxine (T4)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Parafollicular (C) cells lie between follicular cells and the basement membrane, do not reach the lumen, and secrete calcitonin.",
+    "page": 4
+   },
+   {
+    "question": "What is the functional role of the colloid found within the thyroid follicles?",
+    "options": [
+     "To provide lubrication for glandular movement",
+     "To store protein precursors extracellularly as thyroglobulin",
+     "To act as a physical cushion against blood vessel expansion",
+     "To supply direct lymphatic drainage to the lobes"
+    ],
+    "correctIndex": 1,
+    "explanation": "The thyroid follicles hold an acidophilic colloid whose major constituent is thyroglobulin, serving as an extracellular storage form for hormone precursors.",
+    "page": 2
+   },
+   {
+    "question": "A tissue section of the parathyroid gland shows clusters of large cells with strongly acidophilic cytoplasm. What organelle is primarily responsible for this staining characteristic?",
+    "options": [
+     "Ribosomes",
+     "Lysosomes",
+     "Mitochondria",
+     "Golgi apparatus"
+    ],
+    "correctIndex": 2,
+    "explanation": "Oxyphil cells contain a high number of mitochondria, which give their cytoplasm a very strong acidophilic appearance.",
+    "page": 7
+   },
+   {
+    "question": "Which of the following cell types is the predominant cell population in the parathyroid glands?",
+    "options": [
+     "Parafollicular cells",
+     "Chief cells",
+     "Oxyphil cells",
+     "Thyrocytes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chief cells (or principal cells) are the predominant cell population in the parathyroid glands.",
+    "page": 6
+   },
+   {
+    "question": "What is the developmental origin of the cells responsible for calcitonin production in the thyroid area?",
+    "options": [
+     "Endoderm lining",
+     "Mesoderm",
+     "Neural crest",
+     "Surface ectoderm"
+    ],
+    "correctIndex": 2,
+    "explanation": "Parafollicular cells are derived from the neural crest.",
+    "page": 4
+   },
+   {
+    "question": "A patient has a pathology affecting the lysosomal enzymes inside thyroid follicular cells. Which step of thyroid hormone production will be directly impaired?",
+    "options": [
+     "Oxidation of iodide to iodine in the lumen",
+     "Synthesis of thyroglobulin in the rough endoplasmic reticulum",
+     "Digestion of reabsorbed colloid to free T3 and T4",
+     "Uptake of iodide from blood capillaries"
+    ],
+    "correctIndex": 2,
+    "explanation": "Follicular cells engulf iodinated thyroglobulin and digest it with lysosomal enzymes to free T3 and T4.",
+    "page": 3
+   },
+   {
+    "question": "How are the chief cells of the parathyroid gland typically arranged microscopically?",
+    "options": [
+     "In spherical follicles surrounding a fluid lumen",
+     "In cords separated by fenestrated capillaries",
+     "As isolated single cells scattered in loose connective tissue",
+     "In long branching ducts leading to the exterior"
+    ],
+    "correctIndex": 1,
+    "explanation": "Chief cells are small polygonal cells arranged into cords separated by fenestrated capillaries.",
+    "page": 6
+   },
+   {
+    "question": "Which histological feature clearly differentiates follicular cells from parafollicular cells?",
+    "options": [
+     "Follicular cells never have basophilic cytoplasm",
+     "Parafollicular cells reach the follicular lumen",
+     "Follicular cells reach the lumen and have basophilic cytoplasm",
+     "Parafollicular cells are smaller than follicular cells"
+    ],
+    "correctIndex": 2,
+    "explanation": "Follicular cells reach the lumen and have basophilic cytoplasm, whereas parafollicular cells do not reach the lumen and are larger with lightly stained cytoplasm.",
+    "page": 5
+   },
+   {
+    "question": "What happens to the architectural shape of thyrocytes when the thyroid gland becomes highly active?",
+    "options": [
+     "They change from squamous or cuboidal to low columnar",
+     "They transform into oxyphil cells",
+     "They lose their microvilli completely",
+     "They detach and enter the follicular lumen"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thyrocytes change their shape from squamous to low columnar depending on how active the gland is.",
+    "page": 3
+   }
+  ],
+  "clinicalCase": {
+   "stem": "A 58-year-old female undergoes a total thyroidectomy due to a multinodular goiter. During the surgical procedure, the surgeon takes care to preserve the four small endocrine glands attached to the posterior aspect of her thyroid. Histopathological analysis of these preserved posterior glands reveals a population of small polygonal cells arranged in cords, alongside clusters of larger cells packed with numerous mitochondria and showing strong acidophilia.",
+   "questions": [
+    {
+     "question": "What are the four small glands preserved on the posterior aspect of the thyroid called, and what are the two cell types described in the histopathology report?",
+     "answer": "They are the parathyroid glands. The two cell types described are chief (principal) cells and oxyphil cells."
+    },
+    {
+     "question": "What is the main hormone secreted by the predominant cell population of these glands, and what are the structural features of these cells?",
+     "answer": "They secrete parathyroid hormone (parathormone or PTH). They are small polygonal cells arranged into cords separated by fenestrated capillaries, featuring round nuclei and pale-staining cytoplasm containing few secretory granules."
+    }
+   ],
+   "pages": [
+    6,
+    7
+   ],
+   "label": "AI-generated practice case"
+  }
+ },
+ "coverage": {
+  "pages": [
+   {
+    "page": 1,
+    "status": "explained",
+    "sectionTitles": [
+     "Introduction and Objectives"
+    ]
+   },
+   {
+    "page": 2,
+    "status": "explained",
+    "sectionTitles": [
+     "Thyroid Gland General Architecture"
+    ]
+   },
+   {
+    "page": 3,
+    "status": "explained",
+    "sectionTitles": [
+     "Thyroid Follicular Cells Structure and Function"
+    ]
+   },
+   {
+    "page": 4,
+    "status": "explained",
+    "sectionTitles": [
+     "Parafollicular Cells and Synthesis Diagram"
+    ]
+   },
+   {
+    "page": 5,
+    "status": "explained",
+    "sectionTitles": [
+     "Comparison of Follicular and Parafollicular Cells"
+    ]
+   },
+   {
+    "page": 6,
+    "status": "explained",
+    "sectionTitles": [
+     "Parathyroid Glands"
+    ]
+   },
+   {
+    "page": 7,
+    "status": "explained",
+    "sectionTitles": [
+     "Oxyphil Cells and References"
+    ]
+   },
+   {
+    "page": 8,
+    "status": "explained",
+    "sectionTitles": [
+     "Self Assessment"
+    ]
+   }
+  ],
+  "explained": 8,
+  "warned": 0,
+  "missing": 0,
+  "clampedPages": 0,
+  "figureCheck": {
+   "checked": 0,
+   "missingLabels": []
+  },
+  "arabicGloss": {
+   "turns": 100,
+   "glossedTurns": 67,
+   "inBand": true,
+   "arabicSecondsShare": 0.739
+  }
+ }
 }

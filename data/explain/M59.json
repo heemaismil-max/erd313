@@ -1,1553 +1,1553 @@
 {
-  "schemaVersion": "2.0",
-  "lecture": {
-    "id": "M59",
-    "title": "Congenital infections and infections around birth I: TORCH, syphilis, rubella, CMV, HSV, HIV",
-    "subject": "Microbiology",
-    "sourceFile": "10 slide images from slides/M59",
-    "sourceKind": "images",
-    "pages": 10,
-    "sha256": "5117d0339a46434301c4f34c0f75e0121b6a3da6f0c2dff454e3e23ae17e0d2d",
-    "mode": "mastery",
-    "format": "dialogue",
-    "language": "ar+en",
-    "doctor": "Dr. Maggie Abdallah",
-    "number": 59,
-    "narrationLanguages": [
-      "en",
-      "ar"
-    ],
-    "arabicShareTarget": "0.50-0.55 of speaking time"
-  },
-  "generated": {
-    "provider": "instinct",
-    "model": "hand-written dialogue",
-    "promptVersions": {
-      "explain": "explain.v13.md",
-      "synthesize": "synthesize.v1.md"
-    },
-    "finishedAt": "2026-12-28T00:53:53Z",
-    "requests": 10,
-    "usage": {
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "thoughtTokens": 0
-    },
-    "note": "written directly from the slide images in the bilingual lane; token accounting does not apply"
-  },
-  "sections": [
-    {
-      "title": "What a Congenital Infection Is, and the TORCH List",
-      "pages": [
-        1,
-        2
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "الشريحة الأولى بتحط أهداف المحاضرة: نعرف يعني إيه congenital infection، ونسرد الأمهات اللي بينقلوا العدوى للجنين، ونعرف طريق النقل، والأعراض عند المولود، والتحاليل، والوقاية.",
-          "page": 1,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والتعريف بسيط: ميكروب بيعدي من الأم للجنين. وفي أغلب الحالات بيعدي عبر ال placenta، وفي حالات تانية أثناء الولادة نفسها لما الطفل يعدي في ال birth canal. والفرق بين الطريقين مهم لأنه بيحدد إمتى بيظهر المرض.",
-          "page": 1,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وال TORCH دي اختصار لإيه؟",
-          "page": 1,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "ال TORCH بتجمع: Toxoplasma، و Others، و Rubella، و CMV، و HSV مع HIV. والحرف O هو اللي بيلخبط الناس، لأنه مش اسم ميكروب، ده خانة لحاجات تانية: Treponema pallidum، و Listeria، و parvovirus B19.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "واتجمعوا تحت اسم واحد لأنهم بيعملوا نفس الصورة تقريبا عند المولود: إجهاض، أو ولادة ميتة، أو تشوهات، أو تأخر نمو، أو التهاب في المخ والعين. فالدكتور بيشوف الطفل ويبقى عنده قايمة يبحث فيها.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فال acronym ده تشخيص ولا قايمة تفكير؟",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "قايمة تفكير، مش تشخيص. ولما تشوف طفل عنده صفراء وتضخم كبد وطحال وبقع نزفية، القايمة دي بتفتح لك باب العدوى الخلقية قبل ما تفكر في أي حاجة تانية. وبعدها التحاليل هي اللي تحسم.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وخلينا نفهم ليه الاسم ده عاش رغم إنه مش دقيق. ال TORCH اتولد لما لاحظوا إن مجموعة ميكروبات مختلفة تماما بتعمل صورة واحدة عند المولود: صفراء، وتضخم كبد وطحال، وبقع نزفية، وصغر مخ، وتشوهات في العين. فالاسم بيجمع الصورة مش الميكروب.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده بيفسر وجود خانة Others. الميكروبات اللي ما دخلتش في الحروف اتجمعت في خانة واحدة، ومعاها ال Treponema وال Listeria وال parvovirus. فلو السؤال سأل عن ال O، الإجابة هي التلاتة دول مش كلمة others بس.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وأهم درس في المحاضرة كلها إن الطريق والتوقيت هما اللي بيحددوا المرض. نفس الميكروب لو عدا في أول الحمل بيعمل تشوهات، ولو عدا عند الولادة بيعمل عدوى حديثة، والاتنين مختلفين في الصورة والمصير.",
-          "page": 2,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Congenital infection: mother to fetus, transplacental or during delivery.",
-          "page": 2,
-          "lang": "en"
-        }
-      ],
-      "keyPoints": [
-        "Congenital infections are microbes that pass from mother to fetus, in most cases across the placenta, or during delivery through the birth canal.",
-        "TORCH stands for Toxoplasma gondii, Others (Treponema pallidum, Listeria, parvovirus B19), Rubella, cytomegalovirus, and herpes simplex with HIV.",
-        "The value of the acronym is that unrelated organisms produce a shared clinical picture in the newborn.",
-        "The acronym is a list of possibilities to think through, not a diagnosis."
-      ],
-      "questions": [
-        {
-          "question": "What does the O in TORCH stand for?",
-          "answer": "Others: Treponema pallidum, Listeria, and parvovirus B19.",
-          "page": 2
-        },
-        {
-          "question": "By what two routes does a congenital infection usually reach the baby?",
-          "answer": "Across the placenta before birth, or during passage through the birth canal at delivery.",
-          "page": 2
-        }
-      ],
-      "audio": {
-        "file": "M59-s01.mp3",
-        "sha": "f83ebb58ce45",
-        "durationSeconds": 148.0,
-        "bytes": 1184685
-      },
-      "arabicShare": 96.918,
-      "arabicMeasure": {
-        "spokenWords": 292,
-        "arabicSharePercent": 96.9,
-        "estimatedSeconds": 121.7,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "Syphilis: Treponema Pallidum and Why It Is Hard to See",
-      "pages": [
-        3
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "ال syphilis بيبدأ من الميكروب نفسه: Treponema pallidum، وهو spirochaete من عائلة Spirochaetaceae، وكل صعوبة في التشخيص جاية من تركيبه.",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والميكروب رفيع جدا، ورغم إن جداره زي ال gram negative، مش بنقدر نشوفه بصبغة gram. علشان كده بنستخدم dark field microscopy أو fluorescent antibody.",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والخيوط المحورية دي اللي بتخليه يتحرك بشكل حلزوني؟",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه، والشريحة بتسميها تلات أسماء لنفس التركيب: axial filaments، أو endoflagella، أو periplasmic flagella. دي جوه الغشاء الخارجي وبتلف الجسم، وبتخلي الميكروب يتحرك ويلف في الأنسجة.",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والغشاء الخارجي فيه lipids شبه ال endotoxin، والميكروب obligate pathogen ومش intracellular، وده اللي بيخليه ما يتزرعش في معمل المستشفى.",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالتشخيص بيعتمد على إيه؟",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "على ال serology، وعلى رؤية الميكروب مباشرة في الأنسجة. والنقل للجنين بيحصل عبر ال placenta، والشريحة بتذكر كمان أطفال الأمهات اللي بيستخدموا مخدرات بالوريد، لأن ده بيزود خطر العدوى عند الأم.",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Latent syphilis: no ulcer, no rash, so screening is serological.",
-          "page": 3,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وخلينا نفهم ليه بنستخدم dark field. الميكروب رفيع لدرجة إن صبغة ال gram مش بتلقطه، فبدل ما نصبغه، بنخلي الضوء يعدي عليه في خلفية غامقة، فبيبان لامع ومتحرك. الحركة الحلزونية دي وحدها علامة تشخيصية.",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وفيه نقطة بتتسأل: ال RPR وال VDRL مش بيدوروا على الميكروب نفسه، بيدوروا على أجسام مضادة للدهون بتطلع في العدوى. علشان كده سموا non treponemal، وممكن يطلعوا إيجابي في أمراض تانية، والتأكيد بيبقى باختبار مباشر.",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده بيفسر ليه الطفل بيطلع إيجابي وهو سليم: الأجسام المضادة دي بتعدي من الأم. فالتحليل بيقيس حاجة موجودة في الاتنين، والحكم بيبقى بعد متابعة الرقم مش من قراءة واحدة.",
-          "page": 3,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده اللي بيخلي فحص الحامل ضروري. الأم ممكن تكون كامنة، ما عندهاش أي علامة، والتحليل هو الوحيد اللي يكشفها. ولو ما عالجنهاش، الميكروب بيعدي للطفل ويبقى المرض الخلقي.",
-          "page": 3,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Treponema pallidum is a spirochaete of the family Spirochaetaceae.",
-        "It is too thin to be seen with a Gram stain despite a Gram negative wall structure, so it is seen by dark field microscopy or fluorescent antibody.",
-        "Its outer membrane carries endotoxin-like lipids; axial filaments (endoflagella, periplasmic flagella) run inside the outer membrane and produce the corkscrew motility.",
-        "It is an obligate pathogen and not intracellular, and cannot be cultured in the clinical laboratory, so diagnosis is serological.",
-        "Transmission to the fetus is across the placenta."
-      ],
-      "questions": [
-        {
-          "question": "Why can Treponema pallidum not be identified on a Gram stain?",
-          "answer": "It is too thin to be seen, although its wall structure is Gram negative.",
-          "page": 3
-        },
-        {
-          "question": "Why is syphilis diagnosed serologically rather than by culture?",
-          "answer": "The organism cannot be cultured in the clinical laboratory, so antibody tests are used, with dark field microscopy or PCR for direct confirmation.",
-          "page": 3
-        }
-      ],
-      "audio": {
-        "file": "M59-s02.mp3",
-        "sha": "935379a709c6",
-        "durationSeconds": 129.2,
-        "bytes": 517293
-      },
-      "arabicShare": 0.963,
-      "arabicMeasure": {
-        "spokenWords": 269,
-        "arabicSharePercent": 96.3,
-        "estimatedSeconds": 112.1,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "Congenital Syphilis: What the Newborn Looks Like",
-      "pages": [
-        4
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "القايمة السريرية بتبدأ بأوحش النتايج، لأن ال syphilis الخلقي ممكن يقتل الجنين قبل الولادة، وممكن يولد بضرر ثابت بالفعل.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والشريحة بتذكر stillbirth، و retinopathy مع keratitis، وتلف في العصب التامن، وأسنان فيها حز. والشكل الكلاسيكي اسمه Hutchinson triad: interstitial keratitis، و sensorineural hearing loss، و Hutchinson teeth.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "بس أغلب الأطفال بيولدوا من غير حاجة؟",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه، وده اللي بيخدع الناس. أغلبهم بيولدوا asymptomatic، أو عندهم rhinitis بسيط بس. وبعد كام يوم بيظهر rash maculopapular منتشر وبيتقشر، ولو الدكتور ما فكرش في العدوى ممكن يقوله حساسية.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وكل علامة من التلاتة بتظهر في وقت مختلف، فمش لازم تشوفهم في نفس الزيارة. علشان كده الحالة بتتشخص متأخر في البلاد اللي ما فيهاش فحص للحوامل.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Late presentation: school age, eye or hearing problem.",
-          "page": 4,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده اللي بيحصل فعلا. الطفل بييجي بمشكلة في السمع أو في العين، والدكتور بيدور على سبب، فيوصل للعدوى الخلقية بعد سنين من الإصابة. والدرس إن الفحص المبكر أرخص بكتير من العلاج المتأخر.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالعلامة اللي بتفضل في دماغك هي إيه؟",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وفيه علامة سريرية بتتنسى وهي ال rhinitis، أو الزكام السيلاني عند المولود. الزكام العادي مش شائع في أول أسبوعين، فلو طفل عنده زكام مستمر وإفرازات، لازم تفكر في syphilis خلقي.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والعلامات المتأخرة زي الأسنان وال keratitis بتيجي بعد شهور أو سنين، لأنها بتظهر مع نمو الأسنان وتكوين القرنية. يعني الطفل بيولد بالعدوى، والعلامة بتظهر لما العضو يكمل نموه.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده بيفسر إن الحالة بتتشخص متأخر. في الدول اللي بتفحص الحوامل، الطفل بيتعالج قبل ما تظهر العلامات. وفي غيرها، الطفل بييجي في سن المدرسة بمشكلة سمع أو عين، والسبب بيفضل مستخبي.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "ال Hutchinson triad، ومعاها ال rhinitis اللي بيتحول ل rash. دول اللي بيخلوك تشك، والتحليل هو اللي بيأكد.",
-          "page": 4,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Congenital syphilis can cause stillbirth, retinopathy with keratitis, eighth nerve damage, and notched teeth.",
-        "Most infected newborns are asymptomatic at birth or have only rhinitis, followed by a widespread desquamating maculopapular rash.",
-        "The Hutchinson triad is interstitial keratitis, sensorineural hearing loss and Hutchinson teeth, and its components appear at different ages.",
-        "Late diagnosis is common where maternal screening is not routine."
-      ],
-      "questions": [
-        {
-          "question": "What are the three components of the Hutchinson triad?",
-          "answer": "Interstitial keratitis, sensorineural hearing loss, and Hutchinson (notched) incisors.",
-          "page": 4
-        },
-        {
-          "question": "Why is congenital syphilis often missed at birth?",
-          "answer": "Most infected newborns are asymptomatic or have only rhinitis, and the rash and the dental and eye signs appear later.",
-          "page": 4
-        }
-      ],
-      "audio": {
-        "file": "M59-s03.mp3",
-        "sha": "8e223759a74f",
-        "durationSeconds": 123.6,
-        "bytes": 989229
-      },
-      "arabicShare": 96.97,
-      "arabicMeasure": {
-        "spokenWords": 264,
-        "arabicSharePercent": 97.0,
-        "estimatedSeconds": 110.0,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "Congenital Syphilis: Diagnosis and Prevention",
-      "pages": [
-        4,
-        5
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "التشخيص بيبدأ ب serology، يعني RPR أو VDRL، والشريحة بتدي قاعدة المتابعة اللي بتخلي التحليل مفيد في المولود.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والقاعدة دي هي اللي بتفرق بين طفل مصاب وطفل سليم. الأم بتنقل أجسامها المضادة، فالطفل السليم ممكن يطلع إيجابي في أول يوم. لكن لو مش مصاب، الأجسام دي بتختفي في خلال تلات شهور من الولادة.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالتحليل الإيجابي عند الولادة لوحده مش كفاية؟",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "بالظبط. لو فضل إيجابي بعد تلات شهور يبقى الطفل مصاب، ولو بقى سلبي يبقى دي أجسام الأم. وعلشان كده بنعيد التحليل بدل ما نحكم من أول مرة.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والتأكيد بيبقى مباشر: dark field microscopy أو PCR، لأن الميكروب نفسه لازم يتشاف أو ال DNA بتاعه يتلقط. الاختبارات المباشرة دي هي اللي بتحسم.",
-          "page": 4,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "No vaccine: maternal screening, treatment in early pregnancy, prophylaxis of the neonatal eyes.",
-          "page": 5,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "ولو عالجنا الأم بدري، بنمنع العدوى الخلقية في أغلب الحالات، وده أرخص وأسهل من علاج طفل مصاب مدى الحياة. أما مرهم أو قطرة المضاد الحيوي في عين المولود، فده لمنع التهاب العين بالمكورات البنية اللي بياخدها من قناة الولادة.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالوقاية كلها في إيد الأم؟",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "في إيد نظام الصحة اللي بيفحصها. مفيش تطعيم، فالفحص والعلاج في أول الحمل هو خط الدفاع الوحيد، وأي حالة عدوى خلقية بتحصل معناها إن الفحص اتأخر أو ما اتعملش.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وخلينا نفهم القاعدة بتاعة التلات شهور. الأجسام المضادة الأمومية بتتهدم في جسم الطفل بشكل تدريجي، فلو الطفل مش مصاب، التحليل بيرجع سلبي. ولو مصاب، جسمه بيبدأ يعمل أجسام بنفسه فالتحليل بيفضل إيجابي أو بيرتفع.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والتأكيد المباشر مهم لأنه بيفصل بين عدوى حديثة وقديمة. ال dark field بيثبت وجود الميكروب، وال PCR بيثبت وجود ال DNA بتاعه، والاتنين أدلة مباشرة مش استنتاج.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والوقاية هي الجزء العملي في الشريحة: فحص الأم في أول الحمل وعلاجها بال penicillin، وعلاج عين المولود بشكل وقائي. مفيش تطعيم، فالنظام الصحي هو اللي بيمنع المرض مش الدوا.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Confirmation: dark field microscopy or PCR.",
-          "page": 5,
-          "lang": "en"
-        }
-      ],
-      "keyPoints": [
-        "Initial serology is RPR or VDRL, and in an uninfected baby born to an infected mother it should revert to negative within three months of birth.",
-        "Confirmation is direct: dark field microscopy or PCR.",
-        "There is no vaccine; prevention is maternal screening and treatment in early pregnancy.",
-        "Prophylactic treatment of the neonatal eyes is part of the prevention package on the slide."
-      ],
-      "questions": [
-        {
-          "question": "What does a persistently positive RPR at three months of age mean?",
-          "answer": "That the infant is actually infected; maternal antibody should have cleared by then.",
-          "page": 4
-        },
-        {
-          "question": "How is congenital syphilis prevented when there is no vaccine?",
-          "answer": "By screening and treating the mother in early pregnancy, plus prophylactic treatment of the neonatal eyes.",
-          "page": 5
-        }
-      ],
-      "audio": {
-        "file": "M59-s04.mp3",
-        "sha": "241eafb2deb1",
-        "durationSeconds": 131.8,
-        "bytes": 1054701
-      },
-      "arabicShare": 93.515,
-      "arabicMeasure": {
-        "spokenWords": 293,
-        "arabicSharePercent": 93.5,
-        "estimatedSeconds": 122.1,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "Rubella: The Virus and the Timing That Decides Everything",
-      "pages": [
-        5
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "ال rubella هو حرف ال R في TORCH، وتصنيفه: Rubivirus من عائلة Togaviridae، ومحاط بغشاء دهني، وشكله icosahedral، وجينومه positive sense single stranded RNA.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والتركيب ده بيفسر حاجات عملية. الفيروس محاط بغشاء دهني، يعني بيتدمر بالكحول والمنظفات بسهولة. وعنده positive sense single stranded RNA، لكنه serotype واحد، وده اللي بيخلي المناعة بعد العدوى أو بعد ال MMR تدوم طول العمر.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والنقل اللي يهمنا هنا هو الرأسي؟",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه. الفيروس بينتقل بالرذاذ بين الناس، لكن اللي يهمنا هو ال vertical transmission. الأم بتصاب، والفيروس بيوصل للجنين عبر المشيمة، وبيوقف نمو الخلايا أو بيدمرها.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Timing: first sixteen weeks, highest risk of congenital rubella syndrome.",
-          "page": 5,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده أهم رقم في الشريحة. في أول ستاشر أسبوع الجنين مش بيعمل أجسام مضادة، والفيروس بيلاقي خلايا بتقسم بسرعة، فالتشوهات بتبقى شديدة. بعد الفترة دي الخطر بيقل جدا.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "يعني نفس الفيروس بيعمل مرض مختلف حسب التوقيت؟",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والستاشر أسبوع مش رقم عشوائي. في الفترة دي الجنين بيكوّن أعضاؤه الأساسية: العين والقلب والأذن الداخلية. فلو الفيروس وصل في الوقت ده، بيدمر خلايا لسه بتتقسم، والتشوه بيبقى في العضو اللي بيتكون ساعتها.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وبعد الستاشر أسبوع، الأعضاء بقت متكونة، والفيروس بيلاقي خلايا أقل انقسام. فالتشوهات بتقل، والعدوى ممكن تعدي بأثر خفيف أو من غير أثر واضح.",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده بيفسر إن نفس المرض بيتقال عليه خطير في الأول وبسيط في الآخر. الخطر مش في الفيروس، الخطر في التوقيت. وعلشان كده السؤال في العيادة بيبقى: إنتي اتعدتي في أنهي شهر؟",
-          "page": 5,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "بالظبط، وده الدرس الكبير في المحاضرة. نفس الفيروس اللي بيعمل تشوهات في أول الحمل ممكن يعدي في آخره من غير أثر تقريبا، لأن الأنسجة اللي بيتدمر منها بقت متخصصة وأقل انقسام.",
-          "page": 5,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Rubella virus is a Rubivirus, family Togaviridae: enveloped, icosahedral nucleocapsid, positive sense single stranded RNA.",
-        "Vertical transmission is the route that matters in this lecture.",
-        "The risk of congenital rubella syndrome is far more serious when maternal infection occurs in the first 16 weeks.",
-        "The same virus produces severe damage early in gestation and much milder disease late."
-      ],
-      "questions": [
-        {
-          "question": "To which virus family does rubella belong and what is its genome?",
-          "answer": "Togaviridae, genus Rubivirus, with a positive sense single stranded RNA genome and an enveloped icosahedral capsid.",
-          "page": 5
-        },
-        {
-          "question": "Why is maternal rubella in the first sixteen weeks so much more dangerous?",
-          "answer": "The fetus has no antibody response yet and the tissues are dividing rapidly, so the virus produces severe malformation.",
-          "page": 5
-        }
-      ],
-      "audio": {
-        "file": "M59-s05.mp3",
-        "sha": "221e58c64459",
-        "durationSeconds": 116.3,
-        "bytes": 931245
-      },
-      "arabicShare": 96.078,
-      "arabicMeasure": {
-        "spokenWords": 255,
-        "arabicSharePercent": 96.1,
-        "estimatedSeconds": 106.2,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "Congenital Rubella Syndrome",
-      "pages": [
-        6
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "ال congenital rubella syndrome بيتعرف بتلاتة: cataract، و cochlear defect بيعمل deafness، و cardiac defect زي patent ductus arteriosus أو pulmonary artery stenosis.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والتلاتة دول لازم تعرفهم بالترتيب. العين cataract لأن الفيروس بيدمر العدسة، والأذن تلف في القوقعة فالصمم، والقلب عيب في التكوين.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والجهاز العصبي بيتأثر كمان؟",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه، والشريحة بتذكر microcephaly. وده بيفسر ليه الطفل ممكن يبقى عنده تأخر في النمو، مش بس مشاكل في العين والأذن والقلب. الصورة الكاملة طفل بيعاني في أكتر من جهاز.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Diagnosis: rubella IgM, because IgM does not cross the placenta.",
-          "page": 6,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده الفرق المهم. ال IgM مابيعديش المشيمة، فلو لقيناه في دم الطفل يبقى الطفل هو اللي بيعمله. أما ال IgG فبيعدي من الأم، فوجوده لوحده مش دليل على إصابة الطفل.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والوقاية تطعيم ال MMR، وهو تطعيم حي مستضعف، فممنوع في الحمل. علشان كده بنفحص المرأة قبل ما تحمل، ولو مش عندها مناعة بنطعمها ونستنى شهر قبل الحمل.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والصمم هو أشهر عيب مفرد؟",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وكل عيب في التلاتة ليه تفسير. ال cataract بيحصل لأن الفيروس بيدمر عدسة العين وهي لسه بتتكون. وال deafness بيحصل لأن القوقعة بتتأثر في تكوينها. وال cardiac defect زي ال PDA لأن القلب بيتكون في نفس الفترة.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وال PDA هنا مش تفصيلة: القناة الشريانية اللي المفروض تقفل بعد الولادة بتفضل مفتوحة، فالدم بيتجه في اتجاه غير طبيعي، والطفل بيبقى عنده murmur وضيق نفس. وده بيفسر ليه السؤال بيربط الحصبة الألمانية بعيب في القلب.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والصمم هو أشهر عيب مفرد، وأحيانا بيكون العيب الوحيد. علشان كده أي طفل عنده صمم حسي عصبي من غير سبب واضح، لازم تسأل عن عدوى الأم في الحمل، مش بس عن الوراثة.",
-          "page": 6,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه، وده اللي بيخلي سؤال الحصبة الألمانية بيتكرر. الصمم الحسي العصبي هو أشهر عيب مفرد في المتلازمة، وأحيانا بيكون العيب الوحيد، فمش لازم تشوف التلاتة مع بعض عشان تشك.",
-          "page": 6,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "The triad of congenital rubella syndrome is cataract, cochlear defect with deafness, and cardiac defect (patent ductus arteriosus, pulmonary artery stenosis).",
-        "Central nervous system involvement includes microcephaly.",
-        "Diagnosis is rubella IgM serology, because IgM does not cross the placenta.",
-        "Prevention is immunisation of seronegative women before pregnancy with live attenuated MMR, which is contraindicated during pregnancy."
-      ],
-      "questions": [
-        {
-          "question": "What are the three components of the congenital rubella triad?",
-          "answer": "Cataract, cochlear defect causing deafness, and a cardiac defect such as patent ductus arteriosus or pulmonary artery stenosis.",
-          "page": 6
-        },
-        {
-          "question": "Why is IgM the antibody used to diagnose congenital rubella?",
-          "answer": "IgM does not cross the placenta, so IgM in the infant means the infant is producing it; IgG could be maternal.",
-          "page": 6
-        }
-      ],
-      "audio": {
-        "file": "M59-s06.mp3",
-        "sha": "03273dc2dfe6",
-        "durationSeconds": 134.8,
-        "bytes": 1079085
-      },
-      "arabicShare": 96.454,
-      "arabicMeasure": {
-        "spokenWords": 282,
-        "arabicSharePercent": 96.5,
-        "estimatedSeconds": 117.5,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "Cytomegalovirus: A Herpesvirus That Never Leaves",
-      "pages": [
-        7
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "ال CMV هو حرف ال C في TORCH، وهو herpesvirus: محاط بغشاء دهني، وشكله icosahedral، وجينومه large double stranded DNA، وبيعمل intranuclear inclusion bodies.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وكونه من عيلة ال herpes هو أهم صفة فيه، لأنها بتفسر إنه بيفضل في الجسم طول العمر. بعد العدوى الأولى بيدخل في حالة latency جوه الخلايا، وبيفضل ساكت لحد ما الظروف تتغير.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالأم اللي اتعدت من سنين لسه ممكن تنقله؟",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه، وده احتمال حقيقي. الفيروس الكامن ممكن يتنشط تاني، ولو ده حصل في الحمل ممكن يعدي للجنين حتى لو الأم ما عندهاش أعراض. وده اللي بيفرق ال CMV عن ال rubella اللي بتيجي مرة واحدة في العمر.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Routes: transplacental, during birth, breast milk.",
-          "page": 7,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والفرق بين الطرق ده مهم في التفسير. العدوى عبر المشيمة هي الأخطر، لأنها بتحصل والجنين لسه بيكوّن أعضاءه. أما العدوى أثناء الولادة أو من اللبن، فالطفل بياخد أجسام مضادة من أمه، والمرض بيبقى أخف في الغالب.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فنتيجة ال PCR من غير تاريخ مش بتقول الطريق؟",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "بالظبط. لو الفيروس ظهر في أول أسبوعين من العمر، يبقى العدوى حصلت في الرحم. لو ظهر بعد كده، ممكن تكون من الولادة أو من الرضاعة، وساعتها الصورة السريرية هي اللي بتحكم.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وخلينا نفهم ال latency بشكل عملي. الفيروس بعد العدوى الأولى بيفضل في خلايا معينة، والجهاز المناعي بيمسكه في حالة سكون. لو المناعة قلت، أو حصل تغير هرموني زي الحمل، الفيروس بيرجع يتنشط.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده بيفسر إن الأم اللي عدت من سنين ممكن تنقل العدوى في الحمل. مش لازم تكون عدوى جديدة، التنشيط كافي. والفرق ده هو اللي بيميز ال CMV عن ال rubella اللي بتيجي مرة واحدة.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والطريق بيغير الشدة. العدوى عبر المشيمة بتحصل والجنين مالوش مناعة، فبتعمل المرض الشديد. أما العدوى من اللبن، فالطفل بياخد معاه أجسام الأم، والمرض بيبقى أخف بكتير.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وال inclusion bodies هي اللي بتخلي الخلية تبان متضخمة. النواة كبيرة وفيها جسم داكن محاط بهالة فاتحة، وده اللي اسمه intranuclear inclusion. وعلشان كده اسم الفيروس نفسه cytomegalo، يعني الخلية الكبيرة.",
-          "page": 7,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "CMV: herpesvirus, large double stranded DNA, intranuclear inclusions, lifelong latency, reactivation.",
-          "page": 7,
-          "lang": "en"
-        }
-      ],
-      "keyPoints": [
-        "Cytomegalovirus is a herpesvirus: enveloped, icosahedral, large double stranded DNA, with intranuclear inclusion bodies and lifelong latency.",
-        "Transmission is transplacental, during birth, or postnatally through breast milk.",
-        "Latency allows reactivation in pregnancy, so past infection does not guarantee that the fetus is safe.",
-        "The timing of infection decides its severity: transplacental infection is the dangerous one."
-      ],
-      "questions": [
-        {
-          "question": "Why does cytomegalovirus remain a risk in a woman infected years before pregnancy?",
-          "answer": "It establishes latency and can reactivate, and reactivation in pregnancy can still reach the fetus.",
-          "page": 7
-        },
-        {
-          "question": "Which route of cytomegalovirus transmission carries the worst prognosis?",
-          "answer": "Transplacental, because it happens while the fetal organs are forming.",
-          "page": 7
-        }
-      ],
-      "audio": {
-        "file": "M59-s07.mp3",
-        "sha": "6fe41d448dec",
-        "durationSeconds": 153.5,
-        "bytes": 1228461
-      },
-      "arabicShare": 94.637,
-      "arabicMeasure": {
-        "spokenWords": 317,
-        "arabicSharePercent": 94.6,
-        "estimatedSeconds": 132.1,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "Cytomegalic Inclusion Disease and Its Diagnosis",
-      "pages": [
-        8
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "المدى السريري بيمشي من غير أي عيب خالص لحد ال cytomegalic inclusion disease الشديد، والشريحة بتفصله.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أغلب الأطفال المصابين ما عندهمش أعراض وبيكبروا عاديين. لكن نسبة منهم بتجيلها الصورة الشديدة: jaundice، و hepatosplenomegaly، و thrombocytopenic purpura، و microcephaly، وتلف في الجهاز العصبي ممكن يوصل للموت.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "وال blueberry muffin ده إيه بالظبط؟",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "ده وصف لجلد المولود. نقص الصفائح بيعمل نزيف تحت الجلد على شكل نقط، ولما تبقى منتشرة على الجسم كله شكلها بيبقى زي حبات التوت الأزرق. وهي علامة على إن العدوى منتشرة في نخاع العظم كمان.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Diagnosis: owl eye basophilic intranuclear inclusions in biopsy material and urine.",
-          "page": 8,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده أشهر منظر في الميكروبيولوجي. الخلية بتتضخم، والنواة فيها جسم داكن محاط بهالة فاتحة، فالمنظر بيبقى زي عين البومة.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والتأكيد بيبقى ب serology من نوع IgM، أو PCR لل DNA، أو viral culture. وفي الممارسة ال PCR على البول أو الدم هو الأسرع والأكتر حساسية، لأن الفيروس بيتخرج في البول بكميات كبيرة.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالبول عينة عملية أكتر من الدم؟",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وال blueberry muffin مش نزيف عادي. في العدوى الشديدة، نخاع العظم بيتأثر، فالجسم بيحاول يعوض وبيبدأ يصنع دم في أماكن تانية زي الجلد، وده ال extramedullary hematopoiesis. النقط اللي بتظهر هي أماكن التصنيع دي.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والمخ بيتأثر بشكل واضح: صغر حجم، وتكلسات حوالين البطينات، وتأخر في النمو. وده اللي بيميز الحالات الشديدة عن العدوى الصامتة اللي بتعدي من غير أثر.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وفي التشخيص، ال PCR على البول هو العملي، لأن الفيروس بيتخرج فيه بكمية كبيرة ولفترة طويلة. والزرع أبطأ، وال IgM بيدل على العدوى الحديثة لكنه مش بيحدد الشدة.",
-          "page": 8,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه، وده فرق مهم مع طفل صغير. العينة سهلة وبتحتاجش سحب دم، والفيروس موجود فيها بكمية كافية. وده اللي بيخلي التشخيص ممكن في المعمل العادي.",
-          "page": 8,
-          "lang": "ar"
-        }
-      ],
-      "keyPoints": [
-        "Most infected infants have no defects; the severe end is cytomegalic inclusion disease.",
-        "Cytomegalic inclusion disease: jaundice, hepatosplenomegaly, thrombocytopenic purpura with the blueberry muffin appearance, microcephaly, central nervous system damage, and death.",
-        "Diagnosis: owl eye basophilic intranuclear inclusions in biopsy material and urine, CMV IgM serology, PCR for CMV DNA, and viral culture.",
-        "Urine is the practical sample because the virus is shed there in large amounts."
-      ],
-      "questions": [
-        {
-          "question": "What is the blueberry muffin appearance and what causes it?",
-          "answer": "Widespread petechial skin lesions from thrombocytopenic purpura in cytomegalic inclusion disease.",
-          "page": 8
-        },
-        {
-          "question": "What does the owl eye inclusion look like?",
-          "answer": "An enlarged cell with a large basophilic intranuclear inclusion surrounded by a clear halo.",
-          "page": 8
-        }
-      ],
-      "audio": {
-        "file": "M59-s08.mp3",
-        "sha": "0c2fd4a8eddd",
-        "durationSeconds": 129.0,
-        "bytes": 1032429
-      },
-      "arabicShare": 95.88,
-      "arabicMeasure": {
-        "spokenWords": 267,
-        "arabicSharePercent": 95.9,
-        "estimatedSeconds": 111.2,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "Herpes Simplex Type Two and Neonatal Herpes",
-      "pages": [
-        9
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "ال HSV-2 هو حرف ال H في TORCH، وهو herpesvirus تاني بنفس التركيب ونفس القدرة على ال latency مدى الحياة.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده يعني إن الأم ممكن تكون مصابة من سنين، ومفيش عندها قرح دلوقتي، والفيروس موجود. ولما يحصل تنشيط في آخر الحمل، الفيروس بيطلع في قناة الولادة والطفل بيعدي فيه.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالنقل أثناء الولادة أهم من النقل عبر المشيمة؟",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه، والشريحة بتقول الاتنين، لكن التاني هو الأهم عمليا. وده اللي بيفسر ليه الولادة القيصرية بتقلل الخطر لما الأم عندها lesions نشطة، والقرار بيتاخد قبل الولادة مش بعدها.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Neonatal herpes: disseminated disease with liver involvement, encephalitis, high mortality.",
-          "page": 9,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده اللي بيخلي المرض ده مخيف. الفيروس في المولود مالوش حاجز مناعي، فبينتشر في كل الأعضاء. الصورة المنتشرة بتصيب الكبد والرئتين، والصورة العصبية بتعمل encephalitis، والاتنين بيموتوا نسبة كبيرة منهم لو ما اتعالجوش بسرعة.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والصورة الموضعية هي vesicles على الجلد وحول الفم، مع keratoconjunctivitis. وهي الأخف، لكنها لسه خطيرة على العين، وممكن حد يشوفها ويقول حاجة بسيطة.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والتشخيص هو Tzanck smear، اللي بتوريك multinucleated giant cells و Cowdry type A intranuclear inclusions، ومعاها immunofluorescence أو PCR. وال PCR بقى هو الأدق والأسرع في المولود.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "فالتلات صور بتختلف في الخطورة؟",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وخلينا نفهم ليه الولادة القيصرية بتتقترح. الفيروس بيطلع في قناة الولادة وقت التنشيط، والطفل بيعدي فيه، فالجلد والأغشية بتتعرض للفيروس مباشرة. لو الأم عندها lesions نشطة في وقت الولادة، القيصرية بتقلل التعرض ده.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وده بيفسر إن الأعراض بتظهر في أول أسبوعين. الطفل اللي بياخد العدوى أثناء الولادة بيبدأ يشتكي بعد أيام، مش فورا، لأن الفيروس محتاج وقت يتكاثر وينتشر.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والصورة المنتشرة خطيرة لأن مناعة المولود مش ناضجة: مفيش ذاكرة مناعية، والخلايا اللي بتدافع لسه بتتعلم. علشان كده الفيروس بيوصل للكبد والمخ في وقت قصير، والوفيات عالية بدون علاج.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "أيوه، وكلهم بيحتاجوا علاج سريع. الفرق إن الصورة المنتشرة والعصبية بتهدد الحياة في أيام، والموضعية بتهدد العين لو ما اتعالجتش، فمفيش صورة بنستنى فيها.",
-          "page": 9,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Three presentations: disseminated, encephalitis, skin eye and mouth vesicles.",
-          "page": 9,
-          "lang": "en"
-        }
-      ],
-      "keyPoints": [
-        "Herpes simplex type two is a herpesvirus: enveloped, icosahedral, large double stranded DNA, with latency.",
-        "Transmission is transplacental, or during passage through an infected birth canal, and the second route dominates in practice.",
-        "Neonatal herpes is usually severe: disseminated disease with liver involvement and high mortality, encephalitis with high mortality, or skin, eye and mouth vesicles with keratoconjunctivitis.",
-        "Diagnosis: Tzanck smear with multinucleated giant cells and Cowdry type A intranuclear inclusions, immunofluorescence, PCR for HSV DNA, and viral culture."
-      ],
-      "questions": [
-        {
-          "question": "What does a Tzanck smear show in herpes simplex infection?",
-          "answer": "Multinucleated giant cells and Cowdry type A intranuclear inclusion bodies.",
-          "page": 9
-        },
-        {
-          "question": "Why is caesarean delivery considered when the mother has active genital lesions?",
-          "answer": "It avoids passage through an infected birth canal, which is the dominant route of neonatal infection.",
-          "page": 9
-        }
-      ],
-      "audio": {
-        "file": "M59-s09.mp3",
-        "sha": "e9fadf2a5895",
-        "durationSeconds": 142.7,
-        "bytes": 1142445
-      },
-      "arabicShare": 93.77,
-      "arabicMeasure": {
-        "spokenWords": 305,
-        "arabicSharePercent": 93.8,
-        "estimatedSeconds": 127.1,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    },
-    {
-      "title": "HIV: Transmission and the Rule That Trips Everyone",
-      "pages": [
-        10
-      ],
-      "blocks": [],
-      "turns": [
-        {
-          "speaker": "teacher",
-          "text": "ال HIV هو آخر ميكروب في المحاضرة: retrovirus، محاط بغشاء دهني، وشايل نسختين من positive sense single stranded RNA، ومعاه reverse transcriptase.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والإنزيم ده هو مفتاح فهم الفيروس. ال reverse transcriptase بيحول ال RNA ل DNA، وال DNA ده بيتدخل في جينوم خلية العائل، فالفيروس بيفضل جواها للأبد. وعلشان كده العلاج لازم يستمر مدى الحياة.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والنقل بيحصل إمتى؟",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "في تلات طرق: عبر المشيمة، وأثناء الولادة الطبيعية لما الطفل يتعرض لدم الأم وإفرازاتها، وبعد الولادة عن طريق الرضاعة. والولادة القيصرية والأدوية المضادة للفيروسات بتقلل النقل بشكل كبير.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وأعراض المولود مش محددة: عدوى متكررة، وإسهال مزمن، وفشل في النمو. الطفل ما بيجيش بمرض اسمه AIDS، بيجي بصورة immunodeficiency، لأن جهازه المناعي بيتبني بالتدريج والفيروس بيدمر الخلايا اللي بتنسق الدفاع.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "Diagnostic rule: PCR for proviral DNA, not ELISA, under eighteen months.",
-          "page": 10,
-          "lang": "en"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والقاعدة دي بتتسأل كل سنة. كل الأطفال بياخدوا أجسام مضادة من الأم، فكلهم بيطلعوا ELISA إيجابي عند الولادة، وده مش معناه إنهم مصابين. علشان كده بنستخدم PCR اللي بيلقط الفيروس نفسه.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "student",
-          "text": "والأرقام في الشريحة؟",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وخلينا نفهم ليه ال ELISA مش بينفع. الطفل بياخد IgG من أمه عبر المشيمة، فالتحليل بيقيس أجسام الأم مش أجسامه. وكل طفل مولود لأم إيجابية هيطلع إيجابي، سواء كان مصاب أو سليم.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "وال PCR بيقيس حاجة تانية خالص: الفيروس نفسه أو ال DNA اللي اندمج في خلايا الطفل. فلو طلع إيجابي، يبقى الفيروس موجود في جسم الطفل، مش أجسام الأم.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "والأرقام في الشريحة بتقولك حجم المشكلة قبل التدخل: من غير علاج، حوالي الربع للتلت بيبقوا مصابين فعلا. ومع العلاج الوقائي للأم والطفل، النسبة بتنزل لأقل من واحد في المية، وده من أكبر نجاحات الطب الوقائي.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "من غير علاج، حوالي خمسة وعشرين لتلاتين في المية من الأطفال المولودين لأمهات إيجابية بيبقوا مصابين فعلا، والباقي بياخدوا أجسام الأم بس. والعلاج الوقائي للأم والطفل بينزل النسبة دي لأقل من واحد في المية.",
-          "page": 10,
-          "lang": "ar"
-        },
-        {
-          "speaker": "teacher",
-          "text": "HIV: retrovirus, two copies of positive sense RNA, reverse transcriptase, integrated provirus.",
-          "page": 10,
-          "lang": "en"
-        }
-      ],
-      "keyPoints": [
-        "HIV is a retrovirus: enveloped, two copies of positive sense single stranded RNA, with reverse transcriptase that integrates the provirus into the host genome.",
-        "Transmission: transplacental, during vaginal delivery, and after birth through breast milk.",
-        "Neonatal features are non specific: recurrent infections and chronic diarrhoea.",
-        "Diagnosis in the infant is by PCR for proviral DNA; ELISA is unreliable before eighteen months because every infant carries maternal antibody.",
-        "Without treatment, twenty five to thirty percent of children born to positive mothers are truly infected."
-      ],
-      "questions": [
-        {
-          "question": "Why is ELISA unreliable for diagnosing HIV in an infant under eighteen months?",
-          "answer": "All infants carry maternal antibody and test ELISA positive regardless of whether they are infected.",
-          "page": 10
-        },
-        {
-          "question": "What proportion of children born to untreated positive mothers are truly infected?",
-          "answer": "About twenty five to thirty percent.",
-          "page": 10
-        }
-      ],
-      "audio": {
-        "file": "M59-s10.mp3",
-        "sha": "e2fdf10087a6",
-        "durationSeconds": 140.9,
-        "bytes": 1127661
-      },
-      "arabicShare": 92.409,
-      "arabicMeasure": {
-        "spokenWords": 303,
-        "arabicSharePercent": 92.4,
-        "estimatedSeconds": 126.2,
-        "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
-      }
-    }
+ "schemaVersion": "2.0",
+ "lecture": {
+  "id": "M59",
+  "title": "Congenital infections and infections around birth I: TORCH, syphilis, rubella, CMV, HSV, HIV",
+  "subject": "Microbiology",
+  "sourceFile": "10 slide images from slides/M59",
+  "sourceKind": "images",
+  "pages": 10,
+  "sha256": "5117d0339a46434301c4f34c0f75e0121b6a3da6f0c2dff454e3e23ae17e0d2d",
+  "mode": "mastery",
+  "format": "dialogue",
+  "language": "ar+en",
+  "doctor": "Dr. Maggie Abdallah",
+  "number": 59,
+  "narrationLanguages": [
+   "en",
+   "ar"
   ],
-  "terms": [
-    {
-      "en": "TORCH",
-      "ar": "تورش",
-      "simpleDefinition": "Toxoplasma, Others (Treponema pallidum, Listeria, parvovirus B19), Rubella, cytomegalovirus, herpes simplex and HIV.",
-      "confidence": "high",
-      "page": 2
-    },
-    {
-      "en": "Treponema pallidum",
-      "ar": "التريبونيما باليدم",
-      "simpleDefinition": "The spirochaete of syphilis; too thin for a Gram stain and not culturable in the clinical laboratory.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "endoflagella",
-      "ar": "الخيوط المحورية",
-      "simpleDefinition": "Axial filaments inside the outer membrane that give the spirochaete its corkscrew motility.",
-      "confidence": "high",
-      "page": 3
-    },
-    {
-      "en": "Hutchinson triad",
-      "ar": "ثلاثي هاتشينسون",
-      "simpleDefinition": "Interstitial keratitis, sensorineural hearing loss and notched incisors in congenital syphilis.",
-      "confidence": "high",
-      "page": 4
-    },
-    {
-      "en": "congenital rubella syndrome",
-      "ar": "متلازمة الحصبة الألمانية الخلقية",
-      "simpleDefinition": "Cataract, cochlear deafness and cardiac defect, with microcephaly, after maternal rubella in early pregnancy.",
-      "confidence": "high",
-      "page": 6
-    },
-    {
-      "en": "owl eye inclusion",
-      "ar": "جسم عين البومة",
-      "simpleDefinition": "The basophilic intranuclear inclusion with a clear halo seen in cytomegalovirus infection.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "blueberry muffin baby",
-      "ar": "طفل التوت الأزرق",
-      "simpleDefinition": "The skin appearance produced by thrombocytopenic purpura in cytomegalic inclusion disease.",
-      "confidence": "high",
-      "page": 8
-    },
-    {
-      "en": "Tzanck smear",
-      "ar": "مسحة تزانك",
-      "simpleDefinition": "A smear showing multinucleated giant cells and Cowdry type A inclusions in herpes simplex infection.",
-      "confidence": "high",
-      "page": 9
-    },
-    {
-      "en": "reverse transcriptase",
-      "ar": "الإنزيم الناسخ العكسي",
-      "simpleDefinition": "The retroviral enzyme that copies RNA into DNA so the provirus can integrate into the host genome.",
-      "confidence": "high",
-      "page": 10
-    }
-  ],
-  "warnings": [
-    {
-      "page": 2,
-      "issue": "The lecture title lists TORCH, but the slides never teach Toxoplasma (the T); the O names Listeria, and neither is covered further."
-    },
-    {
-      "page": 10,
-      "issue": "Slide ten prints 'ELIZA' for ELISA."
-    }
-  ],
-  "synthesis": {
-    "overview": "The lecture builds congenital infection as a single clinical idea and then walks the organisms. TORCH collects unrelated microbes that produce one shared picture in the newborn, because the route and the timing of infection decide the disease more than the organism does. Syphilis is the spirochaete that cannot be seen on a Gram stain or cultured, so it is diagnosed serologically and confirmed by dark field or PCR, and prevented by screening and treating the mother. Rubella is the virus whose danger depends entirely on the first sixteen weeks, producing the triad of cataract, deafness and cardiac defect. Cytomegalovirus is the herpesvirus that reactivates and gives the widest clinical range, from nothing to cytomegalic inclusion disease with the owl eye inclusion. Herpes simplex type two is acquired mainly through the birth canal and kills through disseminated disease or encephalitis. HIV is diagnosed by PCR and never by ELISA in the first eighteen months, because every infant carries maternal antibody.",
-    "mindMap": "- Congenital infections\n  - Concept\n    - mother to fetus\n    - transplacental, or at delivery\n    - TORCH: Toxoplasma, Others, Rubella, CMV, HSV and HIV\n  - Syphilis\n    - Treponema pallidum, spirochaete\n    - no Gram stain, no culture\n    - dark field, PCR, serology\n    - Hutchinson triad\n    - no vaccine, screen and treat the mother\n  - Rubella\n    - Rubivirus, Togaviridae, positive sense RNA\n    - first sixteen weeks is the danger\n    - cataract, deafness, cardiac defect, microcephaly\n    - IgM in the infant, MMR before pregnancy\n  - CMV\n    - herpesvirus, latency\n    - transplacental, at birth, breast milk\n    - cytomegalic inclusion disease, blueberry muffin\n    - owl eye inclusion, PCR\n  - HSV-2\n    - herpesvirus, birth canal\n    - disseminated, encephalitis, skin eye mouth\n    - Tzanck smear, Cowdry type A\n  - HIV\n    - retrovirus, reverse transcriptase\n    - three routes\n    - PCR not ELISA before eighteen months",
-    "glossary": [
-      {
-        "en": "TORCH",
-        "ar": "تورش",
-        "simpleDefinition": "The acronym for the classic congenital infections.",
-        "confidence": "high",
-        "pages": [
-          2
-        ]
-      },
-      {
-        "en": "dark field microscopy",
-        "ar": "المجال المظلم",
-        "simpleDefinition": "The method that makes a thin spirochaete visible against a dark background.",
-        "confidence": "high",
-        "pages": [
-          3
-        ]
-      },
-      {
-        "en": "Hutchinson triad",
-        "ar": "ثلاثي هاتشينسون",
-        "simpleDefinition": "Keratitis, deafness and notched teeth in congenital syphilis.",
-        "confidence": "high",
-        "pages": [
-          4
-        ]
-      },
-      {
-        "en": "congenital rubella syndrome",
-        "ar": "متلازمة الحصبة الألمانية الخلقية",
-        "simpleDefinition": "Cataract, deafness and cardiac defect after early maternal rubella.",
-        "confidence": "high",
-        "pages": [
-          6
-        ]
-      },
-      {
-        "en": "cytomegalic inclusion disease",
-        "ar": "مرض الأجسام المتضخمة",
-        "simpleDefinition": "The severe end of congenital CMV: jaundice, hepatosplenomegaly, purpura, microcephaly.",
-        "confidence": "high",
-        "pages": [
-          8
-        ]
-      },
-      {
-        "en": "Cowdry type A",
-        "ar": "كودري تايب إيه",
-        "simpleDefinition": "The intranuclear inclusion of herpes simplex infection.",
-        "confidence": "high",
-        "pages": [
-          9
-        ]
-      },
-      {
-        "en": "provirus",
-        "ar": "البروفيروس",
-        "simpleDefinition": "Viral DNA integrated into the host genome, the target of PCR in infant HIV diagnosis.",
-        "confidence": "high",
-        "pages": [
-          10
-        ]
-      }
-    ],
-    "flashcards": [
-      {
-        "front": "What does TORCH stand for?",
-        "back": "Toxoplasma, Others (syphilis, Listeria, parvovirus B19), Rubella, cytomegalovirus, herpes simplex with HIV.",
-        "page": 2
-      },
-      {
-        "front": "Why can syphilis not be seen on a Gram stain?",
-        "back": "The spirochaete is too thin, though its wall is Gram negative in structure.",
-        "page": 3
-      },
-      {
-        "front": "What are the three parts of the Hutchinson triad?",
-        "back": "Interstitial keratitis, sensorineural hearing loss, notched incisors.",
-        "page": 4
-      },
-      {
-        "front": "When is maternal rubella most dangerous to the fetus?",
-        "back": "In the first sixteen weeks of pregnancy.",
-        "page": 5
-      },
-      {
-        "front": "What are the three parts of the congenital rubella triad?",
-        "back": "Cataract, cochlear deafness, cardiac defect such as patent ductus arteriosus.",
-        "page": 6
-      },
-      {
-        "front": "Which antibody diagnoses congenital rubella and why?",
-        "back": "IgM, because IgM does not cross the placenta.",
-        "page": 6
-      },
-      {
-        "front": "Which three routes transmit cytomegalovirus?",
-        "back": "Transplacental, during birth, and through breast milk.",
-        "page": 7
-      },
-      {
-        "front": "What does the owl eye inclusion look like?",
-        "back": "A basophilic intranuclear inclusion with a clear halo in an enlarged cell.",
-        "page": 8
-      },
-      {
-        "front": "What does a Tzanck smear show in herpes?",
-        "back": "Multinucleated giant cells and Cowdry type A intranuclear inclusions.",
-        "page": 9
-      },
-      {
-        "front": "Why not use ELISA for HIV in a newborn?",
-        "back": "Every infant carries maternal antibody and tests positive; PCR for proviral DNA is used instead.",
-        "page": 10
-      },
-      {
-        "front": "Which organisms in the timing table appear in both rows?",
-        "back": "CMV, HSV-2 and HIV.",
-        "page": 10
-      }
-    ],
-    "mcqs": [
-      {
-        "question": "A newborn has cataracts, deafness and a patent ductus arteriosus. Which maternal infection in the first trimester fits best?",
-        "options": [
-          "Cytomegalovirus",
-          "Rubella",
-          "Herpes simplex type two",
-          "Treponema pallidum"
-        ],
-        "correctIndex": 1,
-        "explanation": "The congenital rubella triad is cataract, cochlear defect and cardiac defect, and its risk is highest in the first sixteen weeks.",
-        "page": 6
-      },
-      {
-        "question": "Which test is appropriate to diagnose HIV infection in a two-month-old infant?",
-        "options": [
-          "ELISA for HIV antibody",
-          "Western blot",
-          "PCR for proviral DNA",
-          "CD4 count"
-        ],
-        "correctIndex": 2,
-        "explanation": "Maternal antibody makes ELISA positive in all infants; PCR detects the virus itself.",
-        "page": 10
-      },
-      {
-        "question": "A smear from a genital vesicle shows multinucleated giant cells with intranuclear inclusions. Which organism?",
-        "options": [
-          "Treponema pallidum",
-          "Herpes simplex",
-          "Cytomegalovirus",
-          "Rubella"
-        ],
-        "correctIndex": 1,
-        "explanation": "That is the Tzanck smear appearance of herpes simplex, with Cowdry type A inclusions.",
-        "page": 9
-      },
-      {
-        "question": "Which statement about congenital syphilis serology is correct?",
-        "options": [
-          "RPR at birth proves infection",
-          "A positive RPR should stay positive for life",
-          "Maternal antibody should clear within three months",
-          "Dark field microscopy is the screening test"
-        ],
-        "correctIndex": 2,
-        "explanation": "Maternal antibody clears within about three months, so a persistently positive test at three months means infection.",
-        "page": 4
-      }
-    ],
-    "clinicalCase": {
-      "stem": "A newborn at thirty four weeks has jaundice, an enlarged liver and spleen, and scattered petechiae. The mother had a mild flu-like illness with a rash in the tenth week of pregnancy and was not tested at the time.",
-      "questions": [
-        {
-          "question": "Which two congenital infections would you put at the top of the list?",
-          "answer": "Cytomegalovirus and rubella, both compatible with jaundice, hepatosplenomegaly and petechiae after first trimester maternal illness."
-        },
-        {
-          "question": "Which tests would you send on the infant?",
-          "answer": "CMV PCR on urine or blood, CMV IgM, rubella IgM, and a full blood count with platelet count; imaging of the head if microcephaly is suspected."
-        },
-        {
-          "question": "What would have prevented this, and what does it teach?",
-          "answer": "Rubella immunisation of seronegative women before pregnancy, and maternal screening in early pregnancy for both infections; both are preventive, not curative."
-        }
-      ],
-      "pages": [
-        5,
-        6,
-        8
-      ],
-      "label": "AI-generated practice case"
-    }
+  "arabicShareTarget": "0.50-0.55 of speaking time"
+ },
+ "generated": {
+  "provider": "instinct",
+  "model": "hand-written dialogue",
+  "promptVersions": {
+   "explain": "explain.v13.md",
+   "synthesize": "synthesize.v1.md"
   },
-  "coverage": {
-    "pages": [
-      {
-        "page": 1,
-        "status": "explained",
-        "sectionTitles": [
-          "What a Congenital Infection Is, and the TORCH List"
-        ]
-      },
-      {
-        "page": 2,
-        "status": "explained",
-        "sectionTitles": [
-          "What a Congenital Infection Is, and the TORCH List"
-        ]
-      },
-      {
-        "page": 3,
-        "status": "explained",
-        "sectionTitles": [
-          "Syphilis: Treponema Pallidum and Why It Is Hard to See"
-        ]
-      },
-      {
-        "page": 4,
-        "status": "explained",
-        "sectionTitles": [
-          "Congenital Syphilis: What the Newborn Looks Like"
-        ]
-      },
-      {
-        "page": 5,
-        "status": "explained",
-        "sectionTitles": [
-          "Congenital Syphilis: Diagnosis and Prevention"
-        ]
-      },
-      {
-        "page": 6,
-        "status": "explained",
-        "sectionTitles": [
-          "Congenital Rubella Syndrome"
-        ]
-      },
-      {
-        "page": 7,
-        "status": "explained",
-        "sectionTitles": [
-          "Cytomegalovirus: A Herpesvirus That Never Leaves"
-        ]
-      },
-      {
-        "page": 8,
-        "status": "explained",
-        "sectionTitles": [
-          "Cytomegalic Inclusion Disease and Its Diagnosis"
-        ]
-      },
-      {
-        "page": 9,
-        "status": "explained",
-        "sectionTitles": [
-          "Herpes Simplex Type Two and Neonatal Herpes"
-        ]
-      },
-      {
-        "page": 10,
-        "status": "explained",
-        "sectionTitles": [
-          "HIV: Transmission and the Rule That Trips Everyone"
-        ]
-      }
-    ],
-    "explained": 10,
-    "warned": 2,
-    "missing": 0,
-    "clampedPages": 0,
-    "figureCheck": {
-      "checked": 1,
-      "missingLabels": []
+  "finishedAt": "2026-12-28T00:53:53Z",
+  "requests": 10,
+  "usage": {
+   "inputTokens": 0,
+   "outputTokens": 0,
+   "thoughtTokens": 0
+  },
+  "note": "written directly from the slide images in the bilingual lane; token accounting does not apply"
+ },
+ "sections": [
+  {
+   "title": "What a Congenital Infection Is, and the TORCH List",
+   "pages": [
+    1,
+    2
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "الشريحة الأولى بتحط أهداف المحاضرة: نعرف يعني إيه congenital infection، ونسرد الأمهات اللي بينقلوا العدوى للجنين، ونعرف طريق النقل، والأعراض عند المولود، والتحاليل، والوقاية.",
+     "page": 1,
+     "lang": "ar"
     },
-    "arabicGloss": {
-      "turns": 133,
-      "glossedTurns": 101,
-      "inBand": true,
-      "arabicSecondsShare": 0.839
+    {
+     "speaker": "teacher",
+     "text": "والتعريف بسيط: ميكروب بيعدي من الأم للجنين. وفي أغلب الحالات بيعدي عبر placenta، وفي حالات تانية أثناء الولادة نفسها لما الطفل يعدي في birth canal. والفرق بين الطريقين مهم لأنه بيحدد إمتى بيظهر المرض.",
+     "page": 1,
+     "lang": "ar"
     },
-    "arabicShare": 0.839,
-    "arabicMeasure": {
-      "arabicWords": 2688,
-      "englishWords": 515,
-      "arabicSharePercent": 83.9,
-      "spokenWords": 3203,
-      "estimatedMinutes": 21.4,
-      "method": "token count: Arabic-script words against Latin-script words"
+    {
+     "speaker": "student",
+     "text": "و TORCH دي اختصار لإيه؟",
+     "page": 1,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "TORCH بتجمع: Toxoplasma، و Others، و Rubella، و CMV، و HSV مع HIV. والحرف O هو اللي بيلخبط الناس، لأنه مش اسم ميكروب، ده خانة لحاجات تانية: Treponema pallidum، و Listeria، و parvovirus B19.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "واتجمعوا تحت اسم واحد لأنهم بيعملوا نفس الصورة تقريبا عند المولود: إجهاض، أو ولادة ميتة، أو تشوهات، أو تأخر نمو، أو التهاب في المخ والعين. فالدكتور بيشوف الطفل ويبقى عنده قايمة يبحث فيها.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فال acronym ده تشخيص ولا قايمة تفكير؟",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "قايمة تفكير، مش تشخيص. ولما تشوف طفل عنده صفراء وتضخم كبد وطحال وبقع نزفية، القايمة دي بتفتح لك باب العدوى الخلقية قبل ما تفكر في أي حاجة تانية. وبعدها التحاليل هي اللي تحسم.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وخلينا نفهم ليه الاسم ده عاش رغم إنه مش دقيق. TORCH اتولد لما لاحظوا إن مجموعة ميكروبات مختلفة تماما بتعمل صورة واحدة عند المولود: صفراء، وتضخم كبد وطحال، وبقع نزفية، وصغر مخ، وتشوهات في العين. فالاسم بيجمع الصورة مش الميكروب.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده بيفسر وجود خانة Others. الميكروبات اللي ما دخلتش في الحروف اتجمعت في خانة واحدة، ومعاها Treponema و Listeria و parvovirus. فلو السؤال سأل عن O، الإجابة هي التلاتة دول مش كلمة others بس.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وأهم درس في المحاضرة كلها إن الطريق والتوقيت هما اللي بيحددوا المرض. نفس الميكروب لو عدا في أول الحمل بيعمل تشوهات، ولو عدا عند الولادة بيعمل عدوى حديثة، والاتنين مختلفين في الصورة والمصير.",
+     "page": 2,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Congenital infection: mother to fetus, transplacental or during delivery.",
+     "page": 2,
+     "lang": "en"
     }
+   ],
+   "keyPoints": [
+    "Congenital infections are microbes that pass from mother to fetus, in most cases across the placenta, or during delivery through the birth canal.",
+    "TORCH stands for Toxoplasma gondii, Others (Treponema pallidum, Listeria, parvovirus B19), Rubella, cytomegalovirus, and herpes simplex with HIV.",
+    "The value of the acronym is that unrelated organisms produce a shared clinical picture in the newborn.",
+    "The acronym is a list of possibilities to think through, not a diagnosis."
+   ],
+   "questions": [
+    {
+     "question": "What does the O in TORCH stand for?",
+     "answer": "Others: Treponema pallidum, Listeria, and parvovirus B19.",
+     "page": 2
+    },
+    {
+     "question": "By what two routes does a congenital infection usually reach the baby?",
+     "answer": "Across the placenta before birth, or during passage through the birth canal at delivery.",
+     "page": 2
+    }
+   ],
+   "audio": {
+    "file": "M59-s01.mp3",
+    "sha": "f83ebb58ce45",
+    "durationSeconds": 148.0,
+    "bytes": 1184685
+   },
+   "arabicShare": 0.9056,
+   "arabicMeasure": {
+    "spokenWords": 292,
+    "arabicSharePercent": 96.9,
+    "estimatedSeconds": 121.7,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "Syphilis: Treponema Pallidum and Why It Is Hard to See",
+   "pages": [
+    3
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "syphilis بيبدأ من الميكروب نفسه: Treponema pallidum، وهو spirochaete من عائلة Spirochaetaceae، وكل صعوبة في التشخيص جاية من تركيبه.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والميكروب رفيع جدا، ورغم إن جداره زي gram negative، مش بنقدر نشوفه بصبغة gram. علشان كده بنستخدم dark field microscopy أو fluorescent antibody.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والخيوط المحورية دي اللي بتخليه يتحرك بشكل حلزوني؟",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، والشريحة بتسميها تلات أسماء لنفس التركيب: axial filaments، أو endoflagella، أو periplasmic flagella. دي جوه الغشاء الخارجي وبتلف الجسم، وبتخلي الميكروب يتحرك ويلف في الأنسجة.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والغشاء الخارجي فيه lipids شبه endotoxin، والميكروب obligate pathogen ومش intracellular، وده اللي بيخليه ما يتزرعش في معمل المستشفى.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالتشخيص بيعتمد على إيه؟",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "على serology، وعلى رؤية الميكروب مباشرة في الأنسجة. والنقل للجنين بيحصل عبر placenta، والشريحة بتذكر كمان أطفال الأمهات اللي بيستخدموا مخدرات بالوريد، لأن ده بيزود خطر العدوى عند الأم.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Latent syphilis: no ulcer, no rash, so screening is serological.",
+     "page": 3,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وخلينا نفهم ليه بنستخدم dark field. الميكروب رفيع لدرجة إن صبغة gram مش بتلقطه، فبدل ما نصبغه، بنخلي الضوء يعدي عليه في خلفية غامقة، فبيبان لامع ومتحرك. الحركة الحلزونية دي وحدها علامة تشخيصية.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفيه نقطة بتتسأل: RPR و VDRL مش بيدوروا على الميكروب نفسه، بيدوروا على أجسام مضادة للدهون بتطلع في العدوى. علشان كده سموا non treponemal، وممكن يطلعوا إيجابي في أمراض تانية، والتأكيد بيبقى باختبار مباشر.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده بيفسر ليه الطفل بيطلع إيجابي وهو سليم: الأجسام المضادة دي بتعدي من الأم. فالتحليل بيقيس حاجة موجودة في الاتنين، والحكم بيبقى بعد متابعة الرقم مش من قراءة واحدة.",
+     "page": 3,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده اللي بيخلي فحص الحامل ضروري. الأم ممكن تكون كامنة، ما عندهاش أي علامة، والتحليل هو الوحيد اللي يكشفها. ولو ما عالجنهاش، الميكروب بيعدي للطفل ويبقى المرض الخلقي.",
+     "page": 3,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Treponema pallidum is a spirochaete of the family Spirochaetaceae.",
+    "It is too thin to be seen with a Gram stain despite a Gram negative wall structure, so it is seen by dark field microscopy or fluorescent antibody.",
+    "Its outer membrane carries endotoxin-like lipids; axial filaments (endoflagella, periplasmic flagella) run inside the outer membrane and produce the corkscrew motility.",
+    "It is an obligate pathogen and not intracellular, and cannot be cultured in the clinical laboratory, so diagnosis is serological.",
+    "Transmission to the fetus is across the placenta."
+   ],
+   "questions": [
+    {
+     "question": "Why can Treponema pallidum not be identified on a Gram stain?",
+     "answer": "It is too thin to be seen, although its wall structure is Gram negative.",
+     "page": 3
+    },
+    {
+     "question": "Why is syphilis diagnosed serologically rather than by culture?",
+     "answer": "The organism cannot be cultured in the clinical laboratory, so antibody tests are used, with dark field microscopy or PCR for direct confirmation.",
+     "page": 3
+    }
+   ],
+   "audio": {
+    "file": "M59-s02.mp3",
+    "sha": "935379a709c6",
+    "durationSeconds": 129.2,
+    "bytes": 517293
+   },
+   "arabicShare": 0.8779,
+   "arabicMeasure": {
+    "spokenWords": 269,
+    "arabicSharePercent": 96.3,
+    "estimatedSeconds": 112.1,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "Congenital Syphilis: What the Newborn Looks Like",
+   "pages": [
+    4
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "القايمة السريرية بتبدأ بأوحش النتايج، لأن syphilis الخلقي ممكن يقتل الجنين قبل الولادة، وممكن يولد بضرر ثابت بالفعل.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والشريحة بتذكر stillbirth، و retinopathy مع keratitis، وتلف في العصب التامن، وأسنان فيها حز. والشكل الكلاسيكي اسمه Hutchinson triad: interstitial keratitis، و sensorineural hearing loss، و Hutchinson teeth.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "بس أغلب الأطفال بيولدوا من غير حاجة؟",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، وده اللي بيخدع الناس. أغلبهم بيولدوا asymptomatic، أو عندهم rhinitis بسيط بس. وبعد كام يوم بيظهر rash maculopapular منتشر وبيتقشر، ولو الدكتور ما فكرش في العدوى ممكن يقوله حساسية.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وكل علامة من التلاتة بتظهر في وقت مختلف، فمش لازم تشوفهم في نفس الزيارة. علشان كده الحالة بتتشخص متأخر في البلاد اللي ما فيهاش فحص للحوامل.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Late presentation: school age, eye or hearing problem.",
+     "page": 4,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده اللي بيحصل فعلا. الطفل بييجي بمشكلة في السمع أو في العين، والدكتور بيدور على سبب، فيوصل للعدوى الخلقية بعد سنين من الإصابة. والدرس إن الفحص المبكر أرخص بكتير من العلاج المتأخر.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالعلامة اللي بتفضل في دماغك هي إيه؟",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفيه علامة سريرية بتتنسى وهي rhinitis، أو الزكام السيلاني عند المولود. الزكام العادي مش شائع في أول أسبوعين، فلو طفل عنده زكام مستمر وإفرازات، لازم تفكر في syphilis خلقي.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والعلامات المتأخرة زي الأسنان و keratitis بتيجي بعد شهور أو سنين، لأنها بتظهر مع نمو الأسنان وتكوين القرنية. يعني الطفل بيولد بالعدوى، والعلامة بتظهر لما العضو يكمل نموه.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده بيفسر إن الحالة بتتشخص متأخر. في الدول اللي بتفحص الحوامل، الطفل بيتعالج قبل ما تظهر العلامات. وفي غيرها، الطفل بييجي في سن المدرسة بمشكلة سمع أو عين، والسبب بيفضل مستخبي.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Hutchinson triad، ومعاها rhinitis اللي بيتحول ل rash. دول اللي بيخلوك تشك، والتحليل هو اللي بيأكد.",
+     "page": 4,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Congenital syphilis can cause stillbirth, retinopathy with keratitis, eighth nerve damage, and notched teeth.",
+    "Most infected newborns are asymptomatic at birth or have only rhinitis, followed by a widespread desquamating maculopapular rash.",
+    "The Hutchinson triad is interstitial keratitis, sensorineural hearing loss and Hutchinson teeth, and its components appear at different ages.",
+    "Late diagnosis is common where maternal screening is not routine."
+   ],
+   "questions": [
+    {
+     "question": "What are the three components of the Hutchinson triad?",
+     "answer": "Interstitial keratitis, sensorineural hearing loss, and Hutchinson (notched) incisors.",
+     "page": 4
+    },
+    {
+     "question": "Why is congenital syphilis often missed at birth?",
+     "answer": "Most infected newborns are asymptomatic or have only rhinitis, and the rash and the dental and eye signs appear later.",
+     "page": 4
+    }
+   ],
+   "audio": {
+    "file": "M59-s03.mp3",
+    "sha": "8e223759a74f",
+    "durationSeconds": 123.6,
+    "bytes": 989229
+   },
+   "arabicShare": 0.9038,
+   "arabicMeasure": {
+    "spokenWords": 264,
+    "arabicSharePercent": 97.0,
+    "estimatedSeconds": 110.0,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "Congenital Syphilis: Diagnosis and Prevention",
+   "pages": [
+    4,
+    5
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "التشخيص بيبدأ ب serology، يعني RPR أو VDRL، والشريحة بتدي قاعدة المتابعة اللي بتخلي التحليل مفيد في المولود.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والقاعدة دي هي اللي بتفرق بين طفل مصاب وطفل سليم. الأم بتنقل أجسامها المضادة، فالطفل السليم ممكن يطلع إيجابي في أول يوم. لكن لو مش مصاب، الأجسام دي بتختفي في خلال تلات شهور من الولادة.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالتحليل الإيجابي عند الولادة لوحده مش كفاية؟",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالظبط. لو فضل إيجابي بعد تلات شهور يبقى الطفل مصاب، ولو بقى سلبي يبقى دي أجسام الأم. وعلشان كده بنعيد التحليل بدل ما نحكم من أول مرة.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والتأكيد بيبقى مباشر: dark field microscopy أو PCR، لأن الميكروب نفسه لازم يتشاف أو DNA بتاعه يتلقط. الاختبارات المباشرة دي هي اللي بتحسم.",
+     "page": 4,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "No vaccine: maternal screening, treatment in early pregnancy, prophylaxis of the neonatal eyes.",
+     "page": 5,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ولو عالجنا الأم بدري، بنمنع العدوى الخلقية في أغلب الحالات، وده أرخص وأسهل من علاج طفل مصاب مدى الحياة. أما مرهم أو قطرة المضاد الحيوي في عين المولود، فده لمنع التهاب العين بالمكورات البنية اللي بياخدها من قناة الولادة.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالوقاية كلها في إيد الأم؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "في إيد نظام الصحة اللي بيفحصها. مفيش تطعيم، فالفحص والعلاج في أول الحمل هو خط الدفاع الوحيد، وأي حالة عدوى خلقية بتحصل معناها إن الفحص اتأخر أو ما اتعملش.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وخلينا نفهم القاعدة بتاعة التلات شهور. الأجسام المضادة الأمومية بتتهدم في جسم الطفل بشكل تدريجي، فلو الطفل مش مصاب، التحليل بيرجع سلبي. ولو مصاب، جسمه بيبدأ يعمل أجسام بنفسه فالتحليل بيفضل إيجابي أو بيرتفع.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والتأكيد المباشر مهم لأنه بيفصل بين عدوى حديثة وقديمة. dark field بيثبت وجود الميكروب، و PCR بيثبت وجود DNA بتاعه، والاتنين أدلة مباشرة مش استنتاج.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والوقاية هي الجزء العملي في الشريحة: فحص الأم في أول الحمل وعلاجها بال penicillin، وعلاج عين المولود بشكل وقائي. مفيش تطعيم، فالنظام الصحي هو اللي بيمنع المرض مش الدوا.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Confirmation: dark field microscopy or PCR.",
+     "page": 5,
+     "lang": "en"
+    }
+   ],
+   "keyPoints": [
+    "Initial serology is RPR or VDRL, and in an uninfected baby born to an infected mother it should revert to negative within three months of birth.",
+    "Confirmation is direct: dark field microscopy or PCR.",
+    "There is no vaccine; prevention is maternal screening and treatment in early pregnancy.",
+    "Prophylactic treatment of the neonatal eyes is part of the prevention package on the slide."
+   ],
+   "questions": [
+    {
+     "question": "What does a persistently positive RPR at three months of age mean?",
+     "answer": "That the infant is actually infected; maternal antibody should have cleared by then.",
+     "page": 4
+    },
+    {
+     "question": "How is congenital syphilis prevented when there is no vaccine?",
+     "answer": "By screening and treating the mother in early pregnancy, plus prophylactic treatment of the neonatal eyes.",
+     "page": 5
+    }
+   ],
+   "audio": {
+    "file": "M59-s04.mp3",
+    "sha": "241eafb2deb1",
+    "durationSeconds": 131.8,
+    "bytes": 1054701
+   },
+   "arabicShare": 0.9034,
+   "arabicMeasure": {
+    "spokenWords": 293,
+    "arabicSharePercent": 93.5,
+    "estimatedSeconds": 122.1,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "Rubella: The Virus and the Timing That Decides Everything",
+   "pages": [
+    5
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "rubella هو حرف R في TORCH، وتصنيفه: Rubivirus من عائلة Togaviridae، ومحاط بغشاء دهني، وشكله icosahedral، وجينومه positive sense single stranded RNA.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والتركيب ده بيفسر حاجات عملية. الفيروس محاط بغشاء دهني، يعني بيتدمر بالكحول والمنظفات بسهولة. وعنده positive sense single stranded RNA، لكنه serotype واحد، وده اللي بيخلي المناعة بعد العدوى أو بعد MMR تدوم طول العمر.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والنقل اللي يهمنا هنا هو الرأسي؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه. الفيروس بينتقل بالرذاذ بين الناس، لكن اللي يهمنا هو vertical transmission. الأم بتصاب، والفيروس بيوصل للجنين عبر المشيمة، وبيوقف نمو الخلايا أو بيدمرها.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Timing: first sixteen weeks, highest risk of congenital rubella syndrome.",
+     "page": 5,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده أهم رقم في الشريحة. في أول ستاشر أسبوع الجنين مش بيعمل أجسام مضادة، والفيروس بيلاقي خلايا بتقسم بسرعة، فالتشوهات بتبقى شديدة. بعد الفترة دي الخطر بيقل جدا.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "يعني نفس الفيروس بيعمل مرض مختلف حسب التوقيت؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والستاشر أسبوع مش رقم عشوائي. في الفترة دي الجنين بيكوّن أعضاؤه الأساسية: العين والقلب والأذن الداخلية. فلو الفيروس وصل في الوقت ده، بيدمر خلايا لسه بتتقسم، والتشوه بيبقى في العضو اللي بيتكون ساعتها.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وبعد الستاشر أسبوع، الأعضاء بقت متكونة، والفيروس بيلاقي خلايا أقل انقسام. فالتشوهات بتقل، والعدوى ممكن تعدي بأثر خفيف أو من غير أثر واضح.",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده بيفسر إن نفس المرض بيتقال عليه خطير في الأول وبسيط في الآخر. الخطر مش في الفيروس، الخطر في التوقيت. وعلشان كده السؤال في العيادة بيبقى: إنتي اتعدتي في أنهي شهر؟",
+     "page": 5,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالظبط، وده الدرس الكبير في المحاضرة. نفس الفيروس اللي بيعمل تشوهات في أول الحمل ممكن يعدي في آخره من غير أثر تقريبا، لأن الأنسجة اللي بيتدمر منها بقت متخصصة وأقل انقسام.",
+     "page": 5,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Rubella virus is a Rubivirus, family Togaviridae: enveloped, icosahedral nucleocapsid, positive sense single stranded RNA.",
+    "Vertical transmission is the route that matters in this lecture.",
+    "The risk of congenital rubella syndrome is far more serious when maternal infection occurs in the first 16 weeks.",
+    "The same virus produces severe damage early in gestation and much milder disease late."
+   ],
+   "questions": [
+    {
+     "question": "To which virus family does rubella belong and what is its genome?",
+     "answer": "Togaviridae, genus Rubivirus, with a positive sense single stranded RNA genome and an enveloped icosahedral capsid.",
+     "page": 5
+    },
+    {
+     "question": "Why is maternal rubella in the first sixteen weeks so much more dangerous?",
+     "answer": "The fetus has no antibody response yet and the tissues are dividing rapidly, so the virus produces severe malformation.",
+     "page": 5
+    }
+   ],
+   "audio": {
+    "file": "M59-s05.mp3",
+    "sha": "221e58c64459",
+    "durationSeconds": 116.3,
+    "bytes": 931245
+   },
+   "arabicShare": 0.8964,
+   "arabicMeasure": {
+    "spokenWords": 255,
+    "arabicSharePercent": 96.1,
+    "estimatedSeconds": 106.2,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "Congenital Rubella Syndrome",
+   "pages": [
+    6
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "congenital rubella syndrome بيتعرف بتلاتة: cataract، و cochlear defect بيعمل deafness، و cardiac defect زي patent ductus arteriosus أو pulmonary artery stenosis.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والتلاتة دول لازم تعرفهم بالترتيب. العين cataract لأن الفيروس بيدمر العدسة، والأذن تلف في القوقعة فالصمم، والقلب عيب في التكوين.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والجهاز العصبي بيتأثر كمان؟",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، والشريحة بتذكر microcephaly. وده بيفسر ليه الطفل ممكن يبقى عنده تأخر في النمو، مش بس مشاكل في العين والأذن والقلب. الصورة الكاملة طفل بيعاني في أكتر من جهاز.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Diagnosis: rubella IgM, because IgM does not cross the placenta.",
+     "page": 6,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده الفرق المهم. IgM مابيعديش المشيمة، فلو لقيناه في دم الطفل يبقى الطفل هو اللي بيعمله. أما IgG فبيعدي من الأم، فوجوده لوحده مش دليل على إصابة الطفل.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والوقاية تطعيم MMR، وهو تطعيم حي مستضعف، فممنوع في الحمل. علشان كده بنفحص المرأة قبل ما تحمل، ولو مش عندها مناعة بنطعمها ونستنى شهر قبل الحمل.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والصمم هو أشهر عيب مفرد؟",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وكل عيب في التلاتة ليه تفسير. cataract بيحصل لأن الفيروس بيدمر عدسة العين وهي لسه بتتكون. و deafness بيحصل لأن القوقعة بتتأثر في تكوينها. و cardiac defect زي PDA لأن القلب بيتكون في نفس الفترة.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "و PDA هنا مش تفصيلة: القناة الشريانية اللي المفروض تقفل بعد الولادة بتفضل مفتوحة، فالدم بيتجه في اتجاه غير طبيعي، والطفل بيبقى عنده murmur وضيق نفس. وده بيفسر ليه السؤال بيربط الحصبة الألمانية بعيب في القلب.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والصمم هو أشهر عيب مفرد، وأحيانا بيكون العيب الوحيد. علشان كده أي طفل عنده صمم حسي عصبي من غير سبب واضح، لازم تسأل عن عدوى الأم في الحمل، مش بس عن الوراثة.",
+     "page": 6,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، وده اللي بيخلي سؤال الحصبة الألمانية بيتكرر. الصمم الحسي العصبي هو أشهر عيب مفرد في المتلازمة، وأحيانا بيكون العيب الوحيد، فمش لازم تشوف التلاتة مع بعض عشان تشك.",
+     "page": 6,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "The triad of congenital rubella syndrome is cataract, cochlear defect with deafness, and cardiac defect (patent ductus arteriosus, pulmonary artery stenosis).",
+    "Central nervous system involvement includes microcephaly.",
+    "Diagnosis is rubella IgM serology, because IgM does not cross the placenta.",
+    "Prevention is immunisation of seronegative women before pregnancy with live attenuated MMR, which is contraindicated during pregnancy."
+   ],
+   "questions": [
+    {
+     "question": "What are the three components of the congenital rubella triad?",
+     "answer": "Cataract, cochlear defect causing deafness, and a cardiac defect such as patent ductus arteriosus or pulmonary artery stenosis.",
+     "page": 6
+    },
+    {
+     "question": "Why is IgM the antibody used to diagnose congenital rubella?",
+     "answer": "IgM does not cross the placenta, so IgM in the infant means the infant is producing it; IgG could be maternal.",
+     "page": 6
+    }
+   ],
+   "audio": {
+    "file": "M59-s06.mp3",
+    "sha": "03273dc2dfe6",
+    "durationSeconds": 134.8,
+    "bytes": 1079085
+   },
+   "arabicShare": 0.8768,
+   "arabicMeasure": {
+    "spokenWords": 282,
+    "arabicSharePercent": 96.5,
+    "estimatedSeconds": 117.5,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "Cytomegalovirus: A Herpesvirus That Never Leaves",
+   "pages": [
+    7
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "CMV هو حرف C في TORCH، وهو herpesvirus: محاط بغشاء دهني، وشكله icosahedral، وجينومه large double stranded DNA، وبيعمل intranuclear inclusion bodies.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وكونه من عيلة herpes هو أهم صفة فيه، لأنها بتفسر إنه بيفضل في الجسم طول العمر. بعد العدوى الأولى بيدخل في حالة latency جوه الخلايا، وبيفضل ساكت لحد ما الظروف تتغير.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالأم اللي اتعدت من سنين لسه ممكن تنقله؟",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، وده احتمال حقيقي. الفيروس الكامن ممكن يتنشط تاني، ولو ده حصل في الحمل ممكن يعدي للجنين حتى لو الأم ما عندهاش أعراض. وده اللي بيفرق CMV عن rubella اللي بتيجي مرة واحدة في العمر.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Routes: transplacental, during birth, breast milk.",
+     "page": 7,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والفرق بين الطرق ده مهم في التفسير. العدوى عبر المشيمة هي الأخطر، لأنها بتحصل والجنين لسه بيكوّن أعضاءه. أما العدوى أثناء الولادة أو من اللبن، فالطفل بياخد أجسام مضادة من أمه، والمرض بيبقى أخف في الغالب.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فنتيجة PCR من غير تاريخ مش بتقول الطريق؟",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالظبط. لو الفيروس ظهر في أول أسبوعين من العمر، يبقى العدوى حصلت في الرحم. لو ظهر بعد كده، ممكن تكون من الولادة أو من الرضاعة، وساعتها الصورة السريرية هي اللي بتحكم.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وخلينا نفهم latency بشكل عملي. الفيروس بعد العدوى الأولى بيفضل في خلايا معينة، والجهاز المناعي بيمسكه في حالة سكون. لو المناعة قلت، أو حصل تغير هرموني زي الحمل، الفيروس بيرجع يتنشط.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده بيفسر إن الأم اللي عدت من سنين ممكن تنقل العدوى في الحمل. مش لازم تكون عدوى جديدة، التنشيط كافي. والفرق ده هو اللي بيميز CMV عن rubella اللي بتيجي مرة واحدة.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والطريق بيغير الشدة. العدوى عبر المشيمة بتحصل والجنين مالوش مناعة، فبتعمل المرض الشديد. أما العدوى من اللبن، فالطفل بياخد معاه أجسام الأم، والمرض بيبقى أخف بكتير.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "و inclusion bodies هي اللي بتخلي الخلية تبان متضخمة. النواة كبيرة وفيها جسم داكن محاط بهالة فاتحة، وده اللي اسمه intranuclear inclusion. وعلشان كده اسم الفيروس نفسه cytomegalo، يعني الخلية الكبيرة.",
+     "page": 7,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "CMV: herpesvirus, large double stranded DNA, intranuclear inclusions, lifelong latency, reactivation.",
+     "page": 7,
+     "lang": "en"
+    }
+   ],
+   "keyPoints": [
+    "Cytomegalovirus is a herpesvirus: enveloped, icosahedral, large double stranded DNA, with intranuclear inclusion bodies and lifelong latency.",
+    "Transmission is transplacental, during birth, or postnatally through breast milk.",
+    "Latency allows reactivation in pregnancy, so past infection does not guarantee that the fetus is safe.",
+    "The timing of infection decides its severity: transplacental infection is the dangerous one."
+   ],
+   "questions": [
+    {
+     "question": "Why does cytomegalovirus remain a risk in a woman infected years before pregnancy?",
+     "answer": "It establishes latency and can reactivate, and reactivation in pregnancy can still reach the fetus.",
+     "page": 7
+    },
+    {
+     "question": "Which route of cytomegalovirus transmission carries the worst prognosis?",
+     "answer": "Transplacental, because it happens while the fetal organs are forming.",
+     "page": 7
+    }
+   ],
+   "audio": {
+    "file": "M59-s07.mp3",
+    "sha": "6fe41d448dec",
+    "durationSeconds": 153.5,
+    "bytes": 1228461
+   },
+   "arabicShare": 0.8766,
+   "arabicMeasure": {
+    "spokenWords": 317,
+    "arabicSharePercent": 94.6,
+    "estimatedSeconds": 132.1,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "Cytomegalic Inclusion Disease and Its Diagnosis",
+   "pages": [
+    8
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "المدى السريري بيمشي من غير أي عيب خالص لحد cytomegalic inclusion disease الشديد، والشريحة بتفصله.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أغلب الأطفال المصابين ما عندهمش أعراض وبيكبروا عاديين. لكن نسبة منهم بتجيلها الصورة الشديدة: jaundice، و hepatosplenomegaly، و thrombocytopenic purpura، و microcephaly، وتلف في الجهاز العصبي ممكن يوصل للموت.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "و blueberry muffin ده إيه بالظبط؟",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "ده وصف لجلد المولود. نقص الصفائح بيعمل نزيف تحت الجلد على شكل نقط، ولما تبقى منتشرة على الجسم كله شكلها بيبقى زي حبات التوت الأزرق. وهي علامة على إن العدوى منتشرة في نخاع العظم كمان.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Diagnosis: owl eye basophilic intranuclear inclusions in biopsy material and urine.",
+     "page": 8,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده أشهر منظر في الميكروبيولوجي. الخلية بتتضخم، والنواة فيها جسم داكن محاط بهالة فاتحة، فالمنظر بيبقى زي عين البومة.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والتأكيد بيبقى ب serology من نوع IgM، أو PCR لل DNA، أو viral culture. وفي الممارسة PCR على البول أو الدم هو الأسرع والأكتر حساسية، لأن الفيروس بيتخرج في البول بكميات كبيرة.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالبول عينة عملية أكتر من الدم؟",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "و blueberry muffin مش نزيف عادي. في العدوى الشديدة، نخاع العظم بيتأثر، فالجسم بيحاول يعوض وبيبدأ يصنع دم في أماكن تانية زي الجلد، وده extramedullary hematopoiesis. النقط اللي بتظهر هي أماكن التصنيع دي.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والمخ بيتأثر بشكل واضح: صغر حجم، وتكلسات حوالين البطينات، وتأخر في النمو. وده اللي بيميز الحالات الشديدة عن العدوى الصامتة اللي بتعدي من غير أثر.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وفي التشخيص، PCR على البول هو العملي، لأن الفيروس بيتخرج فيه بكمية كبيرة ولفترة طويلة. والزرع أبطأ، و IgM بيدل على العدوى الحديثة لكنه مش بيحدد الشدة.",
+     "page": 8,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، وده فرق مهم مع طفل صغير. العينة سهلة وبتحتاجش سحب دم، والفيروس موجود فيها بكمية كافية. وده اللي بيخلي التشخيص ممكن في المعمل العادي.",
+     "page": 8,
+     "lang": "ar"
+    }
+   ],
+   "keyPoints": [
+    "Most infected infants have no defects; the severe end is cytomegalic inclusion disease.",
+    "Cytomegalic inclusion disease: jaundice, hepatosplenomegaly, thrombocytopenic purpura with the blueberry muffin appearance, microcephaly, central nervous system damage, and death.",
+    "Diagnosis: owl eye basophilic intranuclear inclusions in biopsy material and urine, CMV IgM serology, PCR for CMV DNA, and viral culture.",
+    "Urine is the practical sample because the virus is shed there in large amounts."
+   ],
+   "questions": [
+    {
+     "question": "What is the blueberry muffin appearance and what causes it?",
+     "answer": "Widespread petechial skin lesions from thrombocytopenic purpura in cytomegalic inclusion disease.",
+     "page": 8
+    },
+    {
+     "question": "What does the owl eye inclusion look like?",
+     "answer": "An enlarged cell with a large basophilic intranuclear inclusion surrounded by a clear halo.",
+     "page": 8
+    }
+   ],
+   "audio": {
+    "file": "M59-s08.mp3",
+    "sha": "0c2fd4a8eddd",
+    "durationSeconds": 129.0,
+    "bytes": 1032429
+   },
+   "arabicShare": 0.8935,
+   "arabicMeasure": {
+    "spokenWords": 267,
+    "arabicSharePercent": 95.9,
+    "estimatedSeconds": 111.2,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "Herpes Simplex Type Two and Neonatal Herpes",
+   "pages": [
+    9
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "HSV-2 هو حرف H في TORCH، وهو herpesvirus تاني بنفس التركيب ونفس القدرة على latency مدى الحياة.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده يعني إن الأم ممكن تكون مصابة من سنين، ومفيش عندها قرح دلوقتي، والفيروس موجود. ولما يحصل تنشيط في آخر الحمل، الفيروس بيطلع في قناة الولادة والطفل بيعدي فيه.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالنقل أثناء الولادة أهم من النقل عبر المشيمة؟",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، والشريحة بتقول الاتنين، لكن التاني هو الأهم عمليا. وده اللي بيفسر ليه الولادة القيصرية بتقلل الخطر لما الأم عندها lesions نشطة، والقرار بيتاخد قبل الولادة مش بعدها.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Neonatal herpes: disseminated disease with liver involvement, encephalitis, high mortality.",
+     "page": 9,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده اللي بيخلي المرض ده مخيف. الفيروس في المولود مالوش حاجز مناعي، فبينتشر في كل الأعضاء. الصورة المنتشرة بتصيب الكبد والرئتين، والصورة العصبية بتعمل encephalitis، والاتنين بيموتوا نسبة كبيرة منهم لو ما اتعالجوش بسرعة.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والصورة الموضعية هي vesicles على الجلد وحول الفم، مع keratoconjunctivitis. وهي الأخف، لكنها لسه خطيرة على العين، وممكن حد يشوفها ويقول حاجة بسيطة.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والتشخيص هو Tzanck smear، اللي بتوريك multinucleated giant cells و Cowdry type A intranuclear inclusions، ومعاها immunofluorescence أو PCR. و PCR بقى هو الأدق والأسرع في المولود.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "فالتلات صور بتختلف في الخطورة؟",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وخلينا نفهم ليه الولادة القيصرية بتتقترح. الفيروس بيطلع في قناة الولادة وقت التنشيط، والطفل بيعدي فيه، فالجلد والأغشية بتتعرض للفيروس مباشرة. لو الأم عندها lesions نشطة في وقت الولادة، القيصرية بتقلل التعرض ده.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وده بيفسر إن الأعراض بتظهر في أول أسبوعين. الطفل اللي بياخد العدوى أثناء الولادة بيبدأ يشتكي بعد أيام، مش فورا، لأن الفيروس محتاج وقت يتكاثر وينتشر.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والصورة المنتشرة خطيرة لأن مناعة المولود مش ناضجة: مفيش ذاكرة مناعية، والخلايا اللي بتدافع لسه بتتعلم. علشان كده الفيروس بيوصل للكبد والمخ في وقت قصير، والوفيات عالية بدون علاج.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "أيوه، وكلهم بيحتاجوا علاج سريع. الفرق إن الصورة المنتشرة والعصبية بتهدد الحياة في أيام، والموضعية بتهدد العين لو ما اتعالجتش، فمفيش صورة بنستنى فيها.",
+     "page": 9,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Three presentations: disseminated, encephalitis, skin eye and mouth vesicles.",
+     "page": 9,
+     "lang": "en"
+    }
+   ],
+   "keyPoints": [
+    "Herpes simplex type two is a herpesvirus: enveloped, icosahedral, large double stranded DNA, with latency.",
+    "Transmission is transplacental, or during passage through an infected birth canal, and the second route dominates in practice.",
+    "Neonatal herpes is usually severe: disseminated disease with liver involvement and high mortality, encephalitis with high mortality, or skin, eye and mouth vesicles with keratoconjunctivitis.",
+    "Diagnosis: Tzanck smear with multinucleated giant cells and Cowdry type A intranuclear inclusions, immunofluorescence, PCR for HSV DNA, and viral culture."
+   ],
+   "questions": [
+    {
+     "question": "What does a Tzanck smear show in herpes simplex infection?",
+     "answer": "Multinucleated giant cells and Cowdry type A intranuclear inclusion bodies.",
+     "page": 9
+    },
+    {
+     "question": "Why is caesarean delivery considered when the mother has active genital lesions?",
+     "answer": "It avoids passage through an infected birth canal, which is the dominant route of neonatal infection.",
+     "page": 9
+    }
+   ],
+   "audio": {
+    "file": "M59-s09.mp3",
+    "sha": "e9fadf2a5895",
+    "durationSeconds": 142.7,
+    "bytes": 1142445
+   },
+   "arabicShare": 0.8742,
+   "arabicMeasure": {
+    "spokenWords": 305,
+    "arabicSharePercent": 93.8,
+    "estimatedSeconds": 127.1,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
+  },
+  {
+   "title": "HIV: Transmission and the Rule That Trips Everyone",
+   "pages": [
+    10
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "HIV هو آخر ميكروب في المحاضرة: retrovirus، محاط بغشاء دهني، وشايل نسختين من positive sense single stranded RNA، ومعاه reverse transcriptase.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والإنزيم ده هو مفتاح فهم الفيروس. reverse transcriptase بيحول RNA ل DNA، و DNA ده بيتدخل في جينوم خلية العائل، فالفيروس بيفضل جواها للأبد. وعلشان كده العلاج لازم يستمر مدى الحياة.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والنقل بيحصل إمتى؟",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "في تلات طرق: عبر المشيمة، وأثناء الولادة الطبيعية لما الطفل يتعرض لدم الأم وإفرازاتها، وبعد الولادة عن طريق الرضاعة. والولادة القيصرية والأدوية المضادة للفيروسات بتقلل النقل بشكل كبير.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وأعراض المولود مش محددة: عدوى متكررة، وإسهال مزمن، وفشل في النمو. الطفل ما بيجيش بمرض اسمه AIDS، بيجي بصورة immunodeficiency، لأن جهازه المناعي بيتبني بالتدريج والفيروس بيدمر الخلايا اللي بتنسق الدفاع.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "Diagnostic rule: PCR for proviral DNA, not ELISA, under eighteen months.",
+     "page": 10,
+     "lang": "en"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والقاعدة دي بتتسأل كل سنة. كل الأطفال بياخدوا أجسام مضادة من الأم، فكلهم بيطلعوا ELISA إيجابي عند الولادة، وده مش معناه إنهم مصابين. علشان كده بنستخدم PCR اللي بيلقط الفيروس نفسه.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "student",
+     "text": "والأرقام في الشريحة؟",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "وخلينا نفهم ليه ELISA مش بينفع. الطفل بياخد IgG من أمه عبر المشيمة، فالتحليل بيقيس أجسام الأم مش أجسامه. وكل طفل مولود لأم إيجابية هيطلع إيجابي، سواء كان مصاب أو سليم.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "و PCR بيقيس حاجة تانية خالص: الفيروس نفسه أو DNA اللي اندمج في خلايا الطفل. فلو طلع إيجابي، يبقى الفيروس موجود في جسم الطفل، مش أجسام الأم.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "والأرقام في الشريحة بتقولك حجم المشكلة قبل التدخل: من غير علاج، حوالي الربع للتلت بيبقوا مصابين فعلا. ومع العلاج الوقائي للأم والطفل، النسبة بتنزل لأقل من واحد في المية، وده من أكبر نجاحات الطب الوقائي.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "من غير علاج، حوالي خمسة وعشرين لتلاتين في المية من الأطفال المولودين لأمهات إيجابية بيبقوا مصابين فعلا، والباقي بياخدوا أجسام الأم بس. والعلاج الوقائي للأم والطفل بينزل النسبة دي لأقل من واحد في المية.",
+     "page": 10,
+     "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "text": "HIV: retrovirus, two copies of positive sense RNA, reverse transcriptase, integrated provirus.",
+     "page": 10,
+     "lang": "en"
+    }
+   ],
+   "keyPoints": [
+    "HIV is a retrovirus: enveloped, two copies of positive sense single stranded RNA, with reverse transcriptase that integrates the provirus into the host genome.",
+    "Transmission: transplacental, during vaginal delivery, and after birth through breast milk.",
+    "Neonatal features are non specific: recurrent infections and chronic diarrhoea.",
+    "Diagnosis in the infant is by PCR for proviral DNA; ELISA is unreliable before eighteen months because every infant carries maternal antibody.",
+    "Without treatment, twenty five to thirty percent of children born to positive mothers are truly infected."
+   ],
+   "questions": [
+    {
+     "question": "Why is ELISA unreliable for diagnosing HIV in an infant under eighteen months?",
+     "answer": "All infants carry maternal antibody and test ELISA positive regardless of whether they are infected.",
+     "page": 10
+    },
+    {
+     "question": "What proportion of children born to untreated positive mothers are truly infected?",
+     "answer": "About twenty five to thirty percent.",
+     "page": 10
+    }
+   ],
+   "audio": {
+    "file": "M59-s10.mp3",
+    "sha": "e2fdf10087a6",
+    "durationSeconds": 140.9,
+    "bytes": 1127661
+   },
+   "arabicShare": 0.8658,
+   "arabicMeasure": {
+    "spokenWords": 303,
+    "arabicSharePercent": 92.4,
+    "estimatedSeconds": 126.2,
+    "method": "Arabic share = Arabic-language words / all spoken words (gate rule); duration = words / 2.4 per second until rendered"
+   }
   }
+ ],
+ "terms": [
+  {
+   "en": "TORCH",
+   "ar": "تورش",
+   "simpleDefinition": "Toxoplasma, Others (Treponema pallidum, Listeria, parvovirus B19), Rubella, cytomegalovirus, herpes simplex and HIV.",
+   "confidence": "high",
+   "page": 2
+  },
+  {
+   "en": "Treponema pallidum",
+   "ar": "التريبونيما باليدم",
+   "simpleDefinition": "The spirochaete of syphilis; too thin for a Gram stain and not culturable in the clinical laboratory.",
+   "confidence": "high",
+   "page": 3
+  },
+  {
+   "en": "endoflagella",
+   "ar": "الخيوط المحورية",
+   "simpleDefinition": "Axial filaments inside the outer membrane that give the spirochaete its corkscrew motility.",
+   "confidence": "high",
+   "page": 3
+  },
+  {
+   "en": "Hutchinson triad",
+   "ar": "ثلاثي هاتشينسون",
+   "simpleDefinition": "Interstitial keratitis, sensorineural hearing loss and notched incisors in congenital syphilis.",
+   "confidence": "high",
+   "page": 4
+  },
+  {
+   "en": "congenital rubella syndrome",
+   "ar": "متلازمة الحصبة الألمانية الخلقية",
+   "simpleDefinition": "Cataract, cochlear deafness and cardiac defect, with microcephaly, after maternal rubella in early pregnancy.",
+   "confidence": "high",
+   "page": 6
+  },
+  {
+   "en": "owl eye inclusion",
+   "ar": "جسم عين البومة",
+   "simpleDefinition": "The basophilic intranuclear inclusion with a clear halo seen in cytomegalovirus infection.",
+   "confidence": "high",
+   "page": 8
+  },
+  {
+   "en": "blueberry muffin baby",
+   "ar": "طفل التوت الأزرق",
+   "simpleDefinition": "The skin appearance produced by thrombocytopenic purpura in cytomegalic inclusion disease.",
+   "confidence": "high",
+   "page": 8
+  },
+  {
+   "en": "Tzanck smear",
+   "ar": "مسحة تزانك",
+   "simpleDefinition": "A smear showing multinucleated giant cells and Cowdry type A inclusions in herpes simplex infection.",
+   "confidence": "high",
+   "page": 9
+  },
+  {
+   "en": "reverse transcriptase",
+   "ar": "الإنزيم الناسخ العكسي",
+   "simpleDefinition": "The retroviral enzyme that copies RNA into DNA so the provirus can integrate into the host genome.",
+   "confidence": "high",
+   "page": 10
+  }
+ ],
+ "warnings": [
+  {
+   "page": 2,
+   "issue": "The lecture title lists TORCH, but the slides never teach Toxoplasma (the T); the O names Listeria, and neither is covered further."
+  },
+  {
+   "page": 10,
+   "issue": "Slide ten prints 'ELIZA' for ELISA."
+  }
+ ],
+ "synthesis": {
+  "overview": "The lecture builds congenital infection as a single clinical idea and then walks the organisms. TORCH collects unrelated microbes that produce one shared picture in the newborn, because the route and the timing of infection decide the disease more than the organism does. Syphilis is the spirochaete that cannot be seen on a Gram stain or cultured, so it is diagnosed serologically and confirmed by dark field or PCR, and prevented by screening and treating the mother. Rubella is the virus whose danger depends entirely on the first sixteen weeks, producing the triad of cataract, deafness and cardiac defect. Cytomegalovirus is the herpesvirus that reactivates and gives the widest clinical range, from nothing to cytomegalic inclusion disease with the owl eye inclusion. Herpes simplex type two is acquired mainly through the birth canal and kills through disseminated disease or encephalitis. HIV is diagnosed by PCR and never by ELISA in the first eighteen months, because every infant carries maternal antibody.",
+  "mindMap": "- Congenital infections\n  - Concept\n    - mother to fetus\n    - transplacental, or at delivery\n    - TORCH: Toxoplasma, Others, Rubella, CMV, HSV and HIV\n  - Syphilis\n    - Treponema pallidum, spirochaete\n    - no Gram stain, no culture\n    - dark field, PCR, serology\n    - Hutchinson triad\n    - no vaccine, screen and treat the mother\n  - Rubella\n    - Rubivirus, Togaviridae, positive sense RNA\n    - first sixteen weeks is the danger\n    - cataract, deafness, cardiac defect, microcephaly\n    - IgM in the infant, MMR before pregnancy\n  - CMV\n    - herpesvirus, latency\n    - transplacental, at birth, breast milk\n    - cytomegalic inclusion disease, blueberry muffin\n    - owl eye inclusion, PCR\n  - HSV-2\n    - herpesvirus, birth canal\n    - disseminated, encephalitis, skin eye mouth\n    - Tzanck smear, Cowdry type A\n  - HIV\n    - retrovirus, reverse transcriptase\n    - three routes\n    - PCR not ELISA before eighteen months",
+  "glossary": [
+   {
+    "en": "TORCH",
+    "ar": "تورش",
+    "simpleDefinition": "The acronym for the classic congenital infections.",
+    "confidence": "high",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "en": "dark field microscopy",
+    "ar": "المجال المظلم",
+    "simpleDefinition": "The method that makes a thin spirochaete visible against a dark background.",
+    "confidence": "high",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "en": "Hutchinson triad",
+    "ar": "ثلاثي هاتشينسون",
+    "simpleDefinition": "Keratitis, deafness and notched teeth in congenital syphilis.",
+    "confidence": "high",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "en": "congenital rubella syndrome",
+    "ar": "متلازمة الحصبة الألمانية الخلقية",
+    "simpleDefinition": "Cataract, deafness and cardiac defect after early maternal rubella.",
+    "confidence": "high",
+    "pages": [
+     6
+    ]
+   },
+   {
+    "en": "cytomegalic inclusion disease",
+    "ar": "مرض الأجسام المتضخمة",
+    "simpleDefinition": "The severe end of congenital CMV: jaundice, hepatosplenomegaly, purpura, microcephaly.",
+    "confidence": "high",
+    "pages": [
+     8
+    ]
+   },
+   {
+    "en": "Cowdry type A",
+    "ar": "كودري تايب إيه",
+    "simpleDefinition": "The intranuclear inclusion of herpes simplex infection.",
+    "confidence": "high",
+    "pages": [
+     9
+    ]
+   },
+   {
+    "en": "provirus",
+    "ar": "البروفيروس",
+    "simpleDefinition": "Viral DNA integrated into the host genome, the target of PCR in infant HIV diagnosis.",
+    "confidence": "high",
+    "pages": [
+     10
+    ]
+   }
+  ],
+  "flashcards": [
+   {
+    "front": "What does TORCH stand for?",
+    "back": "Toxoplasma, Others (syphilis, Listeria, parvovirus B19), Rubella, cytomegalovirus, herpes simplex with HIV.",
+    "page": 2
+   },
+   {
+    "front": "Why can syphilis not be seen on a Gram stain?",
+    "back": "The spirochaete is too thin, though its wall is Gram negative in structure.",
+    "page": 3
+   },
+   {
+    "front": "What are the three parts of the Hutchinson triad?",
+    "back": "Interstitial keratitis, sensorineural hearing loss, notched incisors.",
+    "page": 4
+   },
+   {
+    "front": "When is maternal rubella most dangerous to the fetus?",
+    "back": "In the first sixteen weeks of pregnancy.",
+    "page": 5
+   },
+   {
+    "front": "What are the three parts of the congenital rubella triad?",
+    "back": "Cataract, cochlear deafness, cardiac defect such as patent ductus arteriosus.",
+    "page": 6
+   },
+   {
+    "front": "Which antibody diagnoses congenital rubella and why?",
+    "back": "IgM, because IgM does not cross the placenta.",
+    "page": 6
+   },
+   {
+    "front": "Which three routes transmit cytomegalovirus?",
+    "back": "Transplacental, during birth, and through breast milk.",
+    "page": 7
+   },
+   {
+    "front": "What does the owl eye inclusion look like?",
+    "back": "A basophilic intranuclear inclusion with a clear halo in an enlarged cell.",
+    "page": 8
+   },
+   {
+    "front": "What does a Tzanck smear show in herpes?",
+    "back": "Multinucleated giant cells and Cowdry type A intranuclear inclusions.",
+    "page": 9
+   },
+   {
+    "front": "Why not use ELISA for HIV in a newborn?",
+    "back": "Every infant carries maternal antibody and tests positive; PCR for proviral DNA is used instead.",
+    "page": 10
+   },
+   {
+    "front": "Which organisms in the timing table appear in both rows?",
+    "back": "CMV, HSV-2 and HIV.",
+    "page": 10
+   }
+  ],
+  "mcqs": [
+   {
+    "question": "A newborn has cataracts, deafness and a patent ductus arteriosus. Which maternal infection in the first trimester fits best?",
+    "options": [
+     "Cytomegalovirus",
+     "Rubella",
+     "Herpes simplex type two",
+     "Treponema pallidum"
+    ],
+    "correctIndex": 1,
+    "explanation": "The congenital rubella triad is cataract, cochlear defect and cardiac defect, and its risk is highest in the first sixteen weeks.",
+    "page": 6
+   },
+   {
+    "question": "Which test is appropriate to diagnose HIV infection in a two-month-old infant?",
+    "options": [
+     "ELISA for HIV antibody",
+     "Western blot",
+     "PCR for proviral DNA",
+     "CD4 count"
+    ],
+    "correctIndex": 2,
+    "explanation": "Maternal antibody makes ELISA positive in all infants; PCR detects the virus itself.",
+    "page": 10
+   },
+   {
+    "question": "A smear from a genital vesicle shows multinucleated giant cells with intranuclear inclusions. Which organism?",
+    "options": [
+     "Treponema pallidum",
+     "Herpes simplex",
+     "Cytomegalovirus",
+     "Rubella"
+    ],
+    "correctIndex": 1,
+    "explanation": "That is the Tzanck smear appearance of herpes simplex, with Cowdry type A inclusions.",
+    "page": 9
+   },
+   {
+    "question": "Which statement about congenital syphilis serology is correct?",
+    "options": [
+     "RPR at birth proves infection",
+     "A positive RPR should stay positive for life",
+     "Maternal antibody should clear within three months",
+     "Dark field microscopy is the screening test"
+    ],
+    "correctIndex": 2,
+    "explanation": "Maternal antibody clears within about three months, so a persistently positive test at three months means infection.",
+    "page": 4
+   }
+  ],
+  "clinicalCase": {
+   "stem": "A newborn at thirty four weeks has jaundice, an enlarged liver and spleen, and scattered petechiae. The mother had a mild flu-like illness with a rash in the tenth week of pregnancy and was not tested at the time.",
+   "questions": [
+    {
+     "question": "Which two congenital infections would you put at the top of the list?",
+     "answer": "Cytomegalovirus and rubella, both compatible with jaundice, hepatosplenomegaly and petechiae after first trimester maternal illness."
+    },
+    {
+     "question": "Which tests would you send on the infant?",
+     "answer": "CMV PCR on urine or blood, CMV IgM, rubella IgM, and a full blood count with platelet count; imaging of the head if microcephaly is suspected."
+    },
+    {
+     "question": "What would have prevented this, and what does it teach?",
+     "answer": "Rubella immunisation of seronegative women before pregnancy, and maternal screening in early pregnancy for both infections; both are preventive, not curative."
+    }
+   ],
+   "pages": [
+    5,
+    6,
+    8
+   ],
+   "label": "AI-generated practice case"
+  }
+ },
+ "coverage": {
+  "pages": [
+   {
+    "page": 1,
+    "status": "explained",
+    "sectionTitles": [
+     "What a Congenital Infection Is, and the TORCH List"
+    ]
+   },
+   {
+    "page": 2,
+    "status": "explained",
+    "sectionTitles": [
+     "What a Congenital Infection Is, and the TORCH List"
+    ]
+   },
+   {
+    "page": 3,
+    "status": "explained",
+    "sectionTitles": [
+     "Syphilis: Treponema Pallidum and Why It Is Hard to See"
+    ]
+   },
+   {
+    "page": 4,
+    "status": "explained",
+    "sectionTitles": [
+     "Congenital Syphilis: What the Newborn Looks Like"
+    ]
+   },
+   {
+    "page": 5,
+    "status": "explained",
+    "sectionTitles": [
+     "Congenital Syphilis: Diagnosis and Prevention"
+    ]
+   },
+   {
+    "page": 6,
+    "status": "explained",
+    "sectionTitles": [
+     "Congenital Rubella Syndrome"
+    ]
+   },
+   {
+    "page": 7,
+    "status": "explained",
+    "sectionTitles": [
+     "Cytomegalovirus: A Herpesvirus That Never Leaves"
+    ]
+   },
+   {
+    "page": 8,
+    "status": "explained",
+    "sectionTitles": [
+     "Cytomegalic Inclusion Disease and Its Diagnosis"
+    ]
+   },
+   {
+    "page": 9,
+    "status": "explained",
+    "sectionTitles": [
+     "Herpes Simplex Type Two and Neonatal Herpes"
+    ]
+   },
+   {
+    "page": 10,
+    "status": "explained",
+    "sectionTitles": [
+     "HIV: Transmission and the Rule That Trips Everyone"
+    ]
+   }
+  ],
+  "explained": 10,
+  "warned": 2,
+  "missing": 0,
+  "clampedPages": 0,
+  "figureCheck": {
+   "checked": 1,
+   "missingLabels": []
+  },
+  "arabicGloss": {
+   "turns": 133,
+   "glossedTurns": 101,
+   "inBand": true,
+   "arabicSecondsShare": 0.839
+  },
+  "arabicShare": 0.839,
+  "arabicMeasure": {
+   "arabicWords": 2688,
+   "englishWords": 515,
+   "arabicSharePercent": 83.9,
+   "spokenWords": 3203,
+   "estimatedMinutes": 21.4,
+   "method": "token count: Arabic-script words against Latin-script words"
+  }
+ }
 }

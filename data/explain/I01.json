@@ -46,19 +46,19 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال ILOs على السلايد تلاتة: تفتكر الأساس المناعي للتلاتة، وتقول ال clinical picture بتاع كل واحد، وتفسر الصورة الإكلينيكية مع نتايج ال lab tests عشان تحدد المرض.",
+     "text": "و ILOs على السلايد تلاتة: تفتكر الأساس المناعي للتلاتة، وتقول clinical picture بتاع كل واحد، وتفسر الصورة الإكلينيكية مع نتايج lab tests عشان تحدد المرض.",
      "page": 1
     },
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "يعني المحاضرة مش أمراض جديدة، هي نفس الأمراض بس من ناحية ال immunology؟",
+     "text": "يعني المحاضرة مش أمراض جديدة، هي نفس الأمراض بس من ناحية immunology؟",
      "page": 1
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "بالظبط، اللي بيتغير إنك تفهم ليه الجسم بيحارب الغدة أو خلايا ال beta، وبعدها الربط ده هو اللي بيخليك تقرا ال antibodies في ال lab صح.",
+     "text": "بالظبط، اللي بيتغير إنك تفهم ليه الجسم بيحارب الغدة أو خلايا beta، وبعدها الربط ده هو اللي بيخليك تقرا antibodies في lab صح.",
      "page": 1
     },
     {
@@ -125,19 +125,19 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "في ال immunological mechanisms أول حاجة السلايد بيقولها association with certain HLA، ومثال HLA-DR3.",
+     "text": "في immunological mechanisms أول حاجة السلايد بيقولها association with certain HLA، ومثال HLA-DR3.",
      "page": 1
     },
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "وال HLA ده بيفيدنا بإيه؟",
+     "text": "و HLA ده بيفيدنا بإيه؟",
      "page": 1
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "بيوريك إن فيه predisposition وراثي، بس مش أي حد عنده ال allele بيمرض، ال risk بس بيزيد.",
+     "text": "بيوريك إن فيه predisposition وراثي، بس مش أي حد عنده allele بيمرض، risk بس بيزيد.",
      "page": 1
     },
     {
@@ -149,19 +149,19 @@
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "وال target antigen هنا إيه؟",
+     "text": "و target antigen هنا إيه؟",
      "page": 1
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "السلايد بيقول حاجة مهمة: ال target antigen هو unknown antigen في ال thyroid، فمتقولش thyroglobulin ك antigen أساسي، ده لسه unknown.",
+     "text": "السلايد بيقول حاجة مهمة: target antigen هو unknown antigen في thyroid، فمتقولش thyroglobulin ك antigen أساسي، ده لسه unknown.",
      "page": 1
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال mechanism الأساسي هو type IV hypersensitivity reaction: ال CD8 cells بتدمر ال thyroid tissue مباشرة، وال CD4 بتجذب ال macrophages وهي كمان بتدمر ال thyroid tissue.",
+     "text": "و mechanism الأساسي هو type IV hypersensitivity reaction: CD8 cells بتدمر thyroid tissue مباشرة، و CD4 بتجذب macrophages وهي كمان بتدمر thyroid tissue.",
      "page": 1
     },
     {
@@ -173,7 +173,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "بيطلع محتويات الغدة للدم، زي thyroglobulin و thyroid peroxidase. والمكونات دي في الطبيعي ال immune system عمرها ما شافتها، فبتتكون ضدها autoantibodies، والنتيجة النهائية destruction لل thyroid tissue.",
+     "text": "بيطلع محتويات الغدة للدم، زي thyroglobulin و thyroid peroxidase. والمكونات دي في الطبيعي immune system عمرها ما شافتها، فبتتكون ضدها autoantibodies، والنتيجة النهائية destruction لل thyroid tissue.",
      "page": 1
     }
    ],
@@ -223,13 +223,13 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "السلايد التانية فيها رسم بياني لل mechanism، وماشي من T cell sensitization to thyroid antigens بعدين ال helper T cell بتتفرع لمسارين.",
+     "text": "السلايد التانية فيها رسم بياني لل mechanism، وماشي من T cell sensitization to thyroid antigens بعدين helper T cell بتتفرع لمسارين.",
      "page": 2
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "المسار الأول: ال CD8 cytotoxic T cell بتمسك ال thyrocyte عن طريق Fas و FasL، والرسم بيسميها T-cell-mediated cytotoxicity.",
+     "text": "المسار الأول: CD8 cytotoxic T cell بتمسك thyrocyte عن طريق Fas و FasL، والرسم بيسميها T-cell-mediated cytotoxicity.",
      "page": 2
     },
     {
@@ -241,25 +241,25 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "ال CD4 T cell بتفرز cytokines، وال cytokines بتجذب ال macrophage، وال macrophage بتعمل thyrocyte injury. وفي نفس الوقت ال plasma cell بتطلع anti-thyroid antibodies، والرسم بيقول إنها بتقاس ك clinical markers.",
+     "text": "CD4 T cell بتفرز cytokines، و cytokines بتجذب macrophage، و macrophage بتعمل thyrocyte injury. وفي نفس الوقت plasma cell بتطلع anti-thyroid antibodies، والرسم بيقول إنها بتقاس ك clinical markers.",
      "page": 2
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال triggers على السلايد: genetic و environmental factors likely play a role، يعني مفيش trigger محدد بالاسم في Hashimoto، وده فرق عن Graves اللي هنشوفه بعد شوية.",
+     "text": "و triggers على السلايد: genetic و environmental factors likely play a role، يعني مفيش trigger محدد بالاسم في Hashimoto، وده فرق عن Graves اللي هنشوفه بعد شوية.",
      "page": 2
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال clinical picture مقسومة early stage و late stage. في ال early: المريض asymptomatic، وعنده goitre بس painless و non-toxic، وممكن يحصل transient hyperthyroidism.",
+     "text": "و clinical picture مقسومة early stage و late stage. في early: المريض asymptomatic، وعنده goitre بس painless و non-toxic، وممكن يحصل transient hyperthyroidism.",
      "page": 2
     },
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "وال hyperthyroidism المؤقتة دي جاية منين؟",
+     "text": "و hyperthyroidism المؤقتة دي جاية منين؟",
      "page": 2
     },
     {
@@ -271,7 +271,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وفي ال late stage: الغدة ممكن تبقى normal أو small لو حصل fibrosis، والنتيجة hypothyroidism ب clinical manifestations بتاعتها.",
+     "text": "وفي late stage: الغدة ممكن تبقى normal أو small لو حصل fibrosis، والنتيجة hypothyroidism ب clinical manifestations بتاعتها.",
      "page": 2
     }
    ],
@@ -322,37 +322,37 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "ال laboratory diagnosis في Hashimoto ليه شق immunological وشق others، والسلايد مرتبهم تحت بعض.",
+     "text": "laboratory diagnosis في Hashimoto ليه شق immunological وشق others، والسلايد مرتبهم تحت بعض.",
      "page": 2
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "ال immunological: antithyroid peroxidase، يعني anti-TPO، positive، و antithyroglobulin، يعني anti-Tg، positive. ودول هم اللي بيعتمد عليهم في تشخيص المرض.",
+     "text": "immunological: antithyroid peroxidase، يعني anti-TPO، positive، و antithyroglobulin، يعني anti-Tg، positive. ودول هم اللي بيعتمد عليهم في تشخيص المرض.",
      "page": 2
     },
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "وال thyroid functions بتبقى إيه؟",
+     "text": "و thyroid functions بتبقى إيه؟",
      "page": 2
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "السلايد بيقسّمها على مراحل: في الأول normal values، وبعدين في مرحلة ال hyperthyroidism المؤقتة TSH بيقل و T3 و T4 بيزيدوا، وبعدين مع التقدم TSH بيزيد و T3 و T4 بيقلوا.",
+     "text": "السلايد بيقسّمها على مراحل: في الأول normal values، وبعدين في مرحلة hyperthyroidism المؤقتة TSH بيقل و T3 و T4 بيزيدوا، وبعدين مع التقدم TSH بيزيد و T3 و T4 بيقلوا.",
      "page": 2
     },
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "يعني ال TSH لوحده مش كفاية؟",
+     "text": "يعني TSH لوحده مش كفاية؟",
      "page": 2
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "أيوة، لازم تقرا ال TSH مع T3 و T4 مع بعض، لأن نفس المريض ممكن تلاقي TSH low في مرحلة و high في مرحلة تانية، والفارق هو ال stage.",
+     "text": "أيوة، لازم تقرا TSH مع T3 و T4 مع بعض، لأن نفس المريض ممكن تلاقي TSH low في مرحلة و high في مرحلة تانية، والفارق هو stage.",
      "page": 2
     },
     {
@@ -407,7 +407,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال age of onset على السلايد: الستات أكتر من الرجالة بنسبة 8 إلى 1، وال typical إنه بيصيب patients أقل من 50 سنة.",
+     "text": "و age of onset على السلايد: الستات أكتر من الرجالة بنسبة 8 إلى 1، و typical إنه بيصيب patients أقل من 50 سنة.",
      "page": 3
     },
     {
@@ -425,13 +425,13 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال immunological mechanism: association with certain HLA، ومثال هنا HLA-8، وكمان increased risk لأمراض autoimmune تانية زي type 1 diabetes و SLE.",
+     "text": "و immunological mechanism: association with certain HLA، ومثال هنا HLA-8، وكمان increased risk لأمراض autoimmune تانية زي type 1 diabetes و SLE.",
      "page": 3
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال triggers محددة بالاسم: infectious agents زي Yersinia enterocolitica عن طريق antigen mimicry بين protein constituents البكتيريا و thyroid autoantigens، وكمان stress، و pregnancy، وعوامل بيئية زي smoke و irradiations و drugs.",
+     "text": "و triggers محددة بالاسم: infectious agents زي Yersinia enterocolitica عن طريق antigen mimicry بين protein constituents البكتيريا و thyroid autoantigens، وكمان stress، و pregnancy، وعوامل بيئية زي smoke و irradiations و drugs.",
      "page": 3
     }
    ],
@@ -475,13 +475,13 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "أهم جملة في السلايد: ال target antigen هو TSH receptor، والجسم بيعمل stimulating immunoglobulin G ضد ال TSH receptor، والاسم المختصر TRAb.",
+     "text": "أهم جملة في السلايد: target antigen هو TSH receptor، والجسم بيعمل stimulating immunoglobulin G ضد TSH receptor، والاسم المختصر TRAb.",
      "page": 3
     },
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "وده type كام في ال hypersensitivity؟",
+     "text": "وده type كام في hypersensitivity؟",
      "page": 3
     },
     {
@@ -493,19 +493,19 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وده الفرق الجوهري عن Hashimoto: هناك ال mechanism type IV وبيحصل destruction، وهنا antibody بيحفز ال receptor، فالغدة بتشتغل أكتر بدل ما تتدمر.",
+     "text": "وده الفرق الجوهري عن Hashimoto: هناك mechanism type IV وبيحصل destruction، وهنا antibody بيحفز receptor، فالغدة بتشتغل أكتر بدل ما تتدمر.",
      "page": 3
     },
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "يعني ال antibody هنا بيعمل شغل ال TSH نفسه؟",
+     "text": "يعني antibody هنا بيعمل شغل TSH نفسه؟",
      "page": 3
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "أيوة، هو stimulating antibody، فبيشتغل زي ال TSH وبيحفز ال receptor باستمرار، وده اللي بيفسر ال hyperthyroidism مع ال goitre مع بعض.",
+     "text": "أيوة، هو stimulating antibody، فبيشتغل زي TSH وبيحفز receptor باستمرار، وده اللي بيفسر hyperthyroidism مع goitre مع بعض.",
      "page": 3
     }
    ],
@@ -549,13 +549,13 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "thyroid associated ophthalmopathy مكتوبة على السلايد بتسلسل: activated B و T cells بيدخلوا ال retro-orbital space، وبعدها cytokine release زي TNF-alpha و IFN gamma.",
+     "text": "thyroid associated ophthalmopathy مكتوبة على السلايد بتسلسل: activated B و T cells بيدخلوا retro-orbital space، وبعدها cytokine release زي TNF-alpha و IFN gamma.",
      "page": 3
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال cytokines دي بتعمل fibroblast proliferation و differentiation ل adipocyte، فبيزيد حجم ال intraorbital fat وال muscle tissues، وكمان ال fibroblast بيفرز hydrophilic glycosaminoglycans اللي بنسميها GAGs.",
+     "text": "و cytokines دي بتعمل fibroblast proliferation و differentiation ل adipocyte، فبيزيد حجم intraorbital fat و muscle tissues، وكمان fibroblast بيفرز hydrophilic glycosaminoglycans اللي بنسميها GAGs.",
      "page": 3
     },
     {
@@ -573,19 +573,19 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والجلد: pretibial myxedema، وسببها stimulation لل dermal fibroblasts و deposition لل glycosaminoglycan في ال connective tissue.",
+     "text": "والجلد: pretibial myxedema، وسببها stimulation لل dermal fibroblasts و deposition لل glycosaminoglycan في connective tissue.",
      "page": 3
     },
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "فالاتنين نفس ال GAG بس في مكانين؟",
+     "text": "فالاتنين نفس GAG بس في مكانين؟",
      "page": 3
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "أيوة، ال GAG هو العامل المشترك: في ال orbit بيعمل exophthalmos، وفي ال pretibial skin بيعمل myxedema.",
+     "text": "أيوة، GAG هو العامل المشترك: في orbit بيعمل exophthalmos، وفي pretibial skin بيعمل myxedema.",
      "page": 3
     }
    ],
@@ -630,31 +630,31 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "السلايد الرابعة فيها رسمين. الأول بيوضح إن ال thyroid cell بتتحفز من ناحيتين: من ال TSH اللي جاي من ال pituitary، ومن autoantibody لل TSH receptor، فبيحصل unregulated overproduction لل thyroid hormones.",
+     "text": "السلايد الرابعة فيها رسمين. الأول بيوضح إن thyroid cell بتتحفز من ناحيتين: من TSH اللي جاي من pituitary، ومن autoantibody لل TSH receptor، فبيحصل unregulated overproduction لل thyroid hormones.",
      "page": 4
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والرسم بيبين كمان ال negative feedback على ال pituitary، وده اللي بيفسر ليه ال TSH بيبقى low أو undetectable مع إن ال T3 و T4 عاليين.",
+     "text": "والرسم بيبين كمان negative feedback على pituitary، وده اللي بيفسر ليه TSH بيبقى low أو undetectable مع إن T3 و T4 عاليين.",
      "page": 4
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "والرسم التاني: ال CD4 T cell بتحول ل Th2، وال Th2 بتحفز ال B cell تطلع thyrotropin receptor antibodies، وال antibodies دي بتحفز ال thyrocyte فبيحصل follicle hypertrophy وزيادة إنتاج T4 و T3، وده ال hyperthyroidism.",
+     "text": "والرسم التاني: CD4 T cell بتحول ل Th2، و Th2 بتحفز B cell تطلع thyrotropin receptor antibodies، و antibodies دي بتحفز thyrocyte فبيحصل follicle hypertrophy وزيادة إنتاج T4 و T3، وده hyperthyroidism.",
      "page": 4
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "ونفس ال TSH-R antibody بتأثر على orbital fibroblasts و adipocytes، فبيحصل accumulation لل GAGs و expansion لل orbital muscles، وده ال exophthalmos، وبتأثر على skin fibroblasts فبيحصل pretibial myxedema.",
+     "text": "ونفس TSH-R antibody بتأثر على orbital fibroblasts و adipocytes، فبيحصل accumulation لل GAGs و expansion لل orbital muscles، وده exophthalmos، وبتأثر على skin fibroblasts فبيحصل pretibial myxedema.",
      "page": 4
     },
     {
      "speaker": "student",
      "lang": "ar",
-     "text": "وال clinical picture على السلايد؟",
+     "text": "و clinical picture على السلايد؟",
      "page": 4
     },
     {
@@ -666,13 +666,13 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال lab immunological: قياس thyroid antibodies، وال TRAb هو ال specific، وال TPO و Tg غير specific.",
+     "text": "و lab immunological: قياس thyroid antibodies، و TRAb هو specific، و TPO و Tg غير specific.",
      "page": 4
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال others: thyroid functions، وال TSH بيبقى low أو undetectable، و T3 و T4 عاليين.",
+     "text": "و others: thyroid functions، و TSH بيبقى low أو undetectable، و T3 و T4 عاليين.",
      "page": 4
     }
    ],
@@ -724,25 +724,25 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال age of onset أقل من 30 سنة، و males و females زي بعض، يعني مفيش فرق بين الجنسين زي اللي شفناه في Graves.",
+     "text": "و age of onset أقل من 30 سنة، و males و females زي بعض، يعني مفيش فرق بين الجنسين زي اللي شفناه في Graves.",
      "page": 5
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال immunological mechanism: association with HLA زي HLA-DR3 أو DR4، وكمان increased risk لأمراض autoimmune تانية زي Hashimoto disease.",
+     "text": "و immunological mechanism: association with HLA زي HLA-DR3 أو DR4، وكمان increased risk لأمراض autoimmune تانية زي Hashimoto disease.",
      "page": 5
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال trigger: previous viral infection، والجانب الوراثي موجود كمان في relatives.",
+     "text": "و trigger: previous viral infection، والجانب الوراثي موجود كمان في relatives.",
      "page": 5
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال autoimmune response بيعمل autoantibodies زي anti-glutamic acid decarboxylase antibody، يعني anti-GAD، و islet cell cytoplasmic antibodies، والاتنين بيستهدفوا ال insulin-producing cells.",
+     "text": "و autoimmune response بيعمل autoantibodies زي anti-glutamic acid decarboxylase antibody، يعني anti-GAD، و islet cell cytoplasmic antibodies، والاتنين بيستهدفوا insulin-producing cells.",
      "page": 5
     },
     {
@@ -754,7 +754,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "progressive destruction لل insulin-producing beta cells في ال pancreatic islets بواسطة autoreactive T-cells، والسلايد بيقول إن ال mechanism نوعه type IV hypersensitivity reactions.",
+     "text": "progressive destruction لل insulin-producing beta cells في pancreatic islets بواسطة autoreactive T-cells، والسلايد بيقول إن mechanism نوعه type IV hypersensitivity reactions.",
      "page": 5
     },
     {
@@ -766,7 +766,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "أيوة، الاتنين type IV، والفرق في ال target: هنا beta cells في ال pancreatic islets، وهناك thyroid tissue.",
+     "text": "أيوة، الاتنين type IV، والفرق في target: هنا beta cells في pancreatic islets، وهناك thyroid tissue.",
      "page": 5
     }
    ],
@@ -816,19 +816,19 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "ال laboratory diagnosis immunological: specific autoantibodies، وأهمها anti-GAD، والسلايد كاتب mostly، يعني هي الأشهر مش الوحيدة.",
+     "text": "laboratory diagnosis immunological: specific autoantibodies، وأهمها anti-GAD، والسلايد كاتب mostly، يعني هي الأشهر مش الوحيدة.",
      "page": 5
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وال others: hyperglycemia، سواء random أو fasting أو HBA1C، وكمان urine tests: microalbuminuria و glucosuria و ketone bodies.",
+     "text": "و others: hyperglycemia، سواء random أو fasting أو HBA1C، وكمان urine tests: microalbuminuria و glucosuria و ketone bodies.",
      "page": 5
     },
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "وآخر حاجة check your understanding: ست كبيرة عندها fatigue و difficulty sleeping و rapid heartbeat و bulging eyes، وال lab طلع autoantibodies لل thyroid-stimulating hormone.",
+     "text": "وآخر حاجة check your understanding: ست كبيرة عندها fatigue و difficulty sleeping و rapid heartbeat و bulging eyes، و lab طلع autoantibodies لل thyroid-stimulating hormone.",
      "page": 5
     },
     {
@@ -840,7 +840,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "أيوة، Graves' disease. والسبب إن bulging eyes مع أعراض hyperthyroidism ومع وجود autoantibodies بتاعت ال thyroid-stimulating hormone هي صورة Graves، ومش Hashimoto لأن Hashimoto بتبقى hypothyroidism والغدة بتتدمر مش بتتحفز.",
+     "text": "أيوة، Graves' disease. والسبب إن bulging eyes مع أعراض hyperthyroidism ومع وجود autoantibodies بتاعت thyroid-stimulating hormone هي صورة Graves، ومش Hashimoto لأن Hashimoto بتبقى hypothyroidism والغدة بتتدمر مش بتتحفز.",
      "page": 5
     }
    ],

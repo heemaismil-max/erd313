@@ -41,7 +41,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 1,
-     "text": "المحاضرة دي pathology لل adrenal glands، والدكتورة أسماء محمود أحمد كاتبة ال aims في سلايد صغير: تعرف أسباب ال adrenocortical hyperfunction، وتعرف أسباب ال adrenocortical hypofunction."
+     "text": "المحاضرة دي pathology لل adrenal glands، والدكتورة أسماء محمود أحمد كاتبة aims في سلايد صغير: تعرف أسباب adrenocortical hyperfunction، وتعرف أسباب adrenocortical hypofunction."
     },
     {
      "speaker": "student",
@@ -53,7 +53,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 1,
-     "text": "أيوه، دي محاضرة أسباب وربط، والعمود اللي هتقف عليه هو ال hormone اللي زاد أو قل، مش اسم المرض. وال hyperfunction نفسها مقسومة في السلايد حسب نوع الخلية المتأثرة ونوع ال hormone المنتج."
+     "text": "أيوه، دي محاضرة أسباب وربط، والعمود اللي هتقف عليه هو hormone اللي زاد أو قل، مش اسم المرض. و hyperfunction نفسها مقسومة في السلايد حسب نوع الخلية المتأثرة ونوع hormone المنتج."
     },
     {
      "speaker": "student",
@@ -65,13 +65,13 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 1,
-     "text": "تلاتة: Cushing syndrome اللي بيزيد فيه ال glucocorticoids، و hyperaldosteronism اللي سببه زيادة ال mineralocorticoid، و adrenogenital أو virilizing syndromes اللي فيها زيادة إنتاج ال androgens ومعاها virilization."
+     "text": "تلاتة: Cushing syndrome اللي بيزيد فيه glucocorticoids، و hyperaldosteronism اللي سببه زيادة mineralocorticoid، و adrenogenital أو virilizing syndromes اللي فيها زيادة إنتاج androgens ومعاها virilization."
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 1,
-     "text": "والشكل اللي تحت بيحط كل مجموعة هرمونات جنب المنطقة بتاعتها: ال mineralocorticoids زي ال aldosterone ناحية ال zona glomerulosa، وال glucocorticoids زي ال cortisol و ال cortisone ناحية ال zona fasciculata، وال androgens ناحية ال zona reticularis، وال catecholamines زي ال epinephrine و ال norepinephrine من ال medulla."
+     "text": "والشكل اللي تحت بيحط كل مجموعة هرمونات جنب المنطقة بتاعتها: mineralocorticoids زي aldosterone ناحية zona glomerulosa، و glucocorticoids زي cortisol و cortisone ناحية zona fasciculata، و androgens ناحية zona reticularis، و catecholamines زي epinephrine و norepinephrine من medulla."
     },
     {
      "speaker": "student",
@@ -83,7 +83,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 1,
-     "text": "لأ، ال medulla بتطلع catecholamines، والقشرة هي اللي بتطلع ال steroids بمناطقها التلاتة، وده اللي يخليك تحدد المشكلة من أول نظرة على السلايد."
+     "text": "لأ، medulla بتطلع catecholamines، والقشرة هي اللي بتطلع steroids بمناطقها التلاتة، وده اللي يخليك تحدد المشكلة من أول نظرة على السلايد."
     }
    ],
    "keyPoints": [
@@ -103,7 +103,7 @@
      "page": 1
     }
    ],
-   "arabicShare": 0.807,
+   "arabicShare": 0.7821,
    "audio": {
     "file": "A01-s01.mp3",
     "sha": "e69196d5ac80",
@@ -128,13 +128,13 @@
      "speaker": "student",
      "lang": "ar",
      "page": 2,
-     "text": "يعني المشكلة في ال cortisol نفسه، مش في اسم المرض؟"
+     "text": "يعني المشكلة في cortisol نفسه، مش في اسم المرض؟"
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 2,
-     "text": "بالظبط، ال cortisol الزيادة هو المشترك في كل الحالات، والأعراض بتطلع من كترته: hypertension، و hyperglycemia، وزيادة في الوزن."
+     "text": "بالظبط، cortisol الزيادة هو المشترك في كل الحالات، والأعراض بتطلع من كترته: hypertension، و hyperglycemia، وزيادة في الوزن."
     },
     {
      "speaker": "teacher",
@@ -146,7 +146,7 @@
      "speaker": "student",
      "lang": "ar",
      "page": 2,
-     "text": "ال hirsutism ده جاي من ال cortisol لوحده؟"
+     "text": "hirsutism ده جاي من cortisol لوحده؟"
     },
     {
      "speaker": "teacher",
@@ -183,7 +183,7 @@
      "page": 2
     }
    ],
-   "arabicShare": 0.899,
+   "arabicShare": 0.896,
    "audio": {
     "file": "A01-s02.mp3",
     "sha": "8eb626107116",
@@ -214,7 +214,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 2,
-     "text": "لأن المشكلة في الغدة نفسها، وال tumor بيفرز cortisol من غير ما يستنى إشارة من ال pituitary."
+     "text": "لأن المشكلة في الغدة نفسها، و tumor بيفرز cortisol من غير ما يستنى إشارة من pituitary."
     },
     {
      "speaker": "teacher",
@@ -226,7 +226,7 @@
      "speaker": "student",
      "lang": "ar",
      "page": 2,
-     "text": "وال paraneoplastic ده إيه بالظبط؟"
+     "text": "و paraneoplastic ده إيه بالظبط؟"
     },
     {
      "speaker": "teacher",
@@ -238,13 +238,13 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 2,
-     "text": "والتالتة iatrogenic، والسلايد بيقول بالحرف إنها the most common cause of Cushing syndrome، يعني ال exogenous glucocorticoid medications أشهر سبب في القائمة كلها."
+     "text": "والتالتة iatrogenic، والسلايد بيقول بالحرف إنها the most common cause of Cushing syndrome، يعني exogenous glucocorticoid medications أشهر سبب في القائمة كلها."
     },
     {
      "speaker": "student",
      "lang": "ar",
      "page": 2,
-     "text": "فلو السؤال سأل عن أشهر سبب، الإجابة الأدوية مش ال adenoma؟"
+     "text": "فلو السؤال سأل عن أشهر سبب، الإجابة الأدوية مش adenoma؟"
     },
     {
      "speaker": "teacher",
@@ -270,7 +270,7 @@
      "page": 2
     }
    ],
-   "arabicShare": 0.708,
+   "arabicShare": 0.7008,
    "audio": {
     "file": "A01-s03.mp3",
     "sha": "9a9c05a1f6e6",
@@ -289,7 +289,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 2,
-     "text": "بعد الأسباب السلايد بينتقل لل diagnosis وال morphologic changes في ال adrenal glands، وأول حاجة: ال plasma cortisol levels increased in all cases."
+     "text": "بعد الأسباب السلايد بينتقل لل diagnosis و morphologic changes في adrenal glands، وأول حاجة: plasma cortisol levels increased in all cases."
     },
     {
      "speaker": "student",
@@ -301,13 +301,13 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 2,
-     "text": "لأ، هو بيأكد إن فيه hypercortisolism وبس، واللي بيفرق هو ال ACTH، وده اللي السلايد بيعمله في النقطة التانية."
+     "text": "لأ، هو بيأكد إن فيه hypercortisolism وبس، واللي بيفرق هو ACTH، وده اللي السلايد بيعمله في النقطة التانية."
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 2,
-     "text": "ACTH عالي بيتلاقى في ال ACTH-dependent hypercortisolism، والنتيجة bilateral adrenal hyperplasia، لأن الغدة بتتستحث بال ACTH الزيادة."
+     "text": "ACTH عالي بيتلاقى في ACTH-dependent hypercortisolism، والنتيجة bilateral adrenal hyperplasia، لأن الغدة بتتستحث بال ACTH الزيادة."
     },
     {
      "speaker": "student",
@@ -319,13 +319,13 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 2,
-     "text": "أيوه، ليها سببين. الأول إن المريض بياخد exogenous steroid medications، فال cortisol العالي بيعمل suppression لل endogenous ACTH، والنتيجة bilateral adrenal cortical atrophy، لأن ال zona fasciculata و ال zona reticularis مش بتتستحث بال ACTH."
+     "text": "أيوه، ليها سببين. الأول إن المريض بياخد exogenous steroid medications، فال cortisol العالي بيعمل suppression لل endogenous ACTH، والنتيجة bilateral adrenal cortical atrophy، لأن zona fasciculata و zona reticularis مش بتتستحث بال ACTH."
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 2,
-     "text": "والتاني إن فيه adrenal tumor بيفرز cortisol، فال ACTH بيقل، وال atrophy بتحصل في الغدة التانية اللي مفيهاش tumor."
+     "text": "والتاني إن فيه adrenal tumor بيفرز cortisol، فال ACTH بيقل، و atrophy بتحصل في الغدة التانية اللي مفيهاش tumor."
     },
     {
      "speaker": "student",
@@ -337,7 +337,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 2,
-     "text": "لأ، الضمور في الغدة السليمة المقابلة، لأن ال ACTH اللي بيغذيها وقف، وده اللي بيميز الحالة دي في الامتحان."
+     "text": "لأ، الضمور في الغدة السليمة المقابلة، لأن ACTH اللي بيغذيها وقف، وده اللي بيميز الحالة دي في الامتحان."
     }
    ],
    "keyPoints": [
@@ -363,7 +363,7 @@
      "page": 2
     }
    ],
-   "arabicShare": 0.755,
+   "arabicShare": 0.7431,
    "audio": {
     "file": "A01-s04.mp3",
     "sha": "427151be876a",
@@ -382,13 +382,13 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 3,
-     "text": "السلايد التالتة بتبدأ برسم تخطيطي لل various forms of Cushing syndrome، أربع مربعات، وكل مربع بيوريك مصدر ال cortisol."
+     "text": "السلايد التالتة بتبدأ برسم تخطيطي لل various forms of Cushing syndrome، أربع مربعات، وكل مربع بيوريك مصدر cortisol."
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 3,
-     "text": "المربع الأول pituitary Cushing syndrome: tumor في ال anterior pituitary، وبعده ACTH، وبعده adrenal hyperplasia، وفي الآخر cortisol."
+     "text": "المربع الأول pituitary Cushing syndrome: tumor في anterior pituitary، وبعده ACTH، وبعده adrenal hyperplasia، وفي الآخر cortisol."
     },
     {
      "speaker": "teacher",
@@ -412,7 +412,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 3,
-     "text": "iatrogenic Cushing syndrome: steroids من بره، والنتيجة Cushing syndrome، وجنبها adrenal atrophy، وده نفس الكلام اللي في السلايد اللي فاتت عن ال suppression."
+     "text": "iatrogenic Cushing syndrome: steroids من بره، والنتيجة Cushing syndrome، وجنبها adrenal atrophy، وده نفس الكلام اللي في السلايد اللي فاتت عن suppression."
     },
     {
      "speaker": "student",
@@ -443,7 +443,7 @@
      "page": 3
     }
    ],
-   "arabicShare": 0.689,
+   "arabicShare": 0.6822,
    "audio": {
     "file": "A01-s05.mp3",
     "sha": "750f6606c325",
@@ -462,7 +462,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 3,
-     "text": "بعد الرسم تبدأ ال hyperaldosteronism، والأول منها primary hyperaldosteronism، واسمها كمان Conn syndrome."
+     "text": "بعد الرسم تبدأ hyperaldosteronism، والأول منها primary hyperaldosteronism، واسمها كمان Conn syndrome."
     },
     {
      "speaker": "teacher",
@@ -474,7 +474,7 @@
      "speaker": "student",
      "lang": "ar",
      "page": 3,
-     "text": "وال hypokalemia دي بتبان إزاي على المريض؟"
+     "text": "و hypokalemia دي بتبان إزاي على المريض؟"
     },
     {
      "speaker": "teacher",
@@ -486,7 +486,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 3,
-     "text": "والأسباب الأشهر: adrenocortical neoplasms زي adenoma في ال zona glomerulosa، و bilateral nodular hyperplasia of the adrenal."
+     "text": "والأسباب الأشهر: adrenocortical neoplasms زي adenoma في zona glomerulosa، و bilateral nodular hyperplasia of the adrenal."
     },
     {
      "speaker": "student",
@@ -498,7 +498,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 3,
-     "text": "أيوه، characterized by decreased plasma renin، وده الفيصل بينها وبين ال secondary اللي في النص التاني من السلايد."
+     "text": "أيوه، characterized by decreased plasma renin، وده الفيصل بينها وبين secondary اللي في النص التاني من السلايد."
     }
    ],
    "keyPoints": [
@@ -519,7 +519,7 @@
      "page": 3
     }
    ],
-   "arabicShare": 0.649,
+   "arabicShare": 0.6374,
    "audio": {
     "file": "A01-s06.mp3",
     "sha": "95c25582820a",
@@ -550,7 +550,7 @@
      "speaker": "student",
      "lang": "ar",
      "page": 3,
-     "text": "وال diuretics ليه داخلة في القائمة؟"
+     "text": "و diuretics ليه داخلة في القائمة؟"
     },
     {
      "speaker": "teacher",
@@ -562,13 +562,13 @@
      "speaker": "student",
      "lang": "ar",
      "page": 3,
-     "text": "فلو ال renin عالي أقول ثانوي على طول؟"
+     "text": "فلو renin عالي أقول ثانوي على طول؟"
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 3,
-     "text": "أيوه، ال renin هو الفيصل: decreased معناها أولي، و increased معناها ثانوي، وده أسرع سؤال بيتسأل في ال hyperaldosteronism."
+     "text": "أيوه، renin هو الفيصل: decreased معناها أولي، و increased معناها ثانوي، وده أسرع سؤال بيتسأل في hyperaldosteronism."
     },
     {
      "speaker": "student",
@@ -580,7 +580,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 3,
-     "text": "الأعراض المكتوبة في السلايد تحت ال primary، وال secondary سلايدها بيسرد الأسباب بس، فمتبنيش استنتاج زيادة على اللي مكتوب."
+     "text": "الأعراض المكتوبة في السلايد تحت primary، و secondary سلايدها بيسرد الأسباب بس، فمتبنيش استنتاج زيادة على اللي مكتوب."
     }
    ],
    "keyPoints": [
@@ -599,7 +599,7 @@
      "page": 3
     }
    ],
-   "arabicShare": 0.797,
+   "arabicShare": 0.7895,
    "audio": {
     "file": "A01-s07.mp3",
     "sha": "499f6e2eddd5",
@@ -642,13 +642,13 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 4,
-     "text": "الأشهر 21α-hydroxylase deficiency، وال enzyme ده مطلوب لتصنيع cortisol و aldosterone، لكنه مش مطلوب لل sex steroids، والنقطة دي هي مفتاح الحكاية كلها."
+     "text": "الأشهر 21α-hydroxylase deficiency، و enzyme ده مطلوب لتصنيع cortisol و aldosterone، لكنه مش مطلوب لل sex steroids، والنقطة دي هي مفتاح الحكاية كلها."
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 4,
-     "text": "فلما ال cortisol يقل، مفيش feedback inhibition، فال ACTH بيزيد compensatory، وده بيعمل bilateral adrenal hyperplasia، وال hyperplasia دي بتطلع androgens أكتر."
+     "text": "فلما cortisol يقل، مفيش feedback inhibition، فال ACTH بيزيد compensatory، وده بيعمل bilateral adrenal hyperplasia، و hyperplasia دي بتطلع androgens أكتر."
     },
     {
      "speaker": "student",
@@ -660,7 +660,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 4,
-     "text": "commonly present in infancy، وبتعمل precocious puberty في ال male child. وفي ال female child بتعمل pseudohermaphroditism مع virilization، والسلايد بيوصف ال genitalia بأنها peculiar، مع big clitoris و labia majora كبيرة وملتحمة simulating scrotum."
+     "text": "commonly present in infancy، وبتعمل precocious puberty في male child. وفي female child بتعمل pseudohermaphroditism مع virilization، والسلايد بيوصف genitalia بأنها peculiar، مع big clitoris و labia majora كبيرة وملتحمة simulating scrotum."
     }
    ],
    "keyPoints": [
@@ -681,7 +681,7 @@
      "page": 4
     }
    ],
-   "arabicShare": 0.619,
+   "arabicShare": 0.6124,
    "audio": {
     "file": "A01-s08.mp3",
     "sha": "dd69bf2e9f58",
@@ -736,19 +736,19 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 4,
-     "text": "ده ال skin hyperpigmentation، وسببه إن ال ACTH عالي، وال ACTH بيطلع معاه melanocyte stimulating hormone ك byproduct، فال melanin synthesis بيزيد."
+     "text": "ده skin hyperpigmentation، وسببه إن ACTH عالي، و ACTH بيطلع معاه melanocyte stimulating hormone ك byproduct، فال melanin synthesis بيزيد."
     },
     {
      "speaker": "student",
      "lang": "ar",
      "page": 4,
-     "text": "فالاسمرار ده علامة على إن المشكلة في الغدة مش في ال pituitary؟"
+     "text": "فالاسمرار ده علامة على إن المشكلة في الغدة مش في pituitary؟"
     },
     {
      "speaker": "teacher",
      "lang": "ar",
      "page": 4,
-     "text": "أيوه، لأن الاسمرار محتاج ACTH عالي، وال ACTH العالي معناه إن الغدة الكظرية هي اللي مقصرة، وده اللي هيترتب عليه الفرق مع القصور الثانوي."
+     "text": "أيوه، لأن الاسمرار محتاج ACTH عالي، و ACTH العالي معناه إن الغدة الكظرية هي اللي مقصرة، وده اللي هيترتب عليه الفرق مع القصور الثانوي."
     }
    ],
    "keyPoints": [
@@ -768,7 +768,7 @@
      "page": 4
     }
    ],
-   "arabicShare": 0.782,
+   "arabicShare": 0.777,
    "audio": {
     "file": "A01-s09.mp3",
     "sha": "a27a53960cb4",
@@ -787,7 +787,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 5,
-     "text": "السلايد الأخيرة تبدأ بكلمة Causes، وهي تكملة لأسباب ال primary adrenal insufficiency اللي بدأت في السلايد اللي قبلها، فمتقراهاش كموضوع جديد."
+     "text": "السلايد الأخيرة تبدأ بكلمة Causes، وهي تكملة لأسباب primary adrenal insufficiency اللي بدأت في السلايد اللي قبلها، فمتقراهاش كموضوع جديد."
     },
     {
      "speaker": "teacher",
@@ -823,7 +823,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 5,
-     "text": "ال autoimmune، والسلايد بينص عليها صريح، فلو السؤال عن أشهر سبب ل Addison disease الإجابة هي autoimmune destruction."
+     "text": "autoimmune، والسلايد بينص عليها صريح، فلو السؤال عن أشهر سبب ل Addison disease الإجابة هي autoimmune destruction."
     }
    ],
    "keyPoints": [
@@ -842,7 +842,7 @@
      "page": 5
     }
    ],
-   "arabicShare": 0.727,
+   "arabicShare": 0.7222,
    "audio": {
     "file": "A01-s10.mp3",
     "sha": "d45408b418ff",
@@ -923,7 +923,7 @@
      "page": 5
     }
    ],
-   "arabicShare": 0.674,
+   "arabicShare": 0.6737,
    "audio": {
     "file": "A01-s11.mp3",
     "sha": "31db6a647c5d",
@@ -954,7 +954,7 @@
      "speaker": "teacher",
      "lang": "ar",
      "page": 5,
-     "text": "ال ACTH هنا low، وعلشان كده hyperpigmentation مش بتحصل، وده الفرق اللي السلايد بينص عليه في سطر واحد."
+     "text": "ACTH هنا low، وعلشان كده hyperpigmentation مش بتحصل، وده الفرق اللي السلايد بينص عليه في سطر واحد."
     },
     {
      "speaker": "student",
@@ -981,7 +981,7 @@
      "page": 5
     }
    ],
-   "arabicShare": 0.674,
+   "arabicShare": 0.7742,
    "audio": {
     "file": "A01-s12.mp3",
     "sha": "e0135853d392",
