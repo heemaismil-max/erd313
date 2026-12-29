@@ -298,7 +298,7 @@ def main(argv):
     _cov_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "coverage.json")
     if os.path.exists(_cov_path):
         _cov = json.load(open(_cov_path, encoding="utf-8"))
-        _ar_now = sum(1 for _stem in bank for _q in bank[_stem].get("questions", []) if isinstance(_q, dict) and str(_q.get("ar") or "").strip())
+        _ar_now = sum(1 for _stem in bank for _q in bank[_stem].get("questions", []) if isinstance(_q, dict) and not _q.get("meta") and str(_q.get("ar") or "").strip())
         if _cov.get("totals", {}).get("withArabic") != _ar_now:
             errors.append(f"coverage.json is stale: it says {_cov.get('totals', {}).get('withArabic')} with Arabic, the data has {_ar_now} (run scripts/build_index.py)")
 
