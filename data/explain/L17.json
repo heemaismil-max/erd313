@@ -909,31 +909,6 @@
      "page": 4
     }
    ]
-  },
-  {
-   "title": "ال references اللي مطبوعة على آخر سلايد",
-   "pages": [
-    4
-   ],
-   "arabicShare": 0.625,
-   "audio": {
-    "file": "L17-s15.mp3",
-    "sha": "5ccb92f58932",
-    "durationSeconds": 29.8,
-    "bytes": 239085
-   },
-   "blocks": [],
-   "turns": [],
-   "keyPoints": [
-    "The last slide lists two references: First Aid for the Basic Sciences Organ Systems 3rd ed. (2017), pages 134, 144 and 145, and Kaplan medical USMLE step 1 lecture notes (2021), page 244."
-   ],
-   "questions": [
-    {
-     "question": "Which references are printed on the last slide?",
-     "answer": "First Aid for the Basic Sciences Organ Systems 3rd ed. (2017), pages 134, 144 and 145, and Kaplan medical USMLE step 1 lecture notes (2021), page 244.",
-     "page": 4
-    }
-   ]
   }
  ],
  "terms": [
@@ -1263,8 +1238,7 @@
     "status": "explained",
     "sectionTitles": [
      "ال primary hypoparathyroidism: أسبابه",
-     "ال hypocalcemia: tetany ونمنمة و arrhythmia",
-     "ال references اللي مطبوعة على آخر سلايد"
+     "ال hypocalcemia: tetany ونمنمة و arrhythmia"
     ]
    }
   ],
