@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:40+02:00",
+ "updated": "2026-12-29T21:42+02:00",
  "note": "L01 was wired by me from the parent's Gemini takes on 2026-12-29; every other lecture's audio is written by the recorder task agents with edge-tts (ar-SA-HamedNeural lecturer, ar-SA-ZariyahNeural student). Gemini replaces edge-tts lecture by lecture as the parent records. \"stale\" lists sections whose text changed after their take was made.",
  "lectures": {
   "A01": {
@@ -569,75 +569,104 @@
    "sections": [
     1,
     2,
+    3,
     4,
     5,
     6,
+    7,
     8,
+    9,
+    10,
     11,
+    12,
     13,
     14
    ],
-   "stale": [
-    3,
-    7,
-    9,
-    10,
-    12
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "L05-s01.mp3",
-     "sha": "2f37231b48f4",
-     "durationSeconds": 67.7
+     "sha": "432425d75757",
+     "durationSeconds": 69.9
     },
     {
      "section": 2,
      "file": "L05-s02.mp3",
-     "sha": "e3cbc793b6ec",
+     "sha": "7f1af7929dc7",
      "durationSeconds": 73.7
+    },
+    {
+     "section": 3,
+     "file": "L05-s03.mp3",
+     "sha": "e95de7d23e01",
+     "durationSeconds": 60.7
     },
     {
      "section": 4,
      "file": "L05-s04.mp3",
-     "sha": "1d2a241cc48e",
-     "durationSeconds": 66.2
+     "sha": "5f195f77fb75",
+     "durationSeconds": 65.9
     },
     {
      "section": 5,
      "file": "L05-s05.mp3",
-     "sha": "39421581a895",
-     "durationSeconds": 66.2
+     "sha": "93180d3cdd3d",
+     "durationSeconds": 63.6
     },
     {
      "section": 6,
      "file": "L05-s06.mp3",
-     "sha": "0d227a685352",
-     "durationSeconds": 61.2
+     "sha": "928a6f31ad56",
+     "durationSeconds": 57.7
+    },
+    {
+     "section": 7,
+     "file": "L05-s07.mp3",
+     "sha": "223406b0059c",
+     "durationSeconds": 72.5
     },
     {
      "section": 8,
      "file": "L05-s08.mp3",
-     "sha": "53402c9b63b4",
-     "durationSeconds": 83.8
+     "sha": "a5a492e87f9e",
+     "durationSeconds": 86.3
+    },
+    {
+     "section": 9,
+     "file": "L05-s09.mp3",
+     "sha": "f4cf615a5471",
+     "durationSeconds": 62.1
+    },
+    {
+     "section": 10,
+     "file": "L05-s10.mp3",
+     "sha": "76f24c450958",
+     "durationSeconds": 76.5
     },
     {
      "section": 11,
      "file": "L05-s11.mp3",
-     "sha": "c8bdf6df77b9",
-     "durationSeconds": 69.8
+     "sha": "d8ef9a4308ba",
+     "durationSeconds": 66.8
+    },
+    {
+     "section": 12,
+     "file": "L05-s12.mp3",
+     "sha": "ef23baa48613",
+     "durationSeconds": 29.0
     },
     {
      "section": 13,
      "file": "L05-s13.mp3",
-     "sha": "184a4972aec9",
-     "durationSeconds": 68.9
+     "sha": "45653a6174f1",
+     "durationSeconds": 65.9
     },
     {
      "section": 14,
      "file": "L05-s14.mp3",
-     "sha": "226becced9fa",
-     "durationSeconds": 41.1
+     "sha": "3a8b28c8e883",
+     "durationSeconds": 41.5
     }
    ]
   },
@@ -5188,56 +5217,56 @@
     {
      "section": 1,
      "file": "L04-s01.mp3",
-     "sha": "a4d1715d0445",
-     "durationSeconds": 154.2
+     "sha": "3cc756a18f6e",
+     "durationSeconds": 129.2
     },
     {
      "section": 2,
      "file": "L04-s02.mp3",
-     "sha": "41824e436972",
-     "durationSeconds": 125.8
+     "sha": "78fe14a8a4cc",
+     "durationSeconds": 105.8
     },
     {
      "section": 3,
      "file": "L04-s03.mp3",
-     "sha": "71772234606c",
-     "durationSeconds": 131.7
+     "sha": "447b8500ec6f",
+     "durationSeconds": 110.4
     },
     {
      "section": 4,
      "file": "L04-s04.mp3",
-     "sha": "7242420018d5",
-     "durationSeconds": 133.1
+     "sha": "a034c380fe83",
+     "durationSeconds": 111.9
     },
     {
      "section": 5,
      "file": "L04-s05.mp3",
-     "sha": "99c1feee897b",
-     "durationSeconds": 120.2
+     "sha": "5027398b23f2",
+     "durationSeconds": 100.8
     },
     {
      "section": 6,
      "file": "L04-s06.mp3",
-     "sha": "ab866b9a05bd",
-     "durationSeconds": 121.2
+     "sha": "3d2dc367051c",
+     "durationSeconds": 101.7
     },
     {
      "section": 7,
      "file": "L04-s07.mp3",
-     "sha": "1407e2e9605e",
-     "durationSeconds": 128.6
+     "sha": "fd2cda05abb2",
+     "durationSeconds": 107.8
     },
     {
      "section": 8,
      "file": "L04-s08.mp3",
-     "sha": "176ec0fbafa6",
-     "durationSeconds": 117.5
+     "sha": "75361c9cf5db",
+     "durationSeconds": 98.7
     },
     {
      "section": 9,
      "file": "L04-s09.mp3",
-     "sha": "8105b8c895fd",
-     "durationSeconds": 90.9
+     "sha": "11c48bc909da",
+     "durationSeconds": 76.3
     }
    ]
   }

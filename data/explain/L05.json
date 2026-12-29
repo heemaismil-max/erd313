@@ -113,9 +113,9 @@
    "estSeconds": 59.6,
    "audio": {
     "file": "L05-s01.mp3",
-    "sha": "2f37231b48f4",
-    "durationSeconds": 67.7,
-    "bytes": 541869
+    "sha": "432425d75757",
+    "durationSeconds": 69.9,
+    "bytes": 280173
    }
   },
   {
@@ -207,9 +207,9 @@
    "estSeconds": 64.6,
    "audio": {
     "file": "L05-s02.mp3",
-    "sha": "e3cbc793b6ec",
+    "sha": "7f1af7929dc7",
     "durationSeconds": 73.7,
-    "bytes": 589869
+    "bytes": 295245
    }
   },
   {
@@ -279,7 +279,12 @@
    ],
    "arabicShare": 0.8083,
    "estSeconds": 43.8,
-   "audio": null
+   "audio": {
+    "file": "L05-s03.mp3",
+    "sha": "e95de7d23e01",
+    "durationSeconds": 60.7,
+    "bytes": 243213
+   }
   },
   {
    "title": "The portal circulation and the releasing hormones",
@@ -348,9 +353,9 @@
    "estSeconds": 63.3,
    "audio": {
     "file": "L05-s04.mp3",
-    "sha": "1d2a241cc48e",
-    "durationSeconds": 66.2,
-    "bytes": 530541
+    "sha": "5f195f77fb75",
+    "durationSeconds": 65.9,
+    "bytes": 264237
    }
   },
   {
@@ -441,9 +446,9 @@
    "estSeconds": 50.8,
    "audio": {
     "file": "L05-s05.mp3",
-    "sha": "39421581a895",
-    "durationSeconds": 66.2,
-    "bytes": 530349
+    "sha": "93180d3cdd3d",
+    "durationSeconds": 63.6,
+    "bytes": 254829
    }
   },
   {
@@ -517,9 +522,9 @@
    "estSeconds": 55.0,
    "audio": {
     "file": "L05-s06.mp3",
-    "sha": "0d227a685352",
-    "durationSeconds": 61.2,
-    "bytes": 490221
+    "sha": "928a6f31ad56",
+    "durationSeconds": 57.7,
+    "bytes": 231213
    }
   },
   {
@@ -609,7 +614,12 @@
    ],
    "arabicShare": 0.8615,
    "estSeconds": 57.9,
-   "audio": null
+   "audio": {
+    "file": "L05-s07.mp3",
+    "sha": "223406b0059c",
+    "durationSeconds": 72.5,
+    "bytes": 290637
+   }
   },
   {
    "title": "Carbohydrate, fat, electrolytes and the mechanism of action",
@@ -707,9 +717,9 @@
    "estSeconds": 81.2,
    "audio": {
     "file": "L05-s08.mp3",
-    "sha": "53402c9b63b4",
-    "durationSeconds": 83.8,
-    "bytes": 671085
+    "sha": "a5a492e87f9e",
+    "durationSeconds": 86.3,
+    "bytes": 345549
    }
   },
   {
@@ -769,7 +779,12 @@
    ],
    "arabicShare": 0.8189,
    "estSeconds": 48.3,
-   "audio": null
+   "audio": {
+    "file": "L05-s09.mp3",
+    "sha": "f4cf615a5471",
+    "durationSeconds": 62.1,
+    "bytes": 248781
+   }
   },
   {
    "title": "Stimuli and the start of the pathophysiology",
@@ -847,7 +862,12 @@
    ],
    "arabicShare": 0.7744,
    "estSeconds": 60.0,
-   "audio": null
+   "audio": {
+    "file": "L05-s10.mp3",
+    "sha": "76f24c450958",
+    "durationSeconds": 76.5,
+    "bytes": 306669
+   }
   },
   {
    "title": "Dwarfism, infantilism and panhypopituitarism",
@@ -921,9 +941,9 @@
    "estSeconds": 56.7,
    "audio": {
     "file": "L05-s11.mp3",
-    "sha": "c8bdf6df77b9",
-    "durationSeconds": 69.8,
-    "bytes": 559149
+    "sha": "d8ef9a4308ba",
+    "durationSeconds": 66.8,
+    "bytes": 267501
    }
   },
   {
@@ -982,7 +1002,12 @@
    ],
    "arabicShare": 0.8627,
    "estSeconds": 31.2,
-   "audio": null
+   "audio": {
+    "file": "L05-s12.mp3",
+    "sha": "ef23baa48613",
+    "durationSeconds": 29.0,
+    "bytes": 116589
+   }
   },
   {
    "title": "Gigantism and acromegaly",
@@ -1061,9 +1086,9 @@
    "estSeconds": 54.2,
    "audio": {
     "file": "L05-s13.mp3",
-    "sha": "184a4972aec9",
-    "durationSeconds": 68.9,
-    "bytes": 552045
+    "sha": "45653a6174f1",
+    "durationSeconds": 65.9,
+    "bytes": 264237
    }
   },
   {
@@ -1125,9 +1150,9 @@
    "estSeconds": 34.2,
    "audio": {
     "file": "L05-s14.mp3",
-    "sha": "226becced9fa",
-    "durationSeconds": 41.1,
-    "bytes": 329709
+    "sha": "3a8b28c8e883",
+    "durationSeconds": 41.5,
+    "bytes": 166605
    }
   }
  ],
