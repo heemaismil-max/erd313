@@ -622,3 +622,8 @@ The localStorage keys the app uses, read out of the bundle: `erd313.auth`, `erd3
 | 11 | Arabic line hygiene | 1,303 Arabic lines, none with mojibake, none without Arabic, none with a double space. The only digit differences left are a percentage and a numbered enzyme name, which are notation | none | script; the check was refined twice to stop flagging medical notation |
 | 12 | Arabic agrees with its key | not automatable, and the lane that rewrote 98 lines reviewed them by hand | none | owned by review, not by a script |
 | 13 | Recordings against their sections | clean: 674 sections, 674 recordings, every declared byte count matches its file | the four late recordings installed | script |
+
+### Pass 20 (features in use) — what could be checked without a browser
+- **Exam schedule and countdown**: the bundle carries `Africa/Cairo` and four dates — mid `2027-02-23`, final `2027-03-01`, sheet and departmental practical `2027-03-03`, departmental practical `2027-03-04`. Each falls on the weekday he stated (Tuesday, Monday, Wednesday, Thursday) when computed, and from 29 December 2026 they are 56, 62, 64 and 65 days away. The arithmetic the app shows is whole days from today to the exam day, which is what these numbers are.
+- **Exam scoring**: the result screen scores `${right} of ${scored}` and explicitly excludes two classes from the score — open questions the student marks himself, and past-year questions whose answer is the site's own. It says so on the screen. That is a design decision, not a defect, and it is the right one given his rule that the site's own answers are never presented as the faculty's key; recorded here so nobody "fixes" it later.
+- **Not checked**: everything that needs a tap. The checklist covers those.
