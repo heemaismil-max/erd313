@@ -3,7 +3,7 @@
  "note": "L01 was wired by me from the parent's Gemini takes on 2026-12-29; every other lecture's audio is written by the recorder task agents with edge-tts (ar-SA-HamedNeural lecturer, ar-SA-ZariyahNeural student). Gemini replaces edge-tts lecture by lecture as the parent records. \"stale\" lists sections whose text changed after their take was made.",
  "lectures": {
   "A01": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -23,74 +23,86 @@
     {
      "section": 1,
      "file": "A01-s01.mp3",
-     "sha": "bb2e4ac0efad",
-     "durationSeconds": 79.3
+     "sha": "b5412891885f",
+     "durationSeconds": 86.2,
+     "bytes": 345261
     },
     {
      "section": 2,
      "file": "A01-s02.mp3",
-     "sha": "fc9241546208",
-     "durationSeconds": 64.1
+     "sha": "18716542f109",
+     "durationSeconds": 60.4,
+     "bytes": 241869
     },
     {
      "section": 3,
      "file": "A01-s03.mp3",
-     "sha": "adcaf49605c7",
-     "durationSeconds": 69.7
+     "sha": "0b894c873817",
+     "durationSeconds": 72.4,
+     "bytes": 289869
     },
     {
      "section": 4,
      "file": "A01-s04.mp3",
-     "sha": "6e36954a5efc",
-     "durationSeconds": 74.1
+     "sha": "23e73ab0694a",
+     "durationSeconds": 79.2,
+     "bytes": 317421
     },
     {
      "section": 5,
      "file": "A01-s05.mp3",
-     "sha": "897c12eb2ac6",
-     "durationSeconds": 69.5
+     "sha": "ed42a1b30be5",
+     "durationSeconds": 72.9,
+     "bytes": 291981
     },
     {
      "section": 6,
      "file": "A01-s06.mp3",
-     "sha": "31dc6f206241",
-     "durationSeconds": 49.0
+     "sha": "57f155eb5c19",
+     "durationSeconds": 52.7,
+     "bytes": 211341
     },
     {
      "section": 7,
      "file": "A01-s07.mp3",
-     "sha": "8b97eafb42b3",
-     "durationSeconds": 58.9
+     "sha": "1810f740983d",
+     "durationSeconds": 59.8,
+     "bytes": 239661
     },
     {
      "section": 8,
      "file": "A01-s08.mp3",
-     "sha": "fb2d7e8dbc35",
-     "durationSeconds": 73.9
+     "sha": "ed8ffb66aada",
+     "durationSeconds": 78.1,
+     "bytes": 312813
     },
     {
      "section": 9,
      "file": "A01-s09.mp3",
-     "sha": "54c761b023c4",
-     "durationSeconds": 72.4
+     "sha": "317dc0fcb615",
+     "durationSeconds": 74.5,
+     "bytes": 298509
     },
     {
      "section": 10,
      "file": "A01-s10.mp3",
-     "sha": "7815e7f8c7ff",
-     "durationSeconds": 56.5
+     "sha": "3e00c1fee8a4",
+     "durationSeconds": 63.6,
+     "bytes": 255021
     },
     {
      "section": 11,
      "file": "A01-s11.mp3",
-     "sha": "d775ae5a67fc",
-     "durationSeconds": 54.3
+     "sha": "7122d3bd634a",
+     "durationSeconds": 56.1,
+     "bytes": 224781
     },
     {
      "section": 12,
      "file": "A01-s12.mp3",
-     "sha": "193ef79bf26a",
-     "durationSeconds": 54.9
+     "sha": "dad20114f16e",
+     "durationSeconds": 63.2,
+     "bytes": 253389
     }
    ]
   },
