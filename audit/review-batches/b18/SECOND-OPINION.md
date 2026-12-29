@@ -1,0 +1,87 @@
+# Second opinion: angles 1 and 3 only
+
+Scope: P05, L28, L29, L30, L31, P06, P07, R34, R35, R36, R37, E38, E39, R40, R41. Two passes per lecture, medical accuracy against the handout and every number/dose/percentage/unit, worked from `data/<ID>.csv` slide text, the slide images where the narration enumerates a figure, and `data/explain/<ID>.json`. No other reviewer's file was read, so nothing here repeats their work by construction; where a lecture below is not listed, my pass found no accuracy or number defect in it.
+
+Tree: `heemaismil-max/erd313` at `4732fcd`.
+
+## Result
+
+**No accuracy or number defect in any of the fifteen lectures, against its own handout.** Every figure I checked was on the slide it was said on: the insulin kinetics table (P06 p6) against the profiles figure (P06 p7), the C-peptide 51/31 split and the 5-6 min / 30 min half-lives (P06), the sulfonylurea 90-99% binding and 3-5 h / 12-24 h (P07), sitagliptin's 85% / 1-4 h / 12 h (P07), the SGLT2 90% and the eGFR 45 cut-off (P07), the zone percentages 5/20/70/5 and the seminal vesicle 70% (R36), the ovary 3x2 cm, tube 10 cm, vagina 7.5/9 cm, breast 15-20 lobes and 75% (R37), weeks 7/4/6/30/9/12 in E38, the 2 million oogonia and the third-month descent in E39, the 80/20 lutein split and the 12 cm tube in R40, the 2-3 mm endocervix and pH 3 in R41. The three printed self-tests in this range (R35, R36, R40) are keyed correctly.
+
+So the delta is not inside the lectures. It is between them, which no per-lecture pass can see: the same structure carries two different numbers in two lectures of the same block, and in each case **each lecture is quoting its own handout correctly**.
+
+## D1 (weak) - the epididymis is 6 m in R34 and 5 m in R36, both spoken
+
+R34 s02 t10: "طوله بيوصل لستة أمتار" - R34's slide (p3) says "6 metres long".
+R36 s02 t03: "بس طولها حوالي 5 متر" - R36's slide (p2) says "approximately 5 m long".
+
+A student revising both lectures hears two lengths for the same tube and has no way to know which the examiner wants. Both handouts are in the block, so the fix is not to pick one silently. Cheapest fix, in R36 only: keep its own figure and name the other.
+
+fix (R36 s02 t03): "واحدة، بس طولها حوالي 5 متر، وده اللي بيخليها تلف وتدور جوه مساحة صغيرة. يعني الطول كله محشور في مساحة صغيرة. وخد بالك إن محاضرة التشريح بتدي ستة أمتار لنفس الأنبوبة، فامتحن من الرقم اللي في سلايد محاضرتك، ومتقلقش لو شفت الرقم التاني في سؤال."
+
+## D2 (weak) - the uterine tube is 10 cm in R37 and 12 cm in R40, both spoken
+
+R37 s04 t01: "وطوله حوالي عشرة سنتيمتر" - R37's slide (p4) says "About 10 cm long".
+R40 s10 t01: "أنبوبة عضلية طولها حوالي اتناشر سنتيمتر" - R40's slide (p10) says "~12 cm in length".
+
+Same shape as D1, and this pair is the one a student is most likely to meet twice, because the anatomy lecture and the histology lecture both describe the tube. Fix in R40, which is the one that comes second.
+
+fix (R40 s10 t01): "ال oviduct، أو uterine tube، أو fallopian tube، أنبوبة عضلية طولها حوالي اتناشر سنتيمتر - ومحاضرة التشريح بتدي عشرة، فامتحن باللي في سلايد محاضرتك - طرفها بيروح لجدار ال uterus وطرفها التاني بيفتح في البريتوني جنب ال ovary."
+
+## D3 (weak) - three more handout numbers that disagree, though neither lecture speaks both
+
+These do not reach the student's ear as a contradiction, but they land in his notes, and a written answer can mix them:
+
+- Lobules of the testis: R34 slide p3 "200-300 lobules"; R35 slide p3 "approximately 250".
+- Seminiferous tubules per lobule: R34 p3 "1-3"; R35 p3 "1-4".
+- Efferent ductules: R34 p3 "12-20"; R35 p11 "about 10-12" (R35 speaks the 10-12; R34 never speaks its count).
+
+Fix: no wording change needed in either lecture. Record them in one place the student can find (the block's cross-lecture note, next to the two 61s), and if the site ever prints a number table, take the range from the lecture that speaks it.
+
+## D4 (weak) - glucagon's effect on insulin: the block contradicts itself
+
+L28 (physiology) slide p5 lists glucagon among the factors that increase insulin secretion, and L28 s05 t01 says so plainly.
+P06 (pharmacology) slide p3 says "somatostatin and glucagon inhibit insulin secretion", and P06 s03 t11 tells the student the slides disagree with each other and that the physiologically correct answer is that glucagon stimulates.
+
+P06 handles its own handout correctly (slide claim first, then the correction), so this is not a defect in P06. What is missing is the third fact the student needs: the physiology lecture in the same block says "stimulates". A student who trusts P06's "the slide is wrong" line and then meets L28 will think L28 is wrong.
+
+fix (P06 s03 t11, append): "ولو جالك السؤال من محاضرة الفسيولوجي، فهي كمان بتحط ال glucagon مع المحفزات، يعني الاتنين متفقين على إنه محفز والسلايد اللي هنا هو المختلف."
+
+## Not a defect, to save the next reviewer the check
+
+`analyze.py`'s "percentage never spoken" flag fires on P06 (6.5%), P07 (99, 50, 85, 90, 8-9%), R35 (10%), R37 (75%), R40 (80, 20%). Every one of them is spoken as an Arabic word rather than a digit ("ستة فاصلة خمسة"، "خمستين"، "تمانين"). The only genuine miss in the range is P07's case-vignette A1c of 8.1%, which the narration summarises without the number.
+
+## Correction (added after review) - L29 s06 t05 is a real W, and I missed it
+
+My pass cleared L29 on accuracy. That was wrong. Slide 3 puts the whole block under one cause:
+
+> "2- Increases blood cholesterol in the blood: result in thrombosis and embolism. Lead to coronary heart disease and cerebro-vascular accidents, nephropathy, gangrene of the limbs, peripheral neuropathy, decreased sensation in the extremities, retinal detachment which is the main cause of blindness in diabetic patient"
+
+The narration splits that list and re-labels the second half: s06 t05 says "ونفس المشكلة في الأوعية الصغيرة بتعمل diabetic nephropathy، و gangrene في الأطراف، و peripheral neuropathy". Two things are wrong with it. The slide never says small vessels, it says raised cholesterol leading to thrombosis and embolism; and gangrene of a limb is not a small-vessel lesion, it follows large-artery disease. Nephropathy and peripheral neuropathy do belong to the microvascular group, so the turn is right about two of its three items and wrong about the third and about the cause it gives for all three.
+
+The reviewer's W1 stands. Where that reviewer goes too far is the claim that the same error is repeated in the key points rendered on the site: the synthesis mind map reads "Macrovascular: coronary, cerebrovascular, gangrene" and "Microvascular: nephropathy, neuropathy, retinal detachment", which is the correct classification and does not repeat the turn's error. The item should be scoped to the turn alone.
+
+fix (L29 s06 t05): "والسلايد بيمشي ال hypercholesterolaemia وال thrombosis على nephropathy و gangrene في الأطراف و peripheral neuropathy بنقص sensation، وده اللي بيخلي foot ulcer مش محسوس. وخد بالك من التصنيف: ال nephropathy وال peripheral neuropathy من الأوعية الصغيرة، أما ال gangrene فمش وعاء صغير، هو نقص تروية من atherosclerosis في الشرايين الكبيرة."
+
+Why I missed it: I checked that every item on the slide was represented in the dialogue, which it is, and did not check the causal label the narration attached to them. That is the failure mode to watch in this kind of pass.
+
+## Re-run of the other fourteen, with the causal label checked first
+
+Same method, this time comparing each slide's causal clause against the label the narration hangs on it, rather than only checking that the item appears. Slides were reduced to their causal sentences (cause, lead to, due to, result in, because, derived from, stimulates, inhibits) and each was matched to the turn that carries it.
+
+**No second case of the L29 fault.** Every causal label in these fourteen matches its slide:
+
+- P05: the mineralocorticoid excess of cortisone and hydrocortisone is given as the cause of the electrolyte imbalance (s03 t07), sodium retention in heart disease as the cause of failure (s03 t08), DOC's ACTH control (s08 t06), aminoglutethimide's block at cholesterol to pregnenolone (s10 t02), metyrapone's compensatory ACTH rise (s10 t08).
+- L28 and L30: the ATP-to-K-channel-to-calcium chain is in the slide's order, paracrine inhibition is attached to the right cells, and the glucagon and insulin secretion tables are read as the slides print them.
+- L31 gets the gangrene case right, which is the contrast worth having: it puts atrophy, hair loss, claudication, non-healing ulcers and gangrene under peripheral vascular disease (s08 t07), exactly as slide 6 does. So the block already contains the correct pattern that L29's turn breaks.
+- P06 and P07: every drug's mechanism is attached to the effect the slide gives it (sulfonylurea closes the channel, diazoxide opens it, metformin acts through AMPK and needs no insulin release, TZDs act on PPAR gamma, DPP-4 inhibition raises GLP-1 and lowers glucagon, SGLT2 inhibition causes glycosuria and then volume contraction).
+- R34 to R41: left-sided varicocele from the venous drainage, hydrocele from a patent processus, prostatic carcinoma to the vertebrae through the valveless plexus, BPH from the capsule, the acrosome from the Golgi, androgen-binding protein and inhibin from Sertoli cells, the theca lutein cells from the theca interna, the corona radiata from the granulosa. All as the slides state them.
+
+**One new weak item, same family but smaller.** R34 s01 t08 gives a purpose the slide does not have:
+
+R34 s01 t08: "والـ lymphatic drainage بيروح على طول للـ superficial inguinal lymph nodes عشان يصفي الفضلات والأملاح."
+R34 slide p2 says only: "Lymphatic drainage of the scrotum: Superficial inguinal lymph nodes".
+
+The destination is right; the reason is invented, and filtering "waste and salts" is not what the scrotum's lymph drainage is for. A student who repeats the reason in a written answer loses the mark he would have kept by writing the destination alone.
+
+fix (R34 s01 t08): "والـ lymphatic drainage بيروح على طول للـ superficial inguinal lymph nodes، وده اللي يفسر إن أورام الصفن بتنتشر للعقدة دي مش للعقد العميقة."

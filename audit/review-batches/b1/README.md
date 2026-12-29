@@ -1,0 +1,55 @@
+# ERD 313 — explanation review files
+
+What this folder is: one file per lecture, `review/<ID>.md`, listing the defects found in that lecture's الشرح (the dialogue text in `data/explain/<ID>.json` and the recordings in `data/explain/audio/<ID>-sNN.mp3`).
+
+Reviewed tree: `heemaismil-max/erd313` at commit `4732fcd` (2026-12-29 16:24 +0200), read from the deployed site files, not from earlier reports. Slide text comes from `data/<ID>.csv` → `slideTexts.<ID>` (one string per slide, page order). If the site has moved past that commit, re-check each `exact` string before applying: items are anchored to section and turn numbers as they were in that tree.
+
+## Defects outside the explanation text (cross-lecture)
+
+These are not tied to one lecture's wording, so they have no home in the per-lecture files.
+
+1. **Lecture numbering has two 61s and no 62.** `data/explain/R59.json` and `data/explain/R61.json` both carry `lecture.number: 61`, and `R62.json` carries 63. The site's lecture order and any "lecture N" label the student sees inherit that. Fix the numbers in the three files (R59 61, R61 62, R62 63) and re-check the index counts.
+
+## The ten passes
+
+Each lecture was read ten times, once per angle. Every file states the verdict for all ten, including the angles that came back clean.
+
+| # | angle | what it checks |
+|---|-------|----------------|
+| 1 | medical accuracy | every claim against the handout/slide text on the page the turn sits on |
+| 2 | terminology | English term → Arabic rendering: correct, consistent within the lecture and across lectures, and the term table matches the spoken text |
+| 3 | numbers | every number, dose, percentage and unit against the slide it came from, including what a percentage is a percentage of |
+| 4 | coverage | every slide represented, nothing skipped, nothing invented |
+| 5 | order and ranges | section order, the slide range each section claims, and the page each turn sits on |
+| 6 | spoken naturalness | read aloud as a lecturer would say it: bookish, repetitive or hard-to-say Arabic |
+| 7 | audio vs text | what the mp3 says against the section text, including length |
+| 8 | internal consistency | sections contradicting each other, the same point stated twice |
+| 9 | student clarity | can a third-year follow it once, in order, without going back |
+| 10 | the night before | what a student revising the night before the exam would still be missing |
+
+## Item format (machine-applicable)
+
+Each item is one block. `W` = wrong (must fix), `K` = weak (worth fixing).
+
+```
+## W3 · angle 3 · s02 t07 p2 · numbers
+anchor: sections[1].turns[6].text
+exact: «…the exact text as it is in the file…»
+problem: what is wrong and why
+fix: «…the corrected text…»
+```
+
+Rules the editor can rely on:
+
+- `sNN` is the 1-based section index in `sections[]`; `tNN` is the 1-based turn index inside that section's `turns[]`; `pN` is the slide number the turn carries.
+- `anchor` is the JSON path the item applies to. For a text fix it is `sections[i].turns[j].text`; for a structural fix it names the field, e.g. `sections[3].pages`, `lecture.number`, `sections[10]`.
+- `exact` is copied byte-for-byte from the file at the reviewed commit, and is delimited by `«` and `»` so quotes inside the text do not break parsing. A text fix replaces the whole `text` value with `fix`. If the fix is a phrase inside a longer turn, the block says `scope: phrase` and `fix` is the replacement for `exact` only.
+- `fix` is the corrected wording, written to be dropped straight in: same register as the surrounding dialogue (Egyptian Arabic, English medical terms inline, no diacritics), same speaker, same length within a few words.
+- Audio items have `anchor: audio/<ID>-sNN.mp3` and `action: re-record`; `fix` is the text the recording must say. A re-record is only listed when the recording and the text disagree, or the text itself changes in a way the audio would have to follow.
+- Nothing in these files edits the site. They are findings for the editor to apply, then re-record what the audio items name.
+
+## How the audio was checked
+
+- All 674 recordings: duration against the length of the text they are supposed to read, fitted on the whole corpus (Arabic letters, Latin letters and digits get separate rates; residual spread ±7%, so a ±30% deviation is a real mismatch). This catches stale recordings and missing or extra clips.
+- Verbatim transcripts (Arabic + English) of the clips where the duration did not fit, plus the four sections the build ledger says kept an old recording after a text change (B50-s03, B50-s08, R44-s03, R54-s01) and spot checks across subjects. Each file says which of its clips were transcribed.
+- Not done: a verbatim transcript of all 674 clips. Where a lecture's audio is only duration-checked, its file says so. A text edit made after recording that keeps the length within 30% would not be caught by duration alone; those sections are listed in the "re-record after text change" note in each file.

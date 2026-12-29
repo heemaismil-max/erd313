@@ -1,0 +1,5 @@
+{
+  "note": "Cumulative queue of sections whose TEXT changed and therefore need recording. The parent records; this file is what they work from. One entry per lecture and section, with the reason. Remove an entry only when the parent confirms the take is in.",
+  "updated": "2026-12-29",
+  "sections": []
+}
