@@ -60,22 +60,6 @@
    "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted; plus the article-prefix pass"
   },
   {
-   "lecture": "I01",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
-   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted; plus the article-prefix pass"
-  },
-  {
    "lecture": "L06",
    "sections": [
     3
@@ -101,26 +85,7 @@
    "sections": [
     2
    ],
-   "reason": "L15 accuracy audit: the corrected turns are in sections 2, so those takes are stale"
-  },
-  {
-   "lecture": "L16",
-   "sections": [
-    2
-   ],
-   "reason": "L16 frozen: the Hashimoto antibodies corrected in the slide-claim shape (the slide keeps its anti-TSH line, the turn says plainly it is wrong for Hashimoto and names anti-TPO and anti-Tg), and the gland no longer described as keeping its shape"
-  },
-  {
-   "lecture": "L17",
-   "sections": [
-    2,
-    3,
-    6,
-    8,
-    9,
-    11
-   ],
-   "reason": "L17 frozen: the ten turns that quoted the slide (\"السلايد بتقول/كاتبة\") now say the content directly, which is the last of that tic in this lecture; the references section was already dropped at build 420"
+   "reason": "L15 Microsoft batch g4: section stale against the batch text, held for a re-take"
   },
   {
    "lecture": "L20",

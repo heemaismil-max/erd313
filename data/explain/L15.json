@@ -144,7 +144,12 @@
     }
    ],
    "blocks": [],
-   "audio": null,
+   "audio": {
+    "file": "L15-s01.mp3",
+    "sha": "64fb0a0c632b",
+    "durationSeconds": 121.7,
+    "bytes": 487341
+   },
    "arabicShare": 0.6975
   },
   {
@@ -389,7 +394,12 @@
     }
    ],
    "blocks": [],
-   "audio": null,
+   "audio": {
+    "file": "L15-s03.mp3",
+    "sha": "3711dee35b7e",
+    "durationSeconds": 115.6,
+    "bytes": 462765
+   },
    "arabicShare": 0.7026
   },
   {
@@ -473,7 +483,12 @@
     }
    ],
    "blocks": [],
-   "audio": null,
+   "audio": {
+    "file": "L15-s04.mp3",
+    "sha": "5325a43595e3",
+    "durationSeconds": 79.3,
+    "bytes": 317613
+   },
    "arabicShare": 0.7386
   }
  ],

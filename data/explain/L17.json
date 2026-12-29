@@ -38,9 +38,9 @@
    "arabicShare": 0.7347,
    "audio": {
     "file": "L17-s01.mp3",
-    "sha": "d44b55b2c72a",
-    "durationSeconds": 56.6,
-    "bytes": 453165
+    "sha": "32f457658f1a",
+    "durationSeconds": 55.7,
+    "bytes": 223245
    },
    "blocks": [],
    "turns": [
@@ -99,7 +99,12 @@
     1
    ],
    "arabicShare": 0.8211,
-   "audio": null,
+   "audio": {
+    "file": "L17-s02.mp3",
+    "sha": "a1f5bde6b535",
+    "durationSeconds": 60.3,
+    "bytes": 241581
+   },
    "blocks": [],
    "turns": [
     {
@@ -175,7 +180,12 @@
     1
    ],
    "arabicShare": 0.7935,
-   "audio": null,
+   "audio": {
+    "file": "L17-s03.mp3",
+    "sha": "163789eeadd6",
+    "durationSeconds": 46.4,
+    "bytes": 185901
+   },
    "blocks": [],
    "turns": [
     {
@@ -237,9 +247,9 @@
    "arabicShare": 0.6739,
    "audio": {
     "file": "L17-s04.mp3",
-    "sha": "4c985e397e2f",
-    "durationSeconds": 43.2,
-    "bytes": 346221
+    "sha": "0c22a614578e",
+    "durationSeconds": 46.3,
+    "bytes": 185805
    },
    "blocks": [],
    "turns": [
@@ -306,9 +316,9 @@
    "arabicShare": 0.7119,
    "audio": {
     "file": "L17-s05.mp3",
-    "sha": "7d6e62cbf203",
-    "durationSeconds": 26.8,
-    "bytes": 215469
+    "sha": "aa29e1b5bf42",
+    "durationSeconds": 27.3,
+    "bytes": 109773
    },
    "blocks": [],
    "turns": [
@@ -355,7 +365,12 @@
     2
    ],
    "arabicShare": 0.6364,
-   "audio": null,
+   "audio": {
+    "file": "L17-s06.mp3",
+    "sha": "a2138624bf35",
+    "durationSeconds": 52.1,
+    "bytes": 208845
+   },
    "blocks": [],
    "turns": [
     {
@@ -428,9 +443,9 @@
    "arabicShare": 0.6528,
    "audio": {
     "file": "L17-s07.mp3",
-    "sha": "33b62e27ee3c",
-    "durationSeconds": 33.4,
-    "bytes": 268269
+    "sha": "6bdaca0fdfae",
+    "durationSeconds": 31.8,
+    "bytes": 127629
    },
    "blocks": [],
    "turns": [
@@ -478,7 +493,12 @@
     2
    ],
    "arabicShare": 0.5493,
-   "audio": null,
+   "audio": {
+    "file": "L17-s08.mp3",
+    "sha": "66e855cdd31c",
+    "durationSeconds": 34.4,
+    "bytes": 137901
+   },
    "blocks": [],
    "turns": [
     {
@@ -542,7 +562,12 @@
     2
    ],
    "arabicShare": 0.6744,
-   "audio": null,
+   "audio": {
+    "file": "L17-s09.mp3",
+    "sha": "a949842a89b4",
+    "durationSeconds": 20.4,
+    "bytes": 81933
+   },
    "blocks": [],
    "turns": [
     {
@@ -584,9 +609,9 @@
    "arabicShare": 0.6882,
    "audio": {
     "file": "L17-s10.mp3",
-    "sha": "475c037928da",
-    "durationSeconds": 50.8,
-    "bytes": 407085
+    "sha": "fe2682b1e794",
+    "durationSeconds": 46.8,
+    "bytes": 187725
    },
    "blocks": [],
    "turns": [
@@ -646,7 +671,12 @@
     3
    ],
    "arabicShare": 0.6508,
-   "audio": null,
+   "audio": {
+    "file": "L17-s11.mp3",
+    "sha": "5364b100e985",
+    "durationSeconds": 68.0,
+    "bytes": 272685
+   },
    "blocks": [],
    "turns": [
     {
@@ -725,9 +755,9 @@
    "arabicShare": 0.6667,
    "audio": {
     "file": "L17-s12.mp3",
-    "sha": "6785ef2a33b4",
-    "durationSeconds": 34.2,
-    "bytes": 274605
+    "sha": "0053a9a497d6",
+    "durationSeconds": 31.4,
+    "bytes": 125997
    },
    "blocks": [],
    "turns": [
@@ -776,9 +806,9 @@
    "arabicShare": 0.7759,
    "audio": {
     "file": "L17-s13.mp3",
-    "sha": "654b8a980233",
-    "durationSeconds": 39.5,
-    "bytes": 316845
+    "sha": "68e1c8da58f3",
+    "durationSeconds": 32.7,
+    "bytes": 131277
    },
    "blocks": [],
    "turns": [
@@ -826,9 +856,9 @@
    "arabicShare": 0.8133,
    "audio": {
     "file": "L17-s14.mp3",
-    "sha": "a9e2a719ad89",
-    "durationSeconds": 35.6,
-    "bytes": 285741
+    "sha": "e7226eae1ceb",
+    "durationSeconds": 37.8,
+    "bytes": 151629
    },
    "blocks": [],
    "turns": [

@@ -224,9 +224,9 @@
    ],
    "audio": {
     "file": "L16-s01.mp3",
-    "sha": "cab746f3d27d",
-    "durationSeconds": 174.7,
-    "bytes": 699213
+    "sha": "0b91071ac527",
+    "durationSeconds": 188.0,
+    "bytes": 752589
    },
    "arabicShare": 0.8554,
    "estSeconds": 183.3
@@ -371,7 +371,12 @@
      "page": 1
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L16-s02.mp3",
+    "sha": "86947bc10d4a",
+    "durationSeconds": 184.8,
+    "bytes": 739629
+   },
    "arabicShare": 0.7692,
    "estSeconds": 141.3
   },
@@ -535,9 +540,9 @@
    ],
    "audio": {
     "file": "L16-s03.mp3",
-    "sha": "daeb8f59f451",
-    "durationSeconds": 169.9,
-    "bytes": 680109
+    "sha": "669e3d8c061a",
+    "durationSeconds": 176.7,
+    "bytes": 707085
    },
    "arabicShare": 0.8046,
    "estSeconds": 156.1
@@ -693,9 +698,9 @@
    ],
    "audio": {
     "file": "L16-s04.mp3",
-    "sha": "3e898f213c11",
-    "durationSeconds": 151.1,
-    "bytes": 604941
+    "sha": "b17e4532cdd1",
+    "durationSeconds": 156.5,
+    "bytes": 626349
    },
    "arabicShare": 0.8155,
    "estSeconds": 136.6
@@ -844,9 +849,9 @@
    ],
    "audio": {
     "file": "L16-s05.mp3",
-    "sha": "1f426407cc2b",
-    "durationSeconds": 160.8,
-    "bytes": 643629
+    "sha": "44e30c80ca70",
+    "durationSeconds": 164.5,
+    "bytes": 658509
    },
    "arabicShare": 0.7799,
    "estSeconds": 139.8
