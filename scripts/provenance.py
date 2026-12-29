@@ -44,8 +44,11 @@ def annotate(bank):
                 annotated += 1
         for _lec, q in others:
             links = [str(x) for x in (q.get("dupOf") or [])]
-            if str(canonical.get("n")) not in links:
-                links.append(str(canonical.get("n")))
+            # references are qualified with their lecture, so a student never sees a
+            # bare number that does not exist in the lecture he is reading
+            want = "%s:%s" % (stem, canonical.get("n"))
+            if want not in links and str(canonical.get("n")) not in links:
+                links.append(want)
                 q["dupOf"] = links
                 changed.add(stem)
                 annotated += 1

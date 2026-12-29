@@ -37,7 +37,7 @@ for i in ['R62:2922','R63:2927','L04:2573','L15:2631','L28:2708']:
 
 # 2b. the one I over-quarantined: a clean duplicate keeps its key and gets the label instead
 q = get('R61:2915')
-check('R61:2915 is a normal question with a repeat label', q and not q.get('incomplete') and q.get('c') == 3 and q.get('dupOf') == ['2522'])
+check('R61:2915 is a normal question with a repeat label', q and not q.get('incomplete') and q.get('c') == 3 and q.get('dupOf') == ['R59:2522'])
 
 # 3. True/False items render as two options
 for i in ['L04:995','L07:1014','L15:1187','L28:996','L31:4235','P04:1046','P05:1050']:

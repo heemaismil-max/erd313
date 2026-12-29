@@ -46,7 +46,13 @@ def p4():
     f=[]
     for s,q in QS:
         for ref in (q.get('dupOf') or []):
-            if str(ref) not in ids: f.append('%s:%s dupOf %s missing'%(s,q['n'],ref))
+            ref=str(ref)
+            if ':' in ref:
+                rs,rn=ref.split(':',1)
+                if rn not in {x['n'] for x in files.get(rs,{}).get('questions',[])}:
+                    f.append('%s:%s dupOf %s missing'%(s,q['n'],ref))
+            elif ref not in ids:
+                f.append('%s:%s dupOf %s missing'%(s,q['n'],ref))
     n=sum(len(q.get('dupOf') or []) for s,q in QS)
     report(4,'duplicate links resolve',f,'%d links'%n)
 def p5():
