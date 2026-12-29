@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stamp audio.sha on every lecture recording pointer.
+"""Stamp audio.sha and audio.bytes on every lecture recording pointer.
 
 The player asks for a recording as data/explain/audio/<file>?h=<key>. The key is
 read from the lecture JSON: audio.sha first, then audio.bytes, then the duration.
@@ -11,18 +11,21 @@ and a stored copy of the old one can never be served under the new text.
 
 The file keeps its name. The sha is the first 12 hex characters of the mp3's
 sha256, which is what the other tree uses, so the two agree.
+
+This works on parsed JSON, not on the file's text. The earlier version matched a
+pretty-printed pattern with a regular expression and reported "files changed 0"
+on a lecture JSON written on one line, which is how L20 was written: it found
+nothing to check and said so as success. Parsing the object means the shape of
+the file cannot hide a stale stamp.
 """
 import hashlib
 import json
 import os
-import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXPLAIN = os.path.join(ROOT, "data", "explain")
 AUDIO = os.path.join(EXPLAIN, "audio")
-
-BLOCK = re.compile(r'("audio":\s*\{\s*\n)(\s*)("file":\s*"([^"]+)")')
 
 
 def sha12(path):
@@ -31,6 +34,19 @@ def sha12(path):
         for chunk in iter(lambda: fh.read(1 << 20), b""):
             h.update(chunk)
     return h.hexdigest()[:12]
+
+
+def sections_of(doc):
+    """Every object in the file that carries an audio pointer, sections first."""
+    out = []
+    for key in ("sections",):
+        for sec in doc.get(key) or []:
+            if isinstance(sec, dict) and isinstance(sec.get("audio"), dict):
+                out.append(sec["audio"])
+    audio = doc.get("audio")
+    if isinstance(audio, dict):
+        out.append(audio)
+    return out
 
 
 def main(argv):
@@ -45,51 +61,42 @@ def main(argv):
         path = os.path.join(EXPLAIN, name)
         with open(path, encoding="utf-8") as fh:
             text = fh.read()
+        try:
+            doc = json.loads(text)
+        except Exception as exc:
+            problems.append(f"{name}: does not parse ({exc})")
+            continue
+        pretty = text.lstrip().startswith("{\n")
 
-        def repl(m):
-            nonlocal stamped, stale, missing
-            head, indent, fileline, filename = m.group(1), m.group(2), m.group(3), m.group(4)
-            src = os.path.join(AUDIO, filename)
+        touched = False
+        for audio in sections_of(doc):
+            filename = audio.get("file")
+            if not isinstance(filename, str) or not filename.strip():
+                continue
+            src = os.path.join(AUDIO, filename.strip())
             if not os.path.isfile(src):
                 missing += 1
                 problems.append(f"{name}: audio file {filename} is not there")
-                return m.group(0)
-            digest = sha12(src)
+                continue
             stamped += 1
-            rest = text[m.end():]
-            have = re.match(r',\s*\n\s*"sha":\s*"([^"]*)"', rest)
-            if have and have.group(1) == digest:
-                return m.group(0)
-            stale += 1
-            if check:
-                return m.group(0)
-            if have:
-                return m.group(0) + ''
-            return head + indent + fileline + ",\n" + indent + '"sha": "' + digest + '"'
+            digest = sha12(src)
+            size = os.path.getsize(src)
+            if audio.get("sha") != digest or audio.get("bytes") != size:
+                stale += 1
+                if not check:
+                    audio["sha"] = digest
+                    audio["bytes"] = size
+                    touched = True
 
-        new = BLOCK.sub(repl, text)
-
-        # an existing sha line that no longer matches is rewritten in place
-        if not check:
-            for m in BLOCK.finditer(new):
-                filename = m.group(4)
-                src = os.path.join(AUDIO, filename)
-                if not os.path.isfile(src):
-                    continue
-                digest = sha12(src)
-                tail = new[m.end():]
-                hm = re.match(r',\s*\n(\s*)"sha":\s*"([^"]*)"', tail)
-                if hm and hm.group(2) != digest:
-                    start = m.end() + hm.start(2)
-                    end = m.end() + hm.end(2)
-                    new = new[:start] + digest + new[end:]
-
-        if new != text:
+        if touched and not check:
             changed_files += 1
-            if not check:
-                json.loads(new)  # refuse to write something that does not parse
-                with open(path, "w", encoding="utf-8") as fh:
-                    fh.write(new)
+            if pretty:
+                body = json.dumps(doc, ensure_ascii=False, indent=2) + "\n"
+            else:
+                body = json.dumps(doc, ensure_ascii=False, separators=(",", ":"))
+            json.loads(body)  # refuse to write something that does not parse
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write(body)
 
     print(f"audio pointers   {stamped}")
     print(f"missing files    {missing}")

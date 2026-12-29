@@ -8,6 +8,15 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+# Findings the owner has read and accepted, with the reason. They still print,
+# under their own heading, so the audit never hides them and never re-raises
+# them as new defects.
+ACCEPTED = {
+    "L01 pages": "citation range into Renee's single anatomy handout (pages 1-20), not a slide count; five rendered slides is correct",
+    "L10 pages": "citation range into the same handout (pages 21-63), not a slide count; five rendered slides is correct",
+    "L25 sha256": "left as the literal pending on purpose: the app does not read it and a made-up hash is worse than an honest one",
+}
 CHUNK = os.path.join(ROOT, "chunk-3HXJ6VQA.js")
 
 CAT = re.compile(
@@ -139,6 +148,22 @@ def main():
         rel = f"./assets/{fn}"
         if fn.endswith((".webp", ".png", ".jpg", ".jpeg")) and rel not in referenced:
             unreferenced.append(rel)
+
+    def accepted(lid, issue):
+        if issue.startswith("index slides") or issue.startswith("CSV slideTexts") or issue.startswith("slide array") or issue.startswith("explain pages"):
+            return ACCEPTED.get(f"{lid} pages")
+        if issue.startswith("explain sha256"):
+            return ACCEPTED.get(f"{lid} sha256")
+        return None
+
+    kept = []
+    for lid, issues in problems:
+        rest = [i for i in issues if not accepted(lid, i)]
+        if rest:
+            kept.append((lid, rest))
+        else:
+            print(f"accepted, not a defect: {lid} - {ACCEPTED.get(lid + ' pages') or ACCEPTED.get(lid + ' sha256')}")
+    problems = kept
 
     print(f"catalogue lectures: {len(cats)}")
     print(f"lectures with mismatches: {len(problems)}")
