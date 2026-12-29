@@ -302,6 +302,15 @@ def main(argv):
         if _cov.get("totals", {}).get("withArabic") != _ar_now:
             errors.append(f"coverage.json is stale: it says {_cov.get('totals', {}).get('withArabic')} with Arabic, the data has {_ar_now} (run scripts/build_index.py)")
 
+    # slimtext.csv is generated; it must match the lecture files
+    try:
+        import subprocess as _sp
+        _r = _sp.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "build_slimtext.py"), "--check"], capture_output=True, text=True)
+        if _r.returncode != 0:
+            errors.append(_r.stdout.strip() or "slimtext.csv is out of date")
+    except Exception as _e:
+        errors.append(f"slimtext check failed: {_e}")
+
     if not quiet:
         print(f"  recordings         {_pointers} pointers, every sha matching its file")
         print(f"  cross-references   {_refs} dupOf/simOf pointers, {_missing_refs} missing")
