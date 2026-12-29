@@ -362,7 +362,7 @@
    ]
   },
   "E39": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -380,62 +380,72 @@
     {
      "section": 1,
      "file": "E39-s01.mp3",
-     "sha": "ede77b83c6ad",
-     "durationSeconds": 81.3
+     "sha": "47dec6b24de3",
+     "durationSeconds": 86.6,
+     "bytes": 346893
     },
     {
      "section": 2,
      "file": "E39-s02.mp3",
-     "sha": "39f4b70af132",
-     "durationSeconds": 75.0
+     "sha": "179c4d107b33",
+     "durationSeconds": 82.2,
+     "bytes": 329229
     },
     {
      "section": 3,
      "file": "E39-s03.mp3",
-     "sha": "d3ae480a347e",
-     "durationSeconds": 85.2
+     "sha": "c5d3b303fbae",
+     "durationSeconds": 92.2,
+     "bytes": 369069
     },
     {
      "section": 4,
      "file": "E39-s04.mp3",
-     "sha": "5d77903954df",
-     "durationSeconds": 129.8
+     "sha": "3f276a2e15a4",
+     "durationSeconds": 143.4,
+     "bytes": 574221
     },
     {
      "section": 5,
      "file": "E39-s05.mp3",
-     "sha": "22ef0985210e",
-     "durationSeconds": 99.7
+     "sha": "d8372c5c4d86",
+     "durationSeconds": 107.8,
+     "bytes": 431853
     },
     {
      "section": 6,
      "file": "E39-s06.mp3",
-     "sha": "310e6b1a4757",
-     "durationSeconds": 103.3
+     "sha": "cb4f941c982a",
+     "durationSeconds": 112.0,
+     "bytes": 448461
     },
     {
      "section": 7,
      "file": "E39-s07.mp3",
-     "sha": "aa00672d221e",
-     "durationSeconds": 137.4
+     "sha": "e13173fc7615",
+     "durationSeconds": 161.7,
+     "bytes": 647373
     },
     {
      "section": 8,
      "file": "E39-s08.mp3",
-     "sha": "964c77820640",
-     "durationSeconds": 81.8
+     "sha": "f2e33f69ca91",
+     "durationSeconds": 86.4,
+     "bytes": 346029
     },
     {
      "section": 9,
      "file": "E39-s09.mp3",
-     "sha": "1ec137dc84e9",
-     "durationSeconds": 85.5
+     "sha": "a2993d7a2f6c",
+     "durationSeconds": 93.9,
+     "bytes": 376173
     },
     {
      "section": 10,
      "file": "E39-s10.mp3",
-     "sha": "a80b24701942",
-     "durationSeconds": 92.2
+     "sha": "8357fd20e020",
+     "durationSeconds": 105.8,
+     "bytes": 423789
     }
    ]
   },
