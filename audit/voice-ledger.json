@@ -1922,7 +1922,7 @@
    ]
   },
   "M60": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -1935,32 +1935,37 @@
     {
      "section": 1,
      "file": "M60-s01.mp3",
-     "sha": "fddf4285eabe",
-     "durationSeconds": 165.1
+     "sha": "778f1158f2e7",
+     "durationSeconds": 161.5,
+     "bytes": 646509
     },
     {
      "section": 2,
      "file": "M60-s02.mp3",
-     "sha": "c263ce190aa0",
-     "durationSeconds": 180.7
+     "sha": "5ba2a2e23668",
+     "durationSeconds": 173.6,
+     "bytes": 694893
     },
     {
      "section": 3,
      "file": "M60-s03.mp3",
-     "sha": "b4c197f43342",
-     "durationSeconds": 172.3
+     "sha": "ec451a2d91dc",
+     "durationSeconds": 163.1,
+     "bytes": 652749
     },
     {
      "section": 4,
      "file": "M60-s04.mp3",
-     "sha": "db328c22a8e9",
-     "durationSeconds": 146.8
+     "sha": "f6fba276f207",
+     "durationSeconds": 141.1,
+     "bytes": 564813
     },
     {
      "section": 5,
      "file": "M60-s05.mp3",
-     "sha": "d484bef6f8ee",
-     "durationSeconds": 191.8
+     "sha": "8e06a421d5b8",
+     "durationSeconds": 192.2,
+     "bytes": 769389
     }
    ]
   },
