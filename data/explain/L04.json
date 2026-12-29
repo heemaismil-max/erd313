@@ -39,7 +39,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "النهارده بنبدأ أول محاضرة في الهرمونات، والهدف إنك تخرج منها بسبع حاجات: تفرّق بين الجهاز الصمّاوي والغدة الصمّاوية، وتفرّق بين الغدة الصمّاوية والغدة اللي بتفرز بقناة، وتعدّ الغدد المهمة في الجسم، وتفهم دور الهرمون جوه نظام التحكم، وتعرف وظايفه الفسيولوجية، وتعرف طرق توصيل إفرازه، وتعرف إزاي إفرازه بيتنظم.",
+     "text": "النهارده أول محاضرة physiology في الهرمونات، والهدف إنك تخرج منها بسبع حاجات: تفرّق بين الجهاز الصمّاوي والغدة الصمّاوية، وتفرّق بين الغدة الصمّاوية والغدة اللي بتفرز بقناة، وتعدّ الغدد المهمة في الجسم، وتفهم دور الهرمون جوه نظام التحكم، وتعرف وظايفه الفسيولوجية، وتعرف طرق توصيل إفرازه، وتعرف إزاي إفرازه بيتنظم.",
      "page": 1,
      "lang": "ar"
     },
@@ -127,12 +127,8 @@
      "page": 1
     }
    ],
-   "audio": {
-    "file": "L04-s01.mp3",
-    "sha": "0b8645ed608c",
-    "durationSeconds": 125.4,
-    "bytes": 1003629
-   }
+   "audio": null,
+   "arabicShare": 0.9962
   },
   {
    "title": "Endocrine against exocrine glands",
@@ -179,7 +175,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "الصمّاوية هدفها أعضاء بعيدة عن الغدة، وأفعالها أبطأ لكن بتعيش أطول. واللي بتفرز بقناة هدفها موضعي قريب من مكان الإفراز، وأفعالها أسرع لكن قصيرة المدة.",
+     "text": "الصمّاوية هدفها أعضاء بعيدة عن الغدة، وهرمونها بيمشي في الدم. واللي بتفرز بقناة هدفها موضعي قريب من مكان الإفراز، وإفرازها بيوصل بالقناة لسطح أو تجويف.",
      "page": 2,
      "lang": "ar"
     },
@@ -220,12 +216,8 @@
      "page": 2
     }
    ],
-   "audio": {
-    "file": "L04-s02.mp3",
-    "sha": "4f461f50cc30",
-    "durationSeconds": 103.1,
-    "bytes": 825069
-   }
+   "audio": null,
+   "arabicShare": 0.9891
   },
   {
    "title": "The major endocrine glands and their hormones",
@@ -330,7 +322,8 @@
     "sha": "3c9b59271f47",
     "durationSeconds": 105.8,
     "bytes": 847341
-   }
+   },
+   "arabicShare": 0.9278
   },
   {
    "title": "Where the glands sit, and other sites of hormone production",
@@ -429,7 +422,8 @@
     "sha": "ba8b1c245baf",
     "durationSeconds": 100.6,
     "bytes": 805485
-   }
+   },
+   "arabicShare": 0.9814
   },
   {
    "title": "The physiologic roles of hormones and the peptide group",
@@ -521,7 +515,8 @@
     "sha": "be03a7ad2f1b",
     "durationSeconds": 93.8,
     "bytes": 751149
-   }
+   },
+   "arabicShare": 0.9887
   },
   {
    "title": "Steroid and amine hormones, and how a secretion is delivered",
@@ -556,7 +551,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "الهرمونات الأمينية، وأصلها الحمض الأميني tyrosine. منها هرمونات الدرقية، ومنها catecholamines زي epinephrine و norepinephrine اللي بتطلع من لب الكظرية.",
+     "text": "الهرمونات الأمينية، وأصلها الحمض الأميني tyrosine. منها هرمونات الدرقية، ومنها catecholamines زي epinephrine، وده adrenaline، و norepinephrine، وده noradrenaline اللي بتطلع من لب الكظرية.",
      "page": 6,
      "lang": "ar"
     },
@@ -621,12 +616,8 @@
      "page": 6
     }
    ],
-   "audio": {
-    "file": "L04-s06.mp3",
-    "sha": "e2830dbda5c6",
-    "durationSeconds": 90.5,
-    "bytes": 724845
-   }
+   "audio": null,
+   "arabicShare": 0.9679
   },
   {
    "title": "Autocrine, neurocrine and neuroendocrine signalling, stimulation and receptors",
@@ -725,7 +716,8 @@
     "sha": "edd36eee9506",
     "durationSeconds": 100.1,
     "bytes": 801261
-   }
+   },
+   "arabicShare": 1.0
   },
   {
    "title": "Feedback control: the negative loop of the thyroid axis",
@@ -830,7 +822,8 @@
     "sha": "2e3c28e28907",
     "durationSeconds": 89.0,
     "bytes": 712749
-   }
+   },
+   "arabicShare": 0.95
   },
   {
    "title": "Positive feedback and lactation",
@@ -922,7 +915,8 @@
     "sha": "f283eb8b0a0c",
     "durationSeconds": 61.7,
     "bytes": 494061
-   }
+   },
+   "arabicShare": 0.9928
   }
  ],
  "terms": [
@@ -1015,427 +1009,413 @@
    "ar": "البنكرياس",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 2
   },
   {
    "en": "anterior pituitary",
    "ar": "الغدة النخامية الأمامية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "growth hormone",
    "ar": "هرمون النمو",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "prolactin",
    "ar": "برولاكتين",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "thyroid stimulating hormone",
    "ar": "الهرمون المنبه للدرقية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "adrenocorticotropin",
    "ar": "الهرمون الموجه لقشرة الكظر",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "luteinizing hormone",
    "ar": "الهرمون الملوتن",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "follicle stimulating hormone",
    "ar": "الهرمون المنبه للجريب",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "antidiuretic hormone",
    "ar": "الهرمون المانع لإدرار البول",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "oxytocin",
    "ar": "أوكسيتوسين",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "hypothalamus",
    "ar": "تحت المهاد",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "thyroid gland",
    "ar": "الغدة الدرقية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "thyroxine",
    "ar": "ثيروكسين",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "triiodothyronine",
    "ar": "ثلاثي يودوثيرونين",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "calcitonin",
    "ar": "كالسيتونين",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "parathyroid gland",
    "ar": "الغدة جار درقية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "parathormone",
    "ar": "باراثورمون",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "islets of Langerhans",
    "ar": "جزر لانغرهانس",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "insulin",
    "ar": "إنسولين",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "glucagon",
    "ar": "غلوكاجون",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "adrenal cortex",
    "ar": "قشرة الكظر",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "aldosterone",
    "ar": "ألدوستيرون",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "cortisol",
    "ar": "كورتيزول",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "adrenal medulla",
    "ar": "لب الكظر",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
-   "en": "adrenaline",
-   "ar": "أدرينالين",
+   "en": "adrenaline (epinephrine)",
+   "ar": "أدرينالين (إبينفرين)",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
-   "en": "noradrenaline",
-   "ar": "نورأدرينالين",
+   "en": "noradrenaline (norepinephrine)",
+   "ar": "نورأدرينالين (نورإبينفرين)",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "ovary",
    "ar": "المبيض",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "estrogen",
    "ar": "إستروجين",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "progesterone",
    "ar": "بروجستيرون",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "testis",
    "ar": "الخصية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "testosterone",
    "ar": "تستوستيرون",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "pituitary gland",
    "ar": "الغدة النخامية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "parathyroid glands",
    "ar": "الغدد الجار درقية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "adrenal glands",
    "ar": "الغدتان الكظريتان",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "kidneys",
    "ar": "الكليتان",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "pancreatic islets",
    "ar": "الجزر البنكرياسية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 3
   },
   {
    "en": "heart atria",
    "ar": "أذينان القلب",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "atrial natriuretic peptide",
    "ar": "الببتيد الأذيني المدر للصوديوم",
    "simpleDefinition": "",
    "confidence": "low",
-   "page": 1
+   "page": 4
   },
   {
    "en": "erythropoietin",
    "ar": "إريثروبويتين",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "stomach",
    "ar": "المعدة",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "gastrin",
    "ar": "غاسترين",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "adipose tissue",
    "ar": "النسيج الدهني",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "leptin",
    "ar": "لبتين",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "placenta",
    "ar": "المشيمة",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "angiotensin II",
    "ar": "أنجيوتنسين الثاني",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "vitamin D",
    "ar": "فيتامين د",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "liver",
    "ar": "الكبد",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 4
   },
   {
    "en": "steroid hormones",
    "ar": "هرمونات ستيرويدية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 5
   },
   {
    "en": "cholesterol",
    "ar": "كوليسترول",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 5
   },
   {
    "en": "amine hormones",
    "ar": "هرمونات أمينية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 6
   },
   {
    "en": "tyrosine",
    "ar": "تيروزين",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 6
   },
   {
    "en": "catecholamines",
    "ar": "كاتيكولامينات",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
-  },
-  {
-   "en": "epinephrine",
-   "ar": "إبينفرين",
-   "simpleDefinition": "",
-   "confidence": "high",
-   "page": 1
-  },
-  {
-   "en": "norepinephrine",
-   "ar": "نورإبينفرين",
-   "simpleDefinition": "",
-   "confidence": "high",
-   "page": 1
+   "page": 6
   },
   {
    "en": "somatostatin",
    "ar": "سوماتوستاتين",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 6
   },
   {
    "en": "neurotransmitter",
    "ar": "ناقل عصبي",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 7
   },
   {
    "en": "hormone receptors",
    "ar": "مستقبلات الهرمونات",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 7
   },
   {
    "en": "membrane receptors",
    "ar": "مستقبلات غشائية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 7
   },
   {
    "en": "nucleus",
    "ar": "النواة",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 7
   },
   {
    "en": "chromosomes",
    "ar": "صبغيات",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 7
   },
   {
    "en": "mammary gland",
    "ar": "الغدة الثديية",
    "simpleDefinition": "",
    "confidence": "high",
-   "page": 1
+   "page": 9
   }
  ],
  "warnings": [],
