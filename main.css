@@ -40,3 +40,9 @@ html[data-theme=dark],body[data-theme=dark],
 
 /* Study plan: the table was 11 to 13 px, unreadable at arm's length. */
 .plan-table,.plan-table th,.plan-block{font-size:14px}
+
+/* Keep a recording for offline: a control of its own under the transport bar, with the worker's answer
+   under it. It is a decision, not a side effect of playing. */
+.walk-keep { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; margin: 8px 0 2px; }
+.walk-keep-btn { font-size: 13px; min-height: 38px; }
+.walk-keep .ex-note { margin: 0; }

@@ -129,6 +129,7 @@
       "estSeconds": 122.9,
       "audio": {
         "file": "L01-s01.mp3",
+        "sha": "a6c2ef3fc873",
         "durationSeconds": 135.9,
         "bytes": 1087725
       }
@@ -227,6 +228,7 @@
       "estSeconds": 95.4,
       "audio": {
         "file": "L01-s02.mp3",
+        "sha": "0d6a83df4e6b",
         "durationSeconds": 104.8,
         "bytes": 839085
       }
@@ -320,6 +322,7 @@
       "estSeconds": 111.7,
       "audio": {
         "file": "L01-s03.mp3",
+        "sha": "d9226312addb",
         "durationSeconds": 129.7,
         "bytes": 1038381
       }
@@ -398,6 +401,7 @@
       "estSeconds": 71.7,
       "audio": {
         "file": "L01-s04.mp3",
+        "sha": "b78bddc5bf94",
         "durationSeconds": 76.1,
         "bytes": 609069
       }
@@ -481,6 +485,7 @@
       "estSeconds": 65.0,
       "audio": {
         "file": "L01-s05.mp3",
+        "sha": "059ea9464c9f",
         "durationSeconds": 71.9,
         "bytes": 575469
       }

@@ -7,12 +7,12 @@
 //   The question data keeps stable names but is scoped to the build by the cache name itself: a new
 //   build starts an empty cache and refetches, so within a build the cached copy is always the
 //   right one and needs no request at all.
-const CACHE = 'erd313-v335';
+const CACHE = 'erd313-v336';
 // The recordings live in their own cache, whose name does not carry the build number: a new build
 // must not make him download yesterday's lecture again. Their URL carries the recording's own size
 // in bytes, so a re-recorded file is a different URL and finds an empty slot by itself.
 const AUDIO = CACHE.replace(/-v[0-9]+$/, '-audio');
-const CORE = ["./","./main.js?v=335","./main.css?v=335","./AccountPage-FN46SI3C.js","./Certs-GMFHXUYO.js","./Exam-5RTBWP9Z.js","./ExplainTab-2S6FP3Z4.js","./Lecture-7Q2XKD4M.js","./Model3D-OEGBM4E6.js","./Paper-M3PZYDOH.js","./Print-I43BGZZY.js","./PrivacyPage-37H4Z7EJ.js","./Save-WIAU3RYW.js","./Week-PKBZHPPN.js","./browse-ATAXGLRU.js","./chunk-3HXJ6VQA.js","./chunk-4XIOJDVN.js","./chunk-5W5G2WQC.js","./chunk-7SS4IZIW.js","./chunk-AVXFXANO.js","./chunk-FTMXYBW2.js","./chunk-KNWE3JSM.js","./chunk-NESNRUKT.js","./chunk-OYUNBCK5.js","./chunk-P6RPZQG3.js","./chunk-QROIXKKI.js","./chunk-W8NDKQ2F.js","./chunk-WACCGVJN.js","./chunk-YTOXJXFQ.js","./chunk-ZRZFNJJI.js","./corrections-T3KDJW5A.js","./keep-DFZDAALI.js","./progress-4NCBG6MN.js","./data/index.csv","./data/slimtext.csv","./data/coverage.json","./manifest.json"];
+const CORE = ["./","./main.js?v=336","./main.css?v=336","./AccountPage-FN46SI3C.js","./Certs-GMFHXUYO.js","./Exam-5RTBWP9Z.js","./ExplainTab-2S6FP3Z4.js","./Lecture-7Q2XKD4M.js","./Model3D-OEGBM4E6.js","./Paper-M3PZYDOH.js","./Print-I43BGZZY.js","./PrivacyPage-37H4Z7EJ.js","./Save-WIAU3RYW.js","./Week-PKBZHPPN.js","./browse-ATAXGLRU.js","./chunk-3HXJ6VQA.js","./chunk-4XIOJDVN.js","./chunk-5W5G2WQC.js","./chunk-7SS4IZIW.js","./chunk-AVXFXANO.js","./chunk-FTMXYBW2.js","./chunk-KNWE3JSM.js","./chunk-NESNRUKT.js","./chunk-OYUNBCK5.js","./chunk-P6RPZQG3.js","./chunk-QROIXKKI.js","./chunk-W8NDKQ2F.js","./chunk-WACCGVJN.js","./chunk-YTOXJXFQ.js","./chunk-ZRZFNJJI.js","./corrections-T3KDJW5A.js","./keep-DFZDAALI.js","./progress-4NCBG6MN.js","./data/index.csv","./data/slimtext.csv","./data/coverage.json","./manifest.json"];
 
 // A sign-in return, a magic link, a recovery link: never cached, never answered from a cache. These
 // are one-time secrets, and a cached copy of one is a link that has already been used.
@@ -43,19 +43,26 @@ async function ranged(full, request) {
 /** Keep one recording for offline, if the origin has room for it. */
 async function downloadAudio(href) {
   const url = new URL(href, self.registration.scope);
-  if (!url.pathname.includes('/data/explain/audio/')) return;
+  if (!url.pathname.includes('/data/explain/audio/')) return 'ignored';
   const cache = await caches.open(AUDIO);
-  if (await cache.match(url.href, { ignoreVary: true })) return;
+  if (await cache.match(url.href, { ignoreVary: true })) return 'exists';
   let estimate = null;
   try { estimate = await navigator.storage.estimate(); } catch (err) {}
   const res = await fetch(new Request(url.href, { credentials: 'same-origin' })).catch(() => null);
-  if (!res || !res.ok) return;
+  if (!res || !res.ok) return 'failed';
   const size = Number(res.headers.get('content-length') || 0);
   if (estimate && estimate.quota && typeof estimate.usage === 'number' && size) {
-    const free = estimate.quota - estimate.usage;
-    if (free < size * 1.2) await evictOldest(cache, size * 1.2 - free);
+    const want = size * 1.2;
+    let free = estimate.quota - estimate.usage;
+    if (free < want) {
+      const held = await cachedBytes(cache);
+      if (free + held < want) return 'space';
+      free += await evictOldest(cache, want - free);
+      if (free < want) return 'space';
+    }
   }
   await cache.put(url.href, res.clone()).catch(() => {});
+  return 'stored';
 }
 
 /** Oldest recordings first, which is the order Cache keys come back in. */
@@ -68,6 +75,26 @@ async function evictOldest(cache, needBytes) {
     await cache.delete(request);
     freed += length;
     if (freed >= needBytes) break;
+  }
+  return freed;
+}
+
+/** What the recordings cache holds right now, in bytes. */
+async function cachedBytes(cache) {
+  const keys = await cache.keys();
+  let total = 0;
+  for (const request of keys) {
+    const stored = await cache.match(request, { ignoreVary: true });
+    total += stored ? Number(stored.headers.get('content-length') || 0) : 0;
+  }
+  return total;
+}
+
+/** Tell the page what happened, so the reader sees a line instead of silence. */
+async function tellClients(url, outcome) {
+  const clients = await self.clients.matchAll({ includeUncontrolled: true, type: 'window' }).catch(() => []);
+  for (const client of clients) {
+    client.postMessage({ type: outcome === 'stored' || outcome === 'exists' ? 'AUDIO_STORED' : 'AUDIO_REFUSED', url, outcome });
   }
 }
 
@@ -82,7 +109,9 @@ self.addEventListener('install', (e) => {
 self.addEventListener('message', (e) => {
   if (e.data === 'SKIP_WAITING' || (e.data && e.data.type === 'SKIP_WAITING')) self.skipWaiting();
   // The only way a recording is stored: the reader asked to keep this one.
-  if (e.data && e.data.type === 'DOWNLOAD_AUDIO' && e.data.url) e.waitUntil(downloadAudio(e.data.url));
+  if (e.data && e.data.type === 'DOWNLOAD_AUDIO' && e.data.url) {
+    e.waitUntil(downloadAudio(e.data.url).then((outcome) => tellClients(e.data.url, outcome)));
+  }
 });
 
 self.addEventListener('activate', (e) => {

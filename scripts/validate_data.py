@@ -176,6 +176,56 @@ def main(argv):
         for w in warnings:
             print(f"  warning             {w}")
 
+    # A recording pointer must match the file it names. The player keys the
+    # recording's URL on the first 12 hex of the mp3's sha256, so a re-record
+    # that was not re-stamped would ship under the old URL and every device
+    # that kept the old copy would play it under the new text.
+    import hashlib as _hashlib
+    _root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    _explain = os.path.join(_root, "data", "explain")
+    _audio = os.path.join(_explain, "audio")
+    _pointers = 0
+    if not os.path.isdir(_explain):
+        warnings.append("data/explain is missing")
+    else:
+        for _name in sorted(os.listdir(_explain)):
+            if not _name.endswith(".json"):
+                continue
+            try:
+                with open(os.path.join(_explain, _name), encoding="utf-8") as _fh:
+                    _obj = json.load(_fh)
+            except Exception as _exc:
+                errors.append(f"{_name}: explain JSON does not parse ({_exc})")
+                continue
+            _stack = [_obj]
+            while _stack:
+                _node = _stack.pop()
+                if isinstance(_node, dict):
+                    _aud = _node.get("audio")
+                    if isinstance(_aud, dict) and _aud.get("file"):
+                        _pointers += 1
+                        _fp = os.path.join(_audio, str(_aud["file"]))
+                        _sha = str(_aud.get("sha") or "").strip()
+                        if not os.path.isfile(_fp):
+                            errors.append(f"{_name}: recording {_aud['file']} is not there")
+                        elif not _sha:
+                            errors.append(f"{_name}: recording {_aud['file']} has no sha "
+                                          "(run scripts/stamp_audio_sha.py)")
+                        else:
+                            _h = _hashlib.sha256()
+                            with open(_fp, "rb") as _fh:
+                                for _chunk in iter(lambda: _fh.read(1 << 20), b""):
+                                    _h.update(_chunk)
+                            if _h.hexdigest()[:12] != _sha:
+                                errors.append(f"{_name}: recording {_aud['file']} sha does not "
+                                              "match the file (run scripts/stamp_audio_sha.py)")
+                    _stack.extend(_node.values())
+                elif isinstance(_node, list):
+                    _stack.extend(_node)
+
+    if not quiet:
+        print(f"  recordings         {_pointers} pointers, every sha matching its file")
+
     if errors:
         print(f"\n{len(errors)} error(s):")
         for e in errors[:80]:
