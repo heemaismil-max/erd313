@@ -47,7 +47,13 @@
     },
     {
      "speaker": "teacher",
-     "text": "Terminology for this lecture: peptide, steroid and amine hormones; neuroendocrine, paracrine and autocrine secretion; storage vesicles; carrier proteins.",
+     "lang": "ar",
+     "text": "وقبل التصنيف، تعريف سريع: الهرمون مادة بتتفرز من خلية صماء في الدم، وبتوصل لخلية هدف عندها receptor ليه، وبتغير نشاطها بتركيز صغير جدًا. وده اللي بيفرقه عن أي إشارة تانية.",
+     "page": 1
+    },
+    {
+     "speaker": "teacher",
+     "text": "المصطلحات اللي هتتكرر في المحاضرة دي: peptide و steroid و amine hormones، و neuroendocrine و paracrine و autocrine secretion، و storage vesicles، و carrier proteins. وكل واحد فيهم هنقابله في مكانه.",
      "page": 3,
      "lang": "en"
     },
@@ -88,6 +94,12 @@
      "lang": "ar"
     },
     {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "وقبل ما نسيب الصفحة التانية، الجدول اللي فيها هو اللي بيتسأل: peptides بتتصنع على rough ER، وبتتخزن في vesicles، وبتنتقل من غير carrier، وبتشتغل على receptor على الغشاء، وتأثيرها سريع. و steroids بتتصنع على smooth ER من cholesterol، ومش بتتخزن، ومحتاجة carrier، وبتشتغل على receptor جوه الخلية، وتأثيرها بطيء. و amines أصلها tyrosine، وبتتخزن، ومنها thyroid hormone اللي لوحده محتاج carrier.",
+     "page": 3
+    },
+    {
      "speaker": "student",
      "text": "وليه ده مهم في التشخيص؟",
      "page": 3,
@@ -117,12 +129,8 @@
      "page": 2
     }
    ],
-   "audio": {
-    "file": "L03-s01.mp3",
-    "sha": "0da564e151bd",
-    "durationSeconds": 109.4,
-    "bytes": 438189
-   }
+   "audio": null,
+   "arabicShare": 0.8916
   },
   {
    "title": "Mechanism of Action and Group I Hormones",
@@ -182,7 +190,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "الهرمونات الذائبة في الماء: الببتيدية والأمينية. دي مش محتاجة carrier ، وبتشتغل على receptors على الغشاء، وبتستخدم second messengers جوه الخلية. والتأثير بيبقى سريع لأن مفيش تصنيع بروتين في الخطوة الأولى، لكنه قصير لأن الإشارة بتتكسر.",
+     "text": "الهرمونات الذائبة في الماء: الببتيدية والكاتيكولامينات زي epinephrine. دي مش محتاجة carrier، وبتشتغل على receptors على الغشاء، وبتستخدم second messengers جوه الخلية. وخد بالك: هرمون الغدة الدرقية أميني برضه، لكنه بيتعامل معاملة الستيرويد، فمحتاج carrier وبيرتبط ب receptor جوه النواة.",
      "page": 5,
      "lang": "ar"
     },
@@ -216,12 +224,8 @@
      "page": 5
     }
    ],
-   "audio": {
-    "file": "L03-s02.mp3",
-    "sha": "5e00a664d6ed",
-    "durationSeconds": 113.0,
-    "bytes": 452493
-   }
+   "audio": null,
+   "arabicShare": 0.8908
   },
   {
    "title": "Hormone Transport Proteins and Non-Steroid Hormones",
@@ -232,13 +236,13 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "الصفحة دي قصيرة، وفيها نقطتين بس: نقل الهرمونات الدهنية ببروتينات، والهرمونات غير الستيرويدية كرسل أول. وهي أساس اللي جاي، فهنقولها بسرعة.",
+     "text": "وهي أساس اللي جاي.",
      "page": 6,
      "lang": "ar"
     },
     {
      "speaker": "teacher",
-     "text": "Transport vocabulary: albumin, binding globulins, free hormone fraction, first messenger, membrane receptor, second messenger.",
+     "text": "مصطلحات الصفحة دي: albumin و binding globulins، و free hormone fraction، و first messenger، و membrane receptor، و second messenger.",
      "page": 6,
      "lang": "en"
     },
@@ -265,6 +269,12 @@
      "text": "لأن التحليل بيقيس total ، واللي بيشتغل هو free. فلو المريض عنده تغير في البروتين الناقل، total بيتغير و free ثابت، فتشخيصك بيغلط. وده بيحصل في الحمل وأمراض الكبد والكلى، ومش حالة نادرة.",
      "page": 6,
      "lang": "ar"
+    },
+    {
+     "speaker": "teacher",
+     "lang": "ar",
+     "text": "والجدول اللي في الصفحة هو اللي بيتسأل: CBG بيشيل cortisol و aldosterone، وبيقل في cirrhosis و nephrotic syndrome وسوء التغذية البروتينية. و SHBG بيشيل estrogen و testosterone، وبيزيد مع estrogen وحبوب منع الحمل. و TBG بيشيل T4 و T3، وبيزيد في الحمل وحبوب منع الحمل. و albumin بيشيل steroids كتير بشكل غير متخصص، وبيقل برضه في أمراض الكبد والكلى.",
+     "page": 6
     },
     {
      "speaker": "student",
@@ -296,12 +306,8 @@
      "page": 6
     }
    ],
-   "audio": {
-    "file": "L03-s03.mp3",
-    "sha": "0d10010c4f88",
-    "durationSeconds": 76.7,
-    "bytes": 307149
-   }
+   "audio": null,
+   "arabicShare": 0.8299
   },
   {
    "title": "G-Protein Mechanisms and Signal Propagation",
@@ -383,12 +389,8 @@
      "page": 8
     }
    ],
-   "audio": {
-    "file": "L03-s04.mp3",
-    "sha": "539acea89b2d",
-    "durationSeconds": 97.1,
-    "bytes": 388749
-   }
+   "audio": null,
+   "arabicShare": 0.8187
   },
   {
    "title": "Types of Second Messengers",
@@ -399,13 +401,13 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "الصفحة دي بتجمع أنواع second messengers في جدول صغير، وهو أهم جدول في المحاضرة لأن كل مسار بيترتب تحته. وفيه تلات مسارات: cAMP ، و PIP2، و tyrosine kinase.",
+     "text": "وهو الجدول اللي كل مسار بيترتب تحته، والفكرة اللي تربطهم كلهم واحدة: receptor على الغشاء، وإنزيم بيفرز جواه أو جنبه، و second messenger بيوصل الرسالة لجوه الخلية، والفرق بين المسارات في مين اللي بيعمل كل خطوة.",
      "page": 9,
      "lang": "ar"
     },
     {
      "speaker": "teacher",
-     "text": "Pathway vocabulary: Gs, Gi, adenyl cyclase, cyclic AMP, protein kinase A, Gq, phospholipase C, DAG, IP3, protein kinase C, intrinsic tyrosine kinase.",
+     "text": "مصطلحات المسارات: Gs و Gi و adenyl cyclase و cyclic AMP و protein kinase A، و Gq و phospholipase C و DAG و IP3 و protein kinase C، و intrinsic tyrosine kinase.",
      "page": 9,
      "lang": "en"
     },
@@ -463,12 +465,8 @@
      "page": 9
     }
    ],
-   "audio": {
-    "file": "L03-s05.mp3",
-    "sha": "b586dd81782c",
-    "durationSeconds": 99.6,
-    "bytes": 398733
-   }
+   "audio": null,
+   "arabicShare": 0.7135
   },
   {
    "title": "Specific Pathways and Signal Propagation Mechanisms",
@@ -537,12 +535,8 @@
      "page": 10
     }
    ],
-   "audio": {
-    "file": "L03-s06.mp3",
-    "sha": "4d1393b8f990",
-    "durationSeconds": 64.7,
-    "bytes": 259149
-   }
+   "audio": null,
+   "arabicShare": 0.8841
   },
   {
    "title": "cGMP and JAK-STAT Pathways, and the Printed Quiz Items",
@@ -568,7 +562,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "nitric oxide بينشط soluble guanylate cyclase مباشرة، من غير G-proteins. والإنزيم ده بيحوّل GTP ل cGMP ، و cGMP بينشط protein kinase G. فالمسار قصير جدًا، وفيه خطوة واحدة أقل من مسار cAMP ، وده اللي بيديه سرعة.",
+     "text": "فيه طريقين لل cGMP. الأول: ANF اللي بيتفرز من الأذين لما يتمدد، وبيرتبط ب receptor على الغشاء نفسه فيه guanylate cyclase، فمفيش G-protein ومفيش 7 helices. والتاني: nitric oxide بينشط soluble guanylate cyclase مباشرة، من غير G-proteins.",
      "page": 11,
      "lang": "ar"
     },
@@ -610,7 +604,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "الصفحة دي تلخيص لمسار JAK-STAT ، وهي مكررة جزئيًا مع اللي فات، لكن فايدتها إنها بتعيد الترتيب كخطوات. فهنستخدمها كمراجعة ونضيف نقطة واحدة.",
+     "text": "الصفحة دي بتعيد مسار JAK-STAT مرتب كخطوات، فهنستخدمها كمراجعة سريعة ونضيف نقطة واحدة.",
      "page": 12,
      "lang": "ar"
     },
@@ -664,7 +658,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "أيوه، دول أسئلة الدكتور نفسه، فهنقراها زي ما هي ونجاوب عليها. السؤال الأول: الهرمون اللي بيرتبط ب intracellular receptor هو: أ adrenocorticotropic hormone، ب Thyroxine، ج follicle stimulating hormone، د Glucagon. الإجابة ب، Thyroxine، لأنها هرمون دهني بيدخل الخلية ويرتبط بال receptor جوه النواة.",
+     "text": "لأنها هرمون أميني لكنه ذائب في الدهون، فبيدخل الخلية ويرتبط بال receptor جوه النواة.",
      "page": 13,
      "lang": "ar"
     },
@@ -710,12 +704,8 @@
      "page": 14
     }
    ],
-   "audio": {
-    "file": "L03-s07.mp3",
-    "sha": "893de45b8a4d",
-    "durationSeconds": 302.1,
-    "bytes": 1208973
-   }
+   "audio": null,
+   "arabicShare": 0.833
   }
  ],
  "terms": [
