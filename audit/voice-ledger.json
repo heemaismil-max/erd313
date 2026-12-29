@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:22+02:00",
+ "updated": "2026-12-29T22:27+02:00",
  "note": "L01 was wired by me from the parent's Gemini takes on 2026-12-29; every other lecture's audio is written by the recorder task agents with edge-tts (ar-SA-HamedNeural lecturer, ar-SA-ZariyahNeural student). Gemini replaces edge-tts lecture by lecture as the parent records. \"stale\" lists sections whose text changed after their take was made.",
  "lectures": {
   "A01": {
@@ -5053,7 +5053,7 @@
    ]
   },
   "L11": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -5069,50 +5069,50 @@
     {
      "section": 1,
      "file": "L11-s01.mp3",
-     "sha": "0e0180b2784a",
-     "durationSeconds": 50.0
+     "sha": "afb84264c771",
+     "durationSeconds": 40.0
     },
     {
      "section": 2,
      "file": "L11-s02.mp3",
-     "sha": "8bcbee51ec9c",
-     "durationSeconds": 53.4
+     "sha": "02544494319f",
+     "durationSeconds": 45.8
     },
     {
      "section": 3,
      "file": "L11-s03.mp3",
-     "sha": "c10b4c725e25",
-     "durationSeconds": 110.9
+     "sha": "08a7def363f5",
+     "durationSeconds": 102.0
     },
     {
      "section": 4,
      "file": "L11-s04.mp3",
-     "sha": "3fdd8484676a",
-     "durationSeconds": 45.5
+     "sha": "1c22077f81eb",
+     "durationSeconds": 40.0
     },
     {
      "section": 5,
      "file": "L11-s05.mp3",
-     "sha": "e07dc1fd654e",
-     "durationSeconds": 69.4
+     "sha": "757d866a7990",
+     "durationSeconds": 58.2
     },
     {
      "section": 6,
      "file": "L11-s06.mp3",
-     "sha": "18040c93827b",
-     "durationSeconds": 70.3
+     "sha": "c1a8cf9a3c9f",
+     "durationSeconds": 66.7
     },
     {
      "section": 7,
      "file": "L11-s07.mp3",
-     "sha": "8969f6750431",
-     "durationSeconds": 48.9
+     "sha": "cb434aaa014e",
+     "durationSeconds": 46.3
     },
     {
      "section": 8,
      "file": "L11-s08.mp3",
-     "sha": "19ece398874b",
-     "durationSeconds": 48.5
+     "sha": "2b01f4434e43",
+     "durationSeconds": 47.7
     }
    ]
   },
