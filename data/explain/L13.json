@@ -76,13 +76,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "Total body calcium: extracellular, intracellular, bone reservoir.",
-     "page": 2,
-     "lang": "en"
-    },
-    {
-     "speaker": "teacher",
-     "text": "والعظم هو الخزنة: تسعة وتسعين في المية من كالسيوم الجسم كله. extracellular نقطة واحد في المية، و intracellular نقطة تسعة في المية. يعني اللي بيدور في الدم جزء صغير جدا.",
+     "text": "والعظم هو الخزنة: تسعة وتسعين في المية من كالسيوم الجسم كله. وال intracellular نقطة تسعة في المية، وال extracellular نقطة واحد في الالف تقريبا، يعني اللي بيدور في الدم جزء صغير جدا.",
      "page": 2,
      "lang": "ar"
     },
@@ -123,10 +117,10 @@
      "lang": "ar"
     },
     {
-     "speaker": "teacher",
-     "text": "Regulators: parathyroid hormone, thyrocalcitonin, active vitamin D.",
-     "page": 2,
-     "lang": "en"
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والمنظمات إيه؟",
+     "page": 2
     },
     {
      "speaker": "teacher",
@@ -155,13 +149,8 @@
      "page": 2
     }
    ],
-   "audio": {
-    "file": "L13-s01.mp3",
-    "sha": "fab17ccf90a9",
-    "durationSeconds": 164.5,
-    "bytes": 1316589
-   },
-   "arabicShare": 0.8739,
+   "audio": null,
+   "arabicShare": 0.9124,
    "arabicMeasure": {
     "spokenWords": 356,
     "arabicSharePercent": 96.1,
@@ -208,10 +197,10 @@
      "lang": "ar"
     },
     {
-     "speaker": "teacher",
-     "text": "Intestinal effect: indirect, through the kidney and vitamin D.",
-     "page": 4,
-     "lang": "en"
+     "speaker": "student",
+     "lang": "ar",
+     "text": "بيأثر على الأمعاء إزاي؟",
+     "page": 4
     },
     {
      "speaker": "teacher",
@@ -257,13 +246,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "Kidney effect: the fastest of the three.",
-     "page": 4,
-     "lang": "en"
-    },
-    {
-     "speaker": "teacher",
-     "text": "أيوه، والنتيجة مقصودة: الكالسيوم يفضل جوه، والفوسفات يتخرج في البول. وده اللي بيمنع الترسيب في الأنسجة، وده سبب إن الاتنين بيتحركوا في اتجاهين متعاكسين.",
+     "text": "والنتيجة مقصودة: الكالسيوم يفضل جوه، والفوسفات يتخرج في البول. وده اللي بيمنع الترسيب في الأنسجة، وده سبب إن الاتنين بيتحركوا في اتجاهين متعاكسين.",
      "page": 4,
      "lang": "ar"
     }
@@ -286,13 +269,8 @@
      "page": 4
     }
    ],
-   "audio": {
-    "file": "L13-s02.mp3",
-    "sha": "d8bb88b49986",
-    "durationSeconds": 152.6,
-    "bytes": 1221549
-   },
-   "arabicShare": 0.8761,
+   "audio": null,
+   "arabicShare": 0.9205,
    "arabicMeasure": {
     "spokenWords": 349,
     "arabicSharePercent": 95.4,
@@ -339,12 +317,6 @@
     },
     {
      "speaker": "teacher",
-     "text": "Slow phase: calcium and phosphate released together, phosphate cleared by the kidney.",
-     "page": 4,
-     "lang": "en"
-    },
-    {
-     "speaker": "teacher",
      "text": "وده اللي بيكمل الصورة. الفوسفات الزيادة بيتخرج عن طريق الكلى، والهرمون نفسه بيقلل إعادة امتصاصه. فالتنظيم كله شغال كوحدة واحدة، مش كل عضو لوحده.",
      "page": 4,
      "lang": "ar"
@@ -381,12 +353,6 @@
     },
     {
      "speaker": "teacher",
-     "text": "One PTH value: what the gland is doing, not how long it has been doing it.",
-     "page": 4,
-     "lang": "en"
-    },
-    {
-     "speaker": "teacher",
      "text": "العظم. المرحلة السريعة بفر سريع بيظبط الكالسيوم، والبطيئة مصدر طويل المدى بيغذي الجسم على حساب العظم نفسه. وعلشان كده hyperparathyroidism المزمن بيعمل مرض في العظم.",
      "page": 4,
      "lang": "ar"
@@ -410,13 +376,8 @@
      "page": 4
     }
    ],
-   "audio": {
-    "file": "L13-s03.mp3",
-    "sha": "6e2052879b34",
-    "durationSeconds": 151.9,
-    "bytes": 1215981
-   },
-   "arabicShare": 0.8651,
+   "audio": null,
+   "arabicShare": 0.9529,
    "arabicMeasure": {
     "spokenWords": 311,
     "arabicSharePercent": 91.0,
@@ -457,12 +418,6 @@
     },
     {
      "speaker": "teacher",
-     "text": "Stimuli: pregnancy, lactation, increased phosphate, mild magnesium depletion.",
-     "page": 5,
-     "lang": "en"
-    },
-    {
-     "speaker": "teacher",
      "text": "والحمل والرضاعة مثال عملي جميل: الأم بتفقد كالسيوم للجنين وللبن، فالكالسيوم ينزل و PTH يطلع ليعوض. ولو الحالة استمرت فترة طويلة، العظم هو اللي بيتأثر.",
      "page": 5,
      "lang": "ar"
@@ -499,13 +454,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "Mild magnesium depletion raises PTH.",
-     "page": 5,
-     "lang": "en"
-    },
-    {
-     "speaker": "teacher",
-     "text": "بالظبط، وده المفتاح. أي حاجة بتغير ionized fraction، زي protein أو phosphate أو pH، بتغير إفراز الهرمون حتى لو الرقم الكلي ما اتغيرش.",
+     "text": "وده المفتاح. أي حاجة بتغير ionized fraction، زي protein أو phosphate أو pH، بتغير إفراز الهرمون حتى لو الرقم الكلي ما اتغيرش.",
      "page": 5,
      "lang": "ar"
     }
@@ -529,13 +478,8 @@
      "page": 5
     }
    ],
-   "audio": {
-    "file": "L13-s04.mp3",
-    "sha": "c683ab36aa7c",
-    "durationSeconds": 126.9,
-    "bytes": 507981
-   },
-   "arabicShare": 0.8406,
+   "audio": null,
+   "arabicShare": 0.8866,
    "arabicMeasure": {
     "spokenWords": 266,
     "arabicSharePercent": 95.1,
@@ -582,12 +526,6 @@
     },
     {
      "speaker": "teacher",
-     "text": "Mechanism: low calcium, lowered firing threshold, tetany.",
-     "page": 6,
-     "lang": "en"
-    },
-    {
-     "speaker": "teacher",
      "text": "وده تفسير الفسيولوجيا. الكالسيوم بينظم نفاذية الغشاء، فلما يقل الغشاء بيبقى سهل الاستثارة، وأي إشارة صغيرة بتخلي العضلة تنقبض. علشان كده العرض الأساسي هو neuromuscular hyperexcitability.",
      "page": 6,
      "lang": "ar"
@@ -624,13 +562,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "Timing: hypocalcaemia within the first two days after thyroid surgery.",
-     "page": 6,
-     "lang": "en"
-    },
-    {
-     "speaker": "teacher",
-     "text": "بالظبط. لو عالجت العضلة بمهدئ، المشكلة في الدم لسه موجودة وهترجع. لازم ترفع الكالسيوم نفسه وتدور على السبب، ولو الغدة اتشالت نهائيا فالعلاج بيبقى مدى الحياة.",
+     "text": "لو عالجت العضلة بمهدئ، المشكلة في الدم لسه موجودة وهترجع. لازم ترفع الكالسيوم نفسه وتدور على السبب، ولو الغدة اتشالت نهائيا فالعلاج بيبقى مدى الحياة.",
      "page": 6,
      "lang": "ar"
     }
@@ -654,13 +586,8 @@
      "page": 6
     }
    ],
-   "audio": {
-    "file": "L13-s05.mp3",
-    "sha": "a856dc2bff48",
-    "durationSeconds": 149.3,
-    "bytes": 1195245
-   },
-   "arabicShare": 0.8942,
+   "audio": null,
+   "arabicShare": 0.9458,
    "arabicMeasure": {
     "spokenWords": 315,
     "arabicSharePercent": 94.6,
@@ -698,12 +625,6 @@
      "text": "أيوه، والفرق هو الرقم. الكالسيوم بين سبعة وتسعة، والمريض في الراحة ما عندهوش أعراض خالص، لكن الأعصاب لسه على الحافة. وأي stress، أو انفعال، أو حمل، أو رضاعة، ممكن يقلب الصورة ويظهر الأعراض.",
      "page": 7,
      "lang": "ar"
-    },
-    {
-     "speaker": "teacher",
-     "text": "Hyperparathyroidism: calcium twelve to fifteen milligrams per decilitre.",
-     "page": 7,
-     "lang": "en"
     },
     {
      "speaker": "teacher",
@@ -749,13 +670,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "Mnemonic: stones, bones, abdominal groans, psychic moans.",
-     "page": 7,
-     "lang": "en"
-    },
-    {
-     "speaker": "teacher",
-     "text": "أيوه، والاتنين على نفس المحور. نقص الهرمون بيعمل hypocalcaemia وتشنج، وزيادته بتعمل hypercalcaemia وضعف وتكسر عظام. والفهم ده بيخليك تتوقع الصورة قبل ما تحفظها.",
+     "text": "والاتنين على نفس المحور. نقص الهرمون بيعمل hypocalcaemia وتشنج، وزيادته بتعمل hypercalcaemia وضعف وتكسر عظام. والفهم ده بيخليك تتوقع الصورة قبل ما تحفظها.",
      "page": 7,
      "lang": "ar"
     }
@@ -779,13 +694,8 @@
      "page": 7
     }
    ],
-   "audio": {
-    "file": "L13-s06.mp3",
-    "sha": "02a3d1a08ab6",
-    "durationSeconds": 164.2,
-    "bytes": 657069
-   },
-   "arabicShare": 0.8595,
+   "audio": null,
+   "arabicShare": 0.9038,
    "arabicMeasure": {
     "spokenWords": 310,
     "arabicSharePercent": 95.2,
@@ -825,10 +735,10 @@
      "lang": "ar"
     },
     {
-     "speaker": "teacher",
-     "text": "Calcitonin: parafollicular cells of the thyroid; stimulus, a rise in ionized calcium.",
-     "page": 8,
-     "lang": "en"
+     "speaker": "student",
+     "lang": "ar",
+     "text": "وال calcitonin بيتفرز إمتى؟",
+     "page": 8
     },
     {
      "speaker": "teacher",
@@ -874,13 +784,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "Calcitonin: osteoclast off, osteoblast on.",
-     "page": 8,
-     "lang": "en"
-    },
-    {
-     "speaker": "teacher",
-     "text": "أيوه، بس في الاتجاه المعاكس. الكالسيوم يعلى، فالخلايا تحس وتفرز الهرمون، فالهرمون يقلل الكالسيوم. وده اللي بيخلي الاتنين مع بعض يحافظوا على الرقم في النطاق الضيق.",
+     "text": "بس في الاتجاه المعاكس. الكالسيوم يعلى، فالخلايا تحس وتفرز الهرمون، فالهرمون يقلل الكالسيوم. وده اللي بيخلي الاتنين مع بعض يحافظوا على الرقم في النطاق الضيق.",
      "page": 8,
      "lang": "ar"
     }
@@ -904,13 +808,8 @@
      "page": 8
     }
    ],
-   "audio": {
-    "file": "L13-s07.mp3",
-    "sha": "b9a92d1f5065",
-    "durationSeconds": 146.1,
-    "bytes": 584781
-   },
-   "arabicShare": 0.8687,
+   "audio": null,
+   "arabicShare": 0.919,
    "arabicMeasure": {
     "spokenWords": 307,
     "arabicSharePercent": 94.5,
@@ -957,12 +856,6 @@
     },
     {
      "speaker": "teacher",
-     "text": "Second hydroxylation: kidney, one, twenty five dihydroxycholecalciferol.",
-     "page": 9,
-     "lang": "en"
-    },
-    {
-     "speaker": "teacher",
      "text": "والكلى هي المحطة التانية والأخيرة. إنزيم اسمه one alpha hydroxylase بيضيف hydroxyl التاني، فالمركب يبقى one, twenty five dihydroxycholecalciferol، وده الشكل النشط فعلا اللي بيشتغل على الأمعاء والعظم.",
      "page": 9,
      "lang": "ar"
@@ -999,13 +892,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "Kidney failure: active form prescribed directly.",
-     "page": 9,
-     "lang": "en"
-    },
-    {
-     "speaker": "teacher",
-     "text": "بالظبط، وده اللي بيفسر حاجة مهمة في العيادة. المريض ممكن ياخد vitamin D عادي، لكن جسمه ما يقدرش يكمل الخطوة التانية، فمحتاج الشكل النشط جاهز. علشان كده بنديله calcitriol مش الفيتامين الخام.",
+     "text": "وده اللي بيفسر حاجة مهمة في العيادة. المريض ممكن ياخد vitamin D عادي، لكن جسمه ما يقدرش يكمل الخطوة التانية، فمحتاج الشكل النشط جاهز. علشان كده بنديله calcitriol مش الفيتامين الخام.",
      "page": 9,
      "lang": "ar"
     }
@@ -1029,13 +916,8 @@
      "page": 9
     }
    ],
-   "audio": {
-    "file": "L13-s08.mp3",
-    "sha": "54e4287f7fa4",
-    "durationSeconds": 134.0,
-    "bytes": 536493
-   },
-   "arabicShare": 0.8646,
+   "audio": null,
+   "arabicShare": 0.9055,
    "arabicMeasure": {
     "spokenWords": 292,
     "arabicSharePercent": 95.5,
@@ -1082,12 +964,6 @@
     },
     {
      "speaker": "teacher",
-     "text": "Immune effects: immunomodulation, phagocytosis, anti tumour activity, receptors on immune cells.",
-     "page": 10,
-     "lang": "en"
-    },
-    {
-     "speaker": "teacher",
      "text": "وده الجزء اللي بيفاجئ الطلبة. الفيتامين ليه وظايف مناعية: بيعدل استجابة المناعة، وبيحفز phagocytosis، وليه نشاط مضاد للأورام. والسبب إن مستقبلاته موجودة على معظم خلايا المناعة، فهو بيأثر فيها مباشرة.",
      "page": 10,
      "lang": "ar"
@@ -1112,7 +988,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "وفي العظم التأثير بيعتمد على حالة الجسم. لو الكالسيوم كفاية، بيدفع ناحية التمعدن وبيحط كالسيوم في العظم. ولو الكالسيوم واطي، بيحفز osteoclasts وبيطلع كالسيوم للدم. نفس الهرمون، واتجاهين، حسب الحاجة.",
+     "text": "وفي العظم التأثير بيعتمد على حالة الجسم: تمعدن لو الكالسيوم كفاية، وتحلل لو الكالسيوم واطي، عن طريق osteoclasts.",
      "page": 10,
      "lang": "ar"
     },
@@ -1127,12 +1003,6 @@
      "text": "والجزء المناعي هو اللي بيديك صورة أوسع: مستقبلات الفيتامين موجودة على خلايا المناعة، فبيعدل الاستجابة، وبيحفز البلعمة، وليه نشاط مضاد للأورام. وده مجال بحثي كبير مش تفصيلة في المحاضرة.",
      "page": 10,
      "lang": "ar"
-    },
-    {
-     "speaker": "teacher",
-     "text": "Closing idea: three hormones, three organs, one constant number.",
-     "page": 10,
-     "lang": "en"
     },
     {
      "speaker": "teacher",
@@ -1160,13 +1030,8 @@
      "page": 10
     }
    ],
-   "audio": {
-    "file": "L13-s09.mp3",
-    "sha": "ddbdb35031ee",
-    "durationSeconds": 170.4,
-    "bytes": 1363821
-   },
-   "arabicShare": 0.913,
+   "audio": null,
+   "arabicShare": 0.9724,
    "arabicMeasure": {
     "spokenWords": 325,
     "arabicSharePercent": 93.8,
