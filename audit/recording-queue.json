@@ -91,13 +91,6 @@
    "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted; plus the article-prefix pass"
   },
   {
-   "lecture": "L01",
-   "sections": [
-    1
-   ],
-   "reason": "L01 accuracy audit: the corrected turns are in sections 1, so those takes are stale"
-  },
-  {
    "lecture": "L02",
    "sections": [
     1

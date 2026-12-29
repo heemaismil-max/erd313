@@ -146,7 +146,12 @@
    ],
    "arabicShare": 0.7827,
    "estSeconds": 122.9,
-   "audio": null
+   "audio": {
+    "file": "L01-s01.mp3",
+    "sha": "c2be00015fb9",
+    "durationSeconds": 145.8,
+    "bytes": 583629
+   }
   },
   {
    "title": "Anatomy of the pituitary gland: parts and relations",

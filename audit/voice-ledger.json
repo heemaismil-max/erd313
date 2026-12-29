@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:29+02:00",
+ "updated": "2026-12-29T21:32+02:00",
  "note": "L01 was wired by me from the parent's Gemini takes on 2026-12-29; every other lecture's audio is written by the recorder task agents with edge-tts (ar-SA-HamedNeural lecturer, ar-SA-ZariyahNeural student). Gemini replaces edge-tts lecture by lecture as the parent records. \"stale\" lists sections whose text changed after their take was made.",
  "lectures": {
   "A01": {
@@ -524,15 +524,20 @@
   "L01": {
    "voice": "gemini",
    "sections": [
+    1,
     2,
     3,
     4,
     5
    ],
-   "stale": [
-    1
-   ],
+   "stale": [],
    "files": [
+    {
+     "section": 1,
+     "file": "L01-s01.mp3",
+     "sha": "c2be00015fb9",
+     "durationSeconds": 145.8
+    },
     {
      "section": 2,
      "file": "L01-s02.mp3",
