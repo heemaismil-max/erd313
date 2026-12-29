@@ -6,7 +6,7 @@
   "subject": "Histology",
   "sourceFile": "rebuilt from the shipped data/explain/L02.json",
   "sourceKind": "images",
-  "pages": 11,
+  "pages": 43,
   "sha256": "d0abe3f054544446d6dcb54909753053b45530224ab47c41db5494ed246b4b6d",
   "mode": "mastery",
   "format": "dialogue",
@@ -31,41 +31,58 @@
  },
  "sections": [
   {
-   "title": "Introduction and Learning Objectives",
+   "title": "Introduction and learning objectives",
    "pages": [
-    1
+    1,
+    2,
+    3
    ],
    "blocks": [],
    "turns": [
     {
      "speaker": "teacher",
-     "text": "محاضرة اتنين، ال endocrine glands وال pituitary، وهي محاضرة histology. والسلايد الأولى فيها سبعة أهداف مرقّمة، وخلينا نقولهم بالترتيب: الأول إنك تتعرف على المبادئ العامة والخصائص الأساسية للغدد الصماء. والتاني إنك تحدد أجزاء ال pituitary gland. والتالت إنك توصف التركيب الميكروسكوبي لل anterior pituitary gland. والرابع إنك توصف التركيب الميكروسكوبي لل posterior pituitary gland. والخامس إنك تعرف أهمية ال hypothalamic-hypophyseal tract وال portal system. والسادس إنك تحدد ال diffuse endocrine cells وتعدّد أماكنها. والسابع إنك تحدد ال pineal gland. وسبعة أهداف في محاضرة واحدة معناهم إن كل جزء من المحاضرة له هدف، فمفيش صفحة زيادة.",
-     "page": 1,
-     "lang": "ar"
+     "text": "محاضرة اتنين، ال endocrine glands وال pituitary، وهي محاضرة histology. والسلايد التالتة فيها سبعة أهداف مرقّمة، وخلينا نقولهم بالترتيب: الأول إنك تتعرف على المبادئ العامة والخصائص الأساسية للغدد الصماء. والتاني إنك تحدد أجزاء ال pituitary gland. والتالت إنك توصف التركيب الميكروسكوبي لل anterior pituitary gland. والرابع إنك توصف التركيب الميكروسكوبي لل posterior pituitary gland. والخامس إنك تعرف أهمية ال hypothalamic-hypophyseal tract وال portal system. والسادس إنك تحدد ال diffuse endocrine cells وتعدّد أماكنها. والسابع إنك تحدد ال pineal gland. وسبعة أهداف في محاضرة واحدة معناهم إن كل جزء من المحاضرة له هدف، ومفيش جزء بيتشرح من غير ما يكون له هدف.",
+     "page": 3,
+     "lang": "ar",
+     "arabicWords": 81,
+     "englishWords": 20,
+     "estSeconds": 42.1
     },
     {
      "speaker": "student",
      "text": "ليه بنبدأ بالمبادئ العامة قبل الغدة نفسها؟",
-     "page": 1,
-     "lang": "ar"
+     "page": 3,
+     "lang": "ar",
+     "arabicWords": 7,
+     "englishWords": 0,
+     "estSeconds": 2.9
     },
     {
      "speaker": "teacher",
      "text": "لأن ال pituitary مش غدة عادية، هي غدة بتشتغل على غدد تانية. فلو فهمت إزاي الغدة الصماء بتفرز وتوصل هرمونها، تفهم ليه ال pituitary محتاجة نظام نقل خاص، وليه خلاياها مختلفة عن أي غدة تانية. المبادئ الأول، بعدها التفاصيل.",
-     "page": 1,
-     "lang": "ar"
+     "page": 3,
+     "lang": "ar",
+     "arabicWords": 37,
+     "englishWords": 2,
+     "estSeconds": 16.2
     },
     {
      "speaker": "student",
      "text": "فالمحاضرة بتجمع كام موضوع؟",
-     "page": 1,
-     "lang": "ar"
+     "page": 3,
+     "lang": "ar",
+     "arabicWords": 4,
+     "englishWords": 0,
+     "estSeconds": 1.7
     },
     {
      "speaker": "teacher",
      "text": "تلاتة: الغدد الصماء كمبدأ، وال pituitary كغدة رئيسية، وال pineal كغدة صغيرة لكنها بتظهر في الامتحان. والربط بينهم إن التلاتة بيفرزوا في الدم مش في قناة، وكلهم بيعتمدوا على الشعيرات المثقبة عشان الهرمون يوصل بسرعة.",
-     "page": 1,
-     "lang": "ar"
+     "page": 3,
+     "lang": "ar",
+     "arabicWords": 33,
+     "englishWords": 2,
+     "estSeconds": 14.6
     }
    ],
    "keyPoints": [
@@ -87,96 +104,141 @@
    ],
    "audio": {
     "file": "L02-s01.mp3",
-    "sha": "c7b9412b6add",
-    "durationSeconds": 99.8,
-    "bytes": 399789
-   }
+    "sha": "19d772f5ac6b",
+    "durationSeconds": 131.4,
+    "bytes": 525933
+   },
+   "arabicShare": 0.871,
+   "estSeconds": 77.5
   },
   {
    "title": "General Principles and Major Characteristics of Endocrine Glands",
    "pages": [
-    2,
-    3
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
    ],
    "blocks": [],
    "turns": [
     {
      "speaker": "teacher",
      "text": "الصفحة دي هي الأساس النظري للمحاضرة كلها، وفيها خمس نقط: أنواع التحكم، وغياب القنوات، وترتيب النسيج، واختلاف التصنيع، والأمثلة. وخدها بالترتيب ده، لأن كل نقطة بتبني على اللي قبلها.",
-     "page": 2,
-     "lang": "ar"
+     "page": 4,
+     "lang": "ar",
+     "arabicWords": 29,
+     "englishWords": 0,
+     "estSeconds": 12.1
     },
     {
      "speaker": "student",
      "text": "أنواع التحكم إيه؟",
-     "page": 2,
-     "lang": "ar"
+     "page": 5,
+     "lang": "ar",
+     "arabicWords": 3,
+     "englishWords": 0,
+     "estSeconds": 1.2
     },
     {
      "speaker": "teacher",
      "text": "تلاتة: endocrine، و paracrine، و autocrine. ال endocrine بيفرز في الدم ويأثر على عضو بعيد. وال paracrine بيفرز ويأثر على خلايا مجاورة من غير ما يدخل الدم. وال autocrine بيأثر على نفس الخلية اللي أفرزت. والفرق بينهم في المسافة مش في الهرمون نفسه.",
-     "page": 2,
-     "lang": "ar"
+     "page": 5,
+     "lang": "ar",
+     "arabicWords": 39,
+     "englishWords": 4,
+     "estSeconds": 17.9
     },
     {
      "speaker": "student",
      "text": "وليه الغدة الصماء من غير قناة؟",
-     "page": 2,
-     "lang": "ar"
+     "page": 7,
+     "lang": "ar",
+     "arabicWords": 6,
+     "englishWords": 0,
+     "estSeconds": 2.5
     },
     {
      "speaker": "teacher",
      "text": "لأنها بتفرز في الدم مباشرة، فمحتاجة شعيرات مثقبة، مش قناة. والقناة موجودة في الغدد الخارجية زي ال sweat glands، لأن إفرازها لازم يوصل لسطح. والقاعدة: غدة صماء يعني شعيرات مثقبة، وغدة خارجية يعني قناة. ولو شوفت غدة مفيهاش قناة وفيها شعيرات مثقبة، فهي صماء من غير نقاش.",
-     "page": 2,
-     "lang": "ar"
+     "page": 7,
+     "lang": "ar",
+     "arabicWords": 46,
+     "englishWords": 1,
+     "estSeconds": 19.6
     },
     {
      "speaker": "student",
      "text": "والترتيب النسيجي؟",
-     "page": 2,
-     "lang": "ar"
+     "page": 8,
+     "lang": "ar",
+     "arabicWords": 2,
+     "englishWords": 0,
+     "estSeconds": 0.8
     },
     {
      "speaker": "teacher",
      "text": "ال parenchyma بتيجي في صورة cords أو follicles. ال cords زي الحبال اللي خلاياها مصطفة في صفوف بينها شعيرات، زي ال pituitary وال parathyroid. وال follicles زي الكيس اللي خلاياه حوالين تجويف فيه إفراز مخزّن، زي ال thyroid. والشكل ده مش تفصيلة، هو اللي بيقولك إفراز مستمر ولا مخزّن.",
-     "page": 2,
-     "lang": "ar"
+     "page": 8,
+     "lang": "ar",
+     "arabicWords": 41,
+     "englishWords": 8,
+     "estSeconds": 20.4
     },
     {
      "speaker": "student",
      "text": "واختلاف التصنيع؟",
-     "page": 2,
-     "lang": "ar"
+     "page": 8,
+     "lang": "ar",
+     "arabicWords": 2,
+     "englishWords": 0,
+     "estSeconds": 0.8
     },
     {
      "speaker": "teacher",
      "text": "الهرمونات الببتيدية بتتصنع على ال ribosomes وتتخزن في حبيبات، فالخلية بتبان فيها granules. والهرمونات الأمينية زي الكاتيكولامينات بتتصنع من أحماض أمينية وبتتخزن برضه. والستيرويدية بتتصنع على ال smooth endoplasmic reticulum ومش بتتخزن، لأنها دهنية وبتعدي الغشاء، فالخلية بتبان فيها vacuoles مش granules. والقاعدة دي بتخليك تعرف نوع الغدة من شكل الخلية.",
-     "page": 2,
-     "lang": "ar"
+     "page": 8,
+     "lang": "ar",
+     "arabicWords": 44,
+     "englishWords": 7,
+     "estSeconds": 21.2
     },
     {
      "speaker": "student",
      "text": "وأمثلة الغدد؟",
-     "page": 3,
-     "lang": "ar"
+     "page": 6,
+     "lang": "ar",
+     "arabicWords": 2,
+     "englishWords": 0,
+     "estSeconds": 0.8
     },
     {
      "speaker": "teacher",
      "text": "غدد صماء كاملة زي ال thyroid وال adrenal وال pituitary، وخلايا صماء متفرقة جوه أعضاء تانية زي خلايا ال DNES في الجهاز الهضمي والرئة. والنوع التاني هو اللي بيتنسى، مع إنه موجود في كل حاجة تقريبًا، وهنشوفه في آخر المحاضرة.",
-     "page": 3,
-     "lang": "ar"
+     "page": 6,
+     "lang": "ar",
+     "arabicWords": 37,
+     "englishWords": 3,
+     "estSeconds": 16.7
     },
     {
      "speaker": "student",
      "text": "وإيه الغلطة الشائعة في الصفحة دي؟",
-     "page": 3,
-     "lang": "ar"
+     "page": 7,
+     "lang": "ar",
+     "arabicWords": 6,
+     "englishWords": 0,
+     "estSeconds": 2.5
     },
     {
      "speaker": "teacher",
      "text": "إن الطالب يفتكر إن كل غدة مفيهاش قناة هي غدة صماء بالمبدأ ده وبس. الصح إن لازم يكون فيها شعيرات مثقبة وترتيب نسيجي مناسب. والغلطة التانية إنه يخلط بين ال paracrine وال autocrine، والفرق إن الأولى بتأثر على جار والثانية على نفسها.",
-     "page": 3,
-     "lang": "ar"
+     "page": 7,
+     "lang": "ar",
+     "arabicWords": 41,
+     "englishWords": 1,
+     "estSeconds": 17.5
     }
    ],
    "keyPoints": [
@@ -203,71 +265,259 @@
     "sha": "41e5224cc57b",
     "durationSeconds": 152.6,
     "bytes": 610893
-   }
+   },
+   "arabicShare": 0.9255,
+   "estSeconds": 134.0
   },
   {
-   "title": "The Pituitary Gland: Structure and Pars Distalis",
+   "title": "Ultrastructure of protein, peptide and steroid-secreting cells",
    "pages": [
-    4
+    10,
+    11,
+    12
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "السلايدات التلاتة دي هي اللي بتفرق بين الخلايا الصماء تحت الميكروسكوب الإلكتروني، والفرق مش في الوظيفة بس، الشكل نفسه بيقولك نوع الهرمون. والهرمونات تلات أنواع، protein و peptide و steroid، وكل نوع ليه صورة خلية.",
+     "page": 10,
+     "lang": "ar",
+     "arabicWords": 33,
+     "englishWords": 2,
+     "estSeconds": 14.6
+    },
+    {
+     "speaker": "student",
+     "text": "وال protein secreting cells شكلها إيه؟",
+     "page": 10,
+     "lang": "ar",
+     "arabicWords": 3,
+     "englishWords": 3,
+     "estSeconds": 2.5
+    },
+    {
+     "speaker": "teacher",
+     "text": "ال RER وال Golgi متطورين جدًا، والحبيبات بتتجمع في قمة الخلية، وده اللي بنسميه apical secretory granules. والمثال اللي في السلايد هو ال thyroid follicular cells.",
+     "page": 10,
+     "lang": "ar",
+     "arabicWords": 18,
+     "englishWords": 8,
+     "estSeconds": 10.8
+    },
+    {
+     "speaker": "student",
+     "text": "وليه ال RER متطور للدرجة دي؟",
+     "page": 10,
+     "lang": "ar",
+     "arabicWords": 5,
+     "englishWords": 1,
+     "estSeconds": 2.5
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأن الهرمون بروتيني، فبيترجم على ال ribosomes، والخلية محتاجة RER كتير عشان تنتجه. وبعد الترجمة ال Golgi بيغلّفه في حبيبات، والحبيبات بتتخزن في القمة لحد الإفراز.",
+     "page": 10,
+     "lang": "ar",
+     "arabicWords": 24,
+     "englishWords": 2,
+     "estSeconds": 10.8
+    },
+    {
+     "speaker": "student",
+     "text": "وال peptide secreting cells؟",
+     "page": 11,
+     "lang": "ar",
+     "arabicWords": 2,
+     "englishWords": 2,
+     "estSeconds": 1.7
+    },
+    {
+     "speaker": "teacher",
+     "text": "نفس الفكرة بس أخف، RER و Golgi متوسطين، والحبيبات منتشرة في السيتوبلازم كله مش مجمعة في القمة. والمثال هو ال C cell في ال thyroid اللي بتفرز calcitonin.",
+     "page": 11,
+     "lang": "ar",
+     "arabicWords": 22,
+     "englishWords": 6,
+     "estSeconds": 11.7
+    },
+    {
+     "speaker": "student",
+     "text": "وال steroid secreting cells مختلفة ليه؟",
+     "page": 11,
+     "lang": "ar",
+     "arabicWords": 3,
+     "englishWords": 3,
+     "estSeconds": 2.5
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأن الهرمون دهني مش بروتيني، فمفيش حبيبات تتخزن فيها. الخلية فيها SER كتير، و lipid droplets كتير، و mitochondria كتير، والمثال هو خلايا ال adrenal cortex.",
+     "page": 11,
+     "lang": "ar",
+     "arabicWords": 20,
+     "englishWords": 6,
+     "estSeconds": 10.8
+    },
+    {
+     "speaker": "student",
+     "text": "والرسمة دي بتوضح إيه؟",
+     "page": 12,
+     "lang": "ar",
+     "arabicWords": 4,
+     "englishWords": 0,
+     "estSeconds": 1.7
+    },
+    {
+     "speaker": "teacher",
+     "text": "بترسم خلية steroid secreting وتوريك التلاتة مع بعض، SER كتير، و lipid droplets، و mitochondria كتير. والقاعدة اللي تخرج بيها إن ال protein و peptide ليهم RER و granules، وال steroid ليه SER و lipid، وال mitochondria بتزيد فيه عشان الطاقة.",
+     "page": 12,
+     "lang": "ar",
+     "arabicWords": 30,
+     "englishWords": 11,
+     "estSeconds": 17.1
+    },
+    {
+     "speaker": "student",
+     "text": "ولو السؤال قال خلية فيها SER كتير و lipid droplets؟",
+     "page": 12,
+     "lang": "ar",
+     "arabicWords": 8,
+     "englishWords": 2,
+     "estSeconds": 4.2
+    },
+    {
+     "speaker": "teacher",
+     "text": "يبقى steroid secreting، مش protein. واللي بيفرق بين ال protein و peptide في الشكل هو درجة تطور ال RER وال Golgi ومكان الحبيبات، مش نوع الحبيبات نفسها.",
+     "page": 12,
+     "lang": "ar",
+     "arabicWords": 21,
+     "englishWords": 6,
+     "estSeconds": 11.2
+    }
+   ],
+   "keyPoints": [
+    "The ultrastructure of a secretory cell follows the chemical type of its hormone, protein, peptide or steroid.",
+    "Protein-secreting cells have well developed RER and Golgi with apical secretory granules, for example thyroid follicular cells.",
+    "Peptide-secreting cells have moderate RER and Golgi with granules throughout the cytoplasm, for example the C cell of the thyroid.",
+    "Steroid-secreting cells have abundant SER, many lipid droplets and numerous mitochondria, for example the cells of the adrenal cortex."
+   ],
+   "questions": [
+    {
+     "question": "Which organelle is most developed in a protein-secreting endocrine cell?",
+     "answer": "The rough endoplasmic reticulum, with a well developed Golgi packaging apical granules",
+     "page": 10
+    },
+    {
+     "question": "A cell with abundant SER, lipid droplets and many mitochondria secretes which type of hormone?",
+     "answer": "A steroid hormone",
+     "page": 11
+    }
+   ],
+   "audio": {
+    "file": "L02-s03.mp3",
+    "sha": "3667826977e2",
+    "durationSeconds": 171.7,
+    "bytes": 687309
+   },
+   "arabicShare": 0.7878,
+   "estSeconds": 102.1
+  },
+  {
+   "title": "The Pituitary Gland: Structure and Pars Distalis (13 to 16, then 25 continues the parts)",
+   "pages": [
+    13,
+    14,
+    15,
+    16,
+    25
    ],
    "blocks": [],
    "turns": [
     {
      "speaker": "teacher",
      "text": "الصفحة دي عن ال pituitary: تقسيمها وعلاقاتها. وهي غدة صغيرة بس أعقد غدة في الجسم، لأنها في الحقيقة غدتين في غدة واحدة، أصلهم مختلف ووظيفتهم مختلفة.",
-     "page": 4,
-     "lang": "ar"
+     "page": 13,
+     "lang": "ar",
+     "arabicWords": 25,
+     "englishWords": 1,
+     "estSeconds": 10.8
     },
     {
      "speaker": "student",
      "text": "إزاي غدتين في واحدة؟",
-     "page": 4,
-     "lang": "ar"
+     "page": 14,
+     "lang": "ar",
+     "arabicWords": 4,
+     "englishWords": 0,
+     "estSeconds": 1.7
     },
     {
      "speaker": "teacher",
      "text": "ال adenohypophysis أصلها ظهاري، من نتوء في سقف الفم الجنيني، وبتقسم لتلات أجزاء: pars distalis، و pars tuberalis، و pars intermedia. وال neurohypophysis أصلها عصبي، من تحت ال hypothalamus، وبتقسم ل pars nervosa و infundibulum. فالنص الأول غدة حقيقية بتصنع، والنص التاني امتداد عصبي بيخزن ويفرز.",
-     "page": 4,
-     "lang": "ar"
+     "page": 16,
+     "lang": "ar",
+     "arabicWords": 37,
+     "englishWords": 9,
+     "estSeconds": 19.2
     },
     {
      "speaker": "student",
      "text": "وال pars intermedia؟",
-     "page": 4,
-     "lang": "en"
+     "page": 25,
+     "lang": "en",
+     "arabicWords": 2,
+     "englishWords": 1,
+     "estSeconds": 1.2
     },
     {
      "speaker": "teacher",
      "text": "في الإنسان بتبقى صغيرة أو مش موجودة أصلًا، وفيها follicles فيها colloid. ووجودها محدود عند الإنسان هو السبب إن وظيفتها مش مهمة سريريًا زي باقي الأجزاء. لكنها بتظهر في الشريحة، فبتتسأل كشكل مش كوظيفة.",
-     "page": 4,
-     "lang": "ar"
+     "page": 25,
+     "lang": "ar",
+     "arabicWords": 32,
+     "englishWords": 2,
+     "estSeconds": 14.2
     },
     {
      "speaker": "student",
      "text": "والعلاقات التشريحية؟",
-     "page": 4,
-     "lang": "ar"
+     "page": 15,
+     "lang": "ar",
+     "arabicWords": 2,
+     "englishWords": 0,
+     "estSeconds": 0.8
     },
     {
      "speaker": "teacher",
      "text": "الغدة قاعدة في ال sella turcica فوقها ال diaphragm sellae، وفوقها ال hypothalamus متصل بيها بال infundibulum. وجنبها ال cavernous sinus وال internal carotid، وده مهم سريريًا: أي ورم بيكبر لفوق بيضغط على ال optic chiasma فيعمل مشاكل في الرؤية، ولو كبر للجنب بيأثر على الأعصاب والشرايين اللي في ال cavernous sinus.",
-     "page": 4,
-     "lang": "ar"
+     "page": 13,
+     "lang": "ar",
+     "arabicWords": 40,
+     "englishWords": 12,
+     "estSeconds": 21.7
     },
     {
      "speaker": "student",
      "text": "فالعلاقات دي بتفسر الأعراض؟",
-     "page": 4,
-     "lang": "ar"
+     "page": 15,
+     "lang": "ar",
+     "arabicWords": 4,
+     "englishWords": 0,
+     "estSeconds": 1.7
     },
     {
      "speaker": "teacher",
      "text": "بالظبط، وده اللي بيفرق بين طالب بيحفظ وطالب بيفهم. المريض بيجيلك شاكي من مشكلة في الإبصار، والسبب ورم في غدة صغيرة في قاعدة المخ. لولا معرفة العلاقات، مش هتوصل للسبب. وده مثال حلو إن التشريح بيشتغل في العيادة مش في الكتاب بس.",
-     "page": 4,
-     "lang": "ar"
+     "page": 15,
+     "lang": "ar",
+     "arabicWords": 42,
+     "englishWords": 0,
+     "estSeconds": 17.5
     }
    ],
    "keyPoints": [
+    "السلايد 25 بتكمل أجزاء ال pituitary اللي بدأت في السلايدات 13 إلى 16، وهي عن ال pars tuberalis وال pars intermedia.",
     "Adenohypophysis components: pars distalis, pars tuberalis, pars intermedia",
     "Neurohypophysis components: pars nervosa, infundibulum",
     "Pars intermedia histology and colloid follicles",
@@ -286,72 +536,105 @@
     }
    ],
    "audio": {
-    "file": "L02-s03.mp3",
+    "file": "L02-s04.mp3",
     "sha": "dc07704480f7",
     "durationSeconds": 97.6,
     "bytes": 390669
-   }
+   },
+   "arabicShare": 0.8826,
+   "estSeconds": 88.8
   },
   {
-   "title": "Cell Types of the Pars Distalis: Chromophils, Acidophils and Basophils",
+   "title": "The pars distalis and its cells: chromophobes, chromophils and acidophils",
    "pages": [
-    5
+    17,
+    18,
+    19,
+    20,
+    21
    ],
    "blocks": [],
    "turns": [
     {
      "speaker": "teacher",
      "text": "الصفحة دي عن خلايا ال pars distalis، وهي صفحة بتتسأل بالنسب وبالألوان. واللي يهمك فيها إن كل خلية ليها هرمون، والهرمون ليه وظيفة، والوظيفة بتظهر في العيادة.",
-     "page": 5,
-     "lang": "ar"
+     "page": 17,
+     "lang": "ar",
+     "arabicWords": 26,
+     "englishWords": 1,
+     "estSeconds": 11.2
     },
     {
      "speaker": "student",
      "text": "إزاي بنقسم الخلايا؟",
-     "page": 5,
-     "lang": "ar"
+     "page": 18,
+     "lang": "ar",
+     "arabicWords": 3,
+     "englishWords": 0,
+     "estSeconds": 1.2
     },
     {
      "speaker": "teacher",
      "text": "لقسمين كبار: chromophils، و chromophobes. ال chromophils هي اللي فيها حبيبات وبتتصبغ، وبتتقسم ل acidophils و basophils حسب الصبغة. وال chromophobes مش فيها حبيبات، ودي إما خلايا جذعية أو خلايا أفرزت كل حبيباتها. فالنوع التالت مش نوع مختلف، هو حالة وظيفية.",
-     "page": 5,
-     "lang": "ar"
+     "page": 19,
+     "lang": "ar",
+     "arabicWords": 36,
+     "englishWords": 5,
+     "estSeconds": 17.1
     },
     {
      "speaker": "student",
      "text": "وال acidophils بتفرز إيه؟",
-     "page": 5,
-     "lang": "ar"
+     "page": 21,
+     "lang": "ar",
+     "arabicWords": 3,
+     "englishWords": 1,
+     "estSeconds": 1.7
     },
     {
      "speaker": "teacher",
      "text": "somatotrophs اللي بتفرز growth hormone، و lactotrophs اللي بتفرز prolactin. والاتنين acidophils لأن حبيباتهم بتتصبغ بالأصباغ الحامضية. والقاعدة: acidophils يعني هرمونات بروتينية كبيرة، ووظايفها نمو وإفراز لبن.",
-     "page": 5,
-     "lang": "ar"
+     "page": 21,
+     "lang": "ar",
+     "arabicWords": 21,
+     "englishWords": 6,
+     "estSeconds": 11.2
     },
     {
      "speaker": "student",
      "text": "وإزاي بنفرقهم في الشريحة؟",
-     "page": 5,
-     "lang": "ar"
+     "page": 20,
+     "lang": "ar",
+     "arabicWords": 4,
+     "englishWords": 0,
+     "estSeconds": 1.7
     },
     {
      "speaker": "teacher",
      "text": "بالصبغة، وبالنسبة، وبالشكل. ال acidophils حبيباتها حمراء أو برتقالية، وال basophils حبيباتها زرقاء أو بنفسجية. وفي ال H and E العادي الشكل بيبان، لكن التفريق الدقيق محتاج صبغات خاصة. ولاحظ إن الاسم نفسه جاي من سلوك الصبغة، مش من الوظيفة، فمتحفظش الاسم على إنه وظيفة.",
-     "page": 5,
-     "lang": "ar"
+     "page": 20,
+     "lang": "ar",
+     "arabicWords": 40,
+     "englishWords": 5,
+     "estSeconds": 18.8
     },
     {
      "speaker": "student",
      "text": "وليه ده مهم؟",
-     "page": 5,
-     "lang": "ar"
+     "page": 21,
+     "lang": "ar",
+     "arabicWords": 3,
+     "englishWords": 0,
+     "estSeconds": 1.2
     },
     {
      "speaker": "teacher",
      "text": "لأن الأورام بتاخد اسم الخلية. ورم من ال somatotrophs بيعمل زيادة growth hormone، فبيبان في الطفل كعملقة وفي البالغ كتضخم في الأطراف. وورم من ال lactotrophs بيعمل زيادة prolactin، فبيبان عند الست كغياب دورة وإفراز لبن، وعند الرجل كضعف جنسي. فالشريحة بتشرح المرض.",
-     "page": 5,
-     "lang": "ar"
+     "page": 21,
+     "lang": "ar",
+     "arabicWords": 40,
+     "englishWords": 3,
+     "estSeconds": 17.9
     }
    ],
    "keyPoints": [
@@ -374,343 +657,532 @@
     }
    ],
    "audio": {
-    "file": "L02-s04.mp3",
+    "file": "L02-s05.mp3",
     "sha": "bfdc0fdcc352",
     "durationSeconds": 101.7,
     "bytes": 407181
-   }
+   },
+   "arabicShare": 0.8934,
+   "estSeconds": 82.0
   },
   {
-   "title": "Cell Percentages, Basophils and the Pars Nervosa",
+   "title": "Basophils, the comparison table and the stained section",
    "pages": [
-    5,
-    6
+    22,
+    23,
+    24
    ],
    "blocks": [],
    "turns": [
     {
      "speaker": "teacher",
-     "text": "الصفحة دي بتكمل أنواع الخلايا بالنسب، وبعدها تدخل على ال pars nervosa. والنسب مهمة لأنها بتتسأل، لكن الأهم إنها بتشرح مين الخلية الغالبة ومين النادرة.",
-     "page": 5,
-     "lang": "ar"
+     "text": "السلايد دي عن ال basophils، وهي أقل عدد من ال acidophils، بس أكبر في الحجم، وحبيباتها بتتصبغ بالأصباغ القاعدية.",
+     "page": 22,
+     "lang": "ar",
+     "arabicWords": 19,
+     "englishWords": 0,
+     "estSeconds": 7.9
     },
     {
      "speaker": "student",
-     "text": "النسب إيه؟",
-     "page": 5,
-     "lang": "ar"
+     "text": "وال basophils بتفرز إيه؟",
+     "page": 22,
+     "lang": "ar",
+     "arabicWords": 3,
+     "englishWords": 1,
+     "estSeconds": 1.7
     },
     {
      "speaker": "teacher",
-     "text": "خد بالك إن في رقمين مختلفين على السلايدين، والفرق بينهم في الأساس اللي بنقيس عليه.  السلايد الخامسة بتقول إن ال acidophils حوالي خمسة وستين لسبعين في المية من ال chromophils، يعني من الخلايا المصبوغة، وال basophils بياخدوا الباقي، يعني حوالي التلاتين لخمسة وتلاتين في المية من ال chromophils.",
-     "page": 5,
-     "lang": "ar"
-    },
-    {
-     "speaker": "teacher",
-     "text": "لكن الجدول في السلايد السادسة بيعدي على كل خلايا ال pars distalis، مش على ال chromophils بس، فبيقول acidophil cells سبعة وتلاتين في المية و basophil cells حداشر في المية من إجمالي الخلايا، والفرق بيروح لل chromophobes اللي مش بتتصبغ.  فلو السؤال قال of chromophils، إدّي خمسة وستين لسبعين لل acidophils وتلاتين لخمسة وتلاتين لل basophils.  ولو قال of all cells in the pars distalis، إدّي سبعة وتلاتين وحداشر زي ما الجدول بيقول.",
-     "page": 6,
-     "lang": "ar"
-    },
-    {
-     "speaker": "teacher",
-     "text": "وال basophils هي gonadotrophs اللي بتفرز LH و FSH، و thyrotrophs اللي بتفرز TSH، و corticotrophs اللي بتفرز ACTH، فكل خلية ليها هرمونها وكل هرمون ليه وظيفته في الجسم.",
-     "page": 6,
-     "lang": "ar"
+     "text": "تلات خلايا. ال thyrotrophs بتفرز TSH، و ال gonadotrophs بتفرز FSH و LH، و ال corticotrophs بتفرز ACTH و معاها beta lipotropin و alpha MSH و beta endorphin. وال ACTH هو اللي بيشغل ال adrenal cortex.",
+     "page": 22,
+     "lang": "ar",
+     "arabicWords": 22,
+     "englishWords": 14,
+     "estSeconds": 15.0
     },
     {
      "speaker": "student",
-     "text": "وال pars nervosa فيها إيه؟",
-     "page": 6,
-     "lang": "en"
+     "text": "والجدول ده بيقارن إيه؟",
+     "page": 23,
+     "lang": "ar",
+     "arabicWords": 4,
+     "englishWords": 0,
+     "estSeconds": 1.7
     },
     {
      "speaker": "teacher",
-     "text": "axons غير ميلينية، و Herring bodies، وشعيرات مثقبة، و pituicytes. وملاحظة مهمة: مفيش خلايا بتصنع هرمون في ال pars nervosa. كل الهرمونات اللي فيها جاية من ال hypothalamus عن طريق ال axons، والغدة بتخزنها وتفرزها بس.",
-     "page": 6,
-     "lang": "ar"
+     "text": "بيقارن ال acidophils و ال basophils في الحجم والصبغة والهرمون. ال acidophils أصغر، وحبيباتها حمضية، وبتفرز protein hormones، فبتطلع PAS negative. وال basophils أكبر، وحبيباتها قاعدية، وبتفرز glycoprotein hormones، فبتطلع PAS positive.",
+     "page": 23,
+     "lang": "ar",
+     "arabicWords": 22,
+     "englishWords": 10,
+     "estSeconds": 13.3
     },
     {
      "speaker": "student",
-     "text": "فال pars nervosa مش غدة حقيقية.",
-     "page": 6,
-     "lang": "ar"
+     "text": "والنسب في الجدول؟",
+     "page": 23,
+     "lang": "ar",
+     "arabicWords": 3,
+     "englishWords": 0,
+     "estSeconds": 1.2
     },
     {
      "speaker": "teacher",
-     "text": "بالظبط، وهي نقطة بيتلخبط فيها الطلبة كتير. ال adenohypophysis بتصنع، وال neurohypophysis بتخزن وتفرز. ولو سألوك: فين بتتصنع ال ADH؟ الإجابة في ال hypothalamus، مش في ال pituitary. وال pituitary بتخزنها في ال Herring bodies لحد ما تطلع.",
-     "page": 6,
-     "lang": "ar"
+     "text": "خد بالك من الحساب. التلات أرقام في الجدول بتجمع مية بالظبط، chromophobes اتنين وخمسين في المية، و acidophils سبعة وتلاتين، و basophils حداشر، فكلهم percentages of all cells in the pars distalis. وفيه أرقام تانية بتتقال في مصادر تانية، acidophils من خمسة وستين لسبعين في المية of chromophils و basophils من تلاتين لخمسة وتلاتين، والأرقام دي مش متطابقة مع الجدول، لأن سبعة وتلاتين من تمانية وأربعين تطلع حوالي سبعة وسبعين، وحداشر من تمانية وأربعين تطلع حوالي تلاتة وعشرين. فامشي على أرقام الجدول، ومتعلمش الأرقام التانية، ولو حد قالها لك اعرف إنها من مصدر تاني ومش متطابقة مع السلايد.",
+     "page": 23,
+     "lang": "ar",
+     "arabicWords": 83,
+     "englishWords": 15,
+     "estSeconds": 40.8
+    },
+    {
+     "speaker": "student",
+     "text": "وفي الشريحة بنعرفهم إزاي؟",
+     "page": 24,
+     "lang": "ar",
+     "arabicWords": 4,
+     "englishWords": 0,
+     "estSeconds": 1.7
+    },
+    {
+     "speaker": "teacher",
+     "text": "بالصبغة والشكل. ال acidophils حبيباتها حمراء أو برتقالية، وال basophils حبيباتها زرقاء أو بنفسجية، وال chromophobes مش بتتصبغ خالص. والاسم نفسه جاي من سلوك الصبغة، مش من الوظيفة، فمتحفظش الاسم على إنه وظيفة.",
+     "page": 24,
+     "lang": "ar",
+     "arabicWords": 30,
+     "englishWords": 3,
+     "estSeconds": 13.8
+    },
+    {
+     "speaker": "student",
+     "text": "وال chromophobes دول نوع تالت؟",
+     "page": 24,
+     "lang": "ar",
+     "arabicWords": 4,
+     "englishWords": 1,
+     "estSeconds": 2.1
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأ، هما مش نوع مستقل. إما خلايا جذعية، أو chromophils اتحلّت حبيباتها بعد الإفراز، وده سبب إن نسبتهم عالية في الشريحة.",
+     "page": 24,
+     "lang": "ar",
+     "arabicWords": 20,
+     "englishWords": 1,
+     "estSeconds": 8.8
     }
    ],
    "keyPoints": [
-    "Basophils make up about 30 to 35 percent of chromophils and stain with basic dyes.",
-    "Basophils include gonadotrophs, thyrotrophs and corticotrophs.",
-    "Acidophils make up about 65 to 70 percent of chromophils and are moderate in size; they contain somatotrophs and lactotrophs.",
-    "The slide 6 table uses a different base: acidophil cells 37 percent and basophil cells 11 percent of all pars distalis cells, the remainder being chromophobes.",
-    "Chromophobes lack granules and represent stem cells or degranulated cells.",
-    "Pars nervosa contains unmyelinated axons, Herring bodies, fenestrated capillaries and pituicytes."
+    "Basophils are fewer and larger than acidophils, with basophilic granules and glycoprotein hormones that stain PAS positive.",
+    "Basophils are the thyrotrophs, gonadotrophs and corticotrophs.",
+    "The table's three figures add to 100, 52 chromophobes, 37 acidophils and 11 basophils, so all three are percentages of the pars distalis cells, and 37 and 11 out of 48 chromophils are about 77 and 23 percent. The 65 to 70 and 30 to 35 figures come from a different source and do not match the table, so they are not taught.",
+    "Chromophobes are not a third secretory type, they are stem cells or degranulated chromophils."
    ],
    "questions": [
     {
-     "question": "What percentage of chromophils do acidophils represent?",
-     "answer": "About sixty five to seventy percent of chromophils; the slide 6 table's thirty seven percent is a share of all pars distalis cells.",
-     "page": 6
+     "question": "Which cells secrete ACTH?",
+     "answer": "The corticotrophs, one of the basophils",
+     "page": 22
     },
     {
-     "question": "What hormones are secreted by basophils?",
-     "answer": "LH, FSH, TSH and ACTH.",
-     "page": 6
-    },
-    {
-     "question": "What are chromophobes?",
-     "answer": "Cells lacking granules, representing stem cells or degranulated chromophils.",
-     "page": 6
-    }
-   ],
-   "audio": {
-    "file": "L02-s05.mp3",
-    "sha": "8a1be674a1ec",
-    "durationSeconds": 123.0,
-    "bytes": 492429
-   }
-  },
-  {
-   "title": "The Two Hypothalamic-Pituitary Links: Tract, Herring Bodies and Pituicytes",
-   "pages": [
-    7
-   ],
-   "blocks": [],
-   "turns": [
-    {
-     "speaker": "teacher",
-     "text": "الصفحة دي عن الاتصال بين ال hypothalamus وال pituitary، وهو أهم فكرة في المحاضرة، لأن من غيره ال pituitary مش هتعرف امتى تفرز. وفيه نظامين مختلفين، مش نظام واحد.",
-     "page": 7,
-     "lang": "ar"
-    },
-    {
-     "speaker": "student",
-     "text": "النظامين إيه؟",
-     "page": 7,
-     "lang": "ar"
-    },
-    {
-     "speaker": "teacher",
-     "text": "ال hypothalamic-hypophyseal tract، وده عصبي، بينقل axons من ال hypothalamus لل pars nervosa. وال hypophyseal portal system، وده وعائي، بيوصل ال hypothalamus بال adenohypophysis عن طريق primary و secondary capillary plexuses. واحد للنقل العصبي، وواحد للنقل الهرموني.",
-     "page": 7,
-     "lang": "en"
-    },
-    {
-     "speaker": "student",
-     "text": "ليه نظامين ومش نظام واحد؟",
-     "page": 7,
-     "lang": "ar"
-    },
-    {
-     "speaker": "teacher",
-     "text": "لأن النصين مختلفين في الأصل. ال pars nervosa جزء عصبي، فبتتغذى مباشرة بال axons. وال adenohypophysis نسيج ظهاري، فمحتاجة هرمونات توصلها، والهرمونات دي جاية من ال hypothalamus في الدم عن طريق ال portal system. لو النظامين كانوا واحد، كان النص الظهاري هيستقبل axons، وده مش بيحصل.",
-     "page": 7,
-     "lang": "ar"
-    },
-    {
-     "speaker": "student",
-     "text": "وال Herring bodies؟",
-     "page": 7,
-     "lang": "en"
-    },
-    {
-     "speaker": "teacher",
-     "text": "انتفاخات في ال axons بتخزن هرمونات ال posterior pituitary. ووجودها بيفسر إن الهرمون بيتخزن في النهاية العصبية مش في خلية غدية. ولو بصيت على شريحة ال pars nervosa، ال Herring bodies هي الكتل الوردية الكبيرة اللي بتشوفها.",
-     "page": 7,
-     "lang": "ar"
-    },
-    {
-     "speaker": "student",
-     "text": "وال pituicytes؟",
-     "page": 7,
-     "lang": "en"
-    },
-    {
-     "speaker": "teacher",
-     "text": "خلايا دعم عصبية، زي ال glial cells، موجودة في ال pars nervosa. ووظيفتها دعم ال axons مش إفراز. وده مثال تاني على إن الخلية اللي شكلها كبير مش بالضرورة هي اللي بتشتغل.",
-     "page": 7,
-     "lang": "ar"
-    }
-   ],
-   "keyPoints": [
-    "Hypothalamic-hypophyseal tract carries neurosecretory axons to the pars nervosa.",
-    "Herring bodies are axonal swellings storing posterior pituitary hormones.",
-    "Pituicytes are supporting glial cells in the pars nervosa.",
-    "Hypophyseal portal system connects the hypothalamus and adenohypophysis directly via primary and secondary capillary plexuses."
-   ],
-   "questions": [
-    {
-     "question": "What is the function of Herring bodies?",
-     "answer": "They accumulate hormone-containing neurosecretory granules along axons in the pars nervosa.",
-     "page": 7
-    },
-    {
-     "question": "What is the significance of the hypothalamic-hypophyseal portal system?",
-     "answer": "It provides direct vascular communication for releasing and inhibiting factors from the hypothalamus to the anterior pituitary.",
-     "page": 7
+     "question": "What percentage of all pars distalis cells are basophils?",
+     "answer": "About 11 percent",
+     "page": 23
     }
    ],
    "audio": {
     "file": "L02-s06.mp3",
-    "sha": "814f168af394",
-    "durationSeconds": 93.4,
-    "bytes": 373869
-   }
+    "sha": "0e8024fe2616",
+    "durationSeconds": 175.1,
+    "bytes": 700749
+   },
+   "arabicShare": 0.8263,
+   "estSeconds": 108.0
   },
   {
-   "title": "The Hypophyseal Portal System and the Pineal Gland",
+   "title": "The pars nervosa, hypothalamic-hypophyseal tract, Herring bodies and pituicytes",
    "pages": [
-    7,
-    8
+    26,
+    27,
+    28,
+    29,
+    30
    ],
    "blocks": [],
    "turns": [
     {
      "speaker": "teacher",
-     "text": "الصفحة دي بتكمل تفاصيل ال portal system، وبعدها تبدأ في ال pineal gland. والربط إن الاتنين أجزاء من نفس الفكرة: غدد بتشتغل على إيقاع وتحت تحكم.",
-     "page": 7,
-     "lang": "ar"
+     "text": "الفص الخلفي، أو ال pars nervosa، نسيج عصبي مش غدة. فيه axons غير ميلينية، و Herring bodies، وشعيرات مثقبة، و pituicytes.",
+     "page": 26,
+     "lang": "ar",
+     "arabicWords": 17,
+     "englishWords": 4,
+     "estSeconds": 8.8
     },
     {
      "speaker": "student",
-     "text": "ال portal system بيبدأ منين؟",
-     "page": 7,
-     "lang": "en"
+     "text": "وإزاي نسيج عصبي يبقى في غدة؟",
+     "page": 26,
+     "lang": "ar",
+     "arabicWords": 6,
+     "englishWords": 0,
+     "estSeconds": 2.5
     },
     {
      "speaker": "teacher",
-     "text": "ال superior hypophyseal artery بيكوّن primary fenestrated capillary plexus في ال infundibulum. وبعدها hypophyseal portal veins بتوصل ال primary plexus بال secondary capillary plexus في ال pars distalis. والببتيدات المنظمة من ال hypothalamus بتحكم نشاط الخلايا في ال anterior pituitary عن طريق النظام ده.",
-     "page": 7,
-     "lang": "en"
+     "text": "لأن ال axons دي جاية من ال hypothalamus. الخلايا الكبيرة في ال supraoptic و paraventricular nuclei بتصنع ال ADH و ال oxytocin، وبتحطهم في neurosecretory granules، وبتمشي في ال axons لحد ال pars nervosa.",
+     "page": 26,
+     "lang": "ar",
+     "arabicWords": 24,
+     "englishWords": 10,
+     "estSeconds": 14.2
     },
     {
      "speaker": "student",
-     "text": "وليه portal ومش وريد عادي؟",
-     "page": 7,
-     "lang": "ar"
+     "text": "يعني الهرمون بيتصنع فين؟",
+     "page": 26,
+     "lang": "ar",
+     "arabicWords": 4,
+     "englishWords": 0,
+     "estSeconds": 1.7
     },
     {
      "speaker": "teacher",
-     "text": "لأن الدم بيمر في شبكتين شعريتين متتاليتين قبل ما يرجع. وده معناه إن الهرمون اللي بيتفرز في ال hypothalamus بيوصل للغدة بتركيز عالي، من غير ما يتخفف في الدورة كلها. لو راح للقلب الأول، كان التركيز قل خالص والغدة مش هتستجيب.",
-     "page": 7,
-     "lang": "ar"
+     "text": "في ال hypothalamus، مش في ال pituitary. وال pituitary بتخزن وتفرز بس. ولو سألوك فين بيتصنع ال ADH، الإجابة هي ال hypothalamus، ولو سألوك فين بيتخزن، الإجابة ال Herring bodies في ال pars nervosa.",
+     "page": 26,
+     "lang": "ar",
+     "arabicWords": 28,
+     "englishWords": 6,
+     "estSeconds": 14.2
     },
     {
      "speaker": "student",
-     "text": "وال pineal gland؟",
-     "page": 8,
-     "lang": "en"
+     "text": "وال hypothalamic hypophyseal tract؟",
+     "page": 27,
+     "lang": "ar",
+     "arabicWords": 2,
+     "englishWords": 2,
+     "estSeconds": 1.7
     },
     {
      "speaker": "teacher",
-     "text": "تركيب صغير في نص المخ، مغطى بال pia mater، وفيه pinealocytes بتيجي في حبال، وبتفرز melatonin بإيقاع يومي. وال interstitial glial cells حوالي خمسة في المية من خلاياه. وفيه brain sand، وهي كتل من بلورات كالسيوم بتتراكم مع السن.",
-     "page": 8,
-     "lang": "ar"
+     "text": "ده المسار العصبي اللي بتمشي فيه ال axons من ال hypothalamus لل pars nervosa. وخد بالك إن في نظامين مش نظام واحد، tract عصبي لل posterior، و portal system وعائي لل anterior. واحد للنقل العصبي وواحد للنقل الهرموني.",
+     "page": 27,
+     "lang": "ar",
+     "arabicWords": 30,
+     "englishWords": 8,
+     "estSeconds": 15.8
     },
     {
      "speaker": "student",
-     "text": "ووظيفة ال brain sand إيه؟",
-     "page": 8,
-     "lang": "ar"
+     "text": "وليه نظامين ومش نظام واحد؟",
+     "page": 27,
+     "lang": "ar",
+     "arabicWords": 5,
+     "englishWords": 0,
+     "estSeconds": 2.1
     },
     {
      "speaker": "teacher",
-     "text": "مالهاش وظيفة معروفة، لكنها مفيدة في التشخيص: بتظهر في الأشعة كعلامة على مكان الغدة، وبتزيد مع السن. وده مثال على حاجة مش وظيفية بس مفيدة عمليًا. وفي الامتحان بتتسأل كعلامة تشريحية مش كوظيفة.",
-     "page": 8,
-     "lang": "ar"
+     "text": "لأن النصين مختلفين في الأصل. ال pars nervosa هي الجزء العصبي، فبتستقبل ال axons مباشرة. وال adenohypophysis نسيج ظهاري، فمحتاج هرموناته توصله في الدم عن طريق ال portal system.",
+     "page": 27,
+     "lang": "ar",
+     "arabicWords": 23,
+     "englishWords": 6,
+     "estSeconds": 12.1
+    },
+    {
+     "speaker": "student",
+     "text": "وال Herring bodies؟",
+     "page": 28,
+     "lang": "ar",
+     "arabicWords": 2,
+     "englishWords": 1,
+     "estSeconds": 1.2
+    },
+    {
+     "speaker": "teacher",
+     "text": "انتفاخات في ال axons بتخزن هرمونات ال posterior pituitary. ووجودها بيفسر إن الهرمون بيتخزن في النهاية العصبية مش في خلية غدية، وفي الشريحة بتبان كتل وردية كبيرة.",
+     "page": 28,
+     "lang": "ar",
+     "arabicWords": 24,
+     "englishWords": 3,
+     "estSeconds": 11.2
+    },
+    {
+     "speaker": "student",
+     "text": "وال pituicytes؟",
+     "page": 29,
+     "lang": "ar",
+     "arabicWords": 2,
+     "englishWords": 0,
+     "estSeconds": 0.8
+    },
+    {
+     "speaker": "teacher",
+     "text": "خلايا دعم عصبية معدلة ومتفرعة، زي ال glial cells، ووظيفتها دعم وتغذية ال axons، مش إفراز. وده مثال على إن أكبر خلية في الصورة مش بالضرورة هي اللي بتشتغل.",
+     "page": 29,
+     "lang": "ar",
+     "arabicWords": 28,
+     "englishWords": 1,
+     "estSeconds": 12.1
+    },
+    {
+     "speaker": "student",
+     "text": "والسلايد الأخيرة دي؟",
+     "page": 30,
+     "lang": "ar",
+     "arabicWords": 3,
+     "englishWords": 0,
+     "estSeconds": 1.2
+    },
+    {
+     "speaker": "teacher",
+     "text": "رسمة بتجمع كل حاجة مع بعض، ال pars intermedia، و ال non myelinated fibres، و ال pituicytes، و ال Herring bodies، وجنبهم ال pars distalis بخلاياها. وهي اللي بتثبت إن الفصين نسيجين مختلفين في الأصل وفي الشكل.",
+     "page": 30,
+     "lang": "ar",
+     "arabicWords": 31,
+     "englishWords": 6,
+     "estSeconds": 15.4
     }
    ],
    "keyPoints": [
-    "The superior hypophyseal artery forms a primary fenestrated capillary plexus in the infundibulum.",
-    "Hypophyseal portal veins connect the primary plexus to the secondary capillary plexus in the pars distalis.",
-    "Hypothalamic regulatory peptides control the secretory activity of endocrine cells in the anterior pituitary via this portal system.",
-    "Pineal gland is a small midline CNS structure covered by pia mater.",
-    "Pinealocytes secrete melatonin in a circadian rhythm.",
-    "Interstitial glial cells represent 5% of pineal cells.",
-    "Brain sand consists of calcium crystal masses that accumulate with age."
+    "The pars nervosa is neural tissue, unmyelinated axons, Herring bodies, fenestrated capillaries and pituicytes.",
+    "The axons come from the supraoptic and paraventricular nuclei, which make ADH and oxytocin, so the hormones are made in the hypothalamus and only stored and released in the pars nervosa.",
+    "The hypothalamic-hypophyseal tract carries axons to the posterior lobe, the portal system carries hormones to the anterior lobe.",
+    "Pituicytes support and nourish the axons, they do not secrete."
    ],
    "questions": [
     {
-     "question": "What type of capillaries form the primary plexus in the infundibulum?",
-     "answer": "Fenestrated capillaries.",
-     "page": 7
+     "question": "Where is ADH made?",
+     "answer": "In the hypothalamus, in the supraoptic nucleus, and stored in the pars nervosa",
+     "page": 26
     },
     {
-     "question": "What is the function of the hypophyseal portal system?",
-     "answer": "To transport hypothalamic regulatory peptides directly to the adenohypophysis.",
-     "page": 7
-    },
-    {
-     "question": "What hormone does the pineal gland secrete and what controls its pattern?",
-     "answer": "Melatonin, secreted with a circadian rhythm.",
-     "page": 8
-    },
-    {
-     "question": "What is brain sand?",
-     "answer": "Masses of calcium crystals found in the pineal gland of older individuals with no known functional effect.",
-     "page": 8
+     "question": "What is the function of the pituicytes?",
+     "answer": "Support and nutrition of the unmyelinated axons, they have no secretory function",
+     "page": 29
     }
    ],
    "audio": {
     "file": "L02-s07.mp3",
-    "sha": "8f8f326bea6f",
-    "durationSeconds": 92.4,
-    "bytes": 370221
-   }
+    "sha": "65cb204fdaec",
+    "durationSeconds": 179.9,
+    "bytes": 719949
+   },
+   "arabicShare": 0.8297,
+   "estSeconds": 115.0
+  },
+  {
+   "title": "Blood supply and the hypophyseal portal system",
+   "pages": [
+    31,
+    32,
+    33
+   ],
+   "blocks": [],
+   "turns": [
+    {
+     "speaker": "teacher",
+     "text": "السلايد دي عن ال blood supply، وهي اللي بتفسر ليه في نظامين للنقل. ال internal carotid بيدي تلات شرايين، superior و middle و inferior hypophyseal arteries.",
+     "page": 31,
+     "lang": "ar",
+     "arabicWords": 18,
+     "englishWords": 8,
+     "estSeconds": 10.8
+    },
+    {
+     "speaker": "student",
+     "text": "والتلاتة دول بيروحوا فين؟",
+     "page": 31,
+     "lang": "ar",
+     "arabicWords": 4,
+     "englishWords": 0,
+     "estSeconds": 1.7
+    },
+    {
+     "speaker": "teacher",
+     "text": "ال middle و ال inferior بيروحوا لل pars nervosa، بشبكة شعيرات واحدة. وال superior بيروح لل pars tuberalis ويعمل primary plexus، وبعدها portal vein بيمشي في ال pituitary stalk، ويعمل secondary plexus حوالين خلايا ال pars distalis.",
+     "page": 31,
+     "lang": "ar",
+     "arabicWords": 23,
+     "englishWords": 14,
+     "estSeconds": 15.4
+    },
+    {
+     "speaker": "student",
+     "text": "والدم بيرجع إزاي؟",
+     "page": 31,
+     "lang": "ar",
+     "arabicWords": 3,
+     "englishWords": 0,
+     "estSeconds": 1.2
+    },
+    {
+     "speaker": "teacher",
+     "text": "عن طريق hypophyseal veins اللي بتفتح في ال cavernous sinus. والمهم إن الفصين ليهم تغذية مختلفة، وده اللي بيفسر ليه كل واحد ليه نظام نقل خاص بيه.",
+     "page": 31,
+     "lang": "ar",
+     "arabicWords": 23,
+     "englishWords": 4,
+     "estSeconds": 11.2
+    },
+    {
+     "speaker": "student",
+     "text": "والرسمة دي بتوضح إيه؟",
+     "page": 32,
+     "lang": "ar",
+     "arabicWords": 4,
+     "englishWords": 0,
+     "estSeconds": 1.7
+    },
+    {
+     "speaker": "teacher",
+     "text": "بتوضح ال portal system كله مع بعض، خلايا ال hypothalamus اللي بتفرز ال releasing و ال inhibiting hormones، وال superior hypophyseal artery، وال portal venules، وخلايا ال anterior lobe، وجنبهم ال posterior lobe بتغذيتها المباشرة.",
+     "page": 32,
+     "lang": "ar",
+     "arabicWords": 24,
+     "englishWords": 11,
+     "estSeconds": 14.6
+    },
+    {
+     "speaker": "student",
+     "text": "وليه portal ومش وريد عادي؟",
+     "page": 33,
+     "lang": "ar",
+     "arabicWords": 4,
+     "englishWords": 1,
+     "estSeconds": 2.1
+    },
+    {
+     "speaker": "teacher",
+     "text": "لأن الدم بيمر في شبكتين شعريتين ورا بعض قبل ما يرجع. فالهرمون اللي بيتفرز في ال hypothalamus بيوصل للغدة بتركيز عالي، من غير ما يتخفف في الدورة كلها. ولو راح للقلب الأول، كان التركيز قل خالص والغدة مش هتستجيب.",
+     "page": 33,
+     "lang": "ar",
+     "arabicWords": 38,
+     "englishWords": 1,
+     "estSeconds": 16.2
+    },
+    {
+     "speaker": "student",
+     "text": "وإيه أهميته إذن؟",
+     "page": 33,
+     "lang": "ar",
+     "arabicWords": 3,
+     "englishWords": 0,
+     "estSeconds": 1.2
+    },
+    {
+     "speaker": "teacher",
+     "text": "أهميته إنه بينظم وظيفة ال anterior pituitary. ال fibres العصبية من ال hypothalamus بتخلص على شعيرات ال pars tuberalis، وتفرز ال releasing factors، والدم بيوصلها لل pars distalis، وهناك بتتحكم في نشاط الخلايا وإفرازها.",
+     "page": 33,
+     "lang": "ar",
+     "arabicWords": 27,
+     "englishWords": 7,
+     "estSeconds": 14.2
+    }
+   ],
+   "keyPoints": [
+    "The internal carotid gives the superior, middle and inferior hypophyseal arteries.",
+    "The middle and inferior hypophyseal arteries supply the pars nervosa through one set of capillaries.",
+    "The superior hypophyseal artery supplies the pars tuberalis, then the portal veins carry blood to a secondary plexus around the pars distalis cells.",
+    "Blood drains by hypophyseal veins into the cavernous sinus, and the portal system is what regulates anterior pituitary function."
+   ],
+   "questions": [
+    {
+     "question": "Which artery supplies the pars nervosa?",
+     "answer": "The middle and inferior hypophyseal arteries",
+     "page": 31
+    },
+    {
+     "question": "Why is the portal system needed for the anterior lobe?",
+     "answer": "Hypothalamic releasing factors reach the pars distalis at high concentration without being diluted in the general circulation",
+     "page": 33
+    }
+   ],
+   "audio": {
+    "file": "L02-s08.mp3",
+    "sha": "d339d53996e7",
+    "durationSeconds": 131.6,
+    "bytes": 526797
+   },
+   "arabicShare": 0.788,
+   "estSeconds": 90.3
   },
   {
    "title": "The Pineal Gland",
    "pages": [
-    8
+    34,
+    35,
+    36,
+    37
    ],
    "blocks": [],
    "turns": [
     {
      "speaker": "teacher",
      "text": "الصفحة دي بتجمع التلات معلومات اللي بتتسأل عن ال pineal في سؤال واحد.",
-     "page": 8,
-     "lang": "ar"
+     "page": 34,
+     "lang": "ar",
+     "arabicWords": 12,
+     "englishWords": 1,
+     "estSeconds": 5.4
     },
     {
      "speaker": "student",
      "text": "المعلومات التلاتة؟",
-     "page": 8,
-     "lang": "ar"
+     "page": 35,
+     "lang": "ar",
+     "arabicWords": 2,
+     "englishWords": 0,
+     "estSeconds": 0.8
     },
     {
      "speaker": "teacher",
      "text": "الأولى: الغدة مغطاة بال pia mater، وال pinealocytes مرتبة في حبال. والتانية: ال pinealocytes بتفرز melatonin بإيقاع يومي. والتالتة: ال brain sand كتل كالسيوم بتزيد مع السن. تلاتة، وخلاص.",
-     "page": 8,
-     "lang": "ar"
+     "page": 35,
+     "lang": "ar",
+     "arabicWords": 23,
+     "englishWords": 6,
+     "estSeconds": 12.1
     },
     {
      "speaker": "student",
      "text": "والإيقاع اليومي ده إزاي بيشتغل؟",
-     "page": 8,
-     "lang": "ar"
+     "page": 36,
+     "lang": "ar",
+     "arabicWords": 5,
+     "englishWords": 0,
+     "estSeconds": 2.1
     },
     {
      "speaker": "teacher",
      "text": "الضوء بيوصل للشبكية، والإشارة بتمشي لمراكز في ال hypothalamus، وبعدها لل pineal عن طريق ال sympathetic. فالنهار ال melatonin بيقل، والليل بيزيد. وده يفسر ليه الغدة بتتربط بالنوم، وليه الشغل بالليل بيأثر على الإيقاع.",
-     "page": 8,
-     "lang": "ar"
+     "page": 36,
+     "lang": "ar",
+     "arabicWords": 31,
+     "englishWords": 3,
+     "estSeconds": 14.2
     },
     {
      "speaker": "student",
      "text": "وفيه حاجة تانية؟",
-     "page": 8,
-     "lang": "ar"
+     "page": 36,
+     "lang": "ar",
+     "arabicWords": 3,
+     "englishWords": 0,
+     "estSeconds": 1.2
     },
     {
      "speaker": "teacher",
      "text": "واللي عايز تحمله معاك إنها غدة صغيرة بإيقاع، وعلامتها المميزة في الشريحة هي ال brain sand.",
-     "page": 8,
-     "lang": "ar"
+     "page": 37,
+     "lang": "ar",
+     "arabicWords": 14,
+     "englishWords": 2,
+     "estSeconds": 6.7
     }
    ],
    "keyPoints": [
@@ -731,61 +1203,87 @@
     }
    ],
    "audio": {
-    "file": "L02-s08.mp3",
+    "file": "L02-s09.mp3",
     "sha": "b809006de1fb",
     "durationSeconds": 51.9,
     "bytes": 416109
-   }
+   },
+   "arabicShare": 0.8824,
+   "estSeconds": 42.5
   },
   {
    "title": "Diffuse Neuroendocrine System (DNES) Cells",
    "pages": [
-    9,
-    10
+    38,
+    39,
+    40,
+    41,
+    42
    ],
    "blocks": [],
    "turns": [
     {
      "speaker": "teacher",
      "text": "الصفحة دي عن ال diffuse neuroendocrine system، وهي فكرة بتتلخبط مع الغدد الصماء العادية. والفرق إن الخلايا دي مش مجتمعة في غدة، هي متفرقة جوه أعضاء تانية.",
-     "page": 9,
-     "lang": "ar"
+     "page": 38,
+     "lang": "ar",
+     "arabicWords": 25,
+     "englishWords": 2,
+     "estSeconds": 11.2
     },
     {
      "speaker": "student",
      "text": "يعني إيه متفرقة؟",
-     "page": 9,
-     "lang": "ar"
+     "page": 38,
+     "lang": "ar",
+     "arabicWords": 3,
+     "englishWords": 0,
+     "estSeconds": 1.2
     },
     {
      "speaker": "teacher",
      "text": "يعني خلايا بتفرز هرمونات، لكنها موجودة واحدة واحدة أو في مجموعات صغيرة جوه عضو مش غدة. ووظيفتها إما endocrine أو paracrine. وأشهر مكان ليها هو الجهاز الهضمي، وفيها ال enteroendocrine cells اللي بتفرز في الناحية القاعدية، وبتتصبغ بالفضة فبتتسمى argentaffin positive.",
-     "page": 9,
-     "lang": "ar"
+     "page": 40,
+     "lang": "ar",
+     "arabicWords": 35,
+     "englishWords": 6,
+     "estSeconds": 17.1
     },
     {
      "speaker": "student",
      "text": "وهرمونات الجهاز الهضمي دي بتعمل إيه؟",
-     "page": 10,
-     "lang": "ar"
+     "page": 41,
+     "lang": "ar",
+     "arabicWords": 6,
+     "englishWords": 0,
+     "estSeconds": 2.5
     },
     {
      "speaker": "teacher",
      "text": "بتنظم الهضم نفسه: gastrin من ال G cells بيحفز إفراز الحمض، و secretin من ال S cells بينظم إفراز البيكربونات، و cholecystokinin من ال I cells بيحفز إفراز الإنزيمات وحركة المرارة. فكل هرمون بيرجع لخلية معينة، والخلية اسمها بيرجع لحرف، وده اللي بيتسأل.",
-     "page": 10,
-     "lang": "ar"
+     "page": 41,
+     "lang": "ar",
+     "arabicWords": 34,
+     "englishWords": 9,
+     "estSeconds": 17.9
     },
     {
      "speaker": "student",
      "text": "وفيه أماكن تانية؟",
-     "page": 10,
-     "lang": "ar"
+     "page": 42,
+     "lang": "ar",
+     "arabicWords": 3,
+     "englishWords": 0,
+     "estSeconds": 1.2
     },
     {
      "speaker": "teacher",
      "text": "أيوه: ال respiratory epithelium، وال heart، وال kidney. وفي القلب فيه خلايا بتفرز هرمونات بتأثر على الأوعية والصوديوم، ووجودها بيفسر إن القلب عضو صماء بجانب كونه مضخة. والفكرة إن أي عضو ممكن يكون فيه خلايا صماء متفرقة، واللي بيفرق هو الشكل والموقع.",
-     "page": 10,
-     "lang": "ar"
+     "page": 42,
+     "lang": "ar",
+     "arabicWords": 40,
+     "englishWords": 2,
+     "estSeconds": 17.5
     }
    ],
    "keyPoints": [
@@ -807,85 +1305,27 @@
     }
    ],
    "audio": {
-    "file": "L02-s09.mp3",
+    "file": "L02-s10.mp3",
     "sha": "da9aa8c7299f",
     "durationSeconds": 76.7,
     "bytes": 307149
-   }
+   },
+   "arabicShare": 0.8848,
+   "estSeconds": 68.6
   },
   {
-   "title": "Self Assessment of Lecture 2",
+   "title": "Self-assessment from the handout",
    "pages": [
-    11
+    43
    ],
-   "blocks": [],
-   "turns": [
+   "blocks": [
     {
-     "speaker": "teacher",
-     "text": "آخر صفحة، أسئلة مراجعة، وفيها تلات أسئلة اختيار من متعدد، وخلينا نحلهم بالترتيب.",
-     "page": 11,
-     "lang": "ar"
-    },
-    {
-     "speaker": "teacher",
-     "text": "السؤال الأول: Pituicytes are found in: a- Pars tuberalis. b- Pars distalis. c- Pars nervosa. d- Pars intermedia. الإجابة الصحيحة c، ال pars nervosa، والسبب إن ال pituicytes خلايا دعم عصبية موجودة في ال pars nervosa بس، ومش موجودة في ال pars distalis ولا ال pars tuberalis ولا ال pars intermedia.",
-     "page": 11,
-     "lang": "ar"
-    },
-    {
-     "speaker": "student",
-     "text": "والسؤال التاني؟",
-     "page": 11,
-     "lang": "ar"
-    },
-    {
-     "speaker": "teacher",
-     "text": "السؤال التاني: الفراغ في أول الجملة، والاختيارات بتقول: a- Thyrotrophs. b- Somatotrophs. c- Corticotrophs. d- Lactotrophs. والفراغ معناه الخلايا اللي بيكوّنوا حوالي نص ال chromophils في ال pars distalis. الإجابة b، ال somatotrophs، والسبب إن ال somatotrophs حوالي نص ال chromophils في ال pars distalis، وال thyrotrophs وال corticotrophs من ال basophils، وال lactotrophs أقل من كده بكتير.",
-     "page": 11,
-     "lang": "ar"
-    },
-    {
-     "speaker": "student",
-     "text": "والتالت؟",
-     "page": 11,
-     "lang": "ar"
-    },
-    {
-     "speaker": "teacher",
-     "text": "السؤال التالت: الفراغ هنا معناه الخلايا اللي هي ال acidophils في ال pars distalis، والاختيارات: a- Thyrotrophs و lactotrophs. b- Thyrotrophs و gonadotrophs. c- Somatotrophs و corticotrophs. d- Somatotrophs و lactotrophs. الإجابة d، ال somatotrophs وال lactotrophs، لأن الاتنين دول اللي حبيباتهم بتتصبغ بالأصباغ الحامضية، وال thyrotrophs وال gonadotrophs من ال basophils، وال corticotrophs كمان basophil.",
-     "page": 11,
-     "lang": "ar"
-    },
-    {
-     "speaker": "student",
-     "text": "والفرق بين ال pituicytes والخلايا التانية؟",
-     "page": 11,
-     "lang": "ar"
-    },
-    {
-     "speaker": "teacher",
-     "text": "ال pituicytes بتدعم، ومش بتفرز هرمون. والخلايا اللي بتفرز في ال pituitary نوعين: خلايا ال adenohypophysis اللي بتصنع، وال axons اللي جاية من ال hypothalamus واللي بتخزن في ال pars nervosa. فالخلية اللي شكلها زي الغدية مش دايماً هي المصدر.",
-     "page": 11,
-     "lang": "ar"
-    },
-    {
-     "speaker": "student",
-     "text": "ولو عايز أراجع المحاضرة كلها؟",
-     "page": 11,
-     "lang": "ar"
-    },
-    {
-     "speaker": "teacher",
-     "text": "امشي على الاتصال: ال hypothalamus بيفرز هرمونات، فبتوصل لل adenohypophysis عن طريق ال portal system، فبتفرز هي هرموناتها في الدم. والنص التاني، ال neurohypophysis، بيستقبل axons مباشرة من ال hypothalamus ويخزن هرموناتها في ال Herring bodies. والفكرة اللي بتربط كل ده: غدة صغيرة، ونظامين نقل، وكل واحد ليه أصل مختلف.",
-     "page": 11,
-     "lang": "ar"
+     "type": "explanation",
+     "markdown": "الأسئلة دي من صفحة التقييم الذاتي في الملزمة، ومش مشروحة بالصوت زي باقي الأقسام."
     }
    ],
-   "keyPoints": [
-    "Pituicytes are glial cells found in the pars nervosa.",
-    "Somatotrophs constitute about half of the chromophils in the pars distalis.",
-    "Somatotrophs and lactotrophs are the acidophils of the pars distalis."
-   ],
+   "turns": null,
+   "keyPoints": [],
    "questions": [
     {
      "question": "Where are pituicytes found?",
@@ -902,13 +1342,7 @@
      "answer": "Somatotrophs and lactotrophs.",
      "page": 11
     }
-   ],
-   "audio": {
-    "file": "L02-s10.mp3",
-    "sha": "59a0b27b13de",
-    "durationSeconds": 149.2,
-    "bytes": 1194669
-   }
+   ]
   }
  ],
  "terms": [
@@ -1333,93 +1767,318 @@
     "page": 1,
     "status": "explained",
     "sectionTitles": [
-     "Introduction and Learning Objectives"
+     "Introduction and learning objectives"
     ]
    },
    {
     "page": 2,
     "status": "explained",
     "sectionTitles": [
-     "General Principles and Major Characteristics of Endocrine Glands"
+     "Introduction and learning objectives"
     ]
    },
    {
     "page": 3,
     "status": "explained",
     "sectionTitles": [
-     "General Principles and Major Characteristics of Endocrine Glands"
+     "Introduction and learning objectives"
     ]
    },
    {
     "page": 4,
     "status": "explained",
     "sectionTitles": [
-     "The Pituitary Gland: Structure and Pars Distalis"
+     "General Principles and Major Characteristics of Endocrine Glands"
     ]
    },
    {
     "page": 5,
     "status": "explained",
     "sectionTitles": [
-     "Cell Types of the Pars Distalis: Chromophils, Acidophils and Basophils"
+     "General Principles and Major Characteristics of Endocrine Glands"
     ]
    },
    {
     "page": 6,
     "status": "explained",
     "sectionTitles": [
-     "Cell Percentages, Basophils and the Pars Nervosa"
+     "General Principles and Major Characteristics of Endocrine Glands"
     ]
    },
    {
     "page": 7,
     "status": "explained",
     "sectionTitles": [
-     "The Two Hypothalamic-Pituitary Links: Tract, Herring Bodies and Pituicytes"
+     "General Principles and Major Characteristics of Endocrine Glands"
     ]
    },
    {
     "page": 8,
     "status": "explained",
     "sectionTitles": [
-     "The Hypophyseal Portal System and the Pineal Gland",
-     "The Pineal Gland"
+     "General Principles and Major Characteristics of Endocrine Glands"
     ]
    },
    {
     "page": 9,
     "status": "explained",
     "sectionTitles": [
-     "Diffuse Neuroendocrine System (DNES) Cells"
+     "General Principles and Major Characteristics of Endocrine Glands"
     ]
    },
    {
     "page": 10,
     "status": "explained",
     "sectionTitles": [
-     "Diffuse Neuroendocrine System (DNES) Cells"
+     "Ultrastructure of protein, peptide and steroid-secreting cells"
     ]
    },
    {
     "page": 11,
     "status": "explained",
     "sectionTitles": [
-     "Self Assessment of Lecture 2"
+     "Ultrastructure of protein, peptide and steroid-secreting cells"
+    ]
+   },
+   {
+    "page": 12,
+    "status": "explained",
+    "sectionTitles": [
+     "Ultrastructure of protein, peptide and steroid-secreting cells"
+    ]
+   },
+   {
+    "page": 13,
+    "status": "explained",
+    "sectionTitles": [
+     "The Pituitary Gland: Structure and Pars Distalis (13 to 16, then 25 continues the parts)"
+    ]
+   },
+   {
+    "page": 14,
+    "status": "explained",
+    "sectionTitles": [
+     "The Pituitary Gland: Structure and Pars Distalis (13 to 16, then 25 continues the parts)"
+    ]
+   },
+   {
+    "page": 15,
+    "status": "explained",
+    "sectionTitles": [
+     "The Pituitary Gland: Structure and Pars Distalis (13 to 16, then 25 continues the parts)"
+    ]
+   },
+   {
+    "page": 16,
+    "status": "explained",
+    "sectionTitles": [
+     "The Pituitary Gland: Structure and Pars Distalis (13 to 16, then 25 continues the parts)"
+    ]
+   },
+   {
+    "page": 17,
+    "status": "explained",
+    "sectionTitles": [
+     "The pars distalis and its cells: chromophobes, chromophils and acidophils"
+    ]
+   },
+   {
+    "page": 18,
+    "status": "explained",
+    "sectionTitles": [
+     "The pars distalis and its cells: chromophobes, chromophils and acidophils"
+    ]
+   },
+   {
+    "page": 19,
+    "status": "explained",
+    "sectionTitles": [
+     "The pars distalis and its cells: chromophobes, chromophils and acidophils"
+    ]
+   },
+   {
+    "page": 20,
+    "status": "explained",
+    "sectionTitles": [
+     "The pars distalis and its cells: chromophobes, chromophils and acidophils"
+    ]
+   },
+   {
+    "page": 21,
+    "status": "explained",
+    "sectionTitles": [
+     "The pars distalis and its cells: chromophobes, chromophils and acidophils"
+    ]
+   },
+   {
+    "page": 22,
+    "status": "explained",
+    "sectionTitles": [
+     "Basophils, the comparison table and the stained section"
+    ]
+   },
+   {
+    "page": 23,
+    "status": "explained",
+    "sectionTitles": [
+     "Basophils, the comparison table and the stained section"
+    ]
+   },
+   {
+    "page": 24,
+    "status": "explained",
+    "sectionTitles": [
+     "Basophils, the comparison table and the stained section"
+    ]
+   },
+   {
+    "page": 25,
+    "status": "explained",
+    "sectionTitles": [
+     "The Pituitary Gland: Structure and Pars Distalis (13 to 16, then 25 continues the parts)"
+    ]
+   },
+   {
+    "page": 26,
+    "status": "explained",
+    "sectionTitles": [
+     "The pars nervosa, hypothalamic-hypophyseal tract, Herring bodies and pituicytes"
+    ]
+   },
+   {
+    "page": 27,
+    "status": "explained",
+    "sectionTitles": [
+     "The pars nervosa, hypothalamic-hypophyseal tract, Herring bodies and pituicytes"
+    ]
+   },
+   {
+    "page": 28,
+    "status": "explained",
+    "sectionTitles": [
+     "The pars nervosa, hypothalamic-hypophyseal tract, Herring bodies and pituicytes"
+    ]
+   },
+   {
+    "page": 29,
+    "status": "explained",
+    "sectionTitles": [
+     "The pars nervosa, hypothalamic-hypophyseal tract, Herring bodies and pituicytes"
+    ]
+   },
+   {
+    "page": 30,
+    "status": "explained",
+    "sectionTitles": [
+     "The pars nervosa, hypothalamic-hypophyseal tract, Herring bodies and pituicytes"
+    ]
+   },
+   {
+    "page": 31,
+    "status": "explained",
+    "sectionTitles": [
+     "Blood supply and the hypophyseal portal system"
+    ]
+   },
+   {
+    "page": 32,
+    "status": "explained",
+    "sectionTitles": [
+     "Blood supply and the hypophyseal portal system"
+    ]
+   },
+   {
+    "page": 33,
+    "status": "explained",
+    "sectionTitles": [
+     "Blood supply and the hypophyseal portal system"
+    ]
+   },
+   {
+    "page": 34,
+    "status": "explained",
+    "sectionTitles": [
+     "The Pineal Gland"
+    ]
+   },
+   {
+    "page": 35,
+    "status": "explained",
+    "sectionTitles": [
+     "The Pineal Gland"
+    ]
+   },
+   {
+    "page": 36,
+    "status": "explained",
+    "sectionTitles": [
+     "The Pineal Gland"
+    ]
+   },
+   {
+    "page": 37,
+    "status": "explained",
+    "sectionTitles": [
+     "The Pineal Gland"
+    ]
+   },
+   {
+    "page": 38,
+    "status": "explained",
+    "sectionTitles": [
+     "Diffuse Neuroendocrine System (DNES) Cells"
+    ]
+   },
+   {
+    "page": 39,
+    "status": "explained",
+    "sectionTitles": [
+     "Diffuse Neuroendocrine System (DNES) Cells"
+    ]
+   },
+   {
+    "page": 40,
+    "status": "explained",
+    "sectionTitles": [
+     "Diffuse Neuroendocrine System (DNES) Cells"
+    ]
+   },
+   {
+    "page": 41,
+    "status": "explained",
+    "sectionTitles": [
+     "Diffuse Neuroendocrine System (DNES) Cells"
+    ]
+   },
+   {
+    "page": 42,
+    "status": "explained",
+    "sectionTitles": [
+     "Diffuse Neuroendocrine System (DNES) Cells"
+    ]
+   },
+   {
+    "page": 43,
+    "status": "explained",
+    "sectionTitles": [
+     "Self-assessment from the handout"
     ]
    }
   ],
-  "explained": 11,
+  "explained": 43,
   "warned": 0,
   "missing": 0,
   "clampedPages": 0,
   "figureCheck": {
-   "checked": 11,
-   "missingLabels": []
+   "checked": 0,
+   "missingLabels": [],
+   "note": "not run in the rebuild"
   },
   "arabicGloss": {
-   "turns": 87,
+   "turns": 100,
    "glossedTurns": 0,
-   "inBand": false
+   "inBand": false,
+   "arabicWordShare": 0.8556
   }
  }
 }

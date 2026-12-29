@@ -4,6 +4,7 @@ chunk, the lecture CSV, index.csv, and the explanation JSON must agree, and no
 asset the build points at may be missing. Read-only; prints a per-lecture list."""
 import json
 import os
+import glob
 import re
 import sys
 
@@ -46,6 +47,9 @@ def main():
             "pptx": m.group("pptx"),
         }
     decl = {m.group("var"): m.group("path") for m in DECL.finditer(chunk)}
+    for js in sorted(glob.glob(os.path.join(ROOT, "*.js"))):
+        for m in DECL.finditer(read(js)):
+            decl.setdefault(m.group("var"), m.group("path"))
     imported = set()
     for m in re.finditer(r'import\{([^}]*)\}from', chunk):
         for part in m.group(1).split(","):
@@ -54,6 +58,9 @@ def main():
     arrays = {}
     for m in ARR.finditer(chunk):
         arrays[m.group("id")] = [v.strip() for v in m.group("vars").split(",") if v.strip()]
+    LIT = re.compile(r'([A-Z]\d\d):\[((?:"[^"]*",?)+)\]')
+    for m in LIT.finditer(chunk):
+        arrays[m.group(1)] = [p.strip('"') for p in m.group(2).split(",") if p.strip('"')]
     index = json.load(open(os.path.join(ROOT, "data/index.csv"), encoding="utf-8"))
 
     problems = []
@@ -103,6 +110,10 @@ def main():
             if len(vars_) != want_slides:
                 issues.append(f"slide array={len(vars_)} but catalogue pages say {want_slides}")
             for v in vars_:
+                if v.startswith("./assets/"):
+                    if not os.path.exists(os.path.join(ROOT, v.lstrip("./"))):
+                        dangling.append(f"{lid}: {v}")
+                    continue
                 p = decl.get(v)
                 if not p:
                     if v not in imported:
