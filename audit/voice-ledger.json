@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:02+02:00",
+ "updated": "2026-12-30T00:07+02:00",
  "note": "L01 was wired by me from the parent's Gemini takes on 2026-12-29; every other lecture's audio is written by the recorder task agents with edge-tts (ar-SA-HamedNeural lecturer, ar-SA-ZariyahNeural student). Gemini replaces edge-tts lecture by lecture as the parent records. \"stale\" lists sections whose text changed after their take was made.",
  "lectures": {
   "A01": {
@@ -995,7 +995,7 @@
    ]
   },
   "L21": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -1010,44 +1010,51 @@
     {
      "section": 1,
      "file": "L21-s01.mp3",
-     "sha": "2e53e9bea546",
-     "durationSeconds": 129.5
+     "sha": "4245242dcb2d",
+     "durationSeconds": 135.8,
+     "bytes": 543693
     },
     {
      "section": 2,
      "file": "L21-s02.mp3",
-     "sha": "2437fb8ebfbf",
-     "durationSeconds": 104.4
+     "sha": "63b8fd7cf843",
+     "durationSeconds": 108.8,
+     "bytes": 435693
     },
     {
      "section": 3,
      "file": "L21-s03.mp3",
-     "sha": "1ba50b625eb8",
-     "durationSeconds": 81.9
+     "sha": "92a800a518be",
+     "durationSeconds": 85.4,
+     "bytes": 341901
     },
     {
      "section": 4,
      "file": "L21-s04.mp3",
-     "sha": "f223d636edef",
-     "durationSeconds": 75.6
+     "sha": "57d3edfe2fbd",
+     "durationSeconds": 76.6,
+     "bytes": 307053
     },
     {
      "section": 5,
      "file": "L21-s05.mp3",
-     "sha": "c6b67003f7df",
-     "durationSeconds": 64.1
+     "sha": "68a7025802c2",
+     "durationSeconds": 67.5,
+     "bytes": 270573
     },
     {
      "section": 6,
      "file": "L21-s06.mp3",
-     "sha": "cc4ae6ab2d22",
-     "durationSeconds": 86.6
+     "sha": "63ee707f6e69",
+     "durationSeconds": 90.6,
+     "bytes": 363021
     },
     {
      "section": 7,
      "file": "L21-s07.mp3",
-     "sha": "fc8bfcb0f891",
-     "durationSeconds": 71.7
+     "sha": "7ab9fa263d0a",
+     "durationSeconds": 73.9,
+     "bytes": 296109
     }
    ]
   },
