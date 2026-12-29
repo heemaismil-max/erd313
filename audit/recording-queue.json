@@ -262,23 +262,14 @@
   {
    "lecture": "L17",
    "sections": [
-    1,
     2,
     3,
-    4,
-    5,
     6,
-    7,
     8,
     9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15
+    11
    ],
-   "reason": "defect 1 applied: turns that read references, page numbers or citation lists aloud were deleted; plus the article-prefix pass"
+   "reason": "L17 frozen: the ten turns that quoted the slide (\"السلايد بتقول/كاتبة\") now say the content directly, which is the last of that tic in this lecture; the references section was already dropped at build 420"
   },
   {
    "lecture": "L21",
