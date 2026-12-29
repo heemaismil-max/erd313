@@ -1273,7 +1273,7 @@
    ]
   },
   "L25": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -1291,62 +1291,72 @@
     {
      "section": 1,
      "file": "L25-s01.mp3",
-     "sha": "6e30cd63c2db",
-     "durationSeconds": 71.3
+     "sha": "d2f81ac0f602",
+     "durationSeconds": 76.8,
+     "bytes": 307533
     },
     {
      "section": 2,
      "file": "L25-s02.mp3",
-     "sha": "f9b5b25b3084",
-     "durationSeconds": 102.0
+     "sha": "c774d5583712",
+     "durationSeconds": 110.5,
+     "bytes": 442509
     },
     {
      "section": 3,
      "file": "L25-s03.mp3",
-     "sha": "4bf69b9e6ce3",
-     "durationSeconds": 69.1
+     "sha": "3ec03a6a9795",
+     "durationSeconds": 69.9,
+     "bytes": 280173
     },
     {
      "section": 4,
      "file": "L25-s04.mp3",
-     "sha": "5d308a34a3a6",
-     "durationSeconds": 53.6
+     "sha": "0769e70c5660",
+     "durationSeconds": 55.1,
+     "bytes": 220941
     },
     {
      "section": 5,
      "file": "L25-s05.mp3",
-     "sha": "9181833e35ab",
-     "durationSeconds": 53.7
+     "sha": "6835278ac2f0",
+     "durationSeconds": 55.8,
+     "bytes": 223821
     },
     {
      "section": 6,
      "file": "L25-s06.mp3",
-     "sha": "334f63e22f5d",
-     "durationSeconds": 82.1
+     "sha": "bf317b46f4d2",
+     "durationSeconds": 87.0,
+     "bytes": 348621
     },
     {
      "section": 7,
      "file": "L25-s07.mp3",
-     "sha": "9d2670dc8663",
-     "durationSeconds": 43.6
+     "sha": "e0debd7189c8",
+     "durationSeconds": 50.2,
+     "bytes": 201261
     },
     {
      "section": 8,
      "file": "L25-s08.mp3",
-     "sha": "2105b32d1a38",
-     "durationSeconds": 77.7
+     "sha": "ac18d6174721",
+     "durationSeconds": 88.0,
+     "bytes": 352653
     },
     {
      "section": 9,
      "file": "L25-s09.mp3",
-     "sha": "abe875c5299d",
-     "durationSeconds": 44.1
+     "sha": "80ad273995b8",
+     "durationSeconds": 47.8,
+     "bytes": 191853
     },
     {
      "section": 10,
      "file": "L25-s10.mp3",
-     "sha": "a39b11a27967",
-     "durationSeconds": 70.9
+     "sha": "e07f2c79a9f3",
+     "durationSeconds": 80.4,
+     "bytes": 321933
     }
    ]
   },
