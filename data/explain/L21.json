@@ -194,7 +194,7 @@
     {
      "speaker": "teacher",
      "lang": "en",
-     "text": "zona glomerulosa هي خمسة عشر في المية من cortex ، وهي الأ outermost ، وخلاياها columnar مرتبة في clusters مستديرة أو مقوسة، ومعاها fenestrated capillaries. وبتصنع mineralocorticoids ، أساساً aldosterone. وسميت glomerulosa لأن clusters شكلها زي الكبيبات.",
+     "text": "zona glomerulosa هي خمستاشر في المية من cortex، وهي الأ outermost، وخلاياها columnar مرتبة في clusters مستديرة أو مقوسة، ومعاها fenestrated capillaries. وبتصنع mineralocorticoids، أساساً aldosterone. وسميت glomerulosa لأن clusters شكلها زي الكبيبات.",
      "page": 3,
      "arabicWords": 27,
      "englishWords": 12,
@@ -268,13 +268,8 @@
      "page": 4
     }
    ],
-   "audio": {
-    "file": "L21-s02.mp3",
-    "sha": "49e7a11a6299",
-    "durationSeconds": 101.9,
-    "bytes": 407949
-   },
-   "arabicShare": 0.7308,
+   "audio": null,
+   "arabicShare": 0.7402,
    "estSeconds": 89.2
   },
   {
@@ -663,7 +658,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "beta cells هي الأكثر عدداً، وبتشكل سبعين في المية، ومكانها وسط islet ، وهي protein-secreting مش steroid. فالاختيار الصح إنها most numerous islet cells. ولو الاختيار قال periphery ، ده alpha ، ولو قال عشرين في المية، ده alpha كمان.",
+     "text": "beta cells هي الأكثر عدداً، وبتشكل سبعين في المية، ومكانها وسط islet، وهي protein-secreting مش steroid. فالاختيار الصح هو (a): إنها most numerous islet cells. ولو الاختيار قال periphery، ده alpha، ولو قال عشرين في المية، ده alpha كمان.",
      "page": 9,
      "arabicWords": 29,
      "englishWords": 12,
@@ -719,13 +714,8 @@
      "page": 9
     }
    ],
-   "audio": {
-    "file": "L21-s07.mp3",
-    "sha": "f1be64d81b7a",
-    "durationSeconds": 72.2,
-    "bytes": 289293
-   },
-   "arabicShare": 0.7329,
+   "audio": null,
+   "arabicShare": 0.7448,
    "estSeconds": 63.9
   }
  ],
