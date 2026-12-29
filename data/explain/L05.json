@@ -221,7 +221,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "الشكل الأول بيرسم hormones دي وهي رايحة لأهدافها: thyroid، و adrenal cortex، و pancreas، و ovary، و mammary gland، فالرسم خريطة للعلاقات مش تفصيلة.",
+     "text": "الشكل الأول بيرسم hormones دي وهي رايحة لأهدافها: thyroid، و adrenal cortex، و ovary، و mammary gland، وسهم growth رايح للجسم كله. و glucose لما يعلى في الدم بيحفز إفراز insulin من pancreas، فالسهم اللي لل pancreas جاي من glucose مش من الغدة.",
      "page": 3,
      "lang": "ar"
     },
@@ -277,14 +277,9 @@
      "page": 3
     }
    ],
-   "arabicShare": 0.8218,
+   "arabicShare": 0.8083,
    "estSeconds": 43.8,
-   "audio": {
-    "file": "L05-s03.mp3",
-    "sha": "f488e1584b29",
-    "durationSeconds": 57.0,
-    "bytes": 456429
-   }
+   "audio": null
   },
   {
    "title": "The portal circulation and the releasing hormones",
@@ -577,6 +572,12 @@
      "lang": "ar"
     },
     {
+     "speaker": "student",
+     "lang": "ar",
+     "text": "والكربوهيدرات تحديدًا بيعمل فيها إيه؟",
+     "page": 7
+    },
+    {
      "speaker": "teacher",
      "text": "وبعد النمو تيجي التأثيرات الأيضية: على protein بيزود التصنيع ويقلل التكسير، يعني protein anabolic effect.",
      "page": 7,
@@ -606,14 +607,9 @@
      "page": 7
     }
    ],
-   "arabicShare": 0.856,
+   "arabicShare": 0.8615,
    "estSeconds": 57.9,
-   "audio": {
-    "file": "L05-s07.mp3",
-    "sha": "fc25b1c00819",
-    "durationSeconds": 68.5,
-    "bytes": 548781
-   }
+   "audio": null
   },
   {
    "title": "Carbohydrate, fat, electrolytes and the mechanism of action",
@@ -725,7 +721,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "الشكل في السلايد بيرسم mechanism كامل: growth hormone بيرتبط بمستقبله، والطريق المباشر بيعمل تأثيره في الأنسجة، والطريق غير المباشر بيمشي عن طريق IGF من الكبد.",
+     "text": "الشكل في السلايد بيرسم mechanism كامل: growth hormone بيرتبط بمستقبله، والطريق المباشر بيعمل تأثيره في الأنسجة، والطريق غير المباشر بيمشي عن طريق IGF من الكبد. وخد بالك إن النص التاني من المحاضرة دي جاي من ملاحظات دكتورة تانية، فلو لقيت الهيدر مختلف في السلايدات الجاية متقلقش، ده نفس الموضوع مكمّل.",
      "page": 9,
      "lang": "ar"
     },
@@ -771,14 +767,9 @@
      "page": 9
     }
    ],
-   "arabicShare": 0.7745,
+   "arabicShare": 0.8189,
    "estSeconds": 48.3,
-   "audio": {
-    "file": "L05-s09.mp3",
-    "sha": "68898736bd96",
-    "durationSeconds": 53.9,
-    "bytes": 432045
-   }
+   "audio": null
   },
   {
    "title": "Stimuli and the start of the pathophysiology",
@@ -807,7 +798,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "انخفاض glucose، ونقص fatty acids، والصيام، والتمرين، والانفعالات، و trauma، وزيادة الأحماض الأمينية زي arginine، ونقص protein في التغذية، والنوم العميق، و hormones زي estrogens و androgens.",
+     "text": "اللي بيزوده: انخفاض glucose، ونقص fatty acids في الدم، والصيام. والتمرين والانفعالات و trauma. وزيادة الأحماض الأمينية زي arginine، ونقص protein في التغذية. والنوم العميق. و hormones زي estrogens و androgens.",
      "page": 10,
      "lang": "ar"
     },
@@ -854,14 +845,9 @@
      "page": 10
     }
    ],
-   "arabicShare": 0.7829,
+   "arabicShare": 0.7744,
    "estSeconds": 60.0,
-   "audio": {
-    "file": "L05-s10.mp3",
-    "sha": "e592a4e05508",
-    "durationSeconds": 73.1,
-    "bytes": 585261
-   }
+   "audio": null
   },
   {
    "title": "Dwarfism, infantilism and panhypopituitarism",
@@ -949,7 +935,7 @@
    "turns": [
     {
      "speaker": "teacher",
-     "text": "وأعراض Frohlich: obesity، و hypogonadism، وتأخر في النمو، واضطرابات hypothalamic زي انخفاض حرارة الجسم وزيادة الشهية، والزيادة دي بسبب تحفيز غير طبيعي لمركز الشبع في hypothalamus.",
+     "text": "والزيادة دي بسبب تحفيز غير طبيعي لمركز التغذية (feeding center) في hypothalamus",
      "page": 12,
      "lang": "ar"
     },
@@ -961,7 +947,7 @@
     },
     {
      "speaker": "teacher",
-     "text": "أيوه، هي عرض لخلل في مركز الشبع نفسه، وده اللي يفرقها عن السمنة العادية.",
+     "text": "هي عرض لخلل في مركز التغذية نفسه",
      "page": 12,
      "lang": "ar"
     },
@@ -994,14 +980,9 @@
      "page": 12
     }
    ],
-   "arabicShare": 0.9028,
+   "arabicShare": 0.8627,
    "estSeconds": 31.2,
-   "audio": {
-    "file": "L05-s12.mp3",
-    "sha": "34809bdfebb6",
-    "durationSeconds": 38.2,
-    "bytes": 305901
-   }
+   "audio": null
   },
   {
    "title": "Gigantism and acromegaly",
@@ -1167,7 +1148,7 @@
   },
   {
    "en": "somatotrophs",
-   "ar": "خلايا النمو",
+   "ar": "خلايا موجهة للنمو (somatotrophs)",
    "simpleDefinition": "The anterior pituitary cells that make and store growth hormone.",
    "confidence": "high",
    "page": 6
