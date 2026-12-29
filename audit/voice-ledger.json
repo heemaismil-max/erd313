@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:36+02:00",
+ "updated": "2026-12-29T21:39+02:00",
  "note": "L01 was wired by me from the parent's Gemini takes on 2026-12-29; every other lecture's audio is written by the recorder task agents with edge-tts (ar-SA-HamedNeural lecturer, ar-SA-ZariyahNeural student). Gemini replaces edge-tts lecture by lecture as the parent records. \"stale\" lists sections whose text changed after their take was made.",
  "lectures": {
   "A01": {
@@ -2626,60 +2626,65 @@
     4,
     5,
     6,
+    7,
     8,
     9
    ],
-   "stale": [
-    7
-   ],
+   "stale": [],
    "files": [
     {
      "section": 1,
      "file": "P69-s01.mp3",
-     "sha": "dae9ca01a150",
-     "durationSeconds": 84.6
+     "sha": "662546d6a3d4",
+     "durationSeconds": 95.1
     },
     {
      "section": 2,
      "file": "P69-s02.mp3",
-     "sha": "7d4a82a3743e",
-     "durationSeconds": 97.8
+     "sha": "e2915106c61c",
+     "durationSeconds": 99.8
     },
     {
      "section": 3,
      "file": "P69-s03.mp3",
-     "sha": "1dbbba83a6eb",
-     "durationSeconds": 98.0
+     "sha": "8cc0423b4fe0",
+     "durationSeconds": 102.6
     },
     {
      "section": 4,
      "file": "P69-s04.mp3",
-     "sha": "08ac75d37ad5",
-     "durationSeconds": 92.7
+     "sha": "3a28587e95e3",
+     "durationSeconds": 97.7
     },
     {
      "section": 5,
      "file": "P69-s05.mp3",
-     "sha": "7e05210c4f83",
-     "durationSeconds": 104.2
+     "sha": "69068808d5ee",
+     "durationSeconds": 110.2
     },
     {
      "section": 6,
      "file": "P69-s06.mp3",
-     "sha": "fab01ad065f2",
-     "durationSeconds": 103.0
+     "sha": "093f5ea4a75b",
+     "durationSeconds": 112.5
+    },
+    {
+     "section": 7,
+     "file": "P69-s07.mp3",
+     "sha": "6ea067a71527",
+     "durationSeconds": 122.8
     },
     {
      "section": 8,
      "file": "P69-s08.mp3",
-     "sha": "cb5bd52e9c3f",
-     "durationSeconds": 111.0
+     "sha": "6eb90e9f759b",
+     "durationSeconds": 113.5
     },
     {
      "section": 9,
      "file": "P69-s09.mp3",
-     "sha": "adedccac6737",
-     "durationSeconds": 85.7
+     "sha": "f5f90ab8fbf8",
+     "durationSeconds": 87.6
     }
    ]
   },

@@ -452,9 +452,9 @@
    ],
    "audio": {
     "file": "P69-s01.mp3",
-    "sha": "dae9ca01a150",
-    "durationSeconds": 84.6,
-    "bytes": 677421
+    "sha": "662546d6a3d4",
+    "durationSeconds": 95.1,
+    "bytes": 380973
    },
    "arabicShare": 0.9435
   },
@@ -558,9 +558,9 @@
    ],
    "audio": {
     "file": "P69-s02.mp3",
-    "sha": "7d4a82a3743e",
-    "durationSeconds": 97.8,
-    "bytes": 783021
+    "sha": "e2915106c61c",
+    "durationSeconds": 99.8,
+    "bytes": 399885
    },
    "arabicShare": 0.9568
   },
@@ -672,9 +672,9 @@
    ],
    "audio": {
     "file": "P69-s03.mp3",
-    "sha": "1dbbba83a6eb",
-    "durationSeconds": 98.0,
-    "bytes": 784749
+    "sha": "8cc0423b4fe0",
+    "durationSeconds": 102.6,
+    "bytes": 410733
    },
    "arabicShare": 0.9894
   },
@@ -774,9 +774,9 @@
    ],
    "audio": {
     "file": "P69-s04.mp3",
-    "sha": "08ac75d37ad5",
-    "durationSeconds": 92.7,
-    "bytes": 742509
+    "sha": "3a28587e95e3",
+    "durationSeconds": 97.7,
+    "bytes": 391149
    },
    "arabicShare": 1.0
   },
@@ -894,9 +894,9 @@
    ],
    "audio": {
     "file": "P69-s05.mp3",
-    "sha": "7e05210c4f83",
-    "durationSeconds": 104.2,
-    "bytes": 833901
+    "sha": "69068808d5ee",
+    "durationSeconds": 110.2,
+    "bytes": 441453
    },
    "arabicShare": 0.99
   },
@@ -1020,9 +1020,9 @@
    ],
    "audio": {
     "file": "P69-s06.mp3",
-    "sha": "fab01ad065f2",
-    "durationSeconds": 103.0,
-    "bytes": 824301
+    "sha": "093f5ea4a75b",
+    "durationSeconds": 112.5,
+    "bytes": 450669
    },
    "arabicShare": 0.9497
   },
@@ -1144,7 +1144,12 @@
      "page": 7
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "P69-s07.mp3",
+    "sha": "6ea067a71527",
+    "durationSeconds": 122.8,
+    "bytes": 491565
+   },
    "arabicShare": 0.9607
   },
   {
@@ -1248,9 +1253,9 @@
    ],
    "audio": {
     "file": "P69-s08.mp3",
-    "sha": "cb5bd52e9c3f",
-    "durationSeconds": 111.0,
-    "bytes": 888621
+    "sha": "6eb90e9f759b",
+    "durationSeconds": 113.5,
+    "bytes": 454413
    },
    "arabicShare": 0.9716
   },
@@ -1348,9 +1353,9 @@
    ],
    "audio": {
     "file": "P69-s09.mp3",
-    "sha": "adedccac6737",
-    "durationSeconds": 85.7,
-    "bytes": 686061
+    "sha": "f5f90ab8fbf8",
+    "durationSeconds": 87.6,
+    "bytes": 351021
    },
    "arabicShare": 0.9557
   }
