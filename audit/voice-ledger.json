@@ -1940,7 +1940,7 @@
    ]
   },
   "M59": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -1958,62 +1958,72 @@
     {
      "section": 1,
      "file": "M59-s01.mp3",
-     "sha": "0f4c319f2037",
-     "durationSeconds": 142.8
+     "sha": "d95a6cad4487",
+     "durationSeconds": 138.7,
+     "bytes": 555213
     },
     {
      "section": 2,
      "file": "M59-s02.mp3",
-     "sha": "b2e72e6bb754",
-     "durationSeconds": 136.4
+     "sha": "cfbf97a76b00",
+     "durationSeconds": 129.0,
+     "bytes": 516621
     },
     {
      "section": 3,
      "file": "M59-s03.mp3",
-     "sha": "54306fafa7ed",
-     "durationSeconds": 132.8
+     "sha": "6dcddbcfd008",
+     "durationSeconds": 127.7,
+     "bytes": 511341
     },
     {
      "section": 4,
      "file": "M59-s04.mp3",
-     "sha": "5b1fe309a8e8",
-     "durationSeconds": 142.4
+     "sha": "1a6267c6e328",
+     "durationSeconds": 138.1,
+     "bytes": 552813
     },
     {
      "section": 5,
      "file": "M59-s05.mp3",
-     "sha": "e97ce5448588",
-     "durationSeconds": 130.8
+     "sha": "c943839b3c44",
+     "durationSeconds": 124.5,
+     "bytes": 498381
     },
     {
      "section": 6,
      "file": "M59-s06.mp3",
-     "sha": "bb9fc7ec89eb",
-     "durationSeconds": 136.4
+     "sha": "7c8e6b617325",
+     "durationSeconds": 135.7,
+     "bytes": 543309
     },
     {
      "section": 7,
      "file": "M59-s07.mp3",
-     "sha": "eb6fc6b1a643",
-     "durationSeconds": 155.4
+     "sha": "4065c4233222",
+     "durationSeconds": 152.6,
+     "bytes": 610701
     },
     {
      "section": 8,
      "file": "M59-s08.mp3",
-     "sha": "ba0872279361",
-     "durationSeconds": 134.8
+     "sha": "ef4808d25121",
+     "durationSeconds": 133.2,
+     "bytes": 533229
     },
     {
      "section": 9,
      "file": "M59-s09.mp3",
-     "sha": "48719d21d4bf",
-     "durationSeconds": 161.1
+     "sha": "f94adf650585",
+     "durationSeconds": 156.4,
+     "bytes": 626253
     },
     {
      "section": 10,
      "file": "M59-s10.mp3",
-     "sha": "e907c621ae06",
-     "durationSeconds": 152.2
+     "sha": "d96dd7e11dfb",
+     "durationSeconds": 145.2,
+     "bytes": 581229
     }
    ]
   },
