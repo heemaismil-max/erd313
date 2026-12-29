@@ -247,9 +247,34 @@ def main(argv):
                         if _missing_refs <= 20:
                             errors.append(f"{_stem}:{_q.get('n')} {_field} points at {_ref}, which is not in the bank")
 
+    # Arabic lines must be searchable: one character from another script (a Farsi
+    # yeh U+06CC, a Persian kaf U+06A9) silently breaks every search for that word.
+    _AR_OK = set(" \u060c\u061f\u0640\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669")
+    _bad_ar = 0
+    for _stem in sorted(bank):
+        for _q in bank[_stem].get("questions", []):
+            if not isinstance(_q, dict):
+                continue
+            _line = str(_q.get("ar") or "")
+            if not _line:
+                continue
+            _offenders = sorted(
+                c for c in _line
+                if not (0x0600 <= ord(c) <= 0x06FF and c not in "\u06cc\u06a9")
+                and not c.isascii() and c not in _AR_OK
+                and not (0x00C0 <= ord(c) <= 0x00FF))
+            if "\u06cc" in _line or "\u06a9" in _line:
+                _offenders = sorted(set(_offenders) | {c for c in _line if c in "\u06cc\u06a9"})
+            if _offenders:
+                _bad_ar += 1
+                if _bad_ar <= 20:
+                    errors.append(f"{_stem}:{_q.get('n')} Arabic line has characters outside Arabic/Latin: "
+                                  + ", ".join(f"U+{ord(c):04X}" for c in _offenders))
+
     if not quiet:
         print(f"  recordings         {_pointers} pointers, every sha matching its file")
         print(f"  cross-references   {_refs} dupOf/simOf pointers, {_missing_refs} missing")
+        print(f"  Arabic characters  {_bad_ar} lines with a character outside Arabic/Latin")
 
     if errors:
         print(f"\n{len(errors)} error(s):")
