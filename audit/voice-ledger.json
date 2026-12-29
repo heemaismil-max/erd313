@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:25+02:00",
+ "updated": "2026-12-30T00:30+02:00",
  "note": "L01 was wired by me from the parent's Gemini takes on 2026-12-29; every other lecture's audio is written by the recorder task agents with edge-tts (ar-SA-HamedNeural lecturer, ar-SA-ZariyahNeural student). Gemini replaces edge-tts lecture by lecture as the parent records. \"stale\" lists sections whose text changed after their take was made.",
  "lectures": {
   "A01": {
@@ -1760,7 +1760,7 @@
    ]
   },
   "M58": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -1776,50 +1776,58 @@
     {
      "section": 1,
      "file": "M58-s01.mp3",
-     "sha": "a148b9636dcc",
-     "durationSeconds": 92.7
+     "sha": "c0079b92d9c2",
+     "durationSeconds": 99.1,
+     "bytes": 396813
     },
     {
      "section": 2,
      "file": "M58-s02.mp3",
-     "sha": "4499a5203da7",
-     "durationSeconds": 73.1
+     "sha": "80ef3e7a17d6",
+     "durationSeconds": 74.3,
+     "bytes": 297741
     },
     {
      "section": 3,
      "file": "M58-s03.mp3",
-     "sha": "9c4b8dedd512",
-     "durationSeconds": 67.2
+     "sha": "849978033c10",
+     "durationSeconds": 71.9,
+     "bytes": 288141
     },
     {
      "section": 4,
      "file": "M58-s04.mp3",
-     "sha": "c971ae5b6f1b",
-     "durationSeconds": 63.4
+     "sha": "e1414f81a965",
+     "durationSeconds": 66.6,
+     "bytes": 266733
     },
     {
      "section": 5,
      "file": "M58-s05.mp3",
-     "sha": "73f825495034",
-     "durationSeconds": 131.4
+     "sha": "5e43ef94d261",
+     "durationSeconds": 139.3,
+     "bytes": 557613
     },
     {
      "section": 6,
      "file": "M58-s06.mp3",
-     "sha": "137cd736e793",
-     "durationSeconds": 134.6
+     "sha": "d4d0b9a5b55a",
+     "durationSeconds": 147.0,
+     "bytes": 588333
     },
     {
      "section": 7,
      "file": "M58-s07.mp3",
-     "sha": "894f87f3f998",
-     "durationSeconds": 83.3
+     "sha": "ad52c618c5c1",
+     "durationSeconds": 90.5,
+     "bytes": 362541
     },
     {
      "section": 8,
      "file": "M58-s08.mp3",
-     "sha": "63f0857a5dd6",
-     "durationSeconds": 143.2
+     "sha": "a7b15986dfac",
+     "durationSeconds": 155.0,
+     "bytes": 620301
     }
    ]
   },
