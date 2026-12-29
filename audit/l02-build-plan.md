@@ -312,3 +312,16 @@ Fixing one does not fix the other. When an item is anchored to one, check the ot
 
 Re-run found no second L29. One added item: R34 s01 t08, where the destination of scrotal lymph is right but the reason given (filtering waste and salts) is invented. Keep the destination, replace the reason with the one that earns marks.
 L31 s08 t07 already handles gangrene correctly under peripheral vascular disease, so L29 is a single-turn correction, not a new convention.
+
+## Second opinion R42-R45 (parent, 29 Dec 16:49) - audit/review-batches/b18/SECOND-OPINION-R42-R45.md
+
+- R43 figure-label error: s04 calls the acetabulum label 7 and the obturator foramen label 12, where the figure's own legend says 17 and 18, and the same section gets it right twenty seconds later. Two turns, wording in the file.
+- R45 meiosis timetable vs R35's handout: R45 gives 9 days for meiosis I and 19 for meiosis II; histology gives the primary spermatocyte's prophase alone as 10 days to 2 weeks and meiosis II as minutes. Same treatment as the epididymis/uterine tube: each keeps its own slide, and the turn carrying the second one names the other lecture's figure.
+- L17 s10 t04 explains paraneoplastic hypercalcaemia as though the tumour made PTH. Slide 3's line is loose rather than wrong, so keep it and add that the mediator is PTHrP and PTH itself is suppressed.
+
+## Batch 20/21 + delta (parent, 29 Dec 16:50) - audit/review-batches/b21/
+
+- E39: two handout errors (oogonia at diplotene; no foreskin equivalent in the female) - slide-claims shape.
+- B50 (second opinion): oxytocin described as relaxing uterine muscle, which the slide does say and which is wrong - slide-claims shape. B50 s03 t05 chains estrone into testosterone where the figure splits androstenedione two ways - plain replace.
+- delta-rmzp: R59 teaches herpes simplex type 2 as a cervical carcinogen because slide 12 prints it beside HPV 16/18. Not supported. Both the turn AND the self-assessment key teach it; fix both or the site contradicts itself.
+- Recurring false positives from the numeric sweep, DO NOT CHASE: R55's figure step labels, M57's gp120/gp41/p17/p24, R63's 15%, P69's tamoxifen and warfarin figures.
