@@ -696,3 +696,13 @@ Ran against `python3 -m http.server` serving the working copy. 11 checklist line
 - Button: appears in the walkthrough, click stores the recording, the button is replaced by the kept line. Stored key `.../data/explain/audio/L07-s01.mp3?h=361422ff0f63`.
 - Offline reopen with the server stopped, same profile: the page renders from cache, the stored recording returns 200 with 502509 bytes, and a Range request returns 206 with the 100 bytes asked for, i.e. `ranged()` is serving the stored copy.
 - Changed sha: after changing `L07-s01`'s sha, the first load still used the cached explain JSON (stale-while-revalidate) and hit the old entry; the next load asked for `?h=ffffffffffff`, which missed the cache while the old entry stayed behind. A re-record is therefore a new URL, and the old copy can never be served under the new text.
+
+## 14. Repeats: what R2's cluster file actually contains, and what the 129 labels are
+
+A number reached this project as "311 unmarked repeats", attributed to the independent reviewer R2. It is not reproducible from R2's own file (`r1-duplicate-clusters-480d0314.csv`, 499 clusters, 1156 rows). What the file holds, by row and by cluster: `UNMARKED` 461 rows in 193 clusters; `partly marked` 106 in 29; `fully marked` 244 in 117; `paper-only (rule: leave as is)` 345 in 160. Candidate readings, none equal to 311: unmarked rows 461, unmarked clusters 193, non-canonical rows inside those clusters 268, rows in the size-2 unmarked clusters 298.
+
+R2 clusters near-duplicates, not identical text. Of its 193 unmarked clusters only 11 hold questions whose prompts are the same after the bank's normalisation; the other 182 group paraphrases, and the answer key differs in 56 of those. So "unmarked repeat" in that file mostly means "question reworded elsewhere", not "the same question twice".
+
+What was labelled in build 337 is the other thing: 129 questions that are textual repeats by the bank's own rule (`datamodel.groups()`: identical prompt after normalisation), each given `dupOf` pointing at the oldest occurrence in its group, in the qualified `LECTURE:number` form. 222 already carried a label; the app now shows مكرر on 353 questions. 19 of R2's 461 unmarked rows fall inside that set; the rest do not, by construction.
+
+Decision on 2026-12-29: R2's paraphrase set is left alone. Marking a different question on the same point as مكرر would state something false on the card. If that set is ever wanted, it needs its own label (سؤال مشابه with the other question's reference), not مكرر, and that is the user's call.
