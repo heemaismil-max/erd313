@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:34+02:00",
+ "updated": "2026-12-29T23:00+02:00",
  "note": "L01 was wired by me from the parent's Gemini takes on 2026-12-29; every other lecture's audio is written by the recorder task agents with edge-tts (ar-SA-HamedNeural lecturer, ar-SA-ZariyahNeural student). Gemini replaces edge-tts lecture by lecture as the parent records. \"stale\" lists sections whose text changed after their take was made.",
  "lectures": {
   "A01": {
@@ -5117,7 +5117,7 @@
    ]
   },
   "L13": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -5134,56 +5134,65 @@
     {
      "section": 1,
      "file": "L13-s01.mp3",
-     "sha": "3ecbecf422ee",
-     "durationSeconds": 158.7
+     "sha": "20d0153970e8",
+     "durationSeconds": 140.0,
+     "bytes": 560301
     },
     {
      "section": 2,
      "file": "L13-s02.mp3",
-     "sha": "c1949a8c9716",
-     "durationSeconds": 162.5
+     "sha": "3c489b8bd6e7",
+     "durationSeconds": 144.2,
+     "bytes": 577101
     },
     {
      "section": 3,
      "file": "L13-s03.mp3",
-     "sha": "3bdb22147412",
-     "durationSeconds": 148.3
+     "sha": "a126a57cd911",
+     "durationSeconds": 131.1,
+     "bytes": 524781
     },
     {
      "section": 4,
      "file": "L13-s04.mp3",
-     "sha": "7cf97935893c",
-     "durationSeconds": 123.9
+     "sha": "6dfd23901364",
+     "durationSeconds": 112.8,
+     "bytes": 451533
     },
     {
      "section": 5,
      "file": "L13-s05.mp3",
-     "sha": "739b85f83d93",
-     "durationSeconds": 149.0
+     "sha": "ccb65a4c9111",
+     "durationSeconds": 135.4,
+     "bytes": 542061
     },
     {
      "section": 6,
      "file": "L13-s06.mp3",
-     "sha": "592d14167b40",
-     "durationSeconds": 152.8
+     "sha": "2c19d98bd776",
+     "durationSeconds": 132.2,
+     "bytes": 529389
     },
     {
      "section": 7,
      "file": "L13-s07.mp3",
-     "sha": "fa1d8723dcff",
-     "durationSeconds": 147.8
+     "sha": "d878774811a9",
+     "durationSeconds": 129.2,
+     "bytes": 517389
     },
     {
      "section": 8,
      "file": "L13-s08.mp3",
-     "sha": "4cc75de9689f",
-     "durationSeconds": 141.2
+     "sha": "0641b5f45eb7",
+     "durationSeconds": 123.8,
+     "bytes": 495789
     },
     {
      "section": 9,
      "file": "L13-s09.mp3",
-     "sha": "6e315b6e9a51",
-     "durationSeconds": 157.1
+     "sha": "cd58297221cb",
+     "durationSeconds": 137.3,
+     "bytes": 549549
     }
    ]
   },
