@@ -485,7 +485,7 @@
     {
      "speaker": "teacher",
      "lang": "ar",
-     "text": "لأنه مش هو اللي بيشغل الهرمون، هو بس بيخلي gland قادرة تشتغل. زي مفتاح الكهرباء في البيت: مش هو اللي بيشغل التلاجة، لكن من غيره مفيش حاجة شغالة. وعشان كده في قصور pituitary، aldosterone بيفضل شغال نسبياً، لأن ACTH مش غايب خالص، وده اللي بيفرق بين قصور pituitary وقصور adrenal نفسه.",
+     "text": "لأنه مش هو اللي بيشغل الهرمون، هو بس بيخلي gland قادرة تشتغل. زي مفتاح الكهرباء في البيت: مش هو اللي بيشغل التلاجة، لكن من غيره مفيش حاجة شغالة. وعشان كده في قصور pituitary، aldosterone بينزل شوية بس ومش بيقف، لأن اللي بيحركه أساساً potassium و renin angiotensin مش ACTH. لكن غيابه الكامل مش بسيط: السلايد بيقول إن غياب ACTH تماماً بيقلل إفراز aldosterone بشكل ملحوظ، فالنقص هنا حقيقي بس أخف من قصور adrenal نفسه، لأن الغدة لسه بتستجيب ل potassium و angiotensin.",
      "page": 5,
      "arabicWords": 51,
      "englishWords": 6,
@@ -525,13 +525,8 @@
      "page": 4
     }
    ],
-   "audio": {
-    "file": "L22-s03.mp3",
-    "sha": "9ada0c7c5734",
-    "durationSeconds": 160.2,
-    "bytes": 641133
-   },
-   "arabicShare": 0.8012,
+   "audio": null,
+   "arabicShare": 0.8016,
    "estSeconds": 162.1
   },
   {
