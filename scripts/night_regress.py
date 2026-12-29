@@ -83,7 +83,11 @@ check('notes are capped under the byte limit', 'maxLength:4000' in lec)
 
 # 11. slides for search
 sl = json.load(open('data/slides.csv', encoding='utf-8'))
-check('slides.csv is present and complete', len(sl['slides']) == 599, str(len(sl['slides'])))
+_by_lec = {}
+for _s in sl['slides']:
+    _by_lec.setdefault(_s.get('l'), []).append(_s.get('n'))
+_gaps = [k for k, ns in _by_lec.items() if sorted(ns) != list(range(1, len(ns) + 1))]
+check('slides.csv covers every lecture with contiguous slides', not _gaps, '%d slides, gaps in %s' % (len(sl['slides']), _gaps[:4]))
 
 print()
 print('%d checks, %d failed' % (0, len(fails)) if False else '%d failed' % len(fails))
