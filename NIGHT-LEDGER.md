@@ -652,3 +652,4 @@ After:
 
 ### Pass 22 (re-verification, 04:00)
 Every scripted pass and the whole regression suite re-run against the tree as it stands after rounds 11 and 12 and the count change: 15 passes green, 40 regression checks 0 failed, `validate_data.py` no errors. Nothing regressed and nothing new was found, which is the expected result of a pass that exists to catch exactly that.
+- **Exam pools**: the quick exam filters `!own && !incomplete` before it picks, and the exam pool builder in `Exam-5RTBWP9Z.js` carries two more `incomplete` guards (`!q.incomplete && q.c>=0` when building a queue, and `incomplete ? false : ...` in the predicate). So a held-out item cannot reach a quick exam, a custom exam or the lecture list, and it is out of every set and every total. The only place it still exists is the file.
