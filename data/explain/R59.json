@@ -463,7 +463,12 @@
      "page": 1
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R59-s01.mp3",
+    "sha": "1528deb51be4",
+    "durationSeconds": 108.5,
+    "bytes": 434541
+   },
    "arabicShare": 0.9406
   },
   {
@@ -1429,7 +1434,12 @@
      "page": 10
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R59-s10.mp3",
+    "sha": "89b15c2ca883",
+    "durationSeconds": 74.9,
+    "bytes": 300045
+   },
    "arabicShare": 0.908
   },
   {
@@ -1530,7 +1540,12 @@
      "page": 11
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "R59-s11.mp3",
+    "sha": "bfc604b72d50",
+    "durationSeconds": 94.5,
+    "bytes": 378477
+   },
    "arabicShare": 0.9104
   },
   {

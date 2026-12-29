@@ -563,7 +563,12 @@
     5
    ],
    "blocks": [],
-   "audio": null,
+   "audio": {
+    "file": "L10-s05.mp3",
+    "sha": "87751cbad635",
+    "durationSeconds": 99.0,
+    "bytes": 396333
+   },
    "turns": [
     {
      "speaker": "teacher",

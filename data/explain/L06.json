@@ -248,7 +248,12 @@
     3
    ],
    "blocks": [],
-   "audio": null,
+   "audio": {
+    "file": "L06-s03.mp3",
+    "sha": "36bee9ec6501",
+    "durationSeconds": 102.7,
+    "bytes": 411309
+   },
    "turns": [
     {
      "speaker": "teacher",

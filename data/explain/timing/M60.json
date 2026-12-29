@@ -1,0 +1,525 @@
+{
+ "lecture": "M60",
+ "sections": [
+  {
+   "section": 1,
+   "duration": 165.12,
+   "turns": [
+    {
+     "turn": 1,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 0.0,
+     "end": 14.4
+    },
+    {
+     "turn": 2,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 14.75,
+     "end": 19.6
+    },
+    {
+     "turn": 3,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 19.95,
+     "end": 32.57
+    },
+    {
+     "turn": 4,
+     "speaker": "student",
+     "slide": "1",
+     "start": 32.92,
+     "end": 35.66
+    },
+    {
+     "turn": 5,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 36.01,
+     "end": 49.5
+    },
+    {
+     "turn": 6,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 49.85,
+     "end": 61.32
+    },
+    {
+     "turn": 7,
+     "speaker": "student",
+     "slide": "1",
+     "start": 61.67,
+     "end": 67.0
+    },
+    {
+     "turn": 8,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 67.35,
+     "end": 87.1
+    },
+    {
+     "turn": 9,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 87.45,
+     "end": 103.29
+    },
+    {
+     "turn": 10,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 103.64,
+     "end": 120.15
+    },
+    {
+     "turn": 11,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 120.5,
+     "end": 136.0
+    },
+    {
+     "turn": 12,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 136.35,
+     "end": 150.15
+    },
+    {
+     "turn": 13,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 150.5,
+     "end": 165.12
+    }
+   ]
+  },
+  {
+   "section": 2,
+   "duration": 180.75,
+   "turns": [
+    {
+     "turn": 1,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 0.0,
+     "end": 10.99
+    },
+    {
+     "turn": 2,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 11.34,
+     "end": 26.03
+    },
+    {
+     "turn": 3,
+     "speaker": "student",
+     "slide": "1",
+     "start": 26.38,
+     "end": 29.74
+    },
+    {
+     "turn": 4,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 30.09,
+     "end": 43.39
+    },
+    {
+     "turn": 5,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 43.74,
+     "end": 55.45
+    },
+    {
+     "turn": 6,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 55.8,
+     "end": 60.55
+    },
+    {
+     "turn": 7,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 60.9,
+     "end": 69.37
+    },
+    {
+     "turn": 8,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 69.72,
+     "end": 85.78
+    },
+    {
+     "turn": 9,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 86.13,
+     "end": 101.95
+    },
+    {
+     "turn": 10,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 102.3,
+     "end": 116.48
+    },
+    {
+     "turn": 11,
+     "speaker": "teacher",
+     "slide": "1",
+     "start": 116.83,
+     "end": 132.62
+    },
+    {
+     "turn": 12,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 132.97,
+     "end": 147.63
+    },
+    {
+     "turn": 13,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 147.98,
+     "end": 162.14
+    },
+    {
+     "turn": 14,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 162.49,
+     "end": 176.89
+    },
+    {
+     "turn": 15,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 177.24,
+     "end": 180.74
+    }
+   ]
+  },
+  {
+   "section": 3,
+   "duration": 172.32,
+   "turns": [
+    {
+     "turn": 1,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 0.0,
+     "end": 11.86
+    },
+    {
+     "turn": 2,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 12.21,
+     "end": 25.19
+    },
+    {
+     "turn": 3,
+     "speaker": "student",
+     "slide": "2",
+     "start": 25.54,
+     "end": 27.89
+    },
+    {
+     "turn": 4,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 28.24,
+     "end": 41.87
+    },
+    {
+     "turn": 5,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 42.22,
+     "end": 55.59
+    },
+    {
+     "turn": 6,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 55.94,
+     "end": 59.88
+    },
+    {
+     "turn": 7,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 60.23,
+     "end": 72.45
+    },
+    {
+     "turn": 8,
+     "speaker": "student",
+     "slide": "2",
+     "start": 72.8,
+     "end": 77.7
+    },
+    {
+     "turn": 9,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 78.05,
+     "end": 95.02
+    },
+    {
+     "turn": 10,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 95.37,
+     "end": 111.19
+    },
+    {
+     "turn": 11,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 111.54,
+     "end": 125.82
+    },
+    {
+     "turn": 12,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 126.17,
+     "end": 139.9
+    },
+    {
+     "turn": 13,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 140.25,
+     "end": 152.71
+    },
+    {
+     "turn": 14,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 153.06,
+     "end": 165.8
+    },
+    {
+     "turn": 15,
+     "speaker": "teacher",
+     "slide": "2",
+     "start": 166.15,
+     "end": 172.34
+    }
+   ]
+  },
+  {
+   "section": 4,
+   "duration": 146.83,
+   "turns": [
+    {
+     "turn": 1,
+     "speaker": "teacher",
+     "slide": "3",
+     "start": 0.0,
+     "end": 12.07
+    },
+    {
+     "turn": 2,
+     "speaker": "student",
+     "slide": "3",
+     "start": 12.42,
+     "end": 14.29
+    },
+    {
+     "turn": 3,
+     "speaker": "teacher",
+     "slide": "3",
+     "start": 14.64,
+     "end": 29.93
+    },
+    {
+     "turn": 4,
+     "speaker": "teacher",
+     "slide": "3",
+     "start": 30.28,
+     "end": 35.08
+    },
+    {
+     "turn": 5,
+     "speaker": "teacher",
+     "slide": "3",
+     "start": 35.43,
+     "end": 52.16
+    },
+    {
+     "turn": 6,
+     "speaker": "student",
+     "slide": "3",
+     "start": 52.51,
+     "end": 56.16
+    },
+    {
+     "turn": 7,
+     "speaker": "teacher",
+     "slide": "3",
+     "start": 56.51,
+     "end": 76.12
+    },
+    {
+     "turn": 8,
+     "speaker": "teacher",
+     "slide": "3",
+     "start": 76.47,
+     "end": 91.73
+    },
+    {
+     "turn": 9,
+     "speaker": "teacher",
+     "slide": "3",
+     "start": 92.08,
+     "end": 104.2
+    },
+    {
+     "turn": 10,
+     "speaker": "teacher",
+     "slide": "3",
+     "start": 104.55,
+     "end": 116.43
+    },
+    {
+     "turn": 11,
+     "speaker": "teacher",
+     "slide": "3",
+     "start": 116.78,
+     "end": 128.35
+    },
+    {
+     "turn": 12,
+     "speaker": "teacher",
+     "slide": "3",
+     "start": 128.7,
+     "end": 142.04
+    },
+    {
+     "turn": 13,
+     "speaker": "teacher",
+     "slide": "3",
+     "start": 142.39,
+     "end": 146.83
+    }
+   ]
+  },
+  {
+   "section": 5,
+   "duration": 191.77,
+   "turns": [
+    {
+     "turn": 1,
+     "speaker": "teacher",
+     "slide": "3",
+     "start": 0.0,
+     "end": 16.32
+    },
+    {
+     "turn": 2,
+     "speaker": "teacher",
+     "slide": "3",
+     "start": 16.67,
+     "end": 21.88
+    },
+    {
+     "turn": 3,
+     "speaker": "teacher",
+     "slide": "3",
+     "start": 22.23,
+     "end": 34.59
+    },
+    {
+     "turn": 4,
+     "speaker": "student",
+     "slide": "3",
+     "start": 34.94,
+     "end": 37.36
+    },
+    {
+     "turn": 5,
+     "speaker": "teacher",
+     "slide": "3",
+     "start": 37.71,
+     "end": 48.53
+    },
+    {
+     "turn": 6,
+     "speaker": "teacher",
+     "slide": "4",
+     "start": 48.88,
+     "end": 72.18
+    },
+    {
+     "turn": 7,
+     "speaker": "teacher",
+     "slide": "4",
+     "start": 72.53,
+     "end": 94.3
+    },
+    {
+     "turn": 8,
+     "speaker": "teacher",
+     "slide": "4",
+     "start": 94.65,
+     "end": 112.41
+    },
+    {
+     "turn": 9,
+     "speaker": "teacher",
+     "slide": "4",
+     "start": 112.76,
+     "end": 125.31
+    },
+    {
+     "turn": 10,
+     "speaker": "teacher",
+     "slide": "4",
+     "start": 125.66,
+     "end": 138.76
+    },
+    {
+     "turn": 11,
+     "speaker": "teacher",
+     "slide": "4",
+     "start": 139.11,
+     "end": 151.95
+    },
+    {
+     "turn": 12,
+     "speaker": "teacher",
+     "slide": "4",
+     "start": 152.3,
+     "end": 165.86
+    },
+    {
+     "turn": 13,
+     "speaker": "teacher",
+     "slide": "4",
+     "start": 166.21,
+     "end": 181.38
+    },
+    {
+     "turn": 14,
+     "speaker": "teacher",
+     "slide": "4",
+     "start": 181.73,
+     "end": 191.76
+    }
+   ]
+  }
+ ]
+}

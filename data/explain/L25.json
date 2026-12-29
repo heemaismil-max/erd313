@@ -204,7 +204,12 @@
     }
    ],
    "arabicShare": 0.7246,
-   "audio": null
+   "audio": {
+    "file": "L25-s02.mp3",
+    "sha": "f9b5b25b3084",
+    "durationSeconds": 102.0,
+    "bytes": 408237
+   }
   },
   {
    "title": "histopathology بتاع adenoma، وبداية adrenocortical carcinoma",

@@ -1304,7 +1304,12 @@
      "page": 7
     }
    ],
-   "audio": null
+   "audio": {
+    "file": "R51-s07.mp3",
+    "sha": "a4055f0c5b9a",
+    "durationSeconds": 121.8,
+    "bytes": 487629
+   }
   },
   {
    "title": "مخطط آلية التبويض، والطور الأصفر: من الجسم الدموي للـ corpus luteum",
@@ -1420,7 +1425,12 @@
      "page": 8
     }
    ],
-   "audio": null
+   "audio": {
+    "file": "R51-s08.mp3",
+    "sha": "de2722513cb8",
+    "durationSeconds": 115.7,
+    "bytes": 463149
+   }
   },
   {
    "title": "مصير الجسم الأصفر، وسبع وظايف للـ granulosa cells",

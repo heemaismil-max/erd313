@@ -117,7 +117,12 @@
     }
    ],
    "arabicShare": 0.6729,
-   "audio": null
+   "audio": {
+    "file": "B50-s01.mp3",
+    "sha": "18ba7d67312d",
+    "durationSeconds": 105.8,
+    "bytes": 423693
+   }
   },
   {
    "title": "Five steroid groups, and the two primary sex steroids",

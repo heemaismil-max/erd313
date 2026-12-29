@@ -256,7 +256,12 @@
     }
    ],
    "blocks": [],
-   "audio": null,
+   "audio": {
+    "file": "L15-s02.mp3",
+    "sha": "7447ba7949df",
+    "durationSeconds": 108.5,
+    "bytes": 434349
+   },
    "arabicShare": 0.6604
   },
   {

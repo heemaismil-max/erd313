@@ -218,7 +218,12 @@
      "page": 2
     }
    ],
-   "audio": null,
+   "audio": {
+    "file": "L07-s02.mp3",
+    "sha": "362e3c702c82",
+    "durationSeconds": 96.1,
+    "bytes": 385005
+   },
    "blocks": []
   },
   {
