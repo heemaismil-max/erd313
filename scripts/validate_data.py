@@ -15,6 +15,7 @@ be marked by hand.
 """
 import json
 import os
+import re
 import sys
 
 import datamodel as dm
@@ -281,6 +282,17 @@ def main(argv):
                 if _bad_ar <= 20:
                     errors.append(f"{_stem}:{_q.get('n')} Arabic line has characters outside Arabic/Latin: "
                                   + ", ".join(f"U+{ord(c):04X}" for c in _offenders))
+
+    # build invariant: the lecture header must count the same list the deck counts.
+    _chunk = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "Lecture-7Q2XKD4M.js")
+    if os.path.exists(_chunk):
+        _src = open(_chunk, encoding="utf-8").read()
+        _deck = re.search(r'"Question ",G\+1," of ",([A-Za-z_$][\w$]*)\.length', _src)
+        _head = re.search(r'([A-Za-z_$][\w$]*)\.length," questions"', _src)
+        if not _deck or not _head:
+            errors.append("lecture header/deck count expressions not found in the built chunk")
+        elif _deck.group(1) != _head.group(1):
+            errors.append(f"lecture header counts {_head.group(1)}.length but the deck counts {_deck.group(1)}.length")
 
     if not quiet:
         print(f"  recordings         {_pointers} pointers, every sha matching its file")
