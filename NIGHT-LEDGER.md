@@ -761,3 +761,21 @@ Decision on 2026-12-29: R2's paraphrase set is left alone. Marking a different q
   L20 1796 vs 4560, L10 1417 vs 821 (closed by build 603), L01 2377 vs 3078, L25 3843 (wrong key, auditor first).
 - deck-level slips: epididymis 6 m (R34 p3) vs 5 m (R36 p2); uterine tube 10 cm (R37 p4) vs 12 cm (R40 p10);
   NPH and glargine durations disagree between P06 p6 table and p7 chart.
+
+### Patches: ALL APPLIED AND VERIFIED LIVE (builds 609-616)
+Twelve patch files, 1,434 items. Each pushed separately; one question per patch read back from the
+served CSV and matched. Two apply notes:
+- Six review-patch items (2882, 2884, 2890, 2891, 3969, 3978) and four explanations-patch items
+  (2875, 2507, 2508, 2509, 2512) had moved lectures in build 601; applied through
+  scripts/apply_patch_fallback.py at their new home instead of being skipped.
+- L10 821's row in L05-L16 agreed with the deck and with build 603; nothing overwritten.
+Post-apply integrity: 4,574 questions, every key an index inside its own option list, 0 problems.
+
+### Still open (unchanged by the patch pass)
+- Sign-in merge rule + the A-then-B lent-phone test. Build 607 keeps progress on sign-out.
+- L02 page strip in a browser.
+- Offline badge; lecture-list print route.
+- The decision lists: placement, needs-source-paper, needs-a-key, key contradictions
+  (P06 4207 / P07 1818 / P06 3943, L20 1796 / 4560, L01 2377 / 3078, L25 3843), deck-level slips,
+  and the 335 questions whose only detail line is bookkeeping.
+- 666 page-citation lines and 886 bookkeeping detail lines: mechanical class approved, not applied.
