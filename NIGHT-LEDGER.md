@@ -792,3 +792,15 @@ Post-apply integrity: 4,574 questions, every key an index inside its own option 
   own state. Needs the two-device test before shipping.
 - Text is already truthful on the live site (617): the account page says the phone's progress goes into
   whichever account signs in next, with a "Save a backup first" button, and says signing out keeps it.
+
+### Merge leak: CLOSED in build 618, verified on screen
+Two accounts on one phone, live site:
+- Ambiguous phone (cache present, no owner record): new account A got 0 answers, phone's answer kept aside.
+- Same account returning after sign-out: merged, A showed 1 answer.
+- Different account B on the same phone with the answer still there: 0 answers. The leak is closed.
+- Both test accounts deleted; browser signed out; lease released.
+Open decision for the parent: every existing phone has a cache but no owner record, so the first sign-in
+after deploy may skip the merge once (shows the account's own stored copy, deletes nothing). Alternative:
+treat a missing record as "same account" for a week. Not changed without a decision.
+Text: build 617's account-page sentence now understates 618 and needs one more edit when the parent says
+which wording.
