@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:35+02:00",
+ "updated": "2026-12-30T16:40:50+02:00",
  "note": "L01 was wired by me from the parent's Gemini takes on 2026-12-29; every other lecture's audio is written by the recorder task agents with edge-tts (ar-SA-HamedNeural lecturer, ar-SA-ZariyahNeural student). Gemini replaces edge-tts lecture by lecture as the parent records. \"stale\" lists sections whose text changed after their take was made.",
  "lectures": {
   "A01": {
@@ -624,6 +624,7 @@
      "file": "L01-s01.mp3",
      "sha": "c2be00015fb9",
      "durationSeconds": 145.8,
+     "bytes": 583629,
      "textSha": "b6321db45b97"
     },
     {
@@ -631,6 +632,7 @@
      "file": "L01-s02.mp3",
      "sha": "6095444f45fa",
      "durationSeconds": 100.7,
+     "bytes": 403341,
      "textSha": "a92277fcd210"
     },
     {
@@ -646,6 +648,7 @@
      "file": "L01-s04.mp3",
      "sha": "b463d5e01aec",
      "durationSeconds": 80.4,
+     "bytes": 322029,
      "textSha": "b96e2d43f0e5"
     },
     {
@@ -653,7 +656,266 @@
      "file": "L01-s05.mp3",
      "sha": "746bb1e40fd0",
      "durationSeconds": 58.2,
+     "bytes": 233229,
      "textSha": "4a6cebaac5eb"
+    }
+   ]
+  },
+  "L02": {
+   "voice": "gemini",
+   "sections": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "stale": [],
+   "files": [
+    {
+     "section": 1,
+     "file": "L02-s01.mp3",
+     "sha": "99d2b6b88bf3",
+     "durationSeconds": 70.2,
+     "bytes": 281229,
+     "textSha": "a51f1fe4b039"
+    },
+    {
+     "section": 2,
+     "file": "L02-s02.mp3",
+     "sha": "a8f23f813a45",
+     "durationSeconds": 148.0,
+     "bytes": 592461,
+     "textSha": "1b0e19b645c0"
+    },
+    {
+     "section": 3,
+     "file": "L02-s03.mp3",
+     "sha": "d51124275ae4",
+     "durationSeconds": 108.2,
+     "bytes": 433101,
+     "textSha": "c0ffc86e8ea3"
+    },
+    {
+     "section": 4,
+     "file": "L02-s04.mp3",
+     "sha": "a6bffbe6a39f",
+     "durationSeconds": 72.2,
+     "bytes": 289293,
+     "textSha": "2875230bf0e2"
+    },
+    {
+     "section": 5,
+     "file": "L02-s05.mp3",
+     "sha": "b46d4a990c08",
+     "durationSeconds": 92.2,
+     "bytes": 369069,
+     "textSha": "0de9173d9dd3"
+    },
+    {
+     "section": 6,
+     "file": "L02-s06.mp3",
+     "sha": "14158b88598d",
+     "durationSeconds": 114.0,
+     "bytes": 456621,
+     "textSha": "f774b722c0b8"
+    },
+    {
+     "section": 7,
+     "file": "L02-s07.mp3",
+     "sha": "ae728680e8a9",
+     "durationSeconds": 138.8,
+     "bytes": 555789,
+     "textSha": "28097da73979"
+    },
+    {
+     "section": 8,
+     "file": "L02-s08.mp3",
+     "sha": "617369f2061c",
+     "durationSeconds": 112.5,
+     "bytes": 450381,
+     "textSha": "c8400752ce72"
+    },
+    {
+     "section": 9,
+     "file": "L02-s09.mp3",
+     "sha": "f2ebac0ceb91",
+     "durationSeconds": 37.5,
+     "bytes": 150573,
+     "textSha": "ba925e2aaaf7"
+    },
+    {
+     "section": 10,
+     "file": "L02-s10.mp3",
+     "sha": "8cb38ac277f2",
+     "durationSeconds": 80.9,
+     "bytes": 324141,
+     "textSha": "21a51169891d"
+    }
+   ]
+  },
+  "L03": {
+   "voice": "gemini",
+   "sections": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "stale": [],
+   "files": [
+    {
+     "section": 1,
+     "file": "L03-s01.mp3",
+     "sha": "d7cc904bf62c",
+     "durationSeconds": 146.5,
+     "bytes": 586413,
+     "textSha": "221ae8241bd4"
+    },
+    {
+     "section": 2,
+     "file": "L03-s02.mp3",
+     "sha": "1f8639b25e32",
+     "durationSeconds": 139.9,
+     "bytes": 560109,
+     "textSha": "de53d36a2347"
+    },
+    {
+     "section": 3,
+     "file": "L03-s03.mp3",
+     "sha": "647a324aec55",
+     "durationSeconds": 85.4,
+     "bytes": 342189,
+     "textSha": "7050fd4e52f6"
+    },
+    {
+     "section": 4,
+     "file": "L03-s04.mp3",
+     "sha": "02abd4121d35",
+     "durationSeconds": 134.9,
+     "bytes": 540141,
+     "textSha": "bc724bb5fcda"
+    },
+    {
+     "section": 5,
+     "file": "L03-s05.mp3",
+     "sha": "a5b6b97cda80",
+     "durationSeconds": 100.7,
+     "bytes": 403149,
+     "textSha": "c4e11b081fc2"
+    },
+    {
+     "section": 6,
+     "file": "L03-s06.mp3",
+     "sha": "80c9351007f4",
+     "durationSeconds": 63.8,
+     "bytes": 255501,
+     "textSha": "1cf56e1d6ea9"
+    },
+    {
+     "section": 7,
+     "file": "L03-s07.mp3",
+     "sha": "ecf542333dd7",
+     "durationSeconds": 257.4,
+     "bytes": 1029933,
+     "textSha": "54b88b3ea57d"
+    }
+   ]
+  },
+  "L04": {
+   "voice": "gemini",
+   "sections": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "stale": [],
+   "files": [
+    {
+     "section": 1,
+     "file": "L04-s01.mp3",
+     "sha": "eacac2cbdbe0",
+     "durationSeconds": 107.9,
+     "bytes": 431949,
+     "textSha": "d743a6872971"
+    },
+    {
+     "section": 2,
+     "file": "L04-s02.mp3",
+     "sha": "fb29a7a72091",
+     "durationSeconds": 90.4,
+     "bytes": 362253,
+     "textSha": "115cb04d5b5c"
+    },
+    {
+     "section": 3,
+     "file": "L04-s03.mp3",
+     "sha": "79001cec52ce",
+     "durationSeconds": 95.7,
+     "bytes": 383373,
+     "textSha": "e35d2e14f3d5"
+    },
+    {
+     "section": 4,
+     "file": "L04-s04.mp3",
+     "sha": "2cf4c6ca8fd3",
+     "durationSeconds": 96.2,
+     "bytes": 385101,
+     "textSha": "4b7cfc264888"
+    },
+    {
+     "section": 5,
+     "file": "L04-s05.mp3",
+     "sha": "b3ec896c1a52",
+     "durationSeconds": 88.0,
+     "bytes": 352461,
+     "textSha": "9f3c2c78a9c4"
+    },
+    {
+     "section": 6,
+     "file": "L04-s06.mp3",
+     "sha": "ff5b2510a8b8",
+     "durationSeconds": 88.9,
+     "bytes": 356013,
+     "textSha": "5f21283509c5"
+    },
+    {
+     "section": 7,
+     "file": "L04-s07.mp3",
+     "sha": "49f3d4cf2948",
+     "durationSeconds": 119.6,
+     "bytes": 478701,
+     "textSha": "563c0a19ca5c"
+    },
+    {
+     "section": 8,
+     "file": "L04-s08.mp3",
+     "sha": "4e122174e384",
+     "durationSeconds": 82.6,
+     "bytes": 331053,
+     "textSha": "9197f99ccd76"
+    },
+    {
+     "section": 9,
+     "file": "L04-s09.mp3",
+     "sha": "81d8c29af8a2",
+     "durationSeconds": 63.8,
+     "bytes": 255693,
+     "textSha": "2b2b6217ce50"
     }
    ]
   },
@@ -682,6 +944,7 @@
      "file": "L05-s01.mp3",
      "sha": "4b63fef7dcad",
      "durationSeconds": 61.6,
+     "bytes": 247053,
      "textSha": "d015f5a7fa33"
     },
     {
@@ -689,6 +952,7 @@
      "file": "L05-s02.mp3",
      "sha": "3d8d963c3465",
      "durationSeconds": 70.4,
+     "bytes": 281901,
      "textSha": "e1a7ddedfade"
     },
     {
@@ -696,6 +960,7 @@
      "file": "L05-s03.mp3",
      "sha": "b10f88abf502",
      "durationSeconds": 53.0,
+     "bytes": 212589,
      "textSha": "035767d6ace9"
     },
     {
@@ -703,6 +968,7 @@
      "file": "L05-s04.mp3",
      "sha": "92ed20d11aba",
      "durationSeconds": 61.2,
+     "bytes": 245421,
      "textSha": "a34d2535671d"
     },
     {
@@ -710,6 +976,7 @@
      "file": "L05-s05.mp3",
      "sha": "beba020b0e2e",
      "durationSeconds": 57.4,
+     "bytes": 230253,
      "textSha": "a051046d232f"
     },
     {
@@ -717,6 +984,7 @@
      "file": "L05-s06.mp3",
      "sha": "e24b3d16c476",
      "durationSeconds": 56.4,
+     "bytes": 226029,
      "textSha": "4000568ccfd2"
     },
     {
@@ -724,6 +992,7 @@
      "file": "L05-s07.mp3",
      "sha": "8e4057567092",
      "durationSeconds": 67.8,
+     "bytes": 271629,
      "textSha": "25759de753da"
     },
     {
@@ -731,6 +1000,7 @@
      "file": "L05-s08.mp3",
      "sha": "e2cc9494d90d",
      "durationSeconds": 81.4,
+     "bytes": 325869,
      "textSha": "bb0a78f27a30"
     },
     {
@@ -738,6 +1008,7 @@
      "file": "L05-s09.mp3",
      "sha": "e709e45e0d08",
      "durationSeconds": 59.9,
+     "bytes": 240141,
      "textSha": "33a6dc09e155"
     },
     {
@@ -745,6 +1016,7 @@
      "file": "L05-s10.mp3",
      "sha": "d4f465cf3edb",
      "durationSeconds": 68.3,
+     "bytes": 273741,
      "textSha": "6fed62633d52"
     },
     {
@@ -752,6 +1024,7 @@
      "file": "L05-s11.mp3",
      "sha": "c89ed830d19c",
      "durationSeconds": 64.1,
+     "bytes": 256749,
      "textSha": "517990ee966d"
     },
     {
@@ -767,6 +1040,7 @@
      "file": "L05-s13.mp3",
      "sha": "362562600e4b",
      "durationSeconds": 64.6,
+     "bytes": 259053,
      "textSha": "b1b89071f691"
     },
     {
@@ -774,6 +1048,7 @@
      "file": "L05-s14.mp3",
      "sha": "57697b78123f",
      "durationSeconds": 36.4,
+     "bytes": 146061,
      "textSha": "3f339e17dae5"
     }
    ]
@@ -795,6 +1070,7 @@
      "file": "L06-s01.mp3",
      "sha": "26daac976d31",
      "durationSeconds": 73.0,
+     "bytes": 292653,
      "textSha": "de907e61a53d"
     },
     {
@@ -802,6 +1078,7 @@
      "file": "L06-s02.mp3",
      "sha": "20448d71ff5b",
      "durationSeconds": 131.8,
+     "bytes": 527853,
      "textSha": "35aaa7d0f21a"
     },
     {
@@ -817,6 +1094,7 @@
      "file": "L06-s04.mp3",
      "sha": "033e99633d11",
      "durationSeconds": 107.7,
+     "bytes": 431181,
      "textSha": "0b0d01c21c34"
     },
     {
@@ -824,6 +1102,7 @@
      "file": "L06-s05.mp3",
      "sha": "2ede5aafa8a5",
      "durationSeconds": 98.7,
+     "bytes": 395373,
      "textSha": "5afc39a59674"
     },
     {
@@ -831,6 +1110,7 @@
      "file": "L06-s06.mp3",
      "sha": "fbea40560a82",
      "durationSeconds": 81.6,
+     "bytes": 326733,
      "textSha": "aaeb26a3c6ba"
     }
    ]
@@ -888,6 +1168,59 @@
     }
    ]
   },
+  "L08": {
+   "voice": "gemini",
+   "sections": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "stale": [],
+   "files": [
+    {
+     "section": 1,
+     "file": "L08-s01.mp3",
+     "sha": "9a40cce4e8a5",
+     "durationSeconds": 92.7,
+     "bytes": 371373,
+     "textSha": "7588db2087e4"
+    },
+    {
+     "section": 2,
+     "file": "L08-s02.mp3",
+     "sha": "b792728aeb4b",
+     "durationSeconds": 86.9,
+     "bytes": 347949,
+     "textSha": "544604ed53a8"
+    },
+    {
+     "section": 3,
+     "file": "L08-s03.mp3",
+     "sha": "0b0779fd260b",
+     "durationSeconds": 80.2,
+     "bytes": 321069,
+     "textSha": "b1df1c272a02"
+    },
+    {
+     "section": 4,
+     "file": "L08-s04.mp3",
+     "sha": "726cad108cce",
+     "durationSeconds": 65.1,
+     "bytes": 260781,
+     "textSha": "2c86c51af3e5"
+    },
+    {
+     "section": 5,
+     "file": "L08-s05.mp3",
+     "sha": "39c6c78a5549",
+     "durationSeconds": 74.2,
+     "bytes": 297261,
+     "textSha": "c1b4445bc957"
+    }
+   ]
+  },
   "L10": {
    "voice": "gemini",
    "sections": [
@@ -904,6 +1237,7 @@
      "file": "L10-s01.mp3",
      "sha": "816510a01caa",
      "durationSeconds": 144.5,
+     "bytes": 578541,
      "textSha": "5ab47a303e4d"
     },
     {
@@ -911,6 +1245,7 @@
      "file": "L10-s02.mp3",
      "sha": "e2427f816de2",
      "durationSeconds": 106.6,
+     "bytes": 426861,
      "textSha": "4d6ad7d9be19"
     },
     {
@@ -926,6 +1261,7 @@
      "file": "L10-s04.mp3",
      "sha": "fdeba83265ac",
      "durationSeconds": 133.6,
+     "bytes": 535053,
      "textSha": "406c4e49ae29"
     },
     {
@@ -933,7 +1269,88 @@
      "file": "L10-s05.mp3",
      "sha": "838ab1c3fb3b",
      "durationSeconds": 99.4,
+     "bytes": 398253,
      "textSha": "0b3d2005d1fe"
+    }
+   ]
+  },
+  "L11": {
+   "voice": "gemini",
+   "sections": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "stale": [],
+   "files": [
+    {
+     "section": 1,
+     "file": "L11-s01.mp3",
+     "sha": "afb84264c771",
+     "durationSeconds": 40.0,
+     "bytes": 160269,
+     "textSha": "ab7e0b2c57d4"
+    },
+    {
+     "section": 2,
+     "file": "L11-s02.mp3",
+     "sha": "02544494319f",
+     "durationSeconds": 45.8,
+     "bytes": 183693,
+     "textSha": "55c219416eb0"
+    },
+    {
+     "section": 3,
+     "file": "L11-s03.mp3",
+     "sha": "08a7def363f5",
+     "durationSeconds": 102.0,
+     "bytes": 408333,
+     "textSha": "f9498dcb2a06"
+    },
+    {
+     "section": 4,
+     "file": "L11-s04.mp3",
+     "sha": "1c22077f81eb",
+     "durationSeconds": 40.0,
+     "bytes": 160461,
+     "textSha": "9de4ddc40ff5"
+    },
+    {
+     "section": 5,
+     "file": "L11-s05.mp3",
+     "sha": "757d866a7990",
+     "durationSeconds": 58.2,
+     "bytes": 233229,
+     "textSha": "96038281d61b"
+    },
+    {
+     "section": 6,
+     "file": "L11-s06.mp3",
+     "sha": "c1a8cf9a3c9f",
+     "durationSeconds": 66.7,
+     "bytes": 267213,
+     "textSha": "823cbe03f79e"
+    },
+    {
+     "section": 7,
+     "file": "L11-s07.mp3",
+     "sha": "cb434aaa014e",
+     "durationSeconds": 46.3,
+     "bytes": 185709,
+     "textSha": "39b8296afeef"
+    },
+    {
+     "section": 8,
+     "file": "L11-s08.mp3",
+     "sha": "2b01f4434e43",
+     "durationSeconds": 47.7,
+     "bytes": 191181,
+     "textSha": "66d6388ede39"
     }
    ]
   },
@@ -957,6 +1374,7 @@
      "file": "L12-s01.mp3",
      "sha": "9d96e612ca15",
      "durationSeconds": 70.9,
+     "bytes": 284013,
      "textSha": "37e602b66cb2"
     },
     {
@@ -964,6 +1382,7 @@
      "file": "L12-s02.mp3",
      "sha": "661f6f2e4be3",
      "durationSeconds": 80.8,
+     "bytes": 323853,
      "textSha": "a2ec857d8972"
     },
     {
@@ -971,6 +1390,7 @@
      "file": "L12-s03.mp3",
      "sha": "db7a65fc388f",
      "durationSeconds": 108.1,
+     "bytes": 432909,
      "textSha": "53e0dcbcff1f"
     },
     {
@@ -978,6 +1398,7 @@
      "file": "L12-s04.mp3",
      "sha": "da4c3c9824c8",
      "durationSeconds": 78.6,
+     "bytes": 315021,
      "textSha": "a9b44c0d7443"
     },
     {
@@ -993,6 +1414,7 @@
      "file": "L12-s06.mp3",
      "sha": "8642b664d93b",
      "durationSeconds": 120.0,
+     "bytes": 480621,
      "textSha": "c1b1aafebfc8"
     },
     {
@@ -1000,6 +1422,7 @@
      "file": "L12-s07.mp3",
      "sha": "6c939ea4aa34",
      "durationSeconds": 123.1,
+     "bytes": 492813,
      "textSha": "d70acb7d8c91"
     },
     {
@@ -1007,6 +1430,7 @@
      "file": "L12-s08.mp3",
      "sha": "4ab276d2fafd",
      "durationSeconds": 131.2,
+     "bytes": 525069,
      "textSha": "a73763814636"
     },
     {
@@ -1014,7 +1438,141 @@
      "file": "L12-s09.mp3",
      "sha": "9d6d2a822d1f",
      "durationSeconds": 29.0,
+     "bytes": 116589,
      "textSha": "b08685be6ddf"
+    }
+   ]
+  },
+  "L13": {
+   "voice": "gemini",
+   "sections": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "stale": [],
+   "files": [
+    {
+     "section": 1,
+     "file": "L13-s01.mp3",
+     "sha": "20d0153970e8",
+     "durationSeconds": 140.0,
+     "bytes": 560301,
+     "textSha": "65b13e4e78fa"
+    },
+    {
+     "section": 2,
+     "file": "L13-s02.mp3",
+     "sha": "3c489b8bd6e7",
+     "durationSeconds": 144.2,
+     "bytes": 577101,
+     "textSha": "6667986983b6"
+    },
+    {
+     "section": 3,
+     "file": "L13-s03.mp3",
+     "sha": "a126a57cd911",
+     "durationSeconds": 131.1,
+     "bytes": 524781,
+     "textSha": "f47815886822"
+    },
+    {
+     "section": 4,
+     "file": "L13-s04.mp3",
+     "sha": "6dfd23901364",
+     "durationSeconds": 112.8,
+     "bytes": 451533,
+     "textSha": "f546d628b9ee"
+    },
+    {
+     "section": 5,
+     "file": "L13-s05.mp3",
+     "sha": "ccb65a4c9111",
+     "durationSeconds": 135.4,
+     "bytes": 542061,
+     "textSha": "4758db0412e1"
+    },
+    {
+     "section": 6,
+     "file": "L13-s06.mp3",
+     "sha": "2c19d98bd776",
+     "durationSeconds": 132.2,
+     "bytes": 529389,
+     "textSha": "7afe2a880e5d"
+    },
+    {
+     "section": 7,
+     "file": "L13-s07.mp3",
+     "sha": "d878774811a9",
+     "durationSeconds": 129.2,
+     "bytes": 517389,
+     "textSha": "b993e0480311"
+    },
+    {
+     "section": 8,
+     "file": "L13-s08.mp3",
+     "sha": "0641b5f45eb7",
+     "durationSeconds": 123.8,
+     "bytes": 495789,
+     "textSha": "e1adc56e32ea"
+    },
+    {
+     "section": 9,
+     "file": "L13-s09.mp3",
+     "sha": "cd58297221cb",
+     "durationSeconds": 137.3,
+     "bytes": 549549,
+     "textSha": "4a6e8536d32c"
+    }
+   ]
+  },
+  "L15": {
+   "voice": "gemini",
+   "sections": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "stale": [],
+   "files": [
+    {
+     "section": 1,
+     "file": "L15-s01.mp3",
+     "sha": "50b8a9b95194",
+     "durationSeconds": 134.4,
+     "bytes": 538029,
+     "textSha": "231d7321231d"
+    },
+    {
+     "section": 2,
+     "file": "L15-s02.mp3",
+     "sha": "dda20399d9aa",
+     "durationSeconds": 119.5,
+     "bytes": 478509,
+     "textSha": "15e3ec10d2db"
+    },
+    {
+     "section": 3,
+     "file": "L15-s03.mp3",
+     "sha": "f7746f4c496a",
+     "durationSeconds": 108.0,
+     "bytes": 432429,
+     "textSha": "a7e3a380308a"
+    },
+    {
+     "section": 4,
+     "file": "L15-s04.mp3",
+     "sha": "c3296fe6d9bd",
+     "durationSeconds": 78.2,
+     "bytes": 313389,
+     "textSha": "edd82c35e538"
     }
    ]
   },
@@ -1202,6 +1760,68 @@
      "durationSeconds": 36.9,
      "bytes": 147981,
      "textSha": "42ac85233335"
+    }
+   ]
+  },
+  "L20": {
+   "voice": "gemini",
+   "sections": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "stale": [],
+   "files": [
+    {
+     "section": 1,
+     "file": "L20-s01.mp3",
+     "sha": "12b155804c44",
+     "durationSeconds": 165.6,
+     "bytes": 663021,
+     "textSha": "07df48241f1b"
+    },
+    {
+     "section": 2,
+     "file": "L20-s02.mp3",
+     "sha": "36c992518b53",
+     "durationSeconds": 102.4,
+     "bytes": 409869,
+     "textSha": "ea32c5d47bc1"
+    },
+    {
+     "section": 3,
+     "file": "L20-s03.mp3",
+     "sha": "0a31dd46dd38",
+     "durationSeconds": 114.2,
+     "bytes": 457101,
+     "textSha": "36594c3dfeb1"
+    },
+    {
+     "section": 4,
+     "file": "L20-s04.mp3",
+     "sha": "9179fdcaa7b6",
+     "durationSeconds": 79.8,
+     "bytes": 319533,
+     "textSha": "8f5dcd7b8f0d"
+    },
+    {
+     "section": 5,
+     "file": "L20-s05.mp3",
+     "sha": "96c8bd356f91",
+     "durationSeconds": 97.6,
+     "bytes": 391053,
+     "textSha": "ae9c9791d5dc"
+    },
+    {
+     "section": 6,
+     "file": "L20-s06.mp3",
+     "sha": "56f2b204f547",
+     "durationSeconds": 27.3,
+     "bytes": 109773,
+     "textSha": "a12b83fbb11f"
     }
    ]
   },
@@ -5996,562 +6616,6 @@
      "durationSeconds": 122.8,
      "bytes": 491661,
      "textSha": "958d4ca72670"
-    }
-   ]
-  },
-  "L02": {
-   "voice": "gemini",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
-   "stale": [],
-   "files": [
-    {
-     "section": 1,
-     "file": "L02-s01.mp3",
-     "sha": "99d2b6b88bf3",
-     "durationSeconds": 70.2,
-     "bytes": 281229,
-     "textSha": "a51f1fe4b039"
-    },
-    {
-     "section": 2,
-     "file": "L02-s02.mp3",
-     "sha": "a8f23f813a45",
-     "durationSeconds": 148.0,
-     "bytes": 592461,
-     "textSha": "1b0e19b645c0"
-    },
-    {
-     "section": 3,
-     "file": "L02-s03.mp3",
-     "sha": "d51124275ae4",
-     "durationSeconds": 108.2,
-     "textSha": "c0ffc86e8ea3"
-    },
-    {
-     "section": 4,
-     "file": "L02-s04.mp3",
-     "sha": "a6bffbe6a39f",
-     "durationSeconds": 72.2,
-     "textSha": "2875230bf0e2"
-    },
-    {
-     "section": 5,
-     "file": "L02-s05.mp3",
-     "sha": "b46d4a990c08",
-     "durationSeconds": 92.2,
-     "textSha": "0de9173d9dd3"
-    },
-    {
-     "section": 6,
-     "file": "L02-s06.mp3",
-     "sha": "14158b88598d",
-     "durationSeconds": 114.0,
-     "bytes": 456621,
-     "textSha": "f774b722c0b8"
-    },
-    {
-     "section": 7,
-     "file": "L02-s07.mp3",
-     "sha": "ae728680e8a9",
-     "durationSeconds": 138.8,
-     "bytes": 555789,
-     "textSha": "28097da73979"
-    },
-    {
-     "section": 8,
-     "file": "L02-s08.mp3",
-     "sha": "617369f2061c",
-     "durationSeconds": 112.5,
-     "bytes": 450381,
-     "textSha": "c8400752ce72"
-    },
-    {
-     "section": 9,
-     "file": "L02-s09.mp3",
-     "sha": "f2ebac0ceb91",
-     "durationSeconds": 37.5,
-     "textSha": "ba925e2aaaf7"
-    },
-    {
-     "section": 10,
-     "file": "L02-s10.mp3",
-     "sha": "8cb38ac277f2",
-     "durationSeconds": 80.9,
-     "textSha": "21a51169891d"
-    }
-   ]
-  },
-  "L03": {
-   "voice": "gemini",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "stale": [],
-   "files": [
-    {
-     "section": 1,
-     "file": "L03-s01.mp3",
-     "sha": "d7cc904bf62c",
-     "durationSeconds": 146.5,
-     "textSha": "221ae8241bd4"
-    },
-    {
-     "section": 2,
-     "file": "L03-s02.mp3",
-     "sha": "1f8639b25e32",
-     "durationSeconds": 139.9,
-     "bytes": 560109,
-     "textSha": "de53d36a2347"
-    },
-    {
-     "section": 3,
-     "file": "L03-s03.mp3",
-     "sha": "647a324aec55",
-     "durationSeconds": 85.4,
-     "textSha": "7050fd4e52f6"
-    },
-    {
-     "section": 4,
-     "file": "L03-s04.mp3",
-     "sha": "02abd4121d35",
-     "durationSeconds": 134.9,
-     "bytes": 540141,
-     "textSha": "bc724bb5fcda"
-    },
-    {
-     "section": 5,
-     "file": "L03-s05.mp3",
-     "sha": "a5b6b97cda80",
-     "durationSeconds": 100.7,
-     "bytes": 403149,
-     "textSha": "c4e11b081fc2"
-    },
-    {
-     "section": 6,
-     "file": "L03-s06.mp3",
-     "sha": "80c9351007f4",
-     "durationSeconds": 63.8,
-     "textSha": "1cf56e1d6ea9"
-    },
-    {
-     "section": 7,
-     "file": "L03-s07.mp3",
-     "sha": "ecf542333dd7",
-     "durationSeconds": 257.4,
-     "textSha": "54b88b3ea57d"
-    }
-   ]
-  },
-  "L04": {
-   "voice": "gemini",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-   ],
-   "stale": [],
-   "files": [
-    {
-     "section": 1,
-     "file": "L04-s01.mp3",
-     "sha": "eacac2cbdbe0",
-     "durationSeconds": 107.9,
-     "textSha": "d743a6872971"
-    },
-    {
-     "section": 2,
-     "file": "L04-s02.mp3",
-     "sha": "fb29a7a72091",
-     "durationSeconds": 90.4,
-     "textSha": "115cb04d5b5c"
-    },
-    {
-     "section": 3,
-     "file": "L04-s03.mp3",
-     "sha": "79001cec52ce",
-     "durationSeconds": 95.7,
-     "textSha": "e35d2e14f3d5"
-    },
-    {
-     "section": 4,
-     "file": "L04-s04.mp3",
-     "sha": "2cf4c6ca8fd3",
-     "durationSeconds": 96.2,
-     "textSha": "4b7cfc264888"
-    },
-    {
-     "section": 5,
-     "file": "L04-s05.mp3",
-     "sha": "b3ec896c1a52",
-     "durationSeconds": 88.0,
-     "textSha": "9f3c2c78a9c4"
-    },
-    {
-     "section": 6,
-     "file": "L04-s06.mp3",
-     "sha": "ff5b2510a8b8",
-     "durationSeconds": 88.9,
-     "textSha": "5f21283509c5"
-    },
-    {
-     "section": 7,
-     "file": "L04-s07.mp3",
-     "sha": "49f3d4cf2948",
-     "durationSeconds": 119.6,
-     "bytes": 478701,
-     "textSha": "563c0a19ca5c"
-    },
-    {
-     "section": 8,
-     "file": "L04-s08.mp3",
-     "sha": "4e122174e384",
-     "durationSeconds": 82.6,
-     "textSha": "9197f99ccd76"
-    },
-    {
-     "section": 9,
-     "file": "L04-s09.mp3",
-     "sha": "81d8c29af8a2",
-     "durationSeconds": 63.8,
-     "textSha": "2b2b6217ce50"
-    }
-   ]
-  },
-  "L08": {
-   "voice": "gemini",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "stale": [],
-   "files": [
-    {
-     "section": 1,
-     "file": "L08-s01.mp3",
-     "sha": "9a40cce4e8a5",
-     "durationSeconds": 92.7,
-     "textSha": "7588db2087e4"
-    },
-    {
-     "section": 2,
-     "file": "L08-s02.mp3",
-     "sha": "b792728aeb4b",
-     "durationSeconds": 86.9,
-     "textSha": "544604ed53a8"
-    },
-    {
-     "section": 3,
-     "file": "L08-s03.mp3",
-     "sha": "0b0779fd260b",
-     "durationSeconds": 80.2,
-     "textSha": "b1df1c272a02"
-    },
-    {
-     "section": 4,
-     "file": "L08-s04.mp3",
-     "sha": "726cad108cce",
-     "durationSeconds": 65.1,
-     "textSha": "2c86c51af3e5"
-    },
-    {
-     "section": 5,
-     "file": "L08-s05.mp3",
-     "sha": "39c6c78a5549",
-     "durationSeconds": 74.2,
-     "textSha": "c1b4445bc957"
-    }
-   ]
-  },
-  "L11": {
-   "voice": "gemini",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-   ],
-   "stale": [],
-   "files": [
-    {
-     "section": 1,
-     "file": "L11-s01.mp3",
-     "sha": "afb84264c771",
-     "durationSeconds": 40.0,
-     "textSha": "ab7e0b2c57d4"
-    },
-    {
-     "section": 2,
-     "file": "L11-s02.mp3",
-     "sha": "02544494319f",
-     "durationSeconds": 45.8,
-     "textSha": "55c219416eb0"
-    },
-    {
-     "section": 3,
-     "file": "L11-s03.mp3",
-     "sha": "08a7def363f5",
-     "durationSeconds": 102.0,
-     "textSha": "f9498dcb2a06"
-    },
-    {
-     "section": 4,
-     "file": "L11-s04.mp3",
-     "sha": "1c22077f81eb",
-     "durationSeconds": 40.0,
-     "textSha": "9de4ddc40ff5"
-    },
-    {
-     "section": 5,
-     "file": "L11-s05.mp3",
-     "sha": "757d866a7990",
-     "durationSeconds": 58.2,
-     "textSha": "96038281d61b"
-    },
-    {
-     "section": 6,
-     "file": "L11-s06.mp3",
-     "sha": "c1a8cf9a3c9f",
-     "durationSeconds": 66.7,
-     "textSha": "823cbe03f79e"
-    },
-    {
-     "section": 7,
-     "file": "L11-s07.mp3",
-     "sha": "cb434aaa014e",
-     "durationSeconds": 46.3,
-     "textSha": "39b8296afeef"
-    },
-    {
-     "section": 8,
-     "file": "L11-s08.mp3",
-     "sha": "2b01f4434e43",
-     "durationSeconds": 47.7,
-     "textSha": "66d6388ede39"
-    }
-   ]
-  },
-  "L13": {
-   "voice": "gemini",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-   ],
-   "stale": [],
-   "files": [
-    {
-     "section": 1,
-     "file": "L13-s01.mp3",
-     "sha": "20d0153970e8",
-     "durationSeconds": 140.0,
-     "bytes": 560301,
-     "textSha": "65b13e4e78fa"
-    },
-    {
-     "section": 2,
-     "file": "L13-s02.mp3",
-     "sha": "3c489b8bd6e7",
-     "durationSeconds": 144.2,
-     "bytes": 577101,
-     "textSha": "6667986983b6"
-    },
-    {
-     "section": 3,
-     "file": "L13-s03.mp3",
-     "sha": "a126a57cd911",
-     "durationSeconds": 131.1,
-     "bytes": 524781,
-     "textSha": "f47815886822"
-    },
-    {
-     "section": 4,
-     "file": "L13-s04.mp3",
-     "sha": "6dfd23901364",
-     "durationSeconds": 112.8,
-     "bytes": 451533,
-     "textSha": "f546d628b9ee"
-    },
-    {
-     "section": 5,
-     "file": "L13-s05.mp3",
-     "sha": "ccb65a4c9111",
-     "durationSeconds": 135.4,
-     "bytes": 542061,
-     "textSha": "4758db0412e1"
-    },
-    {
-     "section": 6,
-     "file": "L13-s06.mp3",
-     "sha": "2c19d98bd776",
-     "durationSeconds": 132.2,
-     "bytes": 529389,
-     "textSha": "7afe2a880e5d"
-    },
-    {
-     "section": 7,
-     "file": "L13-s07.mp3",
-     "sha": "d878774811a9",
-     "durationSeconds": 129.2,
-     "bytes": 517389,
-     "textSha": "b993e0480311"
-    },
-    {
-     "section": 8,
-     "file": "L13-s08.mp3",
-     "sha": "0641b5f45eb7",
-     "durationSeconds": 123.8,
-     "bytes": 495789,
-     "textSha": "e1adc56e32ea"
-    },
-    {
-     "section": 9,
-     "file": "L13-s09.mp3",
-     "sha": "cd58297221cb",
-     "durationSeconds": 137.3,
-     "bytes": 549549,
-     "textSha": "4a6e8536d32c"
-    }
-   ]
-  },
-  "L15": {
-   "voice": "gemini",
-   "sections": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "stale": [],
-   "files": [
-    {
-     "section": 1,
-     "file": "L15-s01.mp3",
-     "sha": "50b8a9b95194",
-     "durationSeconds": 134.4,
-     "bytes": 538029,
-     "textSha": "231d7321231d"
-    },
-    {
-     "section": 2,
-     "file": "L15-s02.mp3",
-     "sha": "dda20399d9aa",
-     "durationSeconds": 119.5,
-     "bytes": 478509,
-     "textSha": "15e3ec10d2db"
-    },
-    {
-     "section": 3,
-     "file": "L15-s03.mp3",
-     "sha": "f7746f4c496a",
-     "durationSeconds": 108.0,
-     "bytes": 432429,
-     "textSha": "a7e3a380308a"
-    },
-    {
-     "section": 4,
-     "file": "L15-s04.mp3",
-     "sha": "c3296fe6d9bd",
-     "durationSeconds": 78.2,
-     "bytes": 313389,
-     "textSha": "edd82c35e538"
-    }
-   ]
-  },
-  "L20": {
-   "voice": "gemini",
-   "sections": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "stale": [],
-   "files": [
-    {
-     "section": 1,
-     "file": "L20-s01.mp3",
-     "sha": "12b155804c44",
-     "durationSeconds": 165.6,
-     "bytes": 663021,
-     "textSha": "07df48241f1b"
-    },
-    {
-     "section": 2,
-     "file": "L20-s02.mp3",
-     "sha": "36c992518b53",
-     "durationSeconds": 102.4,
-     "bytes": 409869,
-     "textSha": "ea32c5d47bc1"
-    },
-    {
-     "section": 3,
-     "file": "L20-s03.mp3",
-     "sha": "0a31dd46dd38",
-     "durationSeconds": 114.2,
-     "bytes": 457101,
-     "textSha": "36594c3dfeb1"
-    },
-    {
-     "section": 4,
-     "file": "L20-s04.mp3",
-     "sha": "9179fdcaa7b6",
-     "durationSeconds": 79.8,
-     "bytes": 319533,
-     "textSha": "8f5dcd7b8f0d"
-    },
-    {
-     "section": 5,
-     "file": "L20-s05.mp3",
-     "sha": "96c8bd356f91",
-     "durationSeconds": 97.6,
-     "bytes": 391053,
-     "textSha": "ae9c9791d5dc"
-    },
-    {
-     "section": 6,
-     "file": "L20-s06.mp3",
-     "sha": "56f2b204f547",
-     "durationSeconds": 27.3,
-     "bytes": 109773,
-     "textSha": "a12b83fbb11f"
     }
    ]
   }
