@@ -804,3 +804,15 @@ after deploy may skip the merge once (shows the account's own stored copy, delet
 treat a missing record as "same account" for a week. Not changed without a decision.
 Text: build 617's account-page sentence now understates 618 and needs one more edit when the parent says
 which wording.
+
+### Audio: fifteen takes placed (build 620, live)
+B50 s7, I01 s9, L02 s2, L02 s6, L03 s4, L03 s5, L04 s7, L10 s3, L12 s5, L15 s1, L30 s1, P48 s6, P48 s7,
+R41 s9, R48 s12. Closure rule passed on all fifteen to 0.00 s (tsv turn sum vs mp3, last turn end vs mp3).
+Each take's turn count and page sequence matched its section before placing.
+Ledger: 662 in sync, 11 stale = the unrecorded ones. Do NOT run rebuild_voice_ledger.py before
+check_audio_text_sync.py: rebuilding first recomputes every textSha from current text and erases the
+stale flags. Restore the ledger from git and update only the placed sections.
+Numbering: the site's section labels are 1-based (file <LEC>-sNN.mp3, enumerate(sections,1)); the queue and
+my lists are 0-based. They name the same sections.
+Still to record: M59 s5, M59 s6, P06 s4, R35 s5, R36 s4, R40 s8, R40 s11, R51 s9, R52 s3, R63 s4, Z65 s2.
+L02 page strip: the lecture page reads "43 slides" on screen; strip built from the 43-entry map.
