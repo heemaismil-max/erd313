@@ -4244,7 +4244,7 @@
    ]
   },
   "R54": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -4264,74 +4264,86 @@
     {
      "section": 1,
      "file": "R54-s01.mp3",
-     "sha": "814119649265",
-     "durationSeconds": 58.0
+     "sha": "55c7b68cdfae",
+     "durationSeconds": 56.4,
+     "bytes": 226221
     },
     {
      "section": 2,
      "file": "R54-s02.mp3",
-     "sha": "8c3e96f08097",
-     "durationSeconds": 64.8
+     "sha": "87828fff015d",
+     "durationSeconds": 60.4,
+     "bytes": 242253
     },
     {
      "section": 3,
      "file": "R54-s03.mp3",
-     "sha": "deb0b892dcaf",
-     "durationSeconds": 82.5
+     "sha": "b9862e8182ce",
+     "durationSeconds": 88.7,
+     "bytes": 355149
     },
     {
      "section": 4,
      "file": "R54-s04.mp3",
-     "sha": "7df5813d88ed",
-     "durationSeconds": 71.1
+     "sha": "050a450781e0",
+     "durationSeconds": 73.4,
+     "bytes": 293901
     },
     {
      "section": 5,
      "file": "R54-s05.mp3",
-     "sha": "1f646608b4c7",
-     "durationSeconds": 65.1
+     "sha": "db4862a32f9b",
+     "durationSeconds": 66.0,
+     "bytes": 264621
     },
     {
      "section": 6,
      "file": "R54-s06.mp3",
-     "sha": "8992ce842bb0",
-     "durationSeconds": 75.9
+     "sha": "c288760dffe1",
+     "durationSeconds": 80.8,
+     "bytes": 323853
     },
     {
      "section": 7,
      "file": "R54-s07.mp3",
-     "sha": "26665fb385e1",
-     "durationSeconds": 61.9
+     "sha": "52d1048d4fa4",
+     "durationSeconds": 64.7,
+     "bytes": 259341
     },
     {
      "section": 8,
      "file": "R54-s08.mp3",
-     "sha": "763380d6e070",
-     "durationSeconds": 76.3
+     "sha": "0555bb7098b7",
+     "durationSeconds": 76.1,
+     "bytes": 304941
     },
     {
      "section": 9,
      "file": "R54-s09.mp3",
-     "sha": "287837719d11",
-     "durationSeconds": 62.7
+     "sha": "e39156b22a5c",
+     "durationSeconds": 65.4,
+     "bytes": 262029
     },
     {
      "section": 10,
      "file": "R54-s10.mp3",
-     "sha": "7d515ee249bf",
-     "durationSeconds": 59.3
+     "sha": "434e4466e30d",
+     "durationSeconds": 55.5,
+     "bytes": 222381
     },
     {
      "section": 11,
      "file": "R54-s11.mp3",
-     "sha": "bb6978f47e1f",
-     "durationSeconds": 59.8
+     "sha": "d9bd95b80b48",
+     "durationSeconds": 58.7,
+     "bytes": 235149
     },
     {
      "section": 12,
      "file": "R54-s12.mp3",
-     "sha": "f18454d484a0",
-     "durationSeconds": 59.4
+     "sha": "cfced46ff687",
+     "durationSeconds": 56.2,
+     "bytes": 225069
     }
    ]
   },
