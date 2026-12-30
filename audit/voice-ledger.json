@@ -2091,7 +2091,7 @@
    ]
   },
   "P01": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -2107,50 +2107,58 @@
     {
      "section": 1,
      "file": "P01-s01.mp3",
-     "sha": "4cceda45b50f",
-     "durationSeconds": 174.7
+     "sha": "562bdfd5779f",
+     "durationSeconds": 183.9,
+     "bytes": 735981
     },
     {
      "section": 2,
      "file": "P01-s02.mp3",
-     "sha": "accd26f20181",
-     "durationSeconds": 129.6
+     "sha": "4d754cf9c9d0",
+     "durationSeconds": 133.8,
+     "bytes": 535533
     },
     {
      "section": 3,
      "file": "P01-s03.mp3",
-     "sha": "da63fa659813",
-     "durationSeconds": 115.0
+     "sha": "1b33a27ec774",
+     "durationSeconds": 122.0,
+     "bytes": 488493
     },
     {
      "section": 4,
      "file": "P01-s04.mp3",
-     "sha": "7fe833c32bd7",
-     "durationSeconds": 136.0
+     "sha": "ab2a41a29819",
+     "durationSeconds": 148.0,
+     "bytes": 592269
     },
     {
      "section": 5,
      "file": "P01-s05.mp3",
-     "sha": "fd47f2517856",
-     "durationSeconds": 105.5
+     "sha": "7012c3e20ddd",
+     "durationSeconds": 112.2,
+     "bytes": 449133
     },
     {
      "section": 6,
      "file": "P01-s06.mp3",
-     "sha": "26d400c41159",
-     "durationSeconds": 158.9
+     "sha": "74bb84130488",
+     "durationSeconds": 174.2,
+     "bytes": 697293
     },
     {
      "section": 7,
      "file": "P01-s07.mp3",
-     "sha": "658771382933",
-     "durationSeconds": 105.6
+     "sha": "49ea3fa31d78",
+     "durationSeconds": 116.4,
+     "bytes": 466221
     },
     {
      "section": 8,
      "file": "P01-s08.mp3",
-     "sha": "0b8151edd3d8",
-     "durationSeconds": 24.1
+     "sha": "2daf6cf32b47",
+     "durationSeconds": 24.3,
+     "bytes": 97773
     }
    ]
   },
