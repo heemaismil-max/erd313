@@ -2984,7 +2984,7 @@
    ]
   },
   "R34": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -2998,38 +2998,44 @@
     {
      "section": 1,
      "file": "R34-s01.mp3",
-     "sha": "d0f109e6d022",
-     "durationSeconds": 152.5
+     "sha": "fcafb61be4a8",
+     "durationSeconds": 167.0,
+     "bytes": 668493
     },
     {
      "section": 2,
      "file": "R34-s02.mp3",
-     "sha": "a81015eecde7",
-     "durationSeconds": 166.7
+     "sha": "7f93973ac737",
+     "durationSeconds": 179.7,
+     "bytes": 719181
     },
     {
      "section": 3,
      "file": "R34-s03.mp3",
-     "sha": "8ac8f7657533",
-     "durationSeconds": 183.8
+     "sha": "8d2deeb80ad4",
+     "durationSeconds": 209.2,
+     "bytes": 837453
     },
     {
      "section": 4,
      "file": "R34-s04.mp3",
-     "sha": "07fd0e8d7a8a",
-     "durationSeconds": 91.8
+     "sha": "95c1d337a20e",
+     "durationSeconds": 99.6,
+     "bytes": 399021
     },
     {
      "section": 5,
      "file": "R34-s05.mp3",
-     "sha": "e7cba1236f75",
-     "durationSeconds": 129.6
+     "sha": "acd1cae223c5",
+     "durationSeconds": 141.2,
+     "bytes": 565389
     },
     {
      "section": 6,
      "file": "R34-s06.mp3",
-     "sha": "3e287d66db7b",
-     "durationSeconds": 151.7
+     "sha": "2bf9dd9c1c96",
+     "durationSeconds": 167.8,
+     "bytes": 671853
     }
    ]
   },
