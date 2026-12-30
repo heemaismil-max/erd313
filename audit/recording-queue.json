@@ -6,6 +6,48 @@
    "reason": "turn 9 narrates the handout's amine class as if it were on the slide; the deck's classification slide (page 10) says protein, peptide and steroid only. Corrected text is waiting with the parent; the take is left in place until the re-record arrives so the section does not go silent.",
    "added": "2026-12-30",
    "state": "awaiting re-record"
+  },
+  {
+   "lecture": "R41",
+   "section": 9,
+   "reason": "bridge corrected in turn 4; the text arrives with the midnight archive",
+   "added": "2026-12-30",
+   "state": "awaiting take (text with the parent)"
+  },
+  {
+   "lecture": "R40",
+   "section": 8,
+   "reason": "corpus luteum lifespan: the turn now names the other lectures' figures and tells the student to take their own slide",
+   "added": "2026-12-30",
+   "state": "awaiting take (text with the parent)"
+  },
+  {
+   "lecture": "R51",
+   "section": 9,
+   "reason": "corpus luteum lifespan, same bridge as R40 s08",
+   "added": "2026-12-30",
+   "state": "awaiting take (text with the parent)"
+  },
+  {
+   "lecture": "B50",
+   "section": 7,
+   "reason": "corpus luteum lifespan, same bridge as R40 s08",
+   "added": "2026-12-30",
+   "state": "awaiting take (text with the parent)"
+  },
+  {
+   "lecture": "I01",
+   "section": 9,
+   "reason": "Type 1 age of onset: under 30 here against L31's under 20",
+   "added": "2026-12-30",
+   "state": "awaiting take (text with the parent)"
+  },
+  {
+   "lecture": "R52",
+   "section": 3,
+   "reason": "secretory phase from day 14 here against R41's 15-28",
+   "added": "2026-12-30",
+   "state": "awaiting take (text with the parent)"
   }
  ]
 }
