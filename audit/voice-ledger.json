@@ -4060,7 +4060,7 @@
    ]
   },
   "R51": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -4077,56 +4077,65 @@
     {
      "section": 1,
      "file": "R51-s01.mp3",
-     "sha": "09de16a08df1",
-     "durationSeconds": 57.8
+     "sha": "0ca1aa1d5dac",
+     "durationSeconds": 54.7,
+     "bytes": 219213
     },
     {
      "section": 2,
      "file": "R51-s02.mp3",
-     "sha": "bf5334a03b5b",
-     "durationSeconds": 152.5
+     "sha": "0628a4b945c6",
+     "durationSeconds": 157.0,
+     "bytes": 628461
     },
     {
      "section": 3,
      "file": "R51-s03.mp3",
-     "sha": "751eab6fd6ff",
-     "durationSeconds": 171.7
+     "sha": "d4a3f6c2fa3a",
+     "durationSeconds": 181.6,
+     "bytes": 727053
     },
     {
      "section": 4,
      "file": "R51-s04.mp3",
-     "sha": "a1077ddf64d3",
-     "durationSeconds": 143.4
+     "sha": "b07efa1bd202",
+     "durationSeconds": 147.3,
+     "bytes": 589773
     },
     {
      "section": 5,
      "file": "R51-s05.mp3",
-     "sha": "d3d2cd3bb181",
-     "durationSeconds": 147.9
+     "sha": "c557bb2139a3",
+     "durationSeconds": 161.7,
+     "bytes": 647373
     },
     {
      "section": 6,
      "file": "R51-s06.mp3",
-     "sha": "b4f43526bb17",
-     "durationSeconds": 138.8
+     "sha": "c43a633890fb",
+     "durationSeconds": 150.8,
+     "bytes": 603501
     },
     {
      "section": 7,
      "file": "R51-s07.mp3",
-     "sha": "a4055f0c5b9a",
-     "durationSeconds": 121.8
+     "sha": "df36b78804e1",
+     "durationSeconds": 136.0,
+     "bytes": 544653
     },
     {
      "section": 8,
      "file": "R51-s08.mp3",
-     "sha": "de2722513cb8",
-     "durationSeconds": 115.7
+     "sha": "c93adace0168",
+     "durationSeconds": 129.2,
+     "bytes": 517101
     },
     {
      "section": 9,
      "file": "R51-s09.mp3",
-     "sha": "7693bd054ce0",
-     "durationSeconds": 136.2
+     "sha": "32f69a77f47b",
+     "durationSeconds": 144.0,
+     "bytes": 576429
     }
    ]
   },
