@@ -4587,7 +4587,7 @@
    ]
   },
   "R59": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -4610,92 +4610,107 @@
     {
      "section": 1,
      "file": "R59-s01.mp3",
-     "sha": "e7c322f1bc1b",
-     "durationSeconds": 117.4
+     "sha": "0a3344639b98",
+     "durationSeconds": 116.5,
+     "bytes": 466413
     },
     {
      "section": 2,
      "file": "R59-s02.mp3",
-     "sha": "cdec21ebb4ad",
-     "durationSeconds": 105.7
+     "sha": "424a4d98a0c3",
+     "durationSeconds": 107.4,
+     "bytes": 430221
     },
     {
      "section": 3,
      "file": "R59-s03.mp3",
-     "sha": "b7150ba72d4b",
-     "durationSeconds": 94.8
+     "sha": "e6b518851e9f",
+     "durationSeconds": 92.9,
+     "bytes": 371949
     },
     {
      "section": 4,
      "file": "R59-s04.mp3",
-     "sha": "7cad51cae28a",
-     "durationSeconds": 98.1
+     "sha": "7266b9f5f81a",
+     "durationSeconds": 95.4,
+     "bytes": 382221
     },
     {
      "section": 5,
      "file": "R59-s05.mp3",
-     "sha": "d2004607430a",
-     "durationSeconds": 86.7
+     "sha": "ed1a31cb0ec2",
+     "durationSeconds": 87.6,
+     "bytes": 351021
     },
     {
      "section": 6,
      "file": "R59-s06.mp3",
-     "sha": "0567523e6a67",
-     "durationSeconds": 89.7
+     "sha": "7c4d4f2da5b8",
+     "durationSeconds": 91.0,
+     "bytes": 364461
     },
     {
      "section": 7,
      "file": "R59-s07.mp3",
-     "sha": "9fe0a44d7a67",
-     "durationSeconds": 87.8
+     "sha": "793475920f2c",
+     "durationSeconds": 84.8,
+     "bytes": 339789
     },
     {
      "section": 8,
      "file": "R59-s08.mp3",
-     "sha": "597432aa735c",
-     "durationSeconds": 95.4
+     "sha": "30671c56f66c",
+     "durationSeconds": 97.7,
+     "bytes": 391149
     },
     {
      "section": 9,
      "file": "R59-s09.mp3",
-     "sha": "510be6825dcb",
-     "durationSeconds": 82.4
+     "sha": "5d057ae45913",
+     "durationSeconds": 81.9,
+     "bytes": 328173
     },
     {
      "section": 10,
      "file": "R59-s10.mp3",
-     "sha": "90f34d5c36ed",
-     "durationSeconds": 83.7
+     "sha": "ea79dd280d15",
+     "durationSeconds": 87.9,
+     "bytes": 352173
     },
     {
      "section": 11,
      "file": "R59-s11.mp3",
-     "sha": "89dd1fbdacb8",
-     "durationSeconds": 103.3
+     "sha": "8a7adff7b791",
+     "durationSeconds": 102.6,
+     "bytes": 411021
     },
     {
      "section": 12,
      "file": "R59-s12.mp3",
-     "sha": "96403adc39a3",
-     "durationSeconds": 85.3
+     "sha": "bf84fe06eb4b",
+     "durationSeconds": 84.0,
+     "bytes": 336429
     },
     {
      "section": 13,
      "file": "R59-s13.mp3",
-     "sha": "f9c458446177",
-     "durationSeconds": 94.7
+     "sha": "f71e728f2c6d",
+     "durationSeconds": 95.9,
+     "bytes": 384141
     },
     {
      "section": 14,
      "file": "R59-s14.mp3",
-     "sha": "7c1537431e6c",
-     "durationSeconds": 81.9
+     "sha": "257fd89973c4",
+     "durationSeconds": 81.3,
+     "bytes": 325773
     },
     {
      "section": 15,
      "file": "R59-s15.mp3",
-     "sha": "6b5a60f4d6ab",
-     "durationSeconds": 99.3
+     "sha": "1820de5ed83d",
+     "durationSeconds": 97.7,
+     "bytes": 391341
     }
    ]
   },
