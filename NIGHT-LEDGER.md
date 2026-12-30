@@ -706,3 +706,30 @@ R2 clusters near-duplicates, not identical text. Of its 193 unmarked clusters on
 What was labelled in build 337 is the other thing: 129 questions that are textual repeats by the bank's own rule (`datamodel.groups()`: identical prompt after normalisation), each given `dupOf` pointing at the oldest occurrence in its group, in the qualified `LECTURE:number` form. 222 already carried a label; the app now shows مكرر on 353 questions. 19 of R2's 461 unmarked rows fall inside that set; the rest do not, by construction.
 
 Decision on 2026-12-29: R2's paraphrase set is left alone. Marking a different question on the same point as مكرر would state something false on the card. If that set is ever wanted, it needs its own label (سؤال مشابه with the other question's reference), not مكرر, and that is the user's call.
+
+## Queue as of build 606 (parent's order, 2026-12-30)
+
+1. Account path, FIRST: sign-out must not clear the phone's progress, and sign-in must merge the
+   local answers with the account's instead of replacing them (keep the more advanced answer per
+   question). Two-device test, then confirm on the live site that an answer made signed out
+   survives a sign-in. Code pointers: main.js signOutLocal (calls applyRemote(Zt()) with the empty
+   state after saving the per-user copy), beforeMerge hook (keyed by user id, so a signed-out
+   snapshot is not the one it reads). Password reset: warning only, needs SMTP; the warning is now
+   on both the create and the sign-in screens. Sentences on both screens were rewritten in build 605
+   to say what the site actually does, because the behaviour is not fixed yet. Do not read them as
+   the intended design.
+2. L02 page strip in a browser, counting pages as a student sees them. The map already has 43 and
+   every declared asset resolves; this is confirmation, not repair.
+3. The ten attached patches, text-only first: r4x-r5x, oldlines-L17-L31, group1, review-erd313,
+   arabic-lines, lane3-R54-Z65-Z66; then the key group: keys-A01-B46-B50-E38-E39-I01-L01-L08,
+   keys-p48-p70-r34-r47, L05-L16, explanations-M56-P05, a01-b46-b50-e38-e39-i01-l01-l04.
+   Already applied: keys-L10-L29 (L10 821), keys-L30-P07 (P01 2553).
+   Before pushing oldlines-L17-L31, spot-check three of its wrong-line rows against the deck images,
+   starting with L17 920 and the psammoma sentence.
+4. Offline badge on the lecture and question screens (the account screen has one already).
+5. Open decision lists owed to the parent: letter-reference options sweep, shared-stem key list
+   (P06 4207 / P07 1818 / P06 3943; L20 1796 / 4560; L01 2377 / 3078), placement list,
+   needs-source-paper list, deck-level slips list, and the 335 questions whose only detail line is
+   bookkeeping (those need teaching written, not a rewrite).
+6. The 666 page-citation lines and 886 bookkeeping detail lines: apply as one mechanical class,
+   normalising to the deck's own page and dropping the booklet number, per the parent's decision.
