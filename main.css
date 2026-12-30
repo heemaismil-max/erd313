@@ -57,3 +57,12 @@ html[data-theme=dark],body[data-theme=dark],
 /* warning rows: badge on its own line, body reads in its own direction */
 .ex-warnbox .ex-page{display:inline-block;margin:0 0 4px}
 .ex-warn-body{margin:0;unicode-bidi:isolate;overflow-wrap:anywhere;line-height:1.55;text-align:start}
+
+/* display batch 1: bidi, mind map wrapping, touch targets, Aa in the explain tab */
+.ex-turn-body{direction:rtl;text-align:right}
+.ex-turn-body,.ex-block{font-size:calc(var(--read, 1) * 1em)}
+.ex-mind{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;max-width:100%;overflow-x:visible}
+.ex-show{min-height:44px}
+.ex-read{min-height:44px}
+.ex-page{min-width:44px;min-height:44px}
+.ex-play-all{min-height:44px}
