@@ -1,53 +1,151 @@
 {
  "sections": [
   {
-   "lecture": "L02",
-   "section": 2,
-   "reason": "turn 9 narrates the handout's amine class as if it were on the slide; the deck's classification slide (page 10) says protein, peptide and steroid only. Corrected text is waiting with the parent; the take is left in place until the re-record arrives so the section does not go silent.",
-   "added": "2026-12-30",
-   "state": "awaiting re-record"
-  },
-  {
-   "lecture": "R41",
-   "section": 9,
-   "reason": "bridge corrected in turn 4; the text arrives with the midnight archive",
-   "added": "2026-12-30",
-   "state": "awaiting take (text with the parent)"
-  },
-  {
-   "lecture": "R40",
-   "section": 8,
-   "reason": "corpus luteum lifespan: the turn now names the other lectures' figures and tells the student to take their own slide",
-   "added": "2026-12-30",
-   "state": "awaiting take (text with the parent)"
-  },
-  {
-   "lecture": "R51",
-   "section": 9,
-   "reason": "corpus luteum lifespan, same bridge as R40 s08",
-   "added": "2026-12-30",
-   "state": "awaiting take (text with the parent)"
-  },
-  {
    "lecture": "B50",
    "section": 7,
-   "reason": "corpus luteum lifespan, same bridge as R40 s08",
+   "reason": "corpus luteum 11 days here against R51's 12 and R40's 10 to 14",
    "added": "2026-12-30",
-   "state": "awaiting take (text with the parent)"
+   "state": "text applied, take pending (audio untouched)"
   },
   {
    "lecture": "I01",
    "section": 9,
-   "reason": "Type 1 age of onset: under 30 here against L31's under 20",
+   "reason": "age of onset under 30 here against L31's under 20",
    "added": "2026-12-30",
-   "state": "awaiting take (text with the parent)"
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "L02",
+   "section": 2,
+   "reason": "the slide's three classes are protein, peptide and steroid; the amine class is not on the slide",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "L03",
+   "section": 4,
+   "reason": "table is required and carries six columns, not three; the two students drop are named",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "L04",
+   "section": 7,
+   "reason": "steroid receptors wait in the cytoplasm, thyroid receptors are already in the nucleus; L03 is not a contradiction",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "L10",
+   "section": 3,
+   "reason": "follicles start in the third month; neural crest cells migrate into the ultibranchial body, as L11 says",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "L12",
+   "section": 5,
+   "reason": "iodides two to three weeks before surgery; P02 gives 7 to 10 days",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "L15",
+   "section": 1,
+   "reason": "goitre is a definition, not a division; non-toxic belongs inside the goitre division",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "L30",
+   "section": 1,
+   "reason": "G-cells and F-cells with their products; L21 counts four because it leaves the G-cell out",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "M59",
+   "section": 5,
+   "reason": "the slide says more serious, not higher risk; the fetus makes no antibodies in the first sixteen weeks",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "P06",
+   "section": 4,
+   "reason": "insulin is anabolic for glucose, lipid and amino acid alike",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "R35",
+   "section": 5,
+   "reason": "primary spermatocyte stays diploid with a long prophase, ten days to two weeks",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "R36",
+   "section": 4,
+   "reason": "seminal vesicles 70 percent against R45's 60, so the range is 60 to 70",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "R40",
+   "section": 8,
+   "reason": "corpus luteum 10 to 14 days here against R51's 12 and B50's 11",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "R40",
+   "section": 11,
+   "reason": "cyclic epithelial change by hormone, and the ciliated to non-ciliated ratio follows estrogen and progesterone",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "R41",
+   "section": 9,
+   "reason": "normal pH 4 to 4.5 from M58 against about 3 here",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "R48",
+   "section": 12,
+   "reason": "left varicocele is commonest because the left testicular vein enters the renal vein at a right angle",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "R51",
+   "section": 9,
+   "reason": "corpus luteum 12 days here against R40's 10 to 14 and B50's 11",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
   },
   {
    "lecture": "R52",
    "section": 3,
-   "reason": "secretory phase from day 14 here against R41's 15-28",
+   "reason": "secretory phase from day 14 here against R41's 15 to 28",
    "added": "2026-12-30",
-   "state": "awaiting take (text with the parent)"
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "R63",
+   "section": 4,
+   "reason": "hCG is higher in the complete mole; serrated villi and trophoblast inside the villus are partial only",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "Z65",
+   "section": 2,
+   "reason": "page 3 says risk, page 5 says severity; severity is what rises in the first trimester",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
   }
  ]
 }
