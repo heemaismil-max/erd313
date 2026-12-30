@@ -2502,7 +2502,7 @@
    ]
   },
   "P06": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -2518,50 +2518,58 @@
     {
      "section": 1,
      "file": "P06-s01.mp3",
-     "sha": "60c92b67e4dc",
-     "durationSeconds": 181.5
+     "sha": "89bcd09a86ac",
+     "durationSeconds": 175.3,
+     "bytes": 701709
     },
     {
      "section": 2,
      "file": "P06-s02.mp3",
-     "sha": "cf42d5c1ed0e",
-     "durationSeconds": 156.1
+     "sha": "c6bdf7e33a41",
+     "durationSeconds": 152.9,
+     "bytes": 611949
     },
     {
      "section": 3,
      "file": "P06-s03.mp3",
-     "sha": "87f572883bb1",
-     "durationSeconds": 188.3
+     "sha": "4871dc5b00ee",
+     "durationSeconds": 186.2,
+     "bytes": 745389
     },
     {
      "section": 4,
      "file": "P06-s04.mp3",
-     "sha": "ceae0f1d5a50",
-     "durationSeconds": 172.5
+     "sha": "53f195fd6ff8",
+     "durationSeconds": 166.6,
+     "bytes": 666861
     },
     {
      "section": 5,
      "file": "P06-s05.mp3",
-     "sha": "08c4be2df5ab",
-     "durationSeconds": 185.3
+     "sha": "93d357bcfc91",
+     "durationSeconds": 184.1,
+     "bytes": 736941
     },
     {
      "section": 6,
      "file": "P06-s06.mp3",
-     "sha": "1f27466f756d",
-     "durationSeconds": 152.1
+     "sha": "1bd741956a9e",
+     "durationSeconds": 154.0,
+     "bytes": 616269
     },
     {
      "section": 7,
      "file": "P06-s07.mp3",
-     "sha": "514f1bb509f4",
-     "durationSeconds": 179.6
+     "sha": "3f6b5bb21f64",
+     "durationSeconds": 172.6,
+     "bytes": 691053
     },
     {
      "section": 8,
      "file": "P06-s08.mp3",
-     "sha": "bffefdd72617",
-     "durationSeconds": 146.7
+     "sha": "730e433b18c0",
+     "durationSeconds": 142.7,
+     "bytes": 571341
     }
    ]
   },
