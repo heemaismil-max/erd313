@@ -779,3 +779,16 @@ Post-apply integrity: 4,574 questions, every key an index inside its own option 
   (P06 4207 / P07 1818 / P06 3943, L20 1796 / 4560, L01 2377 / 3078, L25 3843), deck-level slips,
   and the 335 questions whose only detail line is bookkeeping.
 - 666 page-citation lines and 886 bookkeeping detail lines: mechanical class approved, not applied.
+
+### Merge status at build 617 (live)
+- 607: signing out no longer resets the phone's progress. CONFIRMED ON SCREEN (still "1 answer" after Sign out).
+- LEAK CONFIRMED ON SCREEN: a brand-new account B on the same browser received the phone's answer
+  (question 1196, answered 18:47 before any account existed there). The leak predates 607; 607 widened it.
+- Root cause: after sign-out the remembered previous-user id is null, so sign-in takes the
+  "import the phone's progress" branch instead of the different-user branch.
+- Fix written, NOT shipped: audit/merge-owner-marker.diff. Writes erd313.lastOwner at sign-out and uses it
+  on sign-in: same account or a phone that never held an account -> merge; different account, or a missing
+  record with other accounts' caches present -> do not merge, keep the copy aside, show the new account its
+  own state. Needs the two-device test before shipping.
+- Text is already truthful on the live site (617): the account page says the phone's progress goes into
+  whichever account signs in next, with a "Save a backup first" button, and says signing out keeps it.
