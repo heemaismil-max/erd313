@@ -1611,7 +1611,7 @@
    ]
   },
   "L31": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -1634,92 +1634,107 @@
     {
      "section": 1,
      "file": "L31-s01.mp3",
-     "sha": "c60d667a0bd1",
-     "durationSeconds": 85.3
+     "sha": "47b56aef4f09",
+     "durationSeconds": 90.3,
+     "bytes": 361773
     },
     {
      "section": 2,
      "file": "L31-s02.mp3",
-     "sha": "777c057a5570",
-     "durationSeconds": 60.4
+     "sha": "6001303665b2",
+     "durationSeconds": 60.3,
+     "bytes": 241581
     },
     {
      "section": 3,
      "file": "L31-s03.mp3",
-     "sha": "e7a6eccc58a6",
-     "durationSeconds": 48.7
+     "sha": "3d0da8ae898a",
+     "durationSeconds": 47.8,
+     "bytes": 191853
     },
     {
      "section": 4,
      "file": "L31-s04.mp3",
-     "sha": "570041840bcc",
-     "durationSeconds": 58.4
+     "sha": "a8a16e07e011",
+     "durationSeconds": 63.9,
+     "bytes": 256173
     },
     {
      "section": 5,
      "file": "L31-s05.mp3",
-     "sha": "5cb978ceefea",
-     "durationSeconds": 79.9
+     "sha": "da43ebb9d341",
+     "durationSeconds": 87.4,
+     "bytes": 350253
     },
     {
      "section": 6,
      "file": "L31-s06.mp3",
-     "sha": "58caadb8f0ca",
-     "durationSeconds": 68.5
+     "sha": "a98fa73b33ec",
+     "durationSeconds": 72.0,
+     "bytes": 288621
     },
     {
      "section": 7,
      "file": "L31-s07.mp3",
-     "sha": "248a98834d49",
-     "durationSeconds": 84.9
+     "sha": "2054b6595e3d",
+     "durationSeconds": 98.1,
+     "bytes": 392781
     },
     {
      "section": 8,
      "file": "L31-s08.mp3",
-     "sha": "325e7cca2b08",
-     "durationSeconds": 54.2
+     "sha": "8184f5974371",
+     "durationSeconds": 60.2,
+     "bytes": 241293
     },
     {
      "section": 9,
      "file": "L31-s09.mp3",
-     "sha": "b42a9eed411f",
-     "durationSeconds": 60.0
+     "sha": "e9bfb6891c63",
+     "durationSeconds": 64.9,
+     "bytes": 260013
     },
     {
      "section": 10,
      "file": "L31-s10.mp3",
-     "sha": "7335f7d68ed9",
-     "durationSeconds": 49.8
+     "sha": "a50a88ce72fb",
+     "durationSeconds": 48.0,
+     "bytes": 192621
     },
     {
      "section": 11,
      "file": "L31-s11.mp3",
-     "sha": "bd8adb110004",
-     "durationSeconds": 75.5
+     "sha": "8aebee49ea08",
+     "durationSeconds": 81.7,
+     "bytes": 327213
     },
     {
      "section": 12,
      "file": "L31-s12.mp3",
-     "sha": "e3ffe0cc2dea",
-     "durationSeconds": 63.4
+     "sha": "f5df58b4f479",
+     "durationSeconds": 69.8,
+     "bytes": 279501
     },
     {
      "section": 13,
      "file": "L31-s13.mp3",
-     "sha": "ae7ecc7214bf",
-     "durationSeconds": 51.0
+     "sha": "06ed41c9d56c",
+     "durationSeconds": 54.5,
+     "bytes": 218349
     },
     {
      "section": 14,
      "file": "L31-s14.mp3",
-     "sha": "f1db02168595",
-     "durationSeconds": 67.3
+     "sha": "604552d03f2b",
+     "durationSeconds": 74.3,
+     "bytes": 297549
     },
     {
      "section": 15,
      "file": "L31-s15.mp3",
-     "sha": "a7a08cfa029f",
-     "durationSeconds": 76.0
+     "sha": "695ae161fef9",
+     "durationSeconds": 80.4,
+     "bytes": 322221
     }
    ]
   },
