@@ -22,6 +22,13 @@
    "state": "text applied, take pending (audio untouched)"
   },
   {
+   "lecture": "L02",
+   "section": 6,
+   "reason": "the table's heading says Chromophils while its two figures add to 48, so the turn now quotes the heading and then computes the denominator from all pars distalis cells",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
    "lecture": "L03",
    "section": 4,
    "reason": "table is required and carries six columns, not three; the two students drop are named",
@@ -67,6 +74,13 @@
    "lecture": "M59",
    "section": 5,
    "reason": "the slide says more serious, not higher risk; the fetus makes no antibodies in the first sixteen weeks",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "M59",
+   "section": 6,
+   "reason": "the turn claimed deafness is the most common single defect; the slide ranks nothing, so the claim is removed",
    "added": "2026-12-30",
    "state": "text applied, take pending (audio untouched)"
   },
