@@ -3240,7 +3240,7 @@
    ]
   },
   "R37": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -3260,74 +3260,86 @@
     {
      "section": 1,
      "file": "R37-s01.mp3",
-     "sha": "dce903f520ea",
-     "durationSeconds": 84.9
+     "sha": "8df1587f2426",
+     "durationSeconds": 86.5,
+     "bytes": 346413
     },
     {
      "section": 2,
      "file": "R37-s02.mp3",
-     "sha": "7de04b02e190",
-     "durationSeconds": 161.4
+     "sha": "6b3b85ba0634",
+     "durationSeconds": 169.5,
+     "bytes": 678381
     },
     {
      "section": 3,
      "file": "R37-s03.mp3",
-     "sha": "e87aabe268ba",
-     "durationSeconds": 62.8
+     "sha": "55da935e3787",
+     "durationSeconds": 65.7,
+     "bytes": 263373
     },
     {
      "section": 4,
      "file": "R37-s04.mp3",
-     "sha": "5571297b1f44",
-     "durationSeconds": 99.0
+     "sha": "25bf43cfbf94",
+     "durationSeconds": 116.4,
+     "bytes": 466221
     },
     {
      "section": 5,
      "file": "R37-s05.mp3",
-     "sha": "8cf9bf33938c",
-     "durationSeconds": 68.2
+     "sha": "b765bb794a55",
+     "durationSeconds": 71.8,
+     "bytes": 287469
     },
     {
      "section": 6,
      "file": "R37-s06.mp3",
-     "sha": "eb1dfce354fd",
-     "durationSeconds": 142.8
+     "sha": "af5393eba6b2",
+     "durationSeconds": 157.3,
+     "bytes": 629709
     },
     {
      "section": 7,
      "file": "R37-s07.mp3",
-     "sha": "da8f871029c7",
-     "durationSeconds": 79.5
+     "sha": "22706c9ec99e",
+     "durationSeconds": 80.8,
+     "bytes": 323853
     },
     {
      "section": 8,
      "file": "R37-s08.mp3",
-     "sha": "92288be964bb",
-     "durationSeconds": 110.9
+     "sha": "9c90f01f792e",
+     "durationSeconds": 116.2,
+     "bytes": 465261
     },
     {
      "section": 9,
      "file": "R37-s09.mp3",
-     "sha": "3e72a80ac22a",
-     "durationSeconds": 106.5
+     "sha": "165e5d7537e8",
+     "durationSeconds": 113.0,
+     "bytes": 452301
     },
     {
      "section": 10,
      "file": "R37-s10.mp3",
-     "sha": "3da4c5ce4b53",
-     "durationSeconds": 108.4
+     "sha": "9640f95da03f",
+     "durationSeconds": 116.0,
+     "bytes": 464589
     },
     {
      "section": 11,
      "file": "R37-s11.mp3",
-     "sha": "4f34d21aa1bb",
-     "durationSeconds": 111.9
+     "sha": "e1e258c8d9c0",
+     "durationSeconds": 116.7,
+     "bytes": 467373
     },
     {
      "section": 12,
      "file": "R37-s12.mp3",
-     "sha": "4d37130f4b5c",
-     "durationSeconds": 94.6
+     "sha": "461a7f082cda",
+     "durationSeconds": 99.4,
+     "bytes": 397869
     }
    ]
   },
