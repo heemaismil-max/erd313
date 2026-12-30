@@ -3645,7 +3645,7 @@
    ]
   },
   "R43": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -3665,74 +3665,86 @@
     {
      "section": 1,
      "file": "R43-s01.mp3",
-     "sha": "b1674093ba74",
-     "durationSeconds": 92.6
+     "sha": "375818e6017d",
+     "durationSeconds": 113.3,
+     "bytes": 453549
     },
     {
      "section": 2,
      "file": "R43-s02.mp3",
-     "sha": "0ce1c464a26c",
-     "durationSeconds": 110.8
+     "sha": "20ec8e17151c",
+     "durationSeconds": 127.4,
+     "bytes": 510093
     },
     {
      "section": 3,
      "file": "R43-s03.mp3",
-     "sha": "9735d9c9fdbb",
-     "durationSeconds": 83.4
+     "sha": "83f8224ca9dc",
+     "durationSeconds": 87.6,
+     "bytes": 350733
     },
     {
      "section": 4,
      "file": "R43-s04.mp3",
-     "sha": "bc270556ad6a",
-     "durationSeconds": 89.6
+     "sha": "a192bc3c9f2c",
+     "durationSeconds": 114.9,
+     "bytes": 459981
     },
     {
      "section": 5,
      "file": "R43-s05.mp3",
-     "sha": "0bc1dcb1563c",
-     "durationSeconds": 80.9
+     "sha": "52d67a441bf9",
+     "durationSeconds": 91.8,
+     "bytes": 367629
     },
     {
      "section": 6,
      "file": "R43-s06.mp3",
-     "sha": "8d0e98f85431",
-     "durationSeconds": 88.6
+     "sha": "ad989cec9652",
+     "durationSeconds": 98.4,
+     "bytes": 394221
     },
     {
      "section": 7,
      "file": "R43-s07.mp3",
-     "sha": "0e0be9252144",
-     "durationSeconds": 113.9
+     "sha": "a6a4af3893f5",
+     "durationSeconds": 125.2,
+     "bytes": 501453
     },
     {
      "section": 8,
      "file": "R43-s08.mp3",
-     "sha": "b620350a19da",
-     "durationSeconds": 85.3
+     "sha": "0bf20431b27f",
+     "durationSeconds": 83.8,
+     "bytes": 335469
     },
     {
      "section": 9,
      "file": "R43-s09.mp3",
-     "sha": "6f10cd39f1e3",
-     "durationSeconds": 109.4
+     "sha": "a9807c3d2742",
+     "durationSeconds": 120.6,
+     "bytes": 482733
     },
     {
      "section": 10,
      "file": "R43-s10.mp3",
-     "sha": "3a4598b4d559",
-     "durationSeconds": 96.3
+     "sha": "9e3656af0dbb",
+     "durationSeconds": 103.6,
+     "bytes": 415053
     },
     {
      "section": 11,
      "file": "R43-s11.mp3",
-     "sha": "7884ba12e04d",
-     "durationSeconds": 71.6
+     "sha": "163ba6d1ed3f",
+     "durationSeconds": 67.8,
+     "bytes": 271533
     },
     {
      "section": 12,
      "file": "R43-s12.mp3",
-     "sha": "ed4055596908",
-     "durationSeconds": 43.2
+     "sha": "51f5f6293688",
+     "durationSeconds": 40.6,
+     "bytes": 162669
     }
    ]
   },
