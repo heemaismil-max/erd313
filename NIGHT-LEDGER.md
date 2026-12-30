@@ -733,3 +733,31 @@ Decision on 2026-12-29: R2's paraphrase set is left alone. Marking a different q
    bookkeeping (those need teaching written, not a rewrite).
 6. The 666 page-citation lines and 886 bookkeeping detail lines: apply as one mechanical class,
    normalising to the deck's own page and dropping the booklet number, per the parent's decision.
+
+### Patches received, not yet applied (eleven)
+- patch-keys-p48-p70-r34-r47-07cd5007.json (14)
+- patch-keys-L10-L29-d63589af.json — APPLIED (build 603, L10 821)
+- patch-keys-rr-zz-b1ee03bb.json (10)
+- patch-keys-L30-P07-47494d2b.json — APPLIED (build 603, P01 2553)
+- patch-oldlines-L17-L31-f56854d5.json (84)
+- patch-review-erd313-bd833f8c.json (73)
+- patch-keys-A01-B46-B50-E38-E39-I01-L01-L08-3d92a554.json (7)
+- patch-L05-L16-erd313-8e8dacd8.json (145, touches c and o: key group, apply last)
+- patch-erd313-group1-13567cac.json (190)
+- patch-explanations-M56-P05-fda6f1a9.json (124, key change + M58 2892 rebuilt options)
+- patch-erd313-a01-b46-b50-e38-e39-i01-l01-l04-ec8a1b84.json (167, two key changes)
+- patch-lane3-R54-Z65-Z66-719ef54d.json (88)
+- patch-erd313-R55-R68-7e38131c.json (93)
+
+### Open items handed over with patches (not to be touched until the parent decides)
+- needs-source-paper: E39 4343, 4344 (each three questions pasted into one prompt); M59 2517, M59 2900,
+  M60 2988, P01 2587, P02 3029, P03 3075, P05 2701, P05 2706.
+- needs-a-key / placement: R55 2502 (key Aldosterone to match 3338), R55 2871, 2869, 2870 (R54 material),
+  R55 2869/2870 move to R54; R67 material filed in R68 (four items, "not discussed in this lecture's handout").
+- placement list also: L06 902, L06 2575/2576/2577/3033, L07 MEN-2A case, L20 1796/4560, L22 2465,
+  L28 2708, L29 1356/2455, L30 2458, P69 4547, R37 2472, R40 2478/4348, R51 2847, R47 2819, L01 1951/2564/2565,
+  L03 1969, E39 2474/2475/3637.
+- key contradictions to settle: P06 4207 vs P07 1818 (paper first, else the lecture decides), P06 3943,
+  L20 1796 vs 4560, L10 1417 vs 821 (closed by build 603), L01 2377 vs 3078, L25 3843 (wrong key, auditor first).
+- deck-level slips: epididymis 6 m (R34 p3) vs 5 m (R36 p2); uterine tube 10 cm (R37 p4) vs 12 cm (R40 p10);
+  NPH and glargine durations disagree between P06 p6 table and p7 chart.
