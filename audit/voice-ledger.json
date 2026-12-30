@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:40:50+02:00",
+ "updated": "2026-12-30T16:56:19+02:00",
  "note": "L01 was wired by me from the parent's Gemini takes on 2026-12-29; every other lecture's audio is written by the recorder task agents with edge-tts (ar-SA-HamedNeural lecturer, ar-SA-ZariyahNeural student). Gemini replaces edge-tts lecture by lecture as the parent records. \"stale\" lists sections whose text changed after their take was made.",
  "lectures": {
   "A01": {
@@ -136,10 +136,10 @@
     {
      "section": 1,
      "file": "B46-s01.mp3",
-     "sha": "989f2c57bdff",
-     "durationSeconds": 170.0,
-     "bytes": 680589,
-     "textSha": "b8951606ab5a"
+     "sha": "ad84678a3538",
+     "durationSeconds": 171.3,
+     "bytes": 685773,
+     "textSha": "249244e498d6"
     },
     {
      "section": 2,
@@ -495,10 +495,10 @@
     {
      "section": 9,
      "file": "E39-s09.mp3",
-     "sha": "a2993d7a2f6c",
-     "durationSeconds": 93.9,
-     "bytes": 376173,
-     "textSha": "7c5665530ae2"
+     "sha": "d2566ed06043",
+     "durationSeconds": 91.9,
+     "bytes": 368013,
+     "textSha": "612c7f4ef570"
     },
     {
      "section": 10,
@@ -593,10 +593,10 @@
     {
      "section": 9,
      "file": "I01-s09.mp3",
-     "sha": "287f1a649b92",
-     "durationSeconds": 77.7,
-     "bytes": 311181,
-     "textSha": "2106ed7a7174"
+     "sha": "fbac13046a3b",
+     "durationSeconds": 78.0,
+     "bytes": 312333,
+     "textSha": "5da522c85c73"
     },
     {
      "section": 10,
@@ -791,10 +791,10 @@
     {
      "section": 3,
      "file": "L03-s03.mp3",
-     "sha": "647a324aec55",
-     "durationSeconds": 85.4,
-     "bytes": 342189,
-     "textSha": "7050fd4e52f6"
+     "sha": "73479f9f8d0e",
+     "durationSeconds": 101.5,
+     "bytes": 406413,
+     "textSha": "601743e09c5b"
     },
     {
      "section": 4,
@@ -823,10 +823,10 @@
     {
      "section": 7,
      "file": "L03-s07.mp3",
-     "sha": "ecf542333dd7",
-     "durationSeconds": 257.4,
-     "bytes": 1029933,
-     "textSha": "54b88b3ea57d"
+     "sha": "b41dee4a6ed6",
+     "durationSeconds": 296.3,
+     "bytes": 1185741,
+     "textSha": "5ea93ed20caa"
     }
    ]
   },
@@ -1145,18 +1145,18 @@
     {
      "section": 3,
      "file": "L07-s03.mp3",
-     "sha": "d7faacfa833b",
-     "durationSeconds": 65.8,
-     "bytes": 263661,
-     "textSha": "d7233fad5047"
+     "sha": "2b4b0af868d5",
+     "durationSeconds": 66.0,
+     "bytes": 264333,
+     "textSha": "9656061589f6"
     },
     {
      "section": 4,
      "file": "L07-s04.mp3",
-     "sha": "83c44620e32b",
-     "durationSeconds": 80.8,
-     "bytes": 323661,
-     "textSha": "d9340d9e7b13"
+     "sha": "8f0f785706df",
+     "durationSeconds": 81.0,
+     "bytes": 324429,
+     "textSha": "cb0cecf4088e"
     },
     {
      "section": 5,
@@ -1469,10 +1469,10 @@
     {
      "section": 2,
      "file": "L13-s02.mp3",
-     "sha": "3c489b8bd6e7",
-     "durationSeconds": 144.2,
-     "bytes": 577101,
-     "textSha": "6667986983b6"
+     "sha": "1a9435393776",
+     "durationSeconds": 146.1,
+     "bytes": 584781,
+     "textSha": "b6f3b5fbed10"
     },
     {
      "section": 3,
@@ -1501,18 +1501,18 @@
     {
      "section": 6,
      "file": "L13-s06.mp3",
-     "sha": "2c19d98bd776",
-     "durationSeconds": 132.2,
-     "bytes": 529389,
-     "textSha": "7afe2a880e5d"
+     "sha": "96387698e739",
+     "durationSeconds": 134.2,
+     "bytes": 537453,
+     "textSha": "0664124baf2b"
     },
     {
      "section": 7,
      "file": "L13-s07.mp3",
-     "sha": "d878774811a9",
-     "durationSeconds": 129.2,
-     "bytes": 517389,
-     "textSha": "b993e0480311"
+     "sha": "2b7f2aecc37a",
+     "durationSeconds": 129.6,
+     "bytes": 519021,
+     "textSha": "4364965a1420"
     },
     {
      "section": 8,
@@ -1525,10 +1525,10 @@
     {
      "section": 9,
      "file": "L13-s09.mp3",
-     "sha": "cd58297221cb",
-     "durationSeconds": 137.3,
-     "bytes": 549549,
-     "textSha": "4a6e8536d32c"
+     "sha": "10cbc571f9c8",
+     "durationSeconds": 138.5,
+     "bytes": 554349,
+     "textSha": "3afc9bc7a4cd"
     }
    ]
   },
@@ -1598,18 +1598,18 @@
     {
      "section": 2,
      "file": "L16-s02.mp3",
-     "sha": "fee40eb59efd",
-     "durationSeconds": 166.7,
-     "bytes": 667149,
-     "textSha": "cfb313025249"
+     "sha": "6b97febeb2b5",
+     "durationSeconds": 168.5,
+     "bytes": 674349,
+     "textSha": "3fa8995db5ff"
     },
     {
      "section": 3,
      "file": "L16-s03.mp3",
-     "sha": "18d2f7ef70bf",
-     "durationSeconds": 160.7,
-     "bytes": 643149,
-     "textSha": "2f19da54d741"
+     "sha": "6caeb64e2ba5",
+     "durationSeconds": 160.5,
+     "bytes": 642381,
+     "textSha": "12db37b25ed0"
     },
     {
      "section": 4,
@@ -1849,10 +1849,10 @@
     {
      "section": 2,
      "file": "L21-s02.mp3",
-     "sha": "63b8fd7cf843",
-     "durationSeconds": 108.8,
-     "bytes": 435693,
-     "textSha": "bd3ce7299dec"
+     "sha": "74f5d9bcd552",
+     "durationSeconds": 108.0,
+     "bytes": 432429,
+     "textSha": "267217599503"
     },
     {
      "section": 3,
@@ -1865,10 +1865,10 @@
     {
      "section": 4,
      "file": "L21-s04.mp3",
-     "sha": "57d3edfe2fbd",
-     "durationSeconds": 76.6,
-     "bytes": 307053,
-     "textSha": "2826469e598e"
+     "sha": "53cf5e489b67",
+     "durationSeconds": 78.7,
+     "bytes": 315309,
+     "textSha": "127972db022f"
     },
     {
      "section": 5,
@@ -1926,10 +1926,10 @@
     {
      "section": 3,
      "file": "L22-s03.mp3",
-     "sha": "70a7a1b31a6a",
-     "durationSeconds": 186.4,
-     "bytes": 746253,
-     "textSha": "cd64df97e2e0"
+     "sha": "586e342c3c67",
+     "durationSeconds": 188.3,
+     "bytes": 753549,
+     "textSha": "475e977b15fe"
     },
     {
      "section": 4,
@@ -2023,10 +2023,10 @@
     {
      "section": 7,
      "file": "L23-s07.mp3",
-     "sha": "d680331d54d5",
-     "durationSeconds": 115.9,
-     "bytes": 464013,
-     "textSha": "1fc4a4ba6fc8"
+     "sha": "5bc1589f6ad5",
+     "durationSeconds": 115.2,
+     "bytes": 461421,
+     "textSha": "b0e9765a80ce"
     },
     {
      "section": 8,
@@ -2039,10 +2039,10 @@
     {
      "section": 9,
      "file": "L23-s09.mp3",
-     "sha": "6125e085de1d",
-     "durationSeconds": 146.2,
-     "bytes": 585453,
-     "textSha": "c2a7f9d1d211"
+     "sha": "bfd31234cafd",
+     "durationSeconds": 145.4,
+     "bytes": 582189,
+     "textSha": "3a888f64e51b"
     },
     {
      "section": 10,
@@ -2416,10 +2416,10 @@
     {
      "section": 5,
      "file": "L30-s05.mp3",
-     "sha": "12f0227929de",
-     "durationSeconds": 116.6,
-     "bytes": 466701,
-     "textSha": "515ec1e1d274"
+     "sha": "8d334759c7ad",
+     "durationSeconds": 115.8,
+     "bytes": 463533,
+     "textSha": "547f95434250"
     },
     {
      "section": 6,
@@ -2639,10 +2639,10 @@
     {
      "section": 6,
      "file": "M56-s06.mp3",
-     "sha": "152d61c31f63",
-     "durationSeconds": 115.6,
-     "bytes": 462669,
-     "textSha": "22ba849030b2"
+     "sha": "635bda303a9d",
+     "durationSeconds": 113.0,
+     "bytes": 452301,
+     "textSha": "dc0dd4449283"
     },
     {
      "section": 7,
@@ -2711,10 +2711,10 @@
     {
      "section": 5,
      "file": "M57-s05.mp3",
-     "sha": "cac47b10c986",
-     "durationSeconds": 118.4,
-     "bytes": 474093,
-     "textSha": "4b46bda0f870"
+     "sha": "99ccbb035f0d",
+     "durationSeconds": 120.2,
+     "bytes": 481101,
+     "textSha": "95d4a7372abe"
     },
     {
      "section": 6,
@@ -2849,10 +2849,10 @@
     {
      "section": 2,
      "file": "M59-s02.mp3",
-     "sha": "cfbf97a76b00",
-     "durationSeconds": 129.0,
-     "bytes": 516621,
-     "textSha": "0608de5b671f"
+     "sha": "01ca71f5243f",
+     "durationSeconds": 135.0,
+     "bytes": 540333,
+     "textSha": "fa212e4532b2"
     },
     {
      "section": 3,
@@ -2865,10 +2865,10 @@
     {
      "section": 4,
      "file": "M59-s04.mp3",
-     "sha": "1a6267c6e328",
-     "durationSeconds": 138.1,
-     "bytes": 552813,
-     "textSha": "fd4120ccef23"
+     "sha": "0a9e0707a97c",
+     "durationSeconds": 136.6,
+     "bytes": 546861,
+     "textSha": "887f45d48f4a"
     },
     {
      "section": 5,
@@ -2889,18 +2889,18 @@
     {
      "section": 7,
      "file": "M59-s07.mp3",
-     "sha": "4065c4233222",
-     "durationSeconds": 152.6,
-     "bytes": 610701,
-     "textSha": "134b08cae6fe"
+     "sha": "4b618c32c586",
+     "durationSeconds": 152.0,
+     "bytes": 608589,
+     "textSha": "2401f090ecdd"
     },
     {
      "section": 8,
      "file": "M59-s08.mp3",
-     "sha": "ef4808d25121",
-     "durationSeconds": 133.2,
-     "bytes": 533229,
-     "textSha": "cc8bc7d80b9a"
+     "sha": "ba7efb621d7a",
+     "durationSeconds": 128.6,
+     "bytes": 514893,
+     "textSha": "f240f6bca211"
     },
     {
      "section": 9,
@@ -2913,10 +2913,10 @@
     {
      "section": 10,
      "file": "M59-s10.mp3",
-     "sha": "d96dd7e11dfb",
-     "durationSeconds": 145.2,
-     "bytes": 581229,
-     "textSha": "7d625d038576"
+     "sha": "f2f8e91eaa61",
+     "durationSeconds": 153.3,
+     "bytes": 613773,
+     "textSha": "737f29f4dd24"
     }
    ]
   },
@@ -2942,18 +2942,18 @@
     {
      "section": 2,
      "file": "M60-s02.mp3",
-     "sha": "5ba2a2e23668",
-     "durationSeconds": 173.6,
-     "bytes": 694893,
-     "textSha": "21fe9cbcc642"
+     "sha": "6f46b7aba045",
+     "durationSeconds": 173.4,
+     "bytes": 694221,
+     "textSha": "7284e35a5d18"
     },
     {
      "section": 3,
      "file": "M60-s03.mp3",
-     "sha": "ec451a2d91dc",
-     "durationSeconds": 163.1,
-     "bytes": 652749,
-     "textSha": "e85bae112ab8"
+     "sha": "6c42b30f11f3",
+     "durationSeconds": 163.0,
+     "bytes": 652653,
+     "textSha": "ff46f6805d73"
     },
     {
      "section": 4,
@@ -2990,10 +2990,10 @@
     {
      "section": 1,
      "file": "P01-s01.mp3",
-     "sha": "562bdfd5779f",
-     "durationSeconds": 183.9,
-     "bytes": 735981,
-     "textSha": "bd3f3a4cf8fa"
+     "sha": "aff38899ecfa",
+     "durationSeconds": 184.9,
+     "bytes": 740013,
+     "textSha": "bd722a204b8e"
     },
     {
      "section": 2,
@@ -3119,10 +3119,10 @@
     {
      "section": 7,
      "file": "P02-s07.mp3",
-     "sha": "6d288ade3832",
-     "durationSeconds": 111.2,
-     "bytes": 445389,
-     "textSha": "56d3d008118f"
+     "sha": "e8aba502971b",
+     "durationSeconds": 111.9,
+     "bytes": 447981,
+     "textSha": "63c4b3d42a64"
     },
     {
      "section": 8,
@@ -3285,10 +3285,10 @@
     {
      "section": 2,
      "file": "P04-s02.mp3",
-     "sha": "c56796a450b2",
-     "durationSeconds": 92.6,
-     "bytes": 370893,
-     "textSha": "c773d5b1d857"
+     "sha": "ed266ee96398",
+     "durationSeconds": 91.6,
+     "bytes": 367053,
+     "textSha": "92fc7c0c72a5"
     },
     {
      "section": 3,
@@ -3317,10 +3317,10 @@
     {
      "section": 6,
      "file": "P04-s06.mp3",
-     "sha": "3c861f57bc16",
-     "durationSeconds": 123.5,
-     "bytes": 494349,
-     "textSha": "69fb95bc5c2d"
+     "sha": "7811cd163294",
+     "durationSeconds": 122.8,
+     "bytes": 491661,
+     "textSha": "ebd70bbcc6ba"
     },
     {
      "section": 7,
@@ -3333,10 +3333,10 @@
     {
      "section": 8,
      "file": "P04-s08.mp3",
-     "sha": "456aedd03b0e",
-     "durationSeconds": 110.3,
-     "bytes": 441741,
-     "textSha": "71b42bd43dd1"
+     "sha": "0ee4bcce59e7",
+     "durationSeconds": 110.5,
+     "bytes": 442509,
+     "textSha": "dc94965a0ad5"
     },
     {
      "section": 9,
@@ -3400,10 +3400,10 @@
     {
      "section": 4,
      "file": "P05-s04.mp3",
-     "sha": "fe39c0a168ae",
-     "durationSeconds": 82.5,
-     "bytes": 330381,
-     "textSha": "79f6eefcd1d3"
+     "sha": "561b64b80218",
+     "durationSeconds": 81.2,
+     "bytes": 325101,
+     "textSha": "302621db5685"
     },
     {
      "section": 5,
@@ -3670,10 +3670,10 @@
     {
      "section": 14,
      "file": "P07-s14.mp3",
-     "sha": "d0d4cc8b7fcc",
-     "durationSeconds": 395.9,
-     "bytes": 1584141,
-     "textSha": "f2d7f098801e"
+     "sha": "6ede42f73703",
+     "durationSeconds": 389.6,
+     "bytes": 1558989,
+     "textSha": "ccfddbc9c18d"
     }
    ]
   },
@@ -3976,18 +3976,18 @@
     {
      "section": 11,
      "file": "P70-s11.mp3",
-     "sha": "011aa94983d8",
-     "durationSeconds": 44.1,
-     "bytes": 176973,
-     "textSha": "5891f91faa1a"
+     "sha": "4ea4d9cbd420",
+     "durationSeconds": 43.4,
+     "bytes": 174093,
+     "textSha": "61b7dc874058"
     },
     {
      "section": 12,
      "file": "P70-s12.mp3",
-     "sha": "f34c3ee95d34",
-     "durationSeconds": 60.0,
-     "bytes": 240621,
-     "textSha": "ca5b9d5e11e2"
+     "sha": "05b081913a82",
+     "durationSeconds": 59.9,
+     "bytes": 239949,
+     "textSha": "ad896b99969c"
     },
     {
      "section": 13,
@@ -4054,10 +4054,10 @@
     {
      "section": 5,
      "file": "R34-s05.mp3",
-     "sha": "f27488d7161e",
-     "durationSeconds": 108.0,
-     "bytes": 432333,
-     "textSha": "973381d57e0d"
+     "sha": "82c43fb6a686",
+     "durationSeconds": 108.3,
+     "bytes": 433581,
+     "textSha": "e24a71f5ad2f"
     },
     {
      "section": 6,
@@ -4228,10 +4228,10 @@
     {
      "section": 3,
      "file": "R36-s03.mp3",
-     "sha": "814ec9c53990",
-     "durationSeconds": 135.7,
-     "bytes": 543213,
-     "textSha": "a5cbb56cca5a"
+     "sha": "e2fc1ba1fb7d",
+     "durationSeconds": 133.2,
+     "bytes": 533229,
+     "textSha": "3e8cc2add2cb"
     },
     {
      "section": 4,
@@ -4260,18 +4260,18 @@
     {
      "section": 7,
      "file": "R36-s07.mp3",
-     "sha": "a7f33b36e459",
-     "durationSeconds": 128.0,
-     "bytes": 512301,
-     "textSha": "82d9b6a0dc72"
+     "sha": "896ed0e14e69",
+     "durationSeconds": 121.6,
+     "bytes": 487053,
+     "textSha": "913f9151b30f"
     },
     {
      "section": 8,
      "file": "R36-s08.mp3",
-     "sha": "25603ceb6997",
-     "durationSeconds": 116.7,
-     "bytes": 467181,
-     "textSha": "adefebcb7ce9"
+     "sha": "3b4b3c6f02fd",
+     "durationSeconds": 115.6,
+     "bytes": 462669,
+     "textSha": "e7efe2b82d0c"
     },
     {
      "section": 9,
@@ -4567,10 +4567,10 @@
     {
      "section": 4,
      "file": "R41-s04.mp3",
-     "sha": "fb5146d23d38",
-     "durationSeconds": 103.4,
-     "bytes": 414189,
-     "textSha": "1f4be599a84a"
+     "sha": "71152abb81ee",
+     "durationSeconds": 103.6,
+     "bytes": 415053,
+     "textSha": "32a8184293d9"
     },
     {
      "section": 5,
@@ -4583,10 +4583,10 @@
     {
      "section": 6,
      "file": "R41-s06.mp3",
-     "sha": "974966ab3c89",
-     "durationSeconds": 79.0,
-     "bytes": 316653,
-     "textSha": "540dc730bc01"
+     "sha": "fffd01973574",
+     "durationSeconds": 77.1,
+     "bytes": 308973,
+     "textSha": "91cf2b5edeb0"
     },
     {
      "section": 7,
@@ -4607,10 +4607,10 @@
     {
      "section": 9,
      "file": "R41-s09.mp3",
-     "sha": "155669b168cc",
-     "durationSeconds": 77.2,
-     "bytes": 309261,
-     "textSha": "2891723de27d"
+     "sha": "991698d86060",
+     "durationSeconds": 76.5,
+     "bytes": 306381,
+     "textSha": "e8f7a2f90298"
     },
     {
      "section": 10,
@@ -4697,10 +4697,10 @@
     {
      "section": 8,
      "file": "R42-s08.mp3",
-     "sha": "154a009b8cbe",
-     "durationSeconds": 88.6,
-     "bytes": 354669,
-     "textSha": "40144f1ebb83"
+     "sha": "31e26a6af0c9",
+     "durationSeconds": 89.6,
+     "bytes": 358893,
+     "textSha": "997572a04562"
     },
     {
      "section": 9,
@@ -4805,10 +4805,10 @@
     {
      "section": 9,
      "file": "R43-s09.mp3",
-     "sha": "072a120ec5ec",
-     "durationSeconds": 125.2,
-     "bytes": 501453,
-     "textSha": "edb0a651b469"
+     "sha": "d4f4a69107f1",
+     "durationSeconds": 119.8,
+     "bytes": 479469,
+     "textSha": "e4e80ecf230c"
     },
     {
      "section": 10,
@@ -4959,10 +4959,10 @@
     {
      "section": 6,
      "file": "R45-s06.mp3",
-     "sha": "fed9d5ec9588",
-     "durationSeconds": 119.0,
-     "bytes": 476493,
-     "textSha": "f687e4eac138"
+     "sha": "d8e30f88c4b3",
+     "durationSeconds": 119.8,
+     "bytes": 479469,
+     "textSha": "0a5a86bae347"
     },
     {
      "section": 7,
@@ -4991,10 +4991,10 @@
     {
      "section": 10,
      "file": "R45-s10.mp3",
-     "sha": "5b0d137568f9",
-     "durationSeconds": 127.8,
-     "bytes": 511629,
-     "textSha": "2ced98467be0"
+     "sha": "368db036e5e1",
+     "durationSeconds": 127.6,
+     "bytes": 510861,
+     "textSha": "f0354f63c2c6"
     },
     {
      "section": 11,
@@ -5134,10 +5134,10 @@
     {
      "section": 2,
      "file": "R48-s02.mp3",
-     "sha": "5f801804b3a9",
-     "durationSeconds": 67.2,
-     "bytes": 269421,
-     "textSha": "706ab42c46aa"
+     "sha": "a836ac4779a8",
+     "durationSeconds": 67.8,
+     "bytes": 271629,
+     "textSha": "5b690ee24545"
     },
     {
      "section": 3,
@@ -5214,18 +5214,18 @@
     {
      "section": 12,
      "file": "R48-s12.mp3",
-     "sha": "1dcea3f0b0d1",
-     "durationSeconds": 59.4,
-     "bytes": 238029,
-     "textSha": "93133072e878"
+     "sha": "8db8e84d2a21",
+     "durationSeconds": 59.3,
+     "bytes": 237741,
+     "textSha": "9121b698d7b8"
     },
     {
      "section": 13,
      "file": "R48-s13.mp3",
-     "sha": "e6d2a8007a1c",
-     "durationSeconds": 92.8,
-     "bytes": 371661,
-     "textSha": "e9c71ead900b"
+     "sha": "d00b83799627",
+     "durationSeconds": 95.4,
+     "bytes": 381933,
+     "textSha": "73c03a3cdb55"
     },
     {
      "section": 14,
@@ -5370,10 +5370,10 @@
     {
      "section": 4,
      "file": "R52-s04.mp3",
-     "sha": "2db446ab88cd",
-     "durationSeconds": 123.2,
-     "bytes": 493389,
-     "textSha": "a7e322e64092"
+     "sha": "6b14313c4eb0",
+     "durationSeconds": 122.4,
+     "bytes": 490029,
+     "textSha": "288224f0f302"
     },
     {
      "section": 5,
@@ -5394,18 +5394,18 @@
     {
      "section": 7,
      "file": "R52-s07.mp3",
-     "sha": "00b8f2613635",
+     "sha": "c90ea025cf27",
      "durationSeconds": 89.8,
-     "bytes": 359661,
-     "textSha": "e637c0755ebc"
+     "bytes": 359469,
+     "textSha": "7a4eb4d8eb40"
     },
     {
      "section": 8,
      "file": "R52-s08.mp3",
-     "sha": "d25ecddcfcdc",
-     "durationSeconds": 93.9,
-     "bytes": 376173,
-     "textSha": "c3448bd59722"
+     "sha": "6841d9e9389a",
+     "durationSeconds": 92.5,
+     "bytes": 370509,
+     "textSha": "71dd6c00bfa9"
     },
     {
      "section": 9,
@@ -5550,18 +5550,18 @@
     {
      "section": 3,
      "file": "R54-s03.mp3",
-     "sha": "b9862e8182ce",
-     "durationSeconds": 88.7,
-     "bytes": 355149,
-     "textSha": "7f262b092a8e"
+     "sha": "106e06c0bb23",
+     "durationSeconds": 86.8,
+     "bytes": 347853,
+     "textSha": "4010f71e8d76"
     },
     {
      "section": 4,
      "file": "R54-s04.mp3",
-     "sha": "050a450781e0",
-     "durationSeconds": 73.4,
-     "bytes": 293901,
-     "textSha": "a3320e58fbdb"
+     "sha": "55fe2c0f65c7",
+     "durationSeconds": 72.8,
+     "bytes": 291501,
+     "textSha": "ab8d159b28e7"
     },
     {
      "section": 5,
@@ -5747,10 +5747,10 @@
     {
      "section": 13,
      "file": "R55-s13.mp3",
-     "sha": "981ee207e519",
-     "durationSeconds": 94.2,
-     "bytes": 377133,
-     "textSha": "a271d4ad79df"
+     "sha": "891ad1460a39",
+     "durationSeconds": 93.8,
+     "bytes": 375789,
+     "textSha": "1920519a0130"
     }
    ]
   },
@@ -5932,10 +5932,10 @@
     {
      "section": 3,
      "file": "R61-s03.mp3",
-     "sha": "0b1fce1c448c",
-     "durationSeconds": 131.2,
-     "bytes": 525069,
-     "textSha": "bdb44abe78e2"
+     "sha": "7f7fc8af48a8",
+     "durationSeconds": 133.3,
+     "bytes": 533613,
+     "textSha": "85603fc12323"
     },
     {
      "section": 4,
@@ -5972,10 +5972,10 @@
     {
      "section": 8,
      "file": "R61-s08.mp3",
-     "sha": "befbc5b3eaa8",
-     "durationSeconds": 93.3,
-     "bytes": 373773,
-     "textSha": "f2a0b70f7e02"
+     "sha": "493c761f9a08",
+     "durationSeconds": 91.6,
+     "bytes": 366669,
+     "textSha": "0924aacb359e"
     },
     {
      "section": 9,
@@ -6224,10 +6224,10 @@
     {
      "section": 8,
      "file": "R63-s08.mp3",
-     "sha": "ff7f8b2e466b",
-     "durationSeconds": 57.4,
-     "bytes": 229869,
-     "textSha": "9d171c65f290"
+     "sha": "5cdc122d97bb",
+     "durationSeconds": 57.1,
+     "bytes": 228909,
+     "textSha": "ed0bcbd64542"
     },
     {
      "section": 9,
@@ -6248,10 +6248,10 @@
     {
      "section": 11,
      "file": "R63-s11.mp3",
-     "sha": "652b60152085",
-     "durationSeconds": 70.0,
-     "bytes": 280653,
-     "textSha": "0394cfb62119"
+     "sha": "180e94030e49",
+     "durationSeconds": 70.4,
+     "bytes": 282093,
+     "textSha": "eea2493ba411"
     },
     {
      "section": 12,
@@ -6506,10 +6506,10 @@
     {
      "section": 8,
      "file": "Z65-s08.mp3",
-     "sha": "1efb58a44730",
-     "durationSeconds": 147.5,
-     "bytes": 590349,
-     "textSha": "dcb898496062"
+     "sha": "0c21b80f8a4a",
+     "durationSeconds": 147.9,
+     "bytes": 592173,
+     "textSha": "81eeb88dbf57"
     },
     {
      "section": 9,
@@ -6564,10 +6564,10 @@
     {
      "section": 4,
      "file": "Z66-s04.mp3",
-     "sha": "1839703900ff",
-     "durationSeconds": 127.8,
-     "bytes": 511821,
-     "textSha": "bc4aa5993c28"
+     "sha": "5066f3e5a686",
+     "durationSeconds": 129.2,
+     "bytes": 517101,
+     "textSha": "a4e520bd8d31"
     },
     {
      "section": 5,
