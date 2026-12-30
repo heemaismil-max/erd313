@@ -1188,7 +1188,7 @@
    ]
   },
   "L23": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -1213,104 +1213,121 @@
     {
      "section": 1,
      "file": "L23-s01.mp3",
-     "sha": "a8f83858ae3e",
-     "durationSeconds": 120.0
+     "sha": "dd828c2e3cdb",
+     "durationSeconds": 118.6,
+     "bytes": 474669
     },
     {
      "section": 2,
      "file": "L23-s02.mp3",
-     "sha": "8c1379126926",
-     "durationSeconds": 114.0
+     "sha": "87e3e7b6b0ea",
+     "durationSeconds": 115.0,
+     "bytes": 460461
     },
     {
      "section": 3,
      "file": "L23-s03.mp3",
-     "sha": "a9a7d5946fba",
-     "durationSeconds": 124.5
+     "sha": "b2332e211798",
+     "durationSeconds": 125.6,
+     "bytes": 502701
     },
     {
      "section": 4,
      "file": "L23-s04.mp3",
-     "sha": "6d6614c494af",
-     "durationSeconds": 114.7
+     "sha": "b9eb420c6732",
+     "durationSeconds": 113.0,
+     "bytes": 452493
     },
     {
      "section": 5,
      "file": "L23-s05.mp3",
-     "sha": "5237fe0793f5",
-     "durationSeconds": 100.0
+     "sha": "07ff076a75c1",
+     "durationSeconds": 102.8,
+     "bytes": 411693
     },
     {
      "section": 6,
      "file": "L23-s06.mp3",
-     "sha": "2fdb36c5a4c3",
-     "durationSeconds": 81.2
+     "sha": "b0c6c8e0567d",
+     "durationSeconds": 80.8,
+     "bytes": 323853
     },
     {
      "section": 7,
      "file": "L23-s07.mp3",
-     "sha": "cbc81b025456",
-     "durationSeconds": 114.1
+     "sha": "d680331d54d5",
+     "durationSeconds": 115.9,
+     "bytes": 464013
     },
     {
      "section": 8,
      "file": "L23-s08.mp3",
-     "sha": "923cbc96ef6f",
-     "durationSeconds": 110.9
+     "sha": "f53758946f7d",
+     "durationSeconds": 114.1,
+     "bytes": 456813
     },
     {
      "section": 9,
      "file": "L23-s09.mp3",
-     "sha": "23e300c702a0",
-     "durationSeconds": 139.8
+     "sha": "6125e085de1d",
+     "durationSeconds": 146.2,
+     "bytes": 585453
     },
     {
      "section": 10,
      "file": "L23-s10.mp3",
-     "sha": "0efae32e77b9",
-     "durationSeconds": 106.5
+     "sha": "0856d679c626",
+     "durationSeconds": 101.2,
+     "bytes": 405261
     },
     {
      "section": 11,
      "file": "L23-s11.mp3",
-     "sha": "a4613df7ba76",
-     "durationSeconds": 111.8
+     "sha": "99009c7603d0",
+     "durationSeconds": 116.0,
+     "bytes": 464301
     },
     {
      "section": 12,
      "file": "L23-s12.mp3",
-     "sha": "c4190fd3a089",
-     "durationSeconds": 133.5
+     "sha": "e4dfb6c9677b",
+     "durationSeconds": 142.9,
+     "bytes": 572013
     },
     {
      "section": 13,
      "file": "L23-s13.mp3",
-     "sha": "f5e6ae9db79d",
-     "durationSeconds": 123.6
+     "sha": "59bdf8be8d28",
+     "durationSeconds": 123.9,
+     "bytes": 495981
     },
     {
      "section": 14,
      "file": "L23-s14.mp3",
-     "sha": "87812832dde8",
-     "durationSeconds": 92.7
+     "sha": "599cadbc712f",
+     "durationSeconds": 95.1,
+     "bytes": 380781
     },
     {
      "section": 15,
      "file": "L23-s15.mp3",
-     "sha": "678ec75777cb",
-     "durationSeconds": 139.4
+     "sha": "604fe7e18fb9",
+     "durationSeconds": 149.2,
+     "bytes": 597453
     },
     {
      "section": 16,
      "file": "L23-s16.mp3",
-     "sha": "eb01249e1ca4",
-     "durationSeconds": 166.2
+     "sha": "e606d34eabcc",
+     "durationSeconds": 168.0,
+     "bytes": 672333
     },
     {
      "section": 17,
      "file": "L23-s17.mp3",
-     "sha": "1a772bd608d3",
-     "durationSeconds": 100.5
+     "sha": "91926f2ebf3c",
+     "durationSeconds": 101.7,
+     "bytes": 407181
     }
    ]
   },
