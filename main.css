@@ -66,3 +66,5 @@ html[data-theme=dark],body[data-theme=dark],
 .ex-read{min-height:44px}
 .ex-page{min-width:44px;min-height:44px}
 .ex-play-all{min-height:44px}
+.ex-turn-body p{direction:rtl;text-align:right}
+.ex-turn-body li,.ex-turn-body ul,.ex-turn-body ol{direction:rtl;text-align:right}
