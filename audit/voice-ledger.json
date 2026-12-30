@@ -4963,7 +4963,7 @@
    ]
   },
   "Z66": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -4981,62 +4981,72 @@
     {
      "section": 1,
      "file": "Z66-s01.mp3",
-     "sha": "a04be5ad907c",
-     "durationSeconds": 124.1
+     "sha": "b48525aace00",
+     "durationSeconds": 124.5,
+     "bytes": 498381
     },
     {
      "section": 2,
      "file": "Z66-s02.mp3",
-     "sha": "f9f1056066d4",
-     "durationSeconds": 108.6
+     "sha": "6bbd45549896",
+     "durationSeconds": 105.3,
+     "bytes": 421773
     },
     {
      "section": 3,
      "file": "Z66-s03.mp3",
-     "sha": "c05694b40381",
-     "durationSeconds": 123.2
+     "sha": "e995216f2914",
+     "durationSeconds": 123.6,
+     "bytes": 494829
     },
     {
      "section": 4,
      "file": "Z66-s04.mp3",
-     "sha": "2906f1c5b5e9",
-     "durationSeconds": 124.3
+     "sha": "1839703900ff",
+     "durationSeconds": 127.8,
+     "bytes": 511821
     },
     {
      "section": 5,
      "file": "Z66-s05.mp3",
-     "sha": "e38079ed5ea7",
-     "durationSeconds": 110.4
+     "sha": "31a5c7af3c39",
+     "durationSeconds": 110.6,
+     "bytes": 442701
     },
     {
      "section": 6,
      "file": "Z66-s06.mp3",
-     "sha": "2cfd29da8055",
-     "durationSeconds": 141.3
+     "sha": "cae0e132ad3d",
+     "durationSeconds": 139.2,
+     "bytes": 557421
     },
     {
      "section": 7,
      "file": "Z66-s07.mp3",
-     "sha": "99cf13f9d1dd",
-     "durationSeconds": 236.9
+     "sha": "41fd1cbc7164",
+     "durationSeconds": 244.1,
+     "bytes": 976749
     },
     {
      "section": 8,
      "file": "Z66-s08.mp3",
-     "sha": "61d17c4815a3",
-     "durationSeconds": 121.3
+     "sha": "aa5eb25f3c27",
+     "durationSeconds": 126.6,
+     "bytes": 506733
     },
     {
      "section": 9,
      "file": "Z66-s09.mp3",
-     "sha": "0836e9b8a5b3",
-     "durationSeconds": 146.9
+     "sha": "31ce433c8ef4",
+     "durationSeconds": 145.6,
+     "bytes": 583053
     },
     {
      "section": 10,
      "file": "Z66-s10.mp3",
-     "sha": "8ec7030bb596",
-     "durationSeconds": 114.8
+     "sha": "5a1befcec780",
+     "durationSeconds": 122.8,
+     "bytes": 491661
     }
    ]
   },
