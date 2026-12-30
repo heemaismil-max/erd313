@@ -4583,7 +4583,7 @@
    ]
   },
   "R61": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -4601,62 +4601,72 @@
     {
      "section": 1,
      "file": "R61-s01.mp3",
-     "sha": "2d9fc6647f9d",
-     "durationSeconds": 122.2
+     "sha": "cd01023515ef",
+     "durationSeconds": 132.0,
+     "bytes": 528621
     },
     {
      "section": 2,
      "file": "R61-s02.mp3",
-     "sha": "57f08adec144",
-     "durationSeconds": 97.3
+     "sha": "2b41f59f63bb",
+     "durationSeconds": 104.2,
+     "bytes": 417261
     },
     {
      "section": 3,
      "file": "R61-s03.mp3",
-     "sha": "75168a585dd2",
-     "durationSeconds": 123.4
+     "sha": "0b1fce1c448c",
+     "durationSeconds": 131.2,
+     "bytes": 525069
     },
     {
      "section": 4,
      "file": "R61-s04.mp3",
-     "sha": "4dd89fffda79",
-     "durationSeconds": 99.6
+     "sha": "354c0c0dbeb9",
+     "durationSeconds": 107.3,
+     "bytes": 429741
     },
     {
      "section": 5,
      "file": "R61-s05.mp3",
-     "sha": "a6009b8df847",
-     "durationSeconds": 92.7
+     "sha": "7a730bb0aa51",
+     "durationSeconds": 99.9,
+     "bytes": 400173
     },
     {
      "section": 6,
      "file": "R61-s06.mp3",
-     "sha": "ef6927d4d2cd",
-     "durationSeconds": 99.0
+     "sha": "cb838456c7dc",
+     "durationSeconds": 104.9,
+     "bytes": 419949
     },
     {
      "section": 7,
      "file": "R61-s07.mp3",
-     "sha": "395ef1e233d5",
-     "durationSeconds": 115.7
+     "sha": "0e662c9f0cae",
+     "durationSeconds": 120.8,
+     "bytes": 483501
     },
     {
      "section": 8,
      "file": "R61-s08.mp3",
-     "sha": "45e85270124b",
-     "durationSeconds": 85.0
+     "sha": "befbc5b3eaa8",
+     "durationSeconds": 93.3,
+     "bytes": 373773
     },
     {
      "section": 9,
      "file": "R61-s09.mp3",
-     "sha": "f56039b631ee",
-     "durationSeconds": 45.5
+     "sha": "fed1c55b41a6",
+     "durationSeconds": 46.8,
+     "bytes": 187533
     },
     {
      "section": 10,
      "file": "R61-s10.mp3",
-     "sha": "fff29e8860d6",
-     "durationSeconds": 55.8
+     "sha": "aaf8760433e9",
+     "durationSeconds": 58.3,
+     "bytes": 233613
     }
    ]
   },
