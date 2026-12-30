@@ -4883,7 +4883,7 @@
    ]
   },
   "Z65": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -4900,56 +4900,65 @@
     {
      "section": 1,
      "file": "Z65-s01.mp3",
-     "sha": "d2d8267213fd",
-     "durationSeconds": 143.2
+     "sha": "5806a706136c",
+     "durationSeconds": 142.8,
+     "bytes": 571821
     },
     {
      "section": 2,
      "file": "Z65-s02.mp3",
-     "sha": "ace43210fcd5",
-     "durationSeconds": 153.6
+     "sha": "0ceeb5a421eb",
+     "durationSeconds": 155.9,
+     "bytes": 624141
     },
     {
      "section": 3,
      "file": "Z65-s03.mp3",
-     "sha": "4ce402ccb68a",
-     "durationSeconds": 144.3
+     "sha": "04a78bdb048c",
+     "durationSeconds": 154.6,
+     "bytes": 618861
     },
     {
      "section": 4,
      "file": "Z65-s04.mp3",
-     "sha": "58f731938c92",
-     "durationSeconds": 137.9
+     "sha": "24519bd846a1",
+     "durationSeconds": 142.2,
+     "bytes": 569133
     },
     {
      "section": 5,
      "file": "Z65-s05.mp3",
-     "sha": "35e6c3e1ec13",
-     "durationSeconds": 119.3
+     "sha": "a34ac8577ccf",
+     "durationSeconds": 130.0,
+     "bytes": 520269
     },
     {
      "section": 6,
      "file": "Z65-s06.mp3",
-     "sha": "ed51f4b82aca",
-     "durationSeconds": 135.6
+     "sha": "1f2bee8c48ce",
+     "durationSeconds": 141.7,
+     "bytes": 567309
     },
     {
      "section": 7,
      "file": "Z65-s07.mp3",
-     "sha": "86c1269a450c",
-     "durationSeconds": 131.7
+     "sha": "2890fccdf924",
+     "durationSeconds": 135.0,
+     "bytes": 540429
     },
     {
      "section": 8,
      "file": "Z65-s08.mp3",
-     "sha": "a2bc38af1fa4",
-     "durationSeconds": 143.6
+     "sha": "1efb58a44730",
+     "durationSeconds": 147.5,
+     "bytes": 590349
     },
     {
      "section": 9,
      "file": "Z65-s09.mp3",
-     "sha": "a67ce89f3063",
-     "durationSeconds": 117.2
+     "sha": "5adcfe5f00f6",
+     "durationSeconds": 128.9,
+     "bytes": 516141
     }
    ]
   },
