@@ -59,3 +59,42 @@ function __erdKeepBar(host, url) {
     checkCache(20);
   });
 }
+
+/* build 559: the markdown renderer marks paragraphs, list items and headings
+   dir="auto", and "auto" picks the first strong character, so a line that opens
+   with a Latin term and continues in Arabic computes ltr and reads backwards.
+   Resolve every dir="auto" element by content instead: Arabic letters present
+   means rtl, otherwise ltr (the English-only turns stay ltr). */
+(function () {
+  var AR = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
+  function resolve(el) {
+    if (!el || el.nodeType !== 1 || !el.hasAttribute) return;
+    if (el.getAttribute("dir") !== "auto") return;
+    el.setAttribute("dir", AR.test(el.textContent || "") ? "rtl" : "ltr");
+  }
+  function scan(root) {
+    if (!root || root.nodeType !== 1) return;
+    resolve(root);
+    if (!root.querySelectorAll) return;
+    var list = root.querySelectorAll('[dir="auto"]');
+    for (var i = 0; i < list.length; i++) resolve(list[i]);
+  }
+  function start() {
+    if (!document.body) return;
+    scan(document.body);
+    new MutationObserver(function (muts) {
+      for (var i = 0; i < muts.length; i++) {
+        var m = muts[i];
+        if (m.type === "attributes") resolve(m.target);
+        else for (var j = 0; j < m.addedNodes.length; j++) scan(m.addedNodes[j]);
+      }
+    }).observe(document.body, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["dir"]
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
+})();
