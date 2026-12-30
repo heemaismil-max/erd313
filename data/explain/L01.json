@@ -738,11 +738,11 @@
     "question": "Which of the following glands is classified strictly as a mixed gland having both endocrine and other functions?",
     "options": [
      "Thyroid gland",
-     "Pancreas",
      "Pituitary gland",
+     "Pancreas",
      "Suprarenal gland"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "The pancreas, testes, and ovaries are mixed glands with both endocrine and other physiological functions, whereas thyroid, pituitary, and suprarenal are primary endocrine glands.",
     "page": 1
    },
@@ -761,24 +761,24 @@
    {
     "question": "What is the embryonic origin of the neurohypophysis?",
     "options": [
+     "Infundibulum from the diencephalon",
      "Rathke's pouch",
      "Roof of the oral cavity",
-     "Infundibulum from the diencephalon",
      "Basisphenoid mesenchyme"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "The neurohypophysis forms from the infundibulum, which is a downward growth from the diencephalon, whereas the adenohypophysis derives from Rathke's pouch.",
     "page": 4
    },
    {
     "question": "Which specific mechanism does the hypothalamus use to regulate hormone release from the anterior pituitary?",
     "options": [
-     "Hypophysial portal system",
      "Direct axonal transport through magnocellular neurons",
      "Direct diffusion via the cerebrospinal fluid",
+     "Hypophysial portal system",
      "Sympathetic nerve trunk stimulation"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "The vascular route using the hypophysial portal system controls the anterior pituitary, while direct neural projection handles the posterior lobe.",
     "page": 3
    },
@@ -797,12 +797,12 @@
    {
     "question": "A congenital anomaly where Rathke's pouch fails to properly separate from the roof of the oral cavity results in which condition?",
     "options": [
-     "Craniopharyngioma",
      "Pharyngeal pituitary",
+     "Craniopharyngioma",
      "Hereditary dwarfism",
      "Complete pituitary agenesis"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Pharyngeal pituitary occurs specifically due to the failure of Rathke's pouch to separate from the roof of the mouth.",
     "page": 5
    },
@@ -811,10 +811,10 @@
     "options": [
      "Pars nervosa",
      "Infundibular stalk",
-     "Pars distalis",
-     "Supraoptic nucleus"
+     "Supraoptic nucleus",
+     "Pars distalis"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "The adenohypophysis includes the pars distalis, pars intermedia, and pars tuberalis. Pars nervosa and the infundibular stalk belong to the neurohypophysis.",
     "page": 2
    },
@@ -822,11 +822,11 @@
     "question": "What is the direct consequence of complete absence of the pituitary gland during development?",
     "options": [
      "Isolated growth hormone deficiency",
-     "Incompatible with life with mal-developed adrenals, thyroid, and gonads",
      "Pharyngeal displacement of endocrine tissue",
-     "Bitemporal hemianopia"
+     "Bitemporal hemianopia",
+     "Incompatible with life with mal-developed adrenals, thyroid, and gonads"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "Complete absence of the pituitary gland is incompatible with life and results in poorly developed target endocrine organs like the adrenals, thyroid, and gonads.",
     "page": 5
    },
@@ -835,10 +835,10 @@
     "options": [
      "Internal jugular vein",
      "Superior sagittal sinus",
-     "Cavernous sinuses",
-     "Basilar artery"
+     "Basilar artery",
+     "Cavernous sinuses"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "Venous drainage from the hypophysis goes directly into the cavernous sinuses.",
     "page": 3
    }

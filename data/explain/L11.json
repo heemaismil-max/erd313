@@ -910,24 +910,24 @@
    {
     "question": "A researcher is analyzing the ultrastructure of a thyrocyte. Which of the following features is most indicative of active thyroid hormone synthesis?",
     "options": [
-     "Abundant rough endoplasmic reticulum and apical microvilli",
      "Sparse smooth endoplasmic reticulum and dense lipid droplets",
      "Large intracellular glycogen stores and few mitochondria",
-     "A prominent keratinized cell membrane layer"
+     "A prominent keratinized cell membrane layer",
+     "Abundant rough endoplasmic reticulum and apical microvilli"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": "Thyrocytes are active protein-synthesizing cells characterized by an abundant rough endoplasmic reticulum, well-developed Golgi bodies, and apical microvilli.",
     "page": 3
    },
    {
     "question": "During a histological examination of the thyroid gland, a cell is identified located between the follicular cells and the basement membrane, without reaching the lumen. What is its likely secretion?",
     "options": [
-     "Thyroglobulin",
      "Calcitonin",
+     "Thyroglobulin",
      "Parathyroid hormone",
      "Thyroxine (T4)"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Parafollicular (C) cells lie between follicular cells and the basement membrane, do not reach the lumen, and secrete calcitonin.",
     "page": 4
    },
@@ -935,11 +935,11 @@
     "question": "What is the functional role of the colloid found within the thyroid follicles?",
     "options": [
      "To provide lubrication for glandular movement",
-     "To store protein precursors extracellularly as thyroglobulin",
      "To act as a physical cushion against blood vessel expansion",
-     "To supply direct lymphatic drainage to the lobes"
+     "To supply direct lymphatic drainage to the lobes",
+     "To store protein precursors extracellularly as thyroglobulin"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "The thyroid follicles hold an acidophilic colloid whose major constituent is thyroglobulin, serving as an extracellular storage form for hormone precursors.",
     "page": 2
    },
@@ -958,12 +958,12 @@
    {
     "question": "Which of the following cell types is the predominant cell population in the parathyroid glands?",
     "options": [
-     "Parafollicular cells",
      "Chief cells",
+     "Parafollicular cells",
      "Oxyphil cells",
      "Thyrocytes"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Chief cells (or principal cells) are the predominant cell population in the parathyroid glands.",
     "page": 6
    },
@@ -971,11 +971,11 @@
     "question": "What is the developmental origin of the cells responsible for calcitonin production in the thyroid area?",
     "options": [
      "Endoderm lining",
-     "Mesoderm",
      "Neural crest",
+     "Mesoderm",
      "Surface ectoderm"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Parafollicular cells are derived from the neural crest.",
     "page": 4
    },
@@ -995,11 +995,11 @@
     "question": "How are the chief cells of the parathyroid gland typically arranged microscopically?",
     "options": [
      "In spherical follicles surrounding a fluid lumen",
-     "In cords separated by fenestrated capillaries",
      "As isolated single cells scattered in loose connective tissue",
-     "In long branching ducts leading to the exterior"
+     "In long branching ducts leading to the exterior",
+     "In cords separated by fenestrated capillaries"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "Chief cells are small polygonal cells arranged into cords separated by fenestrated capillaries.",
     "page": 6
    },
@@ -1007,23 +1007,23 @@
     "question": "Which histological feature clearly differentiates follicular cells from parafollicular cells?",
     "options": [
      "Follicular cells never have basophilic cytoplasm",
-     "Parafollicular cells reach the follicular lumen",
      "Follicular cells reach the lumen and have basophilic cytoplasm",
+     "Parafollicular cells reach the follicular lumen",
      "Parafollicular cells are smaller than follicular cells"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Follicular cells reach the lumen and have basophilic cytoplasm, whereas parafollicular cells do not reach the lumen and are larger with lightly stained cytoplasm.",
     "page": 5
    },
    {
     "question": "What happens to the architectural shape of thyrocytes when the thyroid gland becomes highly active?",
     "options": [
-     "They change from squamous or cuboidal to low columnar",
      "They transform into oxyphil cells",
      "They lose their microvilli completely",
+     "They change from squamous or cuboidal to low columnar",
      "They detach and enter the follicular lumen"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Thyrocytes change their shape from squamous to low columnar depending on how active the gland is.",
     "page": 3
    }

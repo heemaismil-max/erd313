@@ -1117,12 +1117,12 @@
    {
     "question": "A patient with small-cell lung carcinoma presents with oliguria, concentrated urine, and severe hyponatremia. What is the underlying hormonal derangement?",
     "options": [
-     "Deficient secretion of antidiuretic hormone",
      "Excessive release of antidiuretic hormone",
+     "Deficient secretion of antidiuretic hormone",
      "Renal unresponsiveness to normal vasopressin levels",
      "Complete destruction of the anterior pituitary gland"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Small-cell lung carcinoma can cause SIADH through paraneoplastic secretion, resulting in excessive ADH release, water retention, oliguria, and hyponatremia.",
     "page": 2
    },
@@ -1130,23 +1130,23 @@
     "question": "Which of the following medications is specifically noted in the lecture as a trigger for vasopressin release leading to SIADH?",
     "options": [
      "Furosemide",
-     "Carbamazepine",
      "Desmopressin",
+     "Carbamazepine",
      "Hydrochlorothiazide"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Carbamazepine and SSRIs are explicitly listed as drugs that lead to increased vasopressin release and subsequent SIADH.",
     "page": 2
    },
    {
     "question": "A 10-year-old child presents with hypopituitarism and a suprasellar tumor containing thick brownish-yellow machinery oil-like fluid and prominent calcifications. What is the most likely diagnosis?",
     "options": [
-     "Papillary craniopharyngioma",
      "Adamantinomatous craniopharyngioma",
+     "Papillary craniopharyngioma",
      "Pituitary adenoma",
      "Small-cell lung carcinoma"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Adamantinomatous craniopharyngioma is common in children, cystic with machinery-oil fluid, calcified, and is the most common cause of childhood hypopituitarism.",
     "page": 3
    },
@@ -1154,23 +1154,23 @@
     "question": "During microscopy of a pediatric suprasellar brain tumor, a pathologist observes nests of keratinizing stratified squamous epithelium with basal palisading and loose stellate cells. What tumor is this?",
     "options": [
      "Papillary craniopharyngioma",
-     "Adamantinomatous craniopharyngioma",
      "Pituitary carcinoma",
-     "Adamantinoma of the jaw"
+     "Adamantinoma of the jaw",
+     "Adamantinomatous craniopharyngioma"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "These are the classic microscopic features of adamantinomatous craniopharyngioma, resembling adamantinoma of the jaw.",
     "page": 3
    },
    {
     "question": "A 70-year-old patient is diagnosed with a solid suprasellar tumor lacking calcifications. Biopsy reveals fibrovascular cores lined by stratified squamous epithelium. What is the diagnosis?",
     "options": [
-     "Adamantinomatous craniopharyngioma",
      "Papillary craniopharyngioma",
+     "Adamantinomatous craniopharyngioma",
      "Central diabetes insipidus",
      "Pituitary adenoma"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Papillary craniopharyngioma is more common in adults, solid, lacks calcification, and displays papillary structures with fibrovascular cores lined by stratified squamous epithelium.",
     "page": 4
    },
@@ -1178,23 +1178,23 @@
     "question": "A patient with a craniopharyngioma develops double vision and an inability to laterally gaze with one eye due to nerve compression within the cavernous sinus. Which nerve is involved?",
     "options": [
      "Optic nerve (CN II)",
-     "Oculomotor nerve (CN III)",
      "Abducens nerve (CN VI)",
+     "Oculomotor nerve (CN III)",
      "Trigeminal nerve (CN V)"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Craniopharyngioma pressure in the cavernous sinus leads to cranial nerve six abnormalities, resulting in abducens nerve palsy.",
     "page": 5
    },
    {
     "question": "What is the primary embryonic remnant source from which craniopharyngiomas develop?",
     "options": [
-     "Rathke pouch",
      "Neuroectoderm",
      "Neural crest",
-     "Endoderm of the foregut"
+     "Endoderm of the foregut",
+     "Rathke pouch"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": "Craniopharyngiomas are benign tumors derived from Rathke pouch remnants of oral ectoderm.",
     "page": 3
    },
@@ -1214,11 +1214,11 @@
     "question": "Which clinical manifestation is directly caused by a craniopharyngioma compressing the hypothalamus?",
     "options": [
      "Abducens nerve palsy",
-     "Hypothalamic syndrome",
      "Visual field defects",
-     "Hyponatremia"
+     "Hyponatremia",
+     "Hypothalamic syndrome"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "Pressure on the hypothalamus by the tumor directly leads to hypothalamic syndrome.",
     "page": 5
    }
