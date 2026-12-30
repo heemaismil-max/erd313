@@ -2318,7 +2318,7 @@
    ]
   },
   "P04": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -2336,62 +2336,72 @@
     {
      "section": 1,
      "file": "P04-s01.mp3",
-     "sha": "dc92cef52b5f",
-     "durationSeconds": 123.3
+     "sha": "3e59579c3f3f",
+     "durationSeconds": 134.1,
+     "bytes": 536781
     },
     {
      "section": 2,
      "file": "P04-s02.mp3",
-     "sha": "4406d2a0ce0d",
-     "durationSeconds": 91.2
+     "sha": "c56796a450b2",
+     "durationSeconds": 92.6,
+     "bytes": 370893
     },
     {
      "section": 3,
      "file": "P04-s03.mp3",
-     "sha": "fceda78e5ca1",
-     "durationSeconds": 98.4
+     "sha": "b4996f3bf1c8",
+     "durationSeconds": 100.2,
+     "bytes": 401421
     },
     {
      "section": 4,
      "file": "P04-s04.mp3",
-     "sha": "86e166e2c001",
-     "durationSeconds": 115.9
+     "sha": "c9e08345b828",
+     "durationSeconds": 126.5,
+     "bytes": 506349
     },
     {
      "section": 5,
      "file": "P04-s05.mp3",
-     "sha": "d0d0462997cf",
-     "durationSeconds": 66.9
+     "sha": "3a2fceb1f391",
+     "durationSeconds": 72.8,
+     "bytes": 291501
     },
     {
      "section": 6,
      "file": "P04-s06.mp3",
-     "sha": "e638ff1ae242",
-     "durationSeconds": 120.4
+     "sha": "3c861f57bc16",
+     "durationSeconds": 123.5,
+     "bytes": 494349
     },
     {
      "section": 7,
      "file": "P04-s07.mp3",
-     "sha": "7dc7fe57073a",
-     "durationSeconds": 72.1
+     "sha": "bd58cb94df7d",
+     "durationSeconds": 74.4,
+     "bytes": 298029
     },
     {
      "section": 8,
      "file": "P04-s08.mp3",
-     "sha": "55ce066141b7",
-     "durationSeconds": 109.4
+     "sha": "456aedd03b0e",
+     "durationSeconds": 110.3,
+     "bytes": 441741
     },
     {
      "section": 9,
      "file": "P04-s09.mp3",
-     "sha": "2f1d639130c1",
-     "durationSeconds": 85.1
+     "sha": "a04e3bb57aa2",
+     "durationSeconds": 92.5,
+     "bytes": 370509
     },
     {
      "section": 10,
      "file": "P04-s10.mp3",
-     "sha": "310d2015f891",
-     "durationSeconds": 109.8
+     "sha": "6b56ed2e2dfc",
+     "durationSeconds": 113.6,
+     "bytes": 454701
     }
    ]
   },
