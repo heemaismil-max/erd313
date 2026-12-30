@@ -3819,7 +3819,7 @@
    ]
   },
   "R45": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -3839,74 +3839,86 @@
     {
      "section": 1,
      "file": "R45-s01.mp3",
-     "sha": "bc6bcd1c34dc",
-     "durationSeconds": 117.3
+     "sha": "36e8011b30ca",
+     "durationSeconds": 120.7,
+     "bytes": 483213
     },
     {
      "section": 2,
      "file": "R45-s02.mp3",
-     "sha": "c4684435d580",
-     "durationSeconds": 134.7
+     "sha": "61224d60e69f",
+     "durationSeconds": 130.5,
+     "bytes": 522573
     },
     {
      "section": 3,
      "file": "R45-s03.mp3",
-     "sha": "a35e777a4d4b",
-     "durationSeconds": 128.1
+     "sha": "03606d78b97e",
+     "durationSeconds": 142.1,
+     "bytes": 568941
     },
     {
      "section": 4,
      "file": "R45-s04.mp3",
-     "sha": "e92ed5ab2572",
-     "durationSeconds": 122.8
+     "sha": "49e789b69e94",
+     "durationSeconds": 126.5,
+     "bytes": 506349
     },
     {
      "section": 5,
      "file": "R45-s05.mp3",
-     "sha": "3d612a5fdcd3",
-     "durationSeconds": 110.7
+     "sha": "18959ba98b5f",
+     "durationSeconds": 116.1,
+     "bytes": 464973
     },
     {
      "section": 6,
      "file": "R45-s06.mp3",
-     "sha": "e1a1ef5ecc6f",
-     "durationSeconds": 118.0
+     "sha": "fed9d5ec9588",
+     "durationSeconds": 119.0,
+     "bytes": 476493
     },
     {
      "section": 7,
      "file": "R45-s07.mp3",
-     "sha": "e9d2c448b863",
-     "durationSeconds": 104.5
+     "sha": "9f3aec6cdc53",
+     "durationSeconds": 111.7,
+     "bytes": 447213
     },
     {
      "section": 8,
      "file": "R45-s08.mp3",
-     "sha": "e0959a9fe91d",
-     "durationSeconds": 118.5
+     "sha": "c351d1b3ad3c",
+     "durationSeconds": 114.9,
+     "bytes": 460173
     },
     {
      "section": 9,
      "file": "R45-s09.mp3",
-     "sha": "42a12737f4ad",
-     "durationSeconds": 108.6
+     "sha": "68c5c7c6f839",
+     "durationSeconds": 117.5,
+     "bytes": 470349
     },
     {
      "section": 10,
      "file": "R45-s10.mp3",
-     "sha": "6c3b437666f3",
-     "durationSeconds": 125.2
+     "sha": "5b0d137568f9",
+     "durationSeconds": 127.8,
+     "bytes": 511629
     },
     {
      "section": 11,
      "file": "R45-s11.mp3",
-     "sha": "b972eb6a3401",
-     "durationSeconds": 109.8
+     "sha": "81dd8b3f8fd9",
+     "durationSeconds": 114.0,
+     "bytes": 456333
     },
     {
      "section": 12,
      "file": "R45-s12.mp3",
-     "sha": "3c6cdce3323d",
-     "durationSeconds": 108.8
+     "sha": "37d406488022",
+     "durationSeconds": 109.5,
+     "bytes": 438573
     }
    ]
   },
