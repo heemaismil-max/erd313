@@ -4475,7 +4475,7 @@
    ]
   },
   "R55": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -4496,80 +4496,93 @@
     {
      "section": 1,
      "file": "R55-s01.mp3",
-     "sha": "3de7007273c6",
-     "durationSeconds": 128.4
+     "sha": "65ee727950d3",
+     "durationSeconds": 140.8,
+     "bytes": 563661
     },
     {
      "section": 2,
      "file": "R55-s02.mp3",
-     "sha": "b4f3c28bd19b",
-     "durationSeconds": 120.3
+     "sha": "1fd952e0c7fd",
+     "durationSeconds": 124.4,
+     "bytes": 497901
     },
     {
      "section": 3,
      "file": "R55-s03.mp3",
-     "sha": "aceeb7327bc0",
-     "durationSeconds": 120.1
+     "sha": "d802d0ee8f82",
+     "durationSeconds": 128.7,
+     "bytes": 515181
     },
     {
      "section": 4,
      "file": "R55-s04.mp3",
-     "sha": "60db2417eb0a",
-     "durationSeconds": 110.1
+     "sha": "91cb058add71",
+     "durationSeconds": 122.9,
+     "bytes": 492141
     },
     {
      "section": 5,
      "file": "R55-s05.mp3",
-     "sha": "710062e09a2f",
-     "durationSeconds": 89.4
+     "sha": "8828c893e470",
+     "durationSeconds": 92.2,
+     "bytes": 369069
     },
     {
      "section": 6,
      "file": "R55-s06.mp3",
-     "sha": "239b93aeea16",
-     "durationSeconds": 134.7
+     "sha": "f504caef45c7",
+     "durationSeconds": 140.0,
+     "bytes": 560589
     },
     {
      "section": 7,
      "file": "R55-s07.mp3",
-     "sha": "eb1d0550da8f",
-     "durationSeconds": 95.5
+     "sha": "b794725c8d86",
+     "durationSeconds": 98.8,
+     "bytes": 395661
     },
     {
      "section": 8,
      "file": "R55-s08.mp3",
-     "sha": "ccb06cc1a8f6",
-     "durationSeconds": 85.6
+     "sha": "ebdb7f410eb7",
+     "durationSeconds": 85.3,
+     "bytes": 341709
     },
     {
      "section": 9,
      "file": "R55-s09.mp3",
-     "sha": "a0d7767a769d",
-     "durationSeconds": 107.2
+     "sha": "84f03901f0cf",
+     "durationSeconds": 112.4,
+     "bytes": 449901
     },
     {
      "section": 10,
      "file": "R55-s10.mp3",
-     "sha": "afea9e0a1d4b",
-     "durationSeconds": 66.1
+     "sha": "5e97c11c838a",
+     "durationSeconds": 64.2,
+     "bytes": 257421
     },
     {
      "section": 11,
      "file": "R55-s11.mp3",
-     "sha": "8ceb4e80e730",
-     "durationSeconds": 88.5
+     "sha": "ee01171d1ced",
+     "durationSeconds": 98.0,
+     "bytes": 392589
     },
     {
      "section": 12,
      "file": "R55-s12.mp3",
-     "sha": "2bcc43db7958",
-     "durationSeconds": 106.1
+     "sha": "3860ce715574",
+     "durationSeconds": 115.7,
+     "bytes": 463341
     },
     {
      "section": 13,
      "file": "R55-s13.mp3",
-     "sha": "c7f43d6b6f8c",
-     "durationSeconds": 89.9
+     "sha": "981ee207e519",
+     "durationSeconds": 94.2,
+     "bytes": 377133
     }
    ]
   },
