@@ -36,6 +36,13 @@
    "state": "text applied, take pending (audio untouched)"
   },
   {
+   "lecture": "L03",
+   "section": 5,
+   "reason": "the turn now says cAMP is broken down by phosphodiesterase and that PKA acts by phosphorylating downstream proteins, the last two lines of p9",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
    "lecture": "L04",
    "section": 7,
    "reason": "steroid receptors wait in the cytoplasm, thyroid receptors are already in the nucleus; L03 is not a contradiction",
@@ -88,6 +95,20 @@
    "lecture": "P06",
    "section": 4,
    "reason": "insulin is anabolic for glucose, lipid and amino acid alike",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "P48",
+   "section": 6,
+   "reason": "the fused token فعّorally was one word on screen; it now reads فعّال عن طريق الفم",
+   "added": "2026-12-30",
+   "state": "text applied, take pending (audio untouched)"
+  },
+  {
+   "lecture": "P48",
+   "section": 7,
+   "reason": "the same fused token in the oxandrolone line",
    "added": "2026-12-30",
    "state": "text applied, take pending (audio untouched)"
   },
