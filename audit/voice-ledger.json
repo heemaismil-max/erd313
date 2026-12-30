@@ -3061,7 +3061,7 @@
    ]
   },
   "R35": {
-   "voice": "edge-tts",
+   "voice": "gemini",
    "sections": [
     1,
     2,
@@ -3082,80 +3082,93 @@
     {
      "section": 1,
      "file": "R35-s01.mp3",
-     "sha": "abd38292a829",
-     "durationSeconds": 97.8
+     "sha": "822def67b6fd",
+     "durationSeconds": 94.5,
+     "bytes": 378381
     },
     {
      "section": 2,
      "file": "R35-s02.mp3",
-     "sha": "714399fe591d",
-     "durationSeconds": 105.8
+     "sha": "61eed5840ed3",
+     "durationSeconds": 105.4,
+     "bytes": 421869
     },
     {
      "section": 3,
      "file": "R35-s03.mp3",
-     "sha": "ab8f1a41def2",
-     "durationSeconds": 119.7
+     "sha": "ae89ea0b9e85",
+     "durationSeconds": 126.1,
+     "bytes": 504909
     },
     {
      "section": 4,
      "file": "R35-s04.mp3",
-     "sha": "1a784777a709",
-     "durationSeconds": 116.8
+     "sha": "7fa5ecb5ff3b",
+     "durationSeconds": 112.6,
+     "bytes": 450861
     },
     {
      "section": 5,
      "file": "R35-s05.mp3",
-     "sha": "4fb03632e592",
-     "durationSeconds": 139.9
+     "sha": "6eac6a89aac5",
+     "durationSeconds": 141.0,
+     "bytes": 564333
     },
     {
      "section": 6,
      "file": "R35-s06.mp3",
-     "sha": "7ddd5242ea79",
-     "durationSeconds": 113.3
+     "sha": "5a45d5bf830f",
+     "durationSeconds": 108.7,
+     "bytes": 435213
     },
     {
      "section": 7,
      "file": "R35-s07.mp3",
-     "sha": "469967999e10",
-     "durationSeconds": 118.8
+     "sha": "bb366821c754",
+     "durationSeconds": 113.8,
+     "bytes": 455853
     },
     {
      "section": 8,
      "file": "R35-s08.mp3",
-     "sha": "48dbe4a9d93d",
-     "durationSeconds": 115.8
+     "sha": "c994b70f2a56",
+     "durationSeconds": 115.6,
+     "bytes": 462669
     },
     {
      "section": 9,
      "file": "R35-s09.mp3",
-     "sha": "efe6de11b48b",
-     "durationSeconds": 109.8
+     "sha": "bd46da3eda9f",
+     "durationSeconds": 109.7,
+     "bytes": 439149
     },
     {
      "section": 10,
      "file": "R35-s10.mp3",
-     "sha": "e6941e6b8048",
-     "durationSeconds": 103.1
+     "sha": "1cf6e882f298",
+     "durationSeconds": 97.5,
+     "bytes": 390381
     },
     {
      "section": 11,
      "file": "R35-s11.mp3",
-     "sha": "35c18ab6c876",
-     "durationSeconds": 88.2
+     "sha": "8f5e7d9497c4",
+     "durationSeconds": 88.1,
+     "bytes": 352749
     },
     {
      "section": 12,
      "file": "R35-s12.mp3",
-     "sha": "5cde8acf7fda",
-     "durationSeconds": 13.9
+     "sha": "9d6dd7252605",
+     "durationSeconds": 11.8,
+     "bytes": 47853
     },
     {
      "section": 13,
      "file": "R35-s13.mp3",
-     "sha": "fe64519d20dc",
-     "durationSeconds": 151.9
+     "sha": "e537eeea9b63",
+     "durationSeconds": 158.5,
+     "bytes": 634413
     }
    ]
   },
