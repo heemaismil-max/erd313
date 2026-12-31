@@ -219,4 +219,10 @@ def counts(bank):
         key = normalize_prompt(q.get("prompt"))
         if key:
             unique.add(key)
-    return {"entries": total, "unique": len(unique), "repeats": total - len(unique)}
+    # The home headline reads these four straight off coverage.json, so they are computed here,
+    # from the same bank, rather than stored as numbers in the bundle: a build-time figure drifts
+    # with every data-only deploy, and a wrong figure in the largest type is worse than none.
+    mcq = sum(1 for _, q in questions(bank) if q.get("o"))
+    held = sum(1 for _, q in questions(bank) if q.get("incomplete"))
+    return {"entries": total, "unique": len(unique), "repeats": total - len(unique),
+            "mcq": mcq, "written": total - mcq, "incomplete": held, "gradable": total - held}
