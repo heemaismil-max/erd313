@@ -116,3 +116,26 @@ html[data-theme=dark],body[data-theme=dark],
 @media (max-width: 480px) {
   body:has(.lec-head) .backbar { display: none; }
 }
+
+/* build 639: on a phone the lecture-level actions stop standing between the tabs and the content.
+   The search field, quick exam, listen and the focus clock are still there - one control in the
+   header line shows and hides them (phone-more.js) - and the filter chips stay, because they change
+   what the student is looking at. Nothing is deleted and nothing is moved. */
+@media (max-width: 480px) {
+  body:has(.lec-head):not(.lec-more-open) .lec-tools,
+  body:has(.lec-head):not(.lec-more-open) .row-btns,
+  body:has(.lec-head):not(.lec-more-open) .studytimer-inline { display: none; }
+  body.lec-more-open .lec-tools,
+  body.lec-more-open .row-btns,
+  body.lec-more-open .studytimer-inline { display: flex; }
+  .lec-head { padding-right: 76px; }
+  .lec-more-btn {
+    position: fixed; top: 8px; right: 8px; z-index: 60;
+    display: flex; align-items: center; gap: 4px;
+    height: 34px; padding: 0 10px; border-radius: 999px;
+    border: 1px solid rgba(255,255,255,.18);
+    background: rgba(23,19,15,.92); color: inherit;
+    font: inherit; font-size: 12px; line-height: 1;
+  }
+  .lec-more-btn span[aria-hidden] { font-size: 16px; line-height: 1; }
+}

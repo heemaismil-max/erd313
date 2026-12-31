@@ -24,7 +24,7 @@ NOT_FOUND = os.path.join(ROOT, "404.html")
 BASE = "/erd313"
 
 # Files the app reads at runtime that no import statement names.
-DATA = ["./data/index.csv", "./data/slimtext.csv", "./data/coverage.json"]
+DATA = ["./data/index.csv", "./data/slimtext.csv", "./data/coverage.json", "./phone-more.js"]
 IMPORT_RE = re.compile(r'(?:from|import)\s*\(?\s*"\./([A-Za-z0-9._-]+\.js)"')
 
 
