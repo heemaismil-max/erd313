@@ -430,3 +430,12 @@ body.lec-more-hide #lec-more-btn{opacity:0;pointer-events:none;transform:transla
   .tabs-row .textsize { order: 1; margin-inline-start: auto }
 }
 button.slide-img{min-height:230px;aspect-ratio:4/3}
+
+/* build 694: annotate mode covered the slide bar, so Back and Next were drawn but dead (the ink
+   canvas sat over them; pointer-events and a raised layer both did nothing because the canvas is
+   sized to the image, which spans them). The overlay now carries its own previous and next, which
+   press the same controls underneath, so the marks on this slide are kept and the next one opens
+   in the same mode. */
+.ink-nav{display:flex;align-items:center;gap:6px;margin-inline-start:auto}
+.ink-navbtn{min-width:44px;min-height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:#ffffff14;color:#eef2f0;font-size:1.05rem;line-height:1;cursor:pointer}
+.ink-navbtn:active{opacity:.8}
