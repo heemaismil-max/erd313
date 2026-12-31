@@ -16,7 +16,7 @@ function CoverageLine({ label, have, total, missing, note }) {
       " ",
       `${have} of ${total} (${pct}%)`,
       missing > 0 && ` \xB7 ${missing} missing`,
-      note && (0, jsx.jsx)("span", { className: "cov-note", children: note }),
+      note && (0, jsx.jsx)("span", { className: "cov-note", children: ` \xB7 ${note}` }),
     ],
   });
 }
@@ -63,7 +63,7 @@ function Coverage() {
         children: [
           `${entries} questions in all`,
           c.unique ? ` (${c.unique} unique; ${c.repeats} repeated prompts, kept in every place they appeared)` : "",
-          `: ${mcq} multiple choice + ${written} written.`,
+          ` \xB7 ${c.gradable || entries} in practice: ${mcq} multiple choice + ${written} written.`,
         ],
       }),
       (0, jsx.jsx)(CoverageLine, {
@@ -71,7 +71,7 @@ function Coverage() {
         have: t.withExplanation || 0,
         total: entries,
         missing: (t.mcqWithoutExplanation || 0) + (t.writtenWithoutExplanation || 0),
-        note: ` \xB7 ${t.mcqWithoutExplanation || 0} multiple choice, ${t.writtenWithoutExplanation || 0} written`,
+        note: `${t.mcqWithoutExplanation || 0} multiple choice, ${t.writtenWithoutExplanation || 0} written`,
       }),
       (0, jsx.jsx)(CoverageLine, {
         label: "Arabic:",
