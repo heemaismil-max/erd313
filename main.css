@@ -408,3 +408,24 @@ body.lec-more-hide #lec-more-btn{opacity:0;pointer-events:none;transform:transla
    stay disabled until the card has been opened once, and the front says how to open it. */
 .card-marks .markbtn[disabled]{opacity:.42;cursor:default}
 .card .card-hint{margin-top:8px}
+/* build 694: at phone widths the fixed "المزيد · more" pill sat on top of the lecture title - at 320
+     the h1 ran to x290 while the pill started at x198, so elementFromPoint at the title's right edge
+     returned the pill and part of every lecture title was unreadable. The pill keeps its 44 px
+     target and drops its label up to 520 px, and the header reserves the room either way. */
+@media (max-width: 520px) {
+  #lec-more-btn .lec-more-label { display: none }
+  #lec-more-btn { min-width: 44px; padding: 6px 10px }
+  body:has(#lec-more-btn) .lec-head { padding-right: 58px }
+}
+@media (min-width: 521px) {
+  body:has(#lec-more-btn) .lec-head { padding-right: 128px }
+}
+/* The Aa text-size button sat on the right end of the tab row: at 320 it covered the row's last
+     44 px, and at 460 the row's own 389 px of tabs were clipped inside 368. The row wraps at phone
+     widths, so the tabs get the full width and scroll on their own, with a fade showing there is
+     more to the right. */
+@media (max-width: 520px) {
+  .tabs-row { flex-wrap: wrap; row-gap: 6px }
+  .tabs-row .tabs { flex: 1 1 100%; order: 2; max-width: 100%; -webkit-mask-image: linear-gradient(to right, #000 88%, transparent) ; mask-image: linear-gradient(to right, #000 88%, transparent) }
+  .tabs-row .textsize { order: 1; margin-inline-start: auto }
+}
