@@ -277,3 +277,8 @@ section:has(> .plan-table){overflow-x:auto;overscroll-behavior-x:contain}
 /* the sticky bar must reserve the space it covers, or it eats the last option */
 .quiz{padding-bottom:64px}
 html{scroll-padding-bottom:72px}
+
+/* build 686: the certificate card is white in every theme, so its ink has to be dark in every
+   theme - in dark mode the name and the rule under it were drawn near-white on white. */
+.certificate{color:#1c1a19}
+.certificate .cert-kicker,.certificate .cert-date{color:#6b6459}
