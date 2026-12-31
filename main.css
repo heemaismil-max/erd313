@@ -102,3 +102,10 @@ html[data-theme=dark],body[data-theme=dark],
   .chips.q-filter { padding: 2px 10px; }
   .chip { height: 32px; }
 }
+
+/* build 637: the compact action row clipped its own labels - "Quick exam" showed as "am · 10 questions
+   from thi" because the text was centred and cut at both ends. The two buttons now take two lines and
+   the full label, which costs 14 px and keeps the words readable. */
+@media (max-width: 480px) {
+  .row-btns .file-button { white-space: normal; height: auto; min-height: 34px; padding: 4px 8px; line-height: 1.15; text-align: center; }
+}
