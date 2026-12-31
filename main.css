@@ -256,3 +256,12 @@ html{font-size:100%}
 section:has(> .plan-table){overflow-x:auto;overscroll-behavior-x:contain}
 .plan-table{max-width:100%}
 .plan-table th,.plan-table td{overflow-wrap:anywhere}
+
+/* build 671: the two directions, two properties - and they are not interchangeable.
+   A long Latin word inside a Latin paragraph must break rather than escape its box, so those
+   containers get overflow-wrap:anywhere. A Latin term inside an Arabic sentence must stay whole,
+   because a term broken across two lines is a term the student has to reassemble - so Arabic
+   containers get word-break:keep-all and overflow-wrap:normal, which stops the break instead of
+   allowing it. Using one declaration for both would fix one case and break the other. */
+.stem,.opts,.q-source,.details,.why p,.lec-title,.opt,.ex-text{overflow-wrap:anywhere}
+.ar,.ex-ar,[dir=rtl] .q-source{word-break:keep-all;overflow-wrap:normal}
