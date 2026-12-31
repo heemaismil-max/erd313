@@ -78,10 +78,15 @@ html[data-theme=dark],body[data-theme=dark],
 @media (max-width: 480px) {
   .backbar { min-height: 0; height: auto; margin: 0; padding: 2px 8px; }
   .backbar .backbtn { height: 32px; padding: 0 8px; font-size: 13px; }
-  .lec-head { display: flex; align-items: center; gap: 8px; flex-wrap: nowrap; padding: 2px 10px 6px; min-height: 0; }
-  .lec-head .back { flex: 0 0 auto; height: 30px; padding: 0 6px; font-size: 12px; }
-  .lec-title { flex: 1 1 auto; min-width: 0; margin: 0; font-size: 15px; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .lec-meta { display: none; }
+  /* build 658: this collapse was written for a lecture title and applied to every header that borrows
+     the class - the exam review, the custom exam, this week, the print and offline screens. On the
+     review it clipped "Review" to "R", hid the score line and left the share button at zero width,
+     on a page that then talks about "the percentage above". Only the header with a back control,
+     which is the lecture header, collapses now. */
+  .lec-head:has(.back) { display: flex; align-items: center; gap: 8px; flex-wrap: nowrap; padding: 2px 10px 6px; min-height: 0; }
+  .lec-head:has(.back) .back { flex: 0 0 auto; height: 30px; padding: 0 6px; font-size: 12px; }
+  .lec-head:has(.back) .lec-title { flex: 1 1 auto; min-width: 0; margin: 0; font-size: 15px; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .lec-head:has(.back) .lec-meta { display: none; }
   section:has(.tracks) { display: none; }
   /* the clock said nothing about itself: it now reads as a focus timer at a glance */
   .studytimer-inline .studytimer-chip::after { content: " focus"; font-size: 11px; letter-spacing: .02em; opacity: .8; }
@@ -98,7 +103,10 @@ html[data-theme=dark],body[data-theme=dark],
   .lec-tools { padding: 4px 10px 0; }
   .lec-tools .input { height: 38px; font-size: 14px; }
   .row-btns { display: flex; flex-wrap: nowrap; gap: 6px; padding: 4px 10px; }
-  .row-btns .file-button { flex: 1 1 0; min-width: 0; height: 34px; padding: 0 8px; font-size: 12px; line-height: 1.1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* build 658: the front page's own row - Search everything, Custom exam, My progress, Certificates,
+     Account - clipped its labels at the default font with no zoom at all: "Search everythin".
+     They take two lines now rather than cutting their words. */
+  .row-btns .file-button { flex: 1 1 46%; min-width: 0; height: auto; min-height: 34px; padding: 4px 8px; font-size: 12px; line-height: 1.2; white-space: normal; overflow: visible; text-overflow: clip; text-align: center; }
   .chips.q-filter { padding: 2px 10px; }
   .chip { height: 32px; }
 }
@@ -130,11 +138,15 @@ html[data-theme=dark],body[data-theme=dark],
   body.lec-more-open .studytimer-inline { display: flex; }
   .lec-head { padding-right: 76px; }
   .lec-more-btn {
-    position: fixed; top: 8px; right: 8px; z-index: 60;
+    /* build 658: the background was hardcoded near-black while the label took the theme ink, so in
+       light mode the control measured 1.35 to 1 and was effectively invisible. It also sat at the
+       same z-index as the update bar and covered "Not now". Both themed now, and below the bar. */
+    position: fixed; top: 8px; right: 8px; z-index: 55;
     display: flex; align-items: center; gap: 4px;
     height: 34px; padding: 0 10px; border-radius: 999px;
-    border: 1px solid rgba(255,255,255,.18);
-    background: rgba(23,19,15,.92); color: inherit;
+    border: 1px solid var(--ds-hairline);
+    color: var(--ds-ink);
+    background: var(--ds-white); color: inherit;
     font: inherit; font-size: 12px; line-height: 1;
   }
   .lec-more-btn span[aria-hidden] { font-size: 16px; line-height: 1; }
