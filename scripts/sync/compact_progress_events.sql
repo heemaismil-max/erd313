@@ -149,6 +149,9 @@ set search_path = public, pg_temp
 as $$
 declare v_n bigint;
 begin
+  -- Same ordering rule as push_events: a restored row gets a fresh received_at, so it
+  -- must be taken under the same per-account lock or it can land below a cursor.
+  perform pg_advisory_xact_lock(hashtextextended(p_user::text, 0));
   with back as (
     insert into public.progress_events (user_id, event_id, kind, item_key, value, client_at, device, received_at)
     select user_id, event_id, kind, item_key, value, client_at, device, clock_timestamp()

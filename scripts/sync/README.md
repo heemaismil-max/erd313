@@ -40,6 +40,17 @@ be undone; lengthening it keeps more of each student's history in the database.
 Compaction itself runs daily at 03:25 UTC (`erd313-compact-progress-events`). Stop it
 with `select cron.unschedule('erd313-compact-progress-events');`.
 
+## The cursor order fix
+
+`push_events.sql` is the deployed `push_events`, and it holds a per-account lock while
+it inserts. Without it a push that started early and committed late left a row below a
+cursor another device had already been handed, and that device never pulled it. See
+`cursor-order.md` for the design, the alternatives and what it means for a device on
+an old client (nothing: the fix is entirely server-side).
+
+`test_cursor_order.mjs` runs the same scenario against the old body and the new one and
+asserts the old one loses the row and the new one does not.
+
 ## Running it
 
     python3 -c "import subprocess" # nothing; the SQL is applied through the dashboard
@@ -47,4 +58,5 @@ with `select cron.unschedule('erd313-compact-progress-events');`.
     select public.compact_progress_events(false);  -- archive and drop
 
     npm install @electric-sql/pglite
-    node scripts/sync/test_sync_compaction.mjs
+    node scripts/sync/test_sync_compaction.mjs   # 15 checks
+    node scripts/sync/test_cursor_order.mjs      # 11 checks
