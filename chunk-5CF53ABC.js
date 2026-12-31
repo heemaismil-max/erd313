@@ -93,10 +93,10 @@ function k(e){let t=e.o&&typeof e.c=="number"&&e.c>=0&&e.o[e.c]||"";if(!t)return
   });
   if (!pool.length) return [];
   let top = pool[0];
-  if (top.hit < 8 || top.terms < 2) return [];
+  if (top.hit < 15 || top.terms < 2) return [];
   return pool
-    .filter((r) => r.hit >= Math.max(8, top.hit * 0.6))
+    .filter((r) => r.hit >= Math.max(15, top.hit * 0.6))
     .slice(0, 2)
-    .map((r) => ({ slide: r.slide, text: r.text, hit: Math.round(r.hit), why: r.why, loose: !1 }));
+    .map((r) => ({ slide: r.slide, text: r.text, hit: Math.round(r.hit), why: r.why, loose: !(top.hit >= 25 && top.terms >= 3) }));
 }
 var m={},x={},w=!1;function f(){if(w)return;w=!0;let e={};u.forEach(t=>{let s=d(t)[0];if(!s)return;m[t.n]=s.slide;let o=`${t.p}#${s.slide}`;(e[o]=e[o]||[]).push(t.n)}),Object.values(e).forEach(t=>t.forEach(s=>{x[s]=t.filter(o=>o!==s)}))}function A(e){return f(),m[e]||0}function j(e){f();let t=m[e.n]||0,s=(x[e.n]||[]).map(o=>({n:o,p:(u.find(i=>i.n===o)||e).p}));return{p:e.p,slide:t,list:s}}function v(e,t){return f(),u.filter(s=>s.p===e&&m[s.n]===t).map(s=>({n:s.n,p:s.p}))}export{O as a,A as b,j as c,v as d};
