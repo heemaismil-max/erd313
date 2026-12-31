@@ -68,3 +68,24 @@ html[data-theme=dark],body[data-theme=dark],
 .ex-play-all{min-height:44px}
 .ex-turn-body p,.ex-turn-body li,.ex-turn-body ul,.ex-turn-body ol,.ex-turn-body h1,.ex-turn-body h2,.ex-turn-body h3,.ex-turn-body h4{unicode-bidi:isolate;text-align:start}
 
+
+/* ---- phone pass, build 635: one compact header inside a lecture, and a slide that says it can be enlarged.
+   A student opening a lecture's questions on a 390 px screen met 790 px of chrome before the first question:
+   an empty back bar, the title, the doctor line, the counts and three progress boxes, all of them repeating
+   what the lecture list already says. Inside a lecture the header is now one line - the way back and the
+   lecture's own number and title - and the tab content starts under it. The progress summary stays on the
+   lecture list, where a student goes to look at it. */
+@media (max-width: 480px) {
+  .backbar { min-height: 0; height: auto; margin: 0; padding: 2px 8px; }
+  .backbar .backbtn { height: 32px; padding: 0 8px; font-size: 13px; }
+  .lec-head { display: flex; align-items: center; gap: 8px; flex-wrap: nowrap; padding: 2px 10px 6px; min-height: 0; }
+  .lec-head .back { flex: 0 0 auto; height: 30px; padding: 0 6px; font-size: 12px; }
+  .lec-title { flex: 1 1 auto; min-width: 0; margin: 0; font-size: 15px; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .lec-meta { display: none; }
+  section:has(.tracks) { display: none; }
+  /* the clock said nothing about itself: it now reads as a focus timer at a glance */
+  .studytimer-inline .studytimer-chip::after { content: " focus"; font-size: 11px; letter-spacing: .02em; opacity: .8; }
+  /* a scanned slide at 348 px cannot be read, and nothing said it could be enlarged */
+  .slide-img { position: relative; }
+  .slide-img::after { content: "تكبير · tap to zoom"; position: absolute; right: 6px; bottom: 6px; padding: 2px 7px; border-radius: 999px; background: rgba(0,0,0,.6); color: #fff; font-size: 11px; line-height: 1.6; pointer-events: none; }
+}
