@@ -439,3 +439,12 @@ button.slide-img{min-height:230px;aspect-ratio:4/3}
 .ink-nav{display:flex;align-items:center;gap:6px;margin-inline-start:auto}
 .ink-navbtn{min-width:44px;min-height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:#ffffff14;color:#eef2f0;font-size:1.05rem;line-height:1;cursor:pointer}
 .ink-navbtn:active{opacity:.8}
+
+/* build 694: in landscape the full-screen slide viewer fitted the slide to the height left after
+   the chrome, so a 1190-wide slide opened 240 px wide - a postage stamp in a letterbox, and the
+   one thing a student turned the phone for. A phone on its side now fits the slide to the width
+   and lets the stage scroll, which is the same size the first zoom step used to give. */
+@media (max-height:520px){
+  .zoom.zoom-full .zoom-stage img{width:100%;height:auto;max-width:100%;max-height:none}
+  .zoom.zoom-full .zoom-stage{align-items:flex-start}
+}
