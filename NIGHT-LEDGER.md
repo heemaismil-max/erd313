@@ -827,3 +827,12 @@ Pass 5 REFUSED as fixes: every class needs content that is not in the data (figu
 option list, key). It stands as a findings list: 80 questions in 35 lectures.
 NEW PATTERN found after the writing list was sent: 287 lines "From: GD · GDnn …" across 43 lectures are provenance
 in the same class and are NOT in writing-list.json. An updated list is owed if the writers can take an addendum.
+
+### Builds 622-623 (validators run after 621)
+622: seven dupOf pointers renamed to the lecture each question now lives in (M56/M57 move side effect).
+623: ten dupOf/simOf lists deduped (seven were the same target twice after the rename). 724 pointers, 0 missing.
+Live and verified (M56 2883 dupOf = ["M56:2507"]).
+OPEN CONFLICT for the parent: the validator's "incomplete item must not carry a key" rule now flags 12 items
+whose keys the parent's own patches added (E39 3637, L02 2383, L07 2571, L12 2607, L15 2633, L16 3806,
+M58 2892, R36 3670, R51 2847, R55 2502, R63 2927, R63 3893). Either relax the rule or clear the keys. Not chosen.
+Note: 16 slide files on disk are unreferenced by the build; 0 dangling references.
