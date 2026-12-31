@@ -214,3 +214,17 @@ html:has(.app[data-theme=dark]){background:#100d0a}
    "Certificates" lost a letter even after the buttons were allowed to wrap their text. The row
    wraps now, two to a line on a phone. */
 @media (max-width: 480px) { .row-btns { flex-wrap: wrap; } .row-btns .file-button { flex: 1 1 46%; } }
+
+/* build 666: the more control lives outside the app element - it is appended to the page, not
+   rendered inside the themed wrapper - so var(--ds-white) resolved to the light value while its
+   ink took the dark one: a white pill with a near-white label, invisible. It is themed off the
+   root element instead, which works wherever the control is mounted. */
+.lec-more-btn{background:#fdfcfb;color:#4d3533;border-color:rgba(77,53,51,.2)}
+html:has(.app[data-theme=dark]) .lec-more-btn{background:#17130f;color:#f5efe8;border-color:rgba(245,239,232,.18)}
+
+/* build 666: the dimming rule was written for the slide in its page, and the same scan lives in
+   the zoom viewer - the biggest view of it, which is the one a student opens at night to read a
+   small label. The card and table images get the same treatment, since they are scans too. */
+[data-theme=dark] .zoom-stage img,
+[data-theme=dark] .card img,
+[data-theme=dark] .ex-card img{filter:brightness(.82) contrast(1.03)}
