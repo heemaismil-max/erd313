@@ -248,3 +248,11 @@ html{font-size:100%}
   --fs-2xl:1.25rem;   /* 20px */
   --fs-3xl:1.5rem;    /* 24px */
 }
+
+/* build 670: the study-plan table never reflowed. It lays out at 279 px from its own content, and
+   inside a 155 px column it simply stuck out - the page then scrolls sideways at a zoomed viewport,
+   which is the view a student uses when the text is still too small. It scrolls inside its own box
+   now and its cells wrap, so the page keeps its width whatever the zoom. */
+section:has(> .plan-table){overflow-x:auto;overscroll-behavior-x:contain}
+.plan-table{max-width:100%}
+.plan-table th,.plan-table td{overflow-wrap:anywhere}
