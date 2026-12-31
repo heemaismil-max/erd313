@@ -203,3 +203,9 @@ html{scroll-padding-top:84px}
    loud: a tinted fill and a clear border, with the ink left at reading contrast. */
 [data-theme=dark] .chip.is-on{background:rgba(99,205,180,.16);color:var(--ds-ink);border-color:rgba(99,205,180,.5)}
 [data-theme=dark] .chip.is-on:hover{background:rgba(99,205,180,.22)}
+
+/* build 664: the pale strip was the html element, not the body. The app paints itself #100d0a and
+   the body now follows it, but the page canvas behind them kept the light colour, so wherever the
+   document ended - the foot of the home page, under the privacy line - that canvas showed through.
+   The root element follows the app's theme too, whatever the phone's own setting is. */
+html:has(.app[data-theme=dark]){background:#100d0a}
