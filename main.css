@@ -157,3 +157,24 @@ html[data-theme=dark],body[data-theme=dark],
    right, so it sits at the panel's edge under the section heading instead of at the
    left margin of the question. */
 .ex-show{direction:rtl;display:block;margin-inline-start:auto;margin-inline-end:0;width:fit-content}
+
+/* The theme is set on the app wrapper, so the body kept the light page colour and showed
+   through wherever the app's own surface ended: a full-width pale strip at the foot of the
+   home page with the privacy link sitting in it. Mirror the theme onto the body and keep the
+   app at least a viewport tall, so there is no seam to show through. */
+html:has(.app[data-theme=dark]) body{background:#100d0a;color:#f5efe8}
+.app{min-height:100dvh}
+
+/* A zoomed slide was clipped: 2.5x inside a 720 px stage with overflow hidden cut a quarter
+   of each line off at both edges, with no scrollbar and nothing to say it could be dragged.
+   The zoomed image now takes its scaled size in the layout, so the stage scrolls, and the
+   stage is capped to what is left of the viewport so opening it cannot put its top off-screen. */
+.zoom{scroll-margin-top:84px}
+.zoom-stage{overflow:auto;max-height:calc(100dvh - 230px)}
+.zoom.is-zoomed .zoom-stage{display:block;overflow:auto}
+.zoom.is-zoomed .zoom-stage img{max-width:none;max-height:none}
+.zoom.is-zoomed .zoom-hint{color:#ffffff}
+
+/* The sticky back bar sat over the page: "Report a wrong answer" was sliced in half under it.
+   Anything the page scrolls to now stops below the bar instead of under it. */
+html{scroll-padding-top:84px}
