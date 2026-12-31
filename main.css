@@ -150,3 +150,10 @@ html[data-theme=dark],body[data-theme=dark],
     min-width: 44px;
   }
 }
+
+/* The reveal control belongs to the Arabic panel, not to the English question block.
+   .ex-q keeps its own left-to-right alignment because the question is English; the
+   button that reveals the answer is Arabic and a right-to-left reader starts at the
+   right, so it sits at the panel's edge under the section heading instead of at the
+   left margin of the question. */
+.ex-show{direction:rtl;display:block;margin-inline-start:auto;margin-inline-end:0;width:fit-content}
