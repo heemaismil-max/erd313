@@ -7,13 +7,16 @@
 //   The question data keeps stable names but is scoped to the build by the cache name itself: a new
 //   build starts an empty cache and refetches, so within a build the cached copy is always the
 //   right one and needs no request at all.
-const CACHE = 'erd313-v656';
+const CACHE = 'erd313-v657';
 // The recordings live in their own cache, whose name does not carry the build number: a new build
 // must not make him download yesterday's lecture again. Their URL carries the recording's own size
 // in bytes, so a re-recorded file is a different URL and finds an empty slot by itself.
 const AUDIO = CACHE.replace(/-v[0-9]+$/, '-audio');
 const BUILD = CACHE.replace("erd313-v656","");
-const CORE = ["./main.js?v=656","./main.css?v=656","./AccountPage-4DD10B96.js","./Certs-68D5E40D.js","./Exam-85953EF5.js","./ExplainTab-BAF8BC89.js","./Lecture-8B0B9A6A.js","./Model3D-B2D9EBFF.js","./Paper-CEF45BA4.js","./Print-F510BCF2.js","./PrivacyPage-3AB8E626.js","./Save-A7DEEA5E.js","./Week-B7C940EA.js","./browse-5CD3AA7E.js","./chunk-038A60BB.js","./chunk-1D0CC762.js","./chunk-238EEBAD.js","./chunk-2FFCF170.js","./chunk-4CCF64DB.js","./chunk-51E3B7CF.js","./chunk-59355C49.js","./chunk-7C8409FF.js","./chunk-7F079DC2.js","./chunk-916214D0.js","./chunk-B7276189.js","./chunk-C4622D46.js","./chunk-C97B6622.js","./chunk-DF06658E.js","./chunk-FC67E20D.js","./chunk-QROIXKKI.js","./corrections-8E961603.js","./keep-934DC4CA.js","./phone-more.js","./progress-3FAEC835.js","./reports-3E7A9C1D.js","./data/index.csv","./data/coverage.json","./phone-more.js","./manifest.json"];
+// The routes: fetched after the first screen is up, not before it. Same cache, so a lecture
+// read once is offline either way; this list is what fills in while he reads.
+const DEFER = ["./AccountPage-E727894F.js","./Certs-DC188B07.js","./Exam-6A322584.js","./ExplainTab-BAF8BC89.js","./Lecture-58D8EA91.js","./Model3D-4B9D455A.js","./Paper-34DE9CAF.js","./Print-E6CAB75E.js","./PrivacyPage-716F327C.js","./Save-8B429586.js","./Week-83176054.js","./browse-B0AF101B.js","./chunk-36C59602.js","./chunk-3E49A75E.js","./chunk-5E208F4A.js","./chunk-7C8409FF.js","./corrections-D48714D1.js","./keep-5E6DDB2F.js","./progress-A3B265AF.js","./reports-8B716899.js"];
+const CORE = ["./main.js?v=657","./main.css?v=657","./chunk-038A60BB.js","./chunk-1D0CC762.js","./chunk-4CCF64DB.js","./chunk-51E3B7CF.js","./chunk-59355C49.js","./chunk-820EEC13.js","./chunk-C4622D46.js","./chunk-CF5E073F.js","./chunk-E27DA731.js","./chunk-F5E63B2E.js","./chunk-FC67E20D.js","./phone-more.js","./data/index.csv","./data/coverage.json","./phone-more.js","./manifest.json"];
 
 // A sign-in return, a magic link, a recovery link: never cached, never answered from a cache. These
 // are one-time secrets, and a cached copy of one is a link that has already been used.
@@ -111,8 +114,33 @@ self.addEventListener('install', (e) => {
     CORE.map((u) => c.add(new Request(u, { cache: "reload" })).catch(() => null)))));
 });
 
-self.addEventListener('message', (e) => {
+/** The route chunks, one at a time, once the page is up. Never on a metered or slow link. */
+let filling = null;
+function fillDeferred() {
+  if (filling) return filling;
+  let conn = null;
+  try {
+    conn = self.navigator && self.navigator.connection;
+  } catch (err) {}
+  if (conn && (conn.saveData || /(^|-)2g$/.test(conn.effectiveType || "")))
+    return Promise.resolve("skipped");
+  filling = (async () => {
+    const cache = await caches.open(CACHE);
+    for (const url of DEFER) {
+      try {
+        if (await cache.match(url, { ignoreVary: true })) continue;
+        await cache.add(new Request(url, { cache: "reload" }));
+      } catch (err) {}
+    }
+    return "done";
+  })();
+  return filling;
+}
+
+self.addEventListener("message", (e) => {
   if (e.data === 'SKIP_WAITING' || (e.data && e.data.type === 'SKIP_WAITING')) self.skipWaiting();
+  // The page's first screen is up: now the rest of the routes can come down.
+  if (e.data && e.data.type === 'FILL_DEFERRED') e.waitUntil(fillDeferred());
   // The only way a recording is stored: the reader asked to keep this one.
   if (e.data && e.data.type === 'DOWNLOAD_AUDIO' && e.data.url) {
     e.waitUntil(downloadAudio(e.data.url).then((outcome) => tellClients(e.data.url, outcome)));
@@ -123,7 +151,9 @@ self.addEventListener('activate', (e) => {
   // The origin is shared with other sites: only our own old caches are removed.
   e.waitUntil(caches.keys()
     .then((keys) => Promise.all(keys.filter((k) => k.startsWith('erd313-') && k !== CACHE && k !== AUDIO).map((k) => caches.delete(k))))
-    .then(() => self.clients.claim()));
+    .then(() => self.clients.claim())
+    .then(() => new Promise((r) => setTimeout(r, 15000)))
+    .then(() => fillDeferred().catch(() => null)));
 });
 
 /** A URL whose name changes when its contents change: ?v=NNN, or an eight-character hash. */

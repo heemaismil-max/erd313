@@ -377,3 +377,24 @@ body.lec-more-hide #lec-more-btn{opacity:0;pointer-events:none;transform:transla
 /* the slide opens showing the whole of it; the first + takes it to fit width, which is the readable
      size, and further steps multiply that. Zooming back out returns to the whole slide. */
 .zoom.zoom-full .zoom-stage img { width:auto; height:auto; max-width:100%; max-height:100% }
+
+/* 691: loading cues, the deferred-route note, card marks and the status label. */
+.boot-bar{width:min(220px,60vw);height:3px;border-radius:2px;background:rgba(77,53,51,.14);overflow:hidden;margin:12px auto 0}
+.boot-bar i{display:block;height:100%;width:38%;border-radius:2px;background:var(--ds-accent,#35705f);animation:boot-slide 1.15s ease-in-out infinite}
+@keyframes boot-slide{0%{transform:translateX(-110%)}100%{transform:translateX(270%)}}
+@media (prefers-reduced-motion: reduce){.boot-bar i{animation-duration:2.6s}}
+.skel{margin:14px 0 0}
+.skel-note{margin:0 0 10px;font-size:.8125rem;color:var(--ds-ink-3)}
+.skel-card{border:1px solid var(--ds-hairline);border-radius:14px;padding:16px 15px;background:var(--ds-bg1,#fff)}
+.skel-line{display:block;height:12px;border-radius:6px;margin:0 0 10px;background:linear-gradient(90deg,rgba(77,53,51,.07),rgba(77,53,51,.16),rgba(77,53,51,.07));background-size:200% 100%;animation:skel-sweep 1.4s ease-in-out infinite}
+.skel-w40{width:40%}.skel-w75{width:75%}.skel-w80{width:80%}.skel-w90{width:90%}
+.skel-opts{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.skel-opt{display:flex;align-items:center;gap:10px}
+.skel-opt i{flex:none;width:22px;height:22px;border-radius:50%;background:rgba(77,53,51,.1)}
+@keyframes skel-sweep{0%{background-position:120% 0}100%{background-position:-20% 0}}
+@media (prefers-reduced-motion: reduce){.skel-line{animation-duration:3s}}
+.quiz-part{text-transform:uppercase;letter-spacing:.07em;font-size:.6875rem;color:var(--ds-ink-3);opacity:.85;user-select:none;pointer-events:none}
+.card-marks{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 0}
+.markbtn{font:inherit;font-size:.875rem;min-height:var(--ds-control-compact,32px);padding:6px 14px;border-radius:999px;border:1px solid var(--ds-border);background:transparent;color:inherit;cursor:pointer}
+.markbtn.is-on{background:var(--ds-accent-wash);border-color:var(--ds-accent);color:var(--ds-accent)}
+.card-known{margin-inline-start:auto;font-size:.8125rem;color:var(--ds-ink-3)}

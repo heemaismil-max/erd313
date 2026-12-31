@@ -30,6 +30,8 @@ BASE = "/erd313"
 # request later and saves the whole file on the first visit.
 DATA = ["./data/index.csv", "./data/coverage.json", "./phone-more.js"]
 IMPORT_RE = re.compile(r'(?:from|import)\s*\(?\s*"\./([A-Za-z0-9._-]+\.js)"')
+# A static import is on the first screen's path; import(...) is a route, opened later.
+STATIC_RE = re.compile(r'(?:^|[;}])\s*import\s*(?:[A-Za-z0-9_${},*\s]+from\s*)?"\./([A-Za-z0-9._-]+\.js)"')
 
 
 def read(path):
@@ -59,6 +61,20 @@ def chunks_from(entry):
     return seen
 
 
+def static_chunks(entry):
+    """The files the entry bundle needs before it can render: static imports only."""
+    seen, queue = [], [entry]
+    while queue:
+        name = queue.pop(0)
+        if name in seen:
+            continue
+        seen.append(name)
+        for found in STATIC_RE.findall(read(name)):
+            if found not in seen:
+                queue.append(found)
+    return seen
+
+
 def build(version):
     index = read(INDEX)
     if version:
@@ -75,9 +91,11 @@ def build(version):
     # kept for the offline fallback is the one that navigation just fetched; seeding it at install
     # time instead is how a worker ends up holding a document from before a deploy, which then
     # describes a build whose files do not match it.
+    eager = set(static_chunks("main.js"))
     core = [f"./main.js?v={version}", f"./main.css?v={version}"]
-    core += [f"./{name}" for name in sorted(chunks) if name != "main.js"]
+    core += [f"./{name}" for name in sorted(chunks) if name in eager and name != "main.js"]
     core += DATA + ["./manifest.json"]
+    defer = [f"./{name}" for name in sorted(chunks) if name not in eager and name != "main.js"]
     for url in core:
         if url.startswith("./") and "?" not in url and url != "./":
             if not os.path.exists(os.path.join(ROOT, url[2:])):
@@ -89,8 +107,13 @@ def build(version):
     sw, n = re.subn(r"const CORE = \[[^\]]*\];", core_line.replace("\\", "\\\\"), sw, count=1)
     if n != 1:
         raise SystemExit("sw.js has no CORE list to replace")
+    defer_line = "const DEFER = [" + ",".join(f'"{u}"' for u in defer) + "];"
+    sw, n = re.subn(r"const DEFER = \[[^\]]*\];", defer_line.replace("\\", "\\\\"), sw, count=1)
+    if n != 1:
+        raise SystemExit("sw.js has no DEFER list to replace")
     write(SW, sw)
-    print(f"v{version}: {len(core)} precached URLs, {len(chunks)} js files in the import graph")
+    print(f"v{version}: {len(core)} precached URLs, {len(defer)} deferred route chunks, "
+          f"{len(chunks)} js files in the import graph")
     return 0
 
 
@@ -118,12 +141,17 @@ def check():
     if not cache or cache.group(1) != f"erd313-v{version}":
         problems.append(f"worker cache {cache.group(1) if cache else '?'} does not match page v{version}")
     listed = set(re.findall(r'"\./([^"?]+)"', core.group(1))) if core else set()
+    dgrp = re.search(r"const DEFER = \[([^\]]*)\]", sw)
+    deferred = set(re.findall(r'"\./([^"?]+)"', dgrp.group(1))) if dgrp else set()
     for name in chunks_from("main.js"):
-        if name != "main.js" and name not in listed:
-            problems.append(f"{name} is imported but not precached")
+        if name != "main.js" and name not in listed and name not in deferred:
+            problems.append(f"{name} is imported but neither precached nor deferred")
     for url in DATA:
         if url[2:] not in listed:
             problems.append(f"{url} is not precached")
+    for name in chunks_from("main.js"):
+        if name != "main.js" and name not in listed and name not in deferred:
+            problems.append(f"{name} is imported but neither precached nor deferred")
     for name in listed:
         if not os.path.exists(os.path.join(ROOT, name)):
             problems.append(f"{name} is precached but missing")

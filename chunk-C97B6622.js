@@ -28,6 +28,9 @@ function __queryWeights(e) {
     others = l((e.o || []).join(" ")),
     w = new Map();
   main.forEach((t) => w.set(t, 1));
+  // The answer's own words, where the options do not share them: the one signal that a slide
+  // is about this question rather than about the same organ.
+  k(e).forEach((t) => w.set(t, 2.5));
   others.forEach((t) => { if (!w.has(t)) w.set(t, 0.35); });
   return w;
 }
@@ -69,14 +72,31 @@ function d(e, t = {}) {
   return out;
 }
 function k(e){let t=e.o&&typeof e.c=="number"&&e.c>=0&&e.o[e.c]||"";if(!t)return new Set;let s=(e.o||[]).filter((i,a)=>a!==e.c).join(" "),o=new Set(l(s));return new Set(l(t).filter(i=>!o.has(i)&&i.length>=5))}function O(e) {
+  // A citation is a claim that this slide says this. Half the old matches were a slide about the
+  // same organ, so the bar is now the answer's own word: it has to be on the slide, and on no more
+  // than two slides of the deck, or the block shows nothing at all.
   let ranked = d(e);
-  if (!ranked.length || ranked[0].hit < 3) return [];
-  let top = ranked[0].hit,
-    strong = top >= 12 && ranked[0].terms >= 3,
-    cut = strong ? Math.max(6, top * 0.5) : 0;
-  return ranked
-    .filter((r) => r.hit >= cut)
+  if (!ranked.length) return [];
+  let anchors = k(e);
+  if (!anchors.size) return [];
+  let df = new Map();
+  ranked.forEach((r) => {
+    new Set(l(__slideBody(r.text))).forEach((w) => {
+      if (anchors.has(w)) df.set(w, (df.get(w) || 0) + 1);
+    });
+  });
+  let rare = new Set(Array.from(anchors).filter((w) => (df.get(w) || 0) >= 1 && (df.get(w) || 0) <= 2));
+  if (!rare.size) return [];
+  let pool = ranked.filter((r) => {
+    let toks = new Set(l(__slideBody(r.text)));
+    return Array.from(rare).some((w) => toks.has(w));
+  });
+  if (!pool.length) return [];
+  let top = pool[0];
+  if (top.hit < 8 || top.terms < 2) return [];
+  return pool
+    .filter((r) => r.hit >= Math.max(8, top.hit * 0.6))
     .slice(0, 2)
-    .map((r) => ({ slide: r.slide, text: r.text, hit: Math.round(r.hit), why: r.why, loose: !strong || r.hit < 10 }));
+    .map((r) => ({ slide: r.slide, text: r.text, hit: Math.round(r.hit), why: r.why, loose: !1 }));
 }
 var m={},x={},w=!1;function f(){if(w)return;w=!0;let e={};u.forEach(t=>{let s=d(t)[0];if(!s)return;m[t.n]=s.slide;let o=`${t.p}#${s.slide}`;(e[o]=e[o]||[]).push(t.n)}),Object.values(e).forEach(t=>t.forEach(s=>{x[s]=t.filter(o=>o!==s)}))}function A(e){return f(),m[e]||0}function j(e){f();let t=m[e.n]||0,s=(x[e.n]||[]).map(o=>({n:o,p:(u.find(i=>i.n===o)||e).p}));return{p:e.p,slide:t,list:s}}function v(e,t){return f(),u.filter(s=>s.p===e&&m[s.n]===t).map(s=>({n:s.n,p:s.p}))}export{O as a,A as b,j as c,v as d};
