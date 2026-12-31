@@ -219,8 +219,8 @@ html:has(.app[data-theme=dark]){background:#100d0a}
    rendered inside the themed wrapper - so var(--ds-white) resolved to the light value while its
    ink took the dark one: a white pill with a near-white label, invisible. It is themed off the
    root element instead, which works wherever the control is mounted. */
-.lec-more-btn{background:#fdfcfb;color:#4d3533;border-color:rgba(77,53,51,.2)}
-html:has(.app[data-theme=dark]) .lec-more-btn{background:#17130f;color:#f5efe8;border-color:rgba(245,239,232,.18)}
+.lec-more-btn{background:#fdfcfb!important;color:#4d3533!important;border-color:rgba(77,53,51,.2)!important}
+html:has(.app[data-theme=dark]) .lec-more-btn{background:#17130f!important;color:#f5efe8!important;border-color:rgba(245,239,232,.18)!important}
 
 /* build 666: the dimming rule was written for the slide in its page, and the same scan lives in
    the zoom viewer - the biggest view of it, which is the one a student opens at night to read a
