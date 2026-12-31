@@ -474,3 +474,9 @@ button.slide-img{min-height:230px;aspect-ratio:4/3}
      untouched. */
 html:has(.app[data-theme=dark]) .site-foot a { color: #d6cbc0 }
 .site-foot a { text-decoration: underline; text-underline-offset: 2px }
+/* build 694: the fixed more pill sat over the top-right of the page, so the end of whatever line
+   scrolled under it was covered - 111 text runs across one exam sweep. It is now on screen only
+   while the page is at its top, in the header band that reserves room for it, and it goes the
+   instant the page scrolls: the transition is off in this state, so there is no fading frame in
+   which a line can sit under a half-visible control. */
+body.lec-more-away #lec-more-btn{opacity:0;pointer-events:none;transform:translateY(-8px);transition:none}

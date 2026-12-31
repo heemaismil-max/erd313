@@ -85,6 +85,14 @@
      comes back the moment the student scrolls up. */
   var lastY = window.pageYOffset || 0;
   var ticking = false;
+  /* build 694: applied at start too, so a page that opens already scrolled (a deep link or a
+     restored position) does not show the pill over content until the first scroll event. */
+  function applyAway() {
+    document.body.classList.toggle('lec-more-away', (window.pageYOffset || 0) > 0);
+  }
+  applyAway();
+  window.addEventListener('hashchange', applyAway);
+  window.addEventListener('popstate', applyAway);
   window.addEventListener('scroll', function () {
     if (ticking) return;
     ticking = true;
@@ -93,6 +101,10 @@
       var y = window.pageYOffset || 0;
       if (y > lastY + 8) document.body.classList.add('lec-more-hide');
       else if (y < lastY - 8) document.body.classList.remove('lec-more-hide');
+      /* build 694: a fixed control over scrolling text is a defect however it is scrolled, so the
+         pill is only on screen while the page is at its top, where the header reserves the band
+         it sits in. One pixel of scroll takes it away, and it comes back at the top. */
+      applyAway();
       lastY = y;
     });
   }, { passive: true });
@@ -100,6 +112,6 @@
   new MutationObserver(function () {
     if (queued || !window.matchMedia(PHONE).matches) return;
     queued = true;
-    requestAnimationFrame(function () { queued = false; sync(); });
+    requestAnimationFrame(function () { queued = false; sync(); applyAway(); });
   }).observe(document.body, { childList: true, subtree: true });
 })();
