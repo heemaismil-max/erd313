@@ -87,7 +87,10 @@ html[data-theme=dark],body[data-theme=dark],
   .lec-head:has(.back) .back { flex: 0 0 auto; height: 30px; padding: 0 6px; font-size:0.75rem; }
   .lec-head:has(.back) .lec-title { flex: 1 1 auto; min-width: 0; margin: 0; font-size:0.9375rem; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .lec-head:has(.back) .lec-meta { display: none; }
-  section:has(.tracks) { display: none; }
+  /* build 682: this line hid the studied / reviewed / solved ticks on every phone, and nothing
+     else on the phone layout offers them - the home and subject screens have no ticks at all. The
+     header compaction above is what this block is for; the tracking row is the one control a phone
+     user needs most. */
   /* the clock said nothing about itself: it now reads as a focus timer at a glance */
   .studytimer-inline .studytimer-chip::after { content: " focus"; font-size:0.6875rem; letter-spacing: .02em; opacity: .8; }
   /* a scanned slide at 348 px cannot be read, and nothing said it could be enlarged */
