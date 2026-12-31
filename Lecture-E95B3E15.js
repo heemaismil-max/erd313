@@ -41,6 +41,10 @@ function SkelCard({loading:t,drill:c}){return t?(0,e.jsxs)("div",{className:"ske
    which search can still list) used to fall through to question 1 with no word of explanation,
    so the student read a different question believing it was the one they picked. */
 /* build 694: the held banner carried one fixed cause for all 23 held items. Each one already has its own holdReason; this prints it, and keeps the "mark it yourself" sentence for the truncated sources where it actually helps. */ function __heldWhyText(q){var w=((q&&q.holdReason)||"").replace(/^Held out:\s*/i,"").trim();if(!w)return"";return /[.!?]$/.test(w)?w:w+".";}function __heldCut(q){return /cut|truncat|incomplete|short|page break/i.test(__heldWhyText(q));}function __heldNote(q){var w=__heldWhyText(q);var t=w?("Held out of practice: "+w):"This question is held out of practice.";return t+(__heldCut(q)?" Mark it yourself below.":"");}function __missingQuestion(id, q) {
+  if (!q) {
+    return (isFinite(Number(id)) ? 'Question ' + id : 'That question') + ' is not in this lecture. ' +
+      'The first question is shown instead: pick another one below, or dismiss this to carry on from here.';
+  }
   var w = __heldWhyText(q);
   return 'Question ' + id + ' is held out of practice' + (w ? ': ' + w : '.') +
     ' The first question is shown instead: pick another one below, or dismiss this to carry on from here.';
