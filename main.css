@@ -209,3 +209,8 @@ html{scroll-padding-top:84px}
    document ended - the foot of the home page, under the privacy line - that canvas showed through.
    The root element follows the app's theme too, whatever the phone's own setting is. */
 html:has(.app[data-theme=dark]){background:#100d0a}
+
+/* build 665: the row itself was still nowrap, so five labels were squeezed into 61 px each and
+   "Certificates" lost a letter even after the buttons were allowed to wrap their text. The row
+   wraps now, two to a line on a phone. */
+@media (max-width: 480px) { .row-btns { flex-wrap: wrap; } .row-btns .file-button { flex: 1 1 46%; } }
