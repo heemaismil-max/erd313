@@ -403,3 +403,8 @@ body.lec-more-hide #lec-more-btn{opacity:0;pointer-events:none;transform:transla
 .q-missing{display:flex;gap:12px;align-items:flex-start;margin:0 0 14px;padding:12px 14px;border-radius:12px;border:1px solid var(--ds-border);background:var(--ds-accent-wash,rgba(53,112,95,.1))}
 .q-missing-text{margin:0;flex:1 1 auto;font-size:.875rem;line-height:1.5}
 .q-missing-x{flex:none;font:inherit;font-size:.8125rem;min-height:var(--ds-control-compact,32px);padding:6px 12px;border-radius:999px;border:1px solid var(--ds-border);background:transparent;color:inherit;cursor:pointer}
+
+/* build 694: a card could be graded before its answer had ever been seen. The two grade buttons
+   stay disabled until the card has been opened once, and the front says how to open it. */
+.card-marks .markbtn[disabled]{opacity:.42;cursor:default}
+.card .card-hint{margin-top:8px}
