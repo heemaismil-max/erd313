@@ -327,3 +327,26 @@ body.lec-more-hide #lec-more-btn{opacity:0;pointer-events:none;transform:transla
 .slide-stage{position:relative}
 .slide-stage:has(.slide-fail){min-height:240px}
 .slide-fail{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;text-align:center;border:1px dashed var(--ds-hairline);border-radius:12px;background:var(--ds-white)}
+
+/* build 653: the wrong-answer report control on a question, and the owner's page of reports.
+   Same tokens as the rest of the site, so both themes follow. */
+.report-open{background:var(--ds-accent-wash);border:1px solid var(--ds-accent);color:var(--ds-accent);font:inherit;font-size:.8125rem;cursor:pointer}
+.report-form{display:flex;flex-direction:column;gap:8px;margin:10px 0 14px;padding:12px;border:1px solid var(--ds-border);border-radius:14px;background:var(--ds-bg2)}
+.report-label{font-size:.875rem;font-weight:600;color:var(--ds-ink)}
+.report-text{height:auto;min-height:88px;padding:10px 12px;line-height:1.45;resize:vertical}
+.report-note{margin:0}
+.report-error{margin:0;font-size:.8438rem;line-height:1.5;color:var(--ds-danger)}
+.report-actions{margin:2px 0 0;align-items:center}
+.report-send{border:0;background:var(--ds-accent);color:var(--ds-accent-on);font:inherit;font-size:.875rem;cursor:pointer}
+.report-send[disabled]{opacity:.6;cursor:default}
+.report-sent{margin:10px 0 14px;padding:10px 12px;border:1px solid var(--ds-border);border-radius:14px;background:var(--ds-accent-wash)}
+.report-sent-line{margin:0;font-size:.875rem;color:var(--ds-ink)}
+.report-row{margin:0 0 10px;padding:12px;border:1px solid var(--ds-border);border-radius:14px;background:var(--ds-bg2)}
+.report-row.is-done{opacity:.62}
+.report-where{margin:0;font-size:.8438rem;color:var(--ds-ink-2)}
+.report-subject{color:var(--ds-ink-3)}
+.report-question{margin:6px 0 0;font-size:.875rem;line-height:1.45;color:var(--ds-ink-3);font-style:italic}
+.report-what{margin:6px 0 0;font-size:.9375rem;line-height:1.5;color:var(--ds-ink);white-space:pre-wrap;overflow-wrap:break-word}
+.report-meta{margin:6px 0 0;font-size:.7813rem;color:var(--ds-ink-3)}
+.report-count{margin:0 0 10px}
+.owner-link{margin:12px 0 0}
