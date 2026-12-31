@@ -467,3 +467,10 @@ button.slide-img{min-height:230px;aspect-ratio:4/3}
      at the default reading size; the reading-size control still scales both. */
 .app[data-text] h2, [data-c=Group] > h2 { font-size: calc(var(--read, 1) * 15px) }
 .app[data-text] .tabs button { font-size: calc(var(--read, 1) * 13.5px) }
+
+/* build 694: the footer's "الخصوصية · Privacy" link kept a fixed rgb(77,53,51) in dark mode - 1.73 to 1
+     on the near-black page, a brown line nobody could read at 13 px. It takes the theme's muted link
+     colour now. The inline privacy link inside the account note was already 16.97 to 1 and is
+     untouched. */
+html:has(.app[data-theme=dark]) .site-foot a { color: #d6cbc0 }
+.site-foot a { text-decoration: underline; text-underline-offset: 2px }

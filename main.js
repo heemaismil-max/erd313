@@ -90,3 +90,41 @@ function __drillCount(st, fallback) {
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
 })();
+
+/* build 694: a route change replaced the whole page and left focus on the link that was pressed, so a
+   keyboard or screen-reader user was never told anything had happened. Every hash change now moves
+   focus to the page's main region and announces the new page title through a polite live region. */
+(function () {
+  if (window.__erdRouteFocus) return;
+  window.__erdRouteFocus = 1;
+  function region() {
+    var r = document.getElementById("erd-live");
+    if (!r) {
+      r = document.createElement("div");
+      r.id = "erd-live";
+      r.setAttribute("role", "status");
+      r.setAttribute("aria-live", "polite");
+      r.setAttribute("aria-atomic", "true");
+      r.style.cssText = "position:fixed;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;padding:0;margin:-1px";
+      document.body.appendChild(r);
+    }
+    return r;
+  }
+  var last = null;
+  function announce() {
+    var h = location.hash || "";
+    if (h === last) return;
+    last = h;
+    setTimeout(function () {
+      var main = document.getElementById("main-content") || document.getElementById("root");
+      if (main) {
+        if (!main.hasAttribute("tabindex")) main.setAttribute("tabindex", "-1");
+        try { main.focus({ preventScroll: true }); } catch (e) { try { main.focus(); } catch (_) {} }
+      }
+      try { region().textContent = (document.title || "").replace(/\s*\xB7\s*ERD 313\s*$/, ""); } catch (e) {}
+    }, 400);
+  }
+  window.addEventListener("hashchange", announce);
+  last = location.hash || "";
+  window.__erdAnnounce = announce;
+})();
