@@ -350,3 +350,30 @@ body.lec-more-hide #lec-more-btn{opacity:0;pointer-events:none;transform:transla
 .report-meta{margin:6px 0 0;font-size:.7813rem;color:var(--ds-ink-3)}
 .report-count{margin:0 0 10px}
 .owner-link{margin:12px 0 0}
+
+/* build 691: annotating a slide covered the slide bar, so changing slide meant Done, Back/Next,
+     Annotate again. The overlay is fixed over the whole page, and the canvas is clipped to the
+     image, so neither pointer-events nor z-index could reach the bar underneath. The overlay now
+     carries its own previous/next controls in its top bar, beside Done, outside the canvas. */
+.ink-nav { display:flex; align-items:center; gap:6px; flex:none }
+.ink-navbtn { min-width:44px; min-height:44px; padding:0 10px; border-radius:10px; border:1px solid #ffffff29; background:#ffffff14; color:#eef2f0; font:inherit; font-size:1.15rem; line-height:1; font-weight:600; cursor:pointer }
+.ink-navbtn:active { background:#ffffff2e }
+.ink-navbtn:disabled { opacity:.35; cursor:default }
+
+/* build 691: each per-option reason now carries the option text it explains, in the order the
+     options are shown, so a shuffled question's reasons can be read against the options above. */
+.why-opt-label { display:block; font-size:0.8125rem; font-weight:600; color:var(--ds-ink); margin-bottom:2px }
+.why-opt.is-right .why-opt-label { color:var(--ds-good, #1f7a4d) }
+.why-peropt p.why-opt { border-left:3px solid var(--ds-hairline); padding-left:8px }
+.why-peropt p.why-opt.is-right { border-left-color:var(--ds-good, #1f7a4d) }
+
+/* build 691: on a landscape phone the enlarged slide opened in the page flow, at top 529 of a
+     390 px viewport, and its stage was 160 px tall - a 1190x1540 slide rendered 124x160, and the
+     first + jumped straight to 997 px wide with no readable step between. It opens full screen now,
+     the stage takes the whole viewport height, the slide opens at fit width, and a zoom step scales
+     that fit size instead of a percentage of the stage. */
+.zoom.zoom-full .zoom-stage { max-height: none }
+.zoom.zoom-full .zoom-stage img { max-height: none }
+/* the slide opens showing the whole of it; the first + takes it to fit width, which is the readable
+     size, and further steps multiply that. Zooming back out returns to the whole slide. */
+.zoom.zoom-full .zoom-stage img { width:auto; height:auto; max-width:100%; max-height:100% }
