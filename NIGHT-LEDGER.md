@@ -836,3 +836,11 @@ OPEN CONFLICT for the parent: the validator's "incomplete item must not carry a 
 whose keys the parent's own patches added (E39 3637, L02 2383, L07 2571, L12 2607, L15 2633, L16 3806,
 M58 2892, R36 3670, R51 2847, R55 2502, R63 2927, R63 3893). Either relax the rule or clear the keys. Not chosen.
 Note: 16 slide files on disk are unreferenced by the build; 0 dangling references.
+
+### Validator rule change (no site build)
+An incomplete item MAY carry a key (parent's decision). The old "incomplete item still carries a key" error is gone.
+Replacement checks: the app's pool builder still excludes incomplete (grep for "!o.incomplete" in main.js) and every
+held item carries a written reason. Full run: no errors.
+8 warnings: held items with no reason line - L03 2573, L07 2571, L28 2708, L29 1356, P01 2587, P48 2828, R63 2927,
+R63 3893. These belong on the writers' list (one sentence each).
+Unused slide files (16) stay on disk and out of the build, by the parent's decision.
