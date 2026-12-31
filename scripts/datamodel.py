@@ -93,6 +93,23 @@ def _paper_labels(bank):
     return out
 
 
+PAGE_SKIP_LABELS = {"quiz", "Quiz question", "\u0633\u0624\u0627\u0644 \u0643\u0648\u064a\u0632", "formative", "gd", "GD"}
+
+
+def question_identity(q):
+    """The app's own question identity (chunk-4B241852, qt), ported exactly.
+
+    The certificates page counts one question once however many lectures it
+    appears in, and it does that by this key. The index must count the same way
+    or the two disagree by one on every source that holds a repeat.
+    """
+    import re as _re
+    text = str(q.get("prompt") or "").lower()
+    text = _re.sub(r"^[^A-Za-z0-9]*\d+[).:\-]?\s*", "", text)
+    text = _re.sub(r"[^a-z0-9]+", " ", text)
+    return text.strip()
+
+
 def build_index(bank):
     """data/index.csv as a dict, computed from the lecture files alone.
 
@@ -105,6 +122,8 @@ def build_index(bank):
     lectures = {}
     sets = {}
     by_src = {}
+    by_src_ids = {}
+    _seen_ids = {}
     by_paper = {}
     total = 0
     for stem in sorted(bank):
@@ -117,6 +136,7 @@ def build_index(bank):
             sets[src] = sets.get(src, 0) + 1
             by_src.setdefault(src, {})
             by_src[src][stem] = by_src[src].get(stem, 0) + 1
+            pass
             papers = q.get("papers") or []
             for label in all_labels:
                 # One rule, the same one the app's set page uses: a question belongs
@@ -128,6 +148,39 @@ def build_index(bank):
 
     def order(counts):
         return sorted(counts, key=lambda k: (-counts[k], k))
+
+    # The certificates page needs the question numbers behind each source, so it can count
+    # answered questions from the index instead of loading every lecture file. One number per
+    # question, not per row: a question that appears in two lectures is still one question to
+    # answer, which is what the page has always counted. The build fails rather than writing a
+    # map that disagrees with the row counts it sits beside.
+    for _src, _ids in by_src_ids.items():
+        if not _ids:
+            raise SystemExit("build_index: bySrcIds wrote an empty list for %r" % (_src,))
+        if len(set(_ids)) != len(_ids):
+            raise SystemExit("build_index: bySrcIds repeats a question for %r" % (_src,))
+
+    # The certificates page labels a question by its papers (provenance), falling back to its
+    # own source, and counts one question once per label however many lectures it appears in.
+    # It also counts the held-out questions, because they are still questions in the bank. This
+    # map is built the same way, from every non-meta question, so the page can print the same
+    # numbers without loading a single lecture file.
+    for _stem in sorted(bank):
+        for _q in (bank[_stem].get("questions") or []):
+            if _q.get("meta"):
+                continue
+            _src = _q.get("src") or ""
+            _labels = _q.get("papers") if _q.get("papers") is not None else ([_src] if _src else [])
+            _key = question_identity(_q)
+            for _label in _labels:
+                _label = str(_label or "").strip()
+                if not _label or _label in PAGE_SKIP_LABELS:
+                    continue
+                _ids = by_src_ids.setdefault(_label, [])
+                _seen = _seen_ids.setdefault(_label, set())
+                if _key not in _seen:
+                    _seen.add(_key)
+                    _ids.append(int(_q.get("n")))
 
     set_order = order(sets)
     paper_counts = {k: sum(v.values()) for k, v in by_paper.items()}
@@ -141,6 +194,7 @@ def build_index(bank):
         "lectures": {k: lectures[k] for k in sorted(lectures)},
         "sets": {k: sets[k] for k in set_order},
         "bySrc": {k: {lec: by_src[k][lec] for lec in sorted(by_src[k])} for k in set_order},
+        "bySrcIds": {k: sorted(by_src_ids[k]) for k in sorted(by_src_ids)},
         "byPaper": {k: {lec: by_paper[k][lec] for lec in sorted(by_paper[k])} for k in paper_order},
         "total": numbers["entries"],
         "counts": {
