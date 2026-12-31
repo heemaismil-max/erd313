@@ -398,3 +398,8 @@ body.lec-more-hide #lec-more-btn{opacity:0;pointer-events:none;transform:transla
 .markbtn{font:inherit;font-size:.875rem;min-height:var(--ds-control-compact,32px);padding:6px 14px;border-radius:999px;border:1px solid var(--ds-border);background:transparent;color:inherit;cursor:pointer}
 .markbtn.is-on{background:var(--ds-accent-wash);border-color:var(--ds-accent);color:var(--ds-accent)}
 .card-known{margin-inline-start:auto;font-size:.8125rem;color:var(--ds-ink-3)}
+
+/* 692: the held-out deep link says so on the page. */
+.q-missing{display:flex;gap:12px;align-items:flex-start;margin:0 0 14px;padding:12px 14px;border-radius:12px;border:1px solid var(--ds-border);background:var(--ds-accent-wash,rgba(53,112,95,.1))}
+.q-missing-text{margin:0;flex:1 1 auto;font-size:.875rem;line-height:1.5}
+.q-missing-x{flex:none;font:inherit;font-size:.8125rem;min-height:var(--ds-control-compact,32px);padding:6px 12px;border-radius:999px;border:1px solid var(--ds-border);background:transparent;color:inherit;cursor:pointer}
