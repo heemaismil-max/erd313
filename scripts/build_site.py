@@ -79,6 +79,7 @@ def build(version):
     index = read(INDEX)
     if version:
         index = re.sub(r"main\.css\?v=[A-Za-z0-9._-]+", f"main.css?v={version}", index)
+        index = re.sub(r"boot-css\.js\?v=[A-Za-z0-9._-]+", f"boot-css.js?v={version}", index)
         index = re.sub(r"main\.js\?v=[A-Za-z0-9._-]+", f"main.js?v={version}", index)
         write(INDEX, index)
     current = re.search(r"main\.js\?v=([A-Za-z0-9._-]+)", index)
@@ -92,7 +93,7 @@ def build(version):
     # time instead is how a worker ends up holding a document from before a deploy, which then
     # describes a build whose files do not match it.
     eager = set(static_chunks("main.js"))
-    core = [f"./main.js?v={version}", f"./main.css?v={version}"]
+    core = [f"./main.js?v={version}", f"./main.css?v={version}", f"./boot-css.js?v={version}"]
     core += [f"./{name}" for name in sorted(chunks) if name in eager and name != "main.js"]
     core += DATA + ["./manifest.json"]
     defer = [f"./{name}" for name in sorted(chunks) if name not in eager and name != "main.js"]
