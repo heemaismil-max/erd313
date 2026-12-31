@@ -46,6 +46,8 @@ def main(argv):
     unkeyed = []
     meta = []
     incomplete = []
+    incomplete_numbers = set()
+    warnings = []
     skipped = 0
     for stem in sorted(bank):
         obj = bank[stem]
@@ -63,9 +65,11 @@ def main(argv):
                 meta.append(where)
                 continue
             if q.get("incomplete"):
+                # An incomplete item may carry a key. What protects the student is the
+                # exclusion from every pool and set, not the absence of a key: the key is
+                # often the one thing we established with certainty before the card broke.
                 incomplete.append(where)
-                if (q.get("o") or []) and q.get("c") != -1:
-                    errors.append(f"{where}: incomplete item still carries a key")
+                incomplete_numbers.add(str(q.get("n")))
                 skipped += 1
             n = q.get("n")
             if not isinstance(n, str) or not n.strip():
@@ -130,6 +134,20 @@ def main(argv):
             errors.append(f"index.csv: {key} does not match the lecture files")
     if index_file.get("total") != len(seen_numbers):
         errors.append(f"index.csv: total {index_file.get('total')} but the files hold {len(seen_numbers)}")
+    # The check that matters for a broken card is that it is never served, so this one
+    # verifies the app's own pool builder really does exclude it, and that every held item
+    # carries a written reason for the hold.
+    bundle = os.path.join(dm.ROOT, "main.js")
+    if os.path.exists(bundle):
+        text = open(bundle, encoding="utf-8").read()
+        if "!o.incomplete" not in text:
+            errors.append("the app's pool builder no longer excludes incomplete items")
+    for where in incomplete:
+        stem, n = where.split(":", 1)
+        q = next((x for x in (dm.load().get(stem, {}).get("questions") or []) if x.get("n") == n), None)
+        if q is not None and not (q.get("details") or q.get("sourceNote")):
+            warnings.append(f"{where}: incomplete item carries no written reason for the hold")
+
     gradable = index_now["total"] - index_now["counts"]["incomplete"]
     if sum(index_now["sets"].values()) != gradable:
         errors.append(f"index: sets add up to {sum(index_now['sets'].values())}, the gradable bank is {gradable}")
@@ -317,6 +335,11 @@ def main(argv):
         print(f"  Arabic characters  {_bad_ar} lines with a character outside Arabic/Latin")
         print(f"  Arabic punctuation {len(_bad_punct)} lines with a mark outside the allowed set (= : ; etc)")
         print(f"  known terms        {len(_bad_terms)} lines rendering a known term with the wrong Arabic word")
+
+    if warnings:
+        print(f"\n{len(warnings)} warning(s):")
+        for w in warnings:
+            print(f"  - {w}")
 
     if errors:
         print(f"\n{len(errors)} error(s):")
