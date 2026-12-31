@@ -89,3 +89,16 @@ html[data-theme=dark],body[data-theme=dark],
   .slide-img { position: relative; }
   .slide-img::after { content: "تكبير · tap to zoom"; position: absolute; right: 6px; bottom: 6px; padding: 2px 7px; border-radius: 999px; background: rgba(0,0,0,.6); color: #fff; font-size: 11px; line-height: 1.6; pointer-events: none; }
 }
+
+/* build 636: the lecture-level actions above the tab content become one compact row on a phone.
+   "Quick exam" and "Listen" were two full-width buttons stacked under a full-width search field,
+   which is another 150 px in front of the question on a 390 px screen. They are still there, one
+   row, one line each, with the search field beside nothing and above nothing. */
+@media (max-width: 480px) {
+  .lec-tools { padding: 4px 10px 0; }
+  .lec-tools .input { height: 38px; font-size: 14px; }
+  .row-btns { display: flex; flex-wrap: nowrap; gap: 6px; padding: 4px 10px; }
+  .row-btns .file-button { flex: 1 1 0; min-width: 0; height: 34px; padding: 0 8px; font-size: 12px; line-height: 1.1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .chips.q-filter { padding: 2px 10px; }
+  .chip { height: 32px; }
+}
