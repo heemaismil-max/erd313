@@ -128,3 +128,57 @@ function __drillCount(st, fallback) {
   last = location.hash || "";
   window.__erdAnnounce = announce;
 })();
+
+/* build 694: answering a question changed the screen and told a screen reader nothing - the verdict
+   appears visually and no live region existed anywhere on the site. The verdict is now announced
+   through the same polite region the route changes use. This lives here rather than in the lecture
+   chunk so it keeps working whatever that chunk is called. */
+(function () {
+  if (window.__erdVerdict) return;
+  window.__erdVerdict = 1;
+  function region() {
+    var r = document.getElementById("erd-live");
+    if (!r) {
+      r = document.createElement("div");
+      r.id = "erd-live";
+      r.setAttribute("role", "status");
+      r.setAttribute("aria-live", "polite");
+      r.setAttribute("aria-atomic", "true");
+      r.style.cssText = "position:fixed;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;padding:0;margin:-1px";
+      document.body.appendChild(r);
+    }
+    return r;
+  }
+  var last = "";
+  function say(text) {
+    var t = (text || "").replace(/\s+/g, " ").trim();
+    if (!t || t === last) return;
+    last = t;
+    try { region().textContent = t; } catch (e) {}
+  }
+  function textOf(el) {
+    var parts = [];
+    for (var i = 0; i < el.children.length; i++) {
+      var t = (el.children[i].textContent || "").replace(/\s+/g, " ").trim();
+      if (t) parts.push(t);
+    }
+    return parts.length ? parts.join(". ") : (el.textContent || "");
+  }
+  function check(node) {
+    if (!node || node.nodeType !== 1) return;
+    var el = node.matches && node.matches(".verdict") ? node : (node.querySelector ? node.querySelector(".verdict") : null);
+    if (el) say(textOf(el));
+  }
+  function start() {
+    if (!document.body) return;
+    new MutationObserver(function (ms) {
+      for (var i = 0; i < ms.length; i++) {
+        var m = ms[i];
+        if (m.type !== "childList") continue;
+        for (var j = 0; j < m.addedNodes.length; j++) check(m.addedNodes[j]);
+      }
+    }).observe(document.body, { childList: true, subtree: true });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
+})();
