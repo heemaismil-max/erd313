@@ -122,9 +122,9 @@ html[data-theme=dark],body[data-theme=dark],
    header line shows and hides them (phone-more.js) - and the filter chips stay, because they change
    what the student is looking at. Nothing is deleted and nothing is moved. */
 @media (max-width: 480px) {
-  body:has(.lec-head):not(.lec-more-open) .lec-tools,
-  body:has(.lec-head):not(.lec-more-open) .row-btns,
-  body:has(.lec-head):not(.lec-more-open) .studytimer-inline { display: none; }
+  body.lec-more-ready:has(.lec-head):not(.lec-more-open) .lec-tools,
+  body.lec-more-ready:has(.lec-head):not(.lec-more-open) .row-btns,
+  body.lec-more-ready:has(.lec-head):not(.lec-more-open) .studytimer-inline { display: none; }
   body.lec-more-open .lec-tools,
   body.lec-more-open .row-btns,
   body.lec-more-open .studytimer-inline { display: flex; }

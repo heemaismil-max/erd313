@@ -44,6 +44,7 @@
     var b = button();
     var show = window.matchMedia(PHONE).matches && onLecture();
     b.style.display = show ? '' : 'none';
+    document.body.classList.toggle('lec-more-ready', show);
     if (!show && document.body.classList.contains(OPEN)) {
       document.body.classList.remove(OPEN);
       b.setAttribute('aria-expanded', 'false');
