@@ -6,7 +6,7 @@
     ".tafri-title{font-size:1.05rem;line-height:1.6;margin:0 0 4px;font-weight:700}",
     ".tafri-sub{margin:0;opacity:.72;font-size:.86rem;line-height:1.6}",
     ".tafri-play{display:flex;align-items:center;gap:12px;margin:16px 0 22px;padding:12px 14px;border:1px solid rgba(0,0,0,.14);border-radius:12px;background:rgba(0,0,0,.02);direction:rtl}",
-    ".tafri-play button{font:inherit;padding:8px 18px;border-radius:999px;border:1px solid rgba(0,0,0,.16);background:#fff;color:inherit;cursor:pointer;white-space:nowrap;flex:0 0 auto}",
+    ".tafri-play button{font:inherit;padding:8px 18px;border-radius:999px;border:1px solid rgba(0,0,0,.16);background:#fff;color:#231c18;cursor:pointer;white-space:nowrap;flex:0 0 auto}",
     ".tafri-play button[disabled]{opacity:.55;cursor:not-allowed}",
     ".tafri-play span{font-size:.82rem;opacity:.7;line-height:1.5}",
     ".tafri-time{font-variant-numeric:tabular-nums;font-size:.8rem;opacity:.65;margin-inline-start:auto;white-space:nowrap;direction:ltr;unicode-bidi:isolate;text-align:left}",
@@ -91,7 +91,16 @@
         host.innerHTML = html;
         if (d.audio && d.audio.file) wire(host, d.audio);
       })
-      .catch(function () { host.innerHTML = '<p class="tafri-state">التفريغ مش متاح دلوقتي.</p>'; });
+      .catch(function () {
+        host.innerHTML = '<p class="tafri-state">التفريغ مش وصل. الاتصال قطع قبل ما الملف يوصل.</p>' +
+          '<p class="tafri-state"><button type="button" class="tafri-retry">حاول تاني</button></p>';
+        var rb = host.querySelector('.tafri-retry');
+        if (rb) rb.addEventListener('click', function () {
+          delete seen[id];
+          host.innerHTML = '<p class="tafri-state">…جاري تحميل التفريغ</p>';
+          render(host);
+        });
+      });
   }
 
   function scan() {

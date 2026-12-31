@@ -57,6 +57,45 @@
     sync();
   }
   window.addEventListener('resize', sync);
+
+  /* build 688: the walk through the explanation stopped at the end of every section - the audio
+     ended, the overlay moved to the next slide, and the player stayed paused, so a student who
+     put the phone down heard one section and then silence for the rest of the lecture. On the
+     audio's own 'ended' event (captured at the document, because it does not bubble) the walk
+     moves to the next section and starts it, exactly as if the student had pressed Next and
+     play. Nothing here touches the component's own state. */
+  document.addEventListener('ended', function (e) {
+    var a = e.target;
+    if (!a || a.tagName !== 'AUDIO' || !document.querySelector('.walk')) return;
+    var bar = document.querySelector('.walk-bar');
+    if (!bar) return;
+    var btns = bar.querySelectorAll('.walk-btn');
+    var next = btns[btns.length - 1];
+    if (!next || next.disabled) return;
+    next.click();
+    setTimeout(function () {
+      var after = document.querySelectorAll('.walk-bar .walk-btn');
+      var play = after[1];
+      if (play && /\u25b6/.test(play.textContent)) play.click();
+    }, 400);
+  }, true);
+
+  /* build 688: the pill is fixed over the top-right of the screen, so the end of every line that
+     passed under it was covered. It now goes away while the page is being scrolled down and
+     comes back the moment the student scrolls up. */
+  var lastY = window.pageYOffset || 0;
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () {
+      ticking = false;
+      var y = window.pageYOffset || 0;
+      if (y > lastY + 8) document.body.classList.add('lec-more-hide');
+      else if (y < lastY - 8) document.body.classList.remove('lec-more-hide');
+      lastY = y;
+    });
+  }, { passive: true });
   var queued = false;
   new MutationObserver(function () {
     if (queued || !window.matchMedia(PHONE).matches) return;

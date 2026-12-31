@@ -282,3 +282,48 @@ html{scroll-padding-bottom:72px}
    theme - in dark mode the name and the rule under it were drawn near-white on white. */
 .certificate{color:#1c1a19}
 .certificate .cert-kicker,.certificate .cert-date{color:#6b6459}
+
+/* build 688: the Aa control only moved --read text - a paragraph and the lecture meta - so the
+   slide text, the tab labels, the headings, the lecture title and the file buttons stayed exactly
+   where they were, which is the small print the student was tapping it for. Each of these now
+   scales with the same --read factor from its own measured base at phone widths, so at the
+   default size (data-text="1", --read:1) nothing moves at all. */
+@media (max-width:480px){
+  .app[data-text] .slidetext{font-size:calc(var(--read,1) * 14px)}
+  .app[data-text] .tabs button{font-size:calc(var(--read,1) * 12.5px)}
+  .app[data-text] h2{font-size:calc(var(--read,1) * 11.5px)}
+  .app[data-text] .lec-head .lec-title{font-size:calc(var(--read,1) * 15px)}
+  .app[data-text] .row-btns .file-button{font-size:calc(var(--read,1) * 12px)}
+  .app[data-text] .wide.file-button{font-size:calc(var(--read,1) * 16px)}
+}
+
+/* build 688: touch targets. The site's own rule asks for 44px, but .row-btns overrode the file
+   buttons to 34, the more pill was 34, the voice select 22 and the footer link 15. */
+.row-btns .file-button{min-height:44px}
+#lec-more-btn{min-height:44px;height:auto;padding:6px 12px}
+.voicesel{min-height:44px}
+footer a{min-height:44px;display:inline-flex;align-items:center}
+
+/* build 688: the more pill is fixed over the top-right of every lecture and exam screen, so the
+   end of whatever line passed under it was covered (111 text runs across one exam sweep). It now
+   leaves on a scroll down and returns on a scroll up, and the lecture header keeps clear of it. */
+#lec-more-btn{transition:opacity .18s ease,transform .18s ease}
+body.lec-more-hide #lec-more-btn{opacity:0;pointer-events:none;transform:translateY(-8px)}
+@media (max-width:480px){.lec-head{padding-right:104px}}
+
+/* build 688: the lecture title is the only title on the screen and it was a single nowrap line
+   clipped with an ellipsis (240px of text in a 236px box at 390 wide). Two lines instead. */
+.lec-head:has(.back) .lec-title{white-space:normal;overflow:visible;text-overflow:clip;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.3}
+
+/* build 688: on a tablet the column was the full 768 and paragraphs ran 111-113 characters.
+   Cards, grids and tables keep the full width; running text stops at a readable measure. */
+@media (min-width:720px){
+  .app p,.app li,.app .note,.app .q-stem,.app .slidetext{max-width:62ch}
+}
+
+/* build 688: a slide whose image did not arrive collapsed to a thin strip holding a broken-image
+   icon, with nothing saying what happened. The frame keeps its height and says so, with a retry
+   that re-requests the image under a new query string. */
+.slide-stage{position:relative}
+.slide-stage:has(.slide-fail){min-height:240px}
+.slide-fail{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;text-align:center;border:1px dashed var(--ds-hairline);border-radius:12px;background:var(--ds-white)}
