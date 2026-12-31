@@ -816,3 +816,14 @@ Numbering: the site's section labels are 1-based (file <LEC>-sNN.mp3, enumerate(
 my lists are 0-based. They name the same sections.
 Still to record: M59 s5, M59 s6, P06 s4, R35 s5, R36 s4, R40 s8, R40 s11, R51 s9, R52 s3, R63 s4, Z65 s2.
 L02 page strip: the lecture page reads "43 slides" on screen; strip built from the 43-entry map.
+
+### Passes 4 and 5 (build 621)
+Pass 4 part one APPLIED and LIVE: 126 lines "Handout: Lecture NN (Subject), handout p.N, slide N" -> "Slide N".
+Verified on the served file (B46 3211 reads "Slide 5").
+Pass 4 part two REFUSED with evidence: the remaining 296 citation lines cannot be fixed by rule. A dry run of the
+rewriter produced broken prose ("Lecture 3),, and the male", "reproductive questions,."), so none of it was applied.
+These belong to the writers.
+Pass 5 REFUSED as fixes: every class needs content that is not in the data (figure, missing words, source paper,
+option list, key). It stands as a findings list: 80 questions in 35 lectures.
+NEW PATTERN found after the writing list was sent: 287 lines "From: GD · GDnn …" across 43 lectures are provenance
+in the same class and are NOT in writing-list.json. An updated list is owed if the writers can take an addendum.
