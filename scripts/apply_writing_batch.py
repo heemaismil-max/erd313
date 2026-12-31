@@ -113,6 +113,13 @@ def main():
         sys.exit(__doc__)
     path = args[0]
     patch = json.load(open(path, encoding='utf-8'))
+    # a reviewer's correction file wraps the same map under "items" and adds the
+    # verdict, the question and the correction note beside it; only fields the data
+    # model owns are applied
+    if 'items' in patch and isinstance(patch['items'], dict):
+        KEEP = {'details', 'ar', 'o', 'c', 'prompt', 'correction', 'name'}
+        patch = {L: {q: {k: v for k, v in f.items() if k in KEEP}
+                     for q, f in items.items()} for L, items in patch['items'].items()}
     bank = dm.load()
     deck = load_decks()
     disp = displayed_map()
