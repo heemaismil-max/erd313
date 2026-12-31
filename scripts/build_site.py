@@ -67,7 +67,11 @@ def build(version):
         raise SystemExit("index.html has no main.js?v= to read the version from")
 
     chunks = chunks_from("main.js")
-    core = ["./", f"./main.js?v={version}", f"./main.css?v={version}"]
+    # The shell is deliberately NOT precached. A navigation is answered network-first and the copy
+    # kept for the offline fallback is the one that navigation just fetched; seeding it at install
+    # time instead is how a worker ends up holding a document from before a deploy, which then
+    # describes a build whose files do not match it.
+    core = [f"./main.js?v={version}", f"./main.css?v={version}"]
     core += [f"./{name}" for name in sorted(chunks) if name != "main.js"]
     core += DATA + ["./manifest.json"]
     for url in core:
