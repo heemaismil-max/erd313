@@ -24,7 +24,11 @@ NOT_FOUND = os.path.join(ROOT, "404.html")
 BASE = "/erd313"
 
 # Files the app reads at runtime that no import statement names.
-DATA = ["./data/index.csv", "./data/slimtext.csv", "./data/coverage.json", "./phone-more.js"]
+# slimtext.csv is the search index: 388 KB, more than half of a cold open, and nothing a
+# student needs before they search. The worker fetches it on the first search and keeps it
+# (stale-while-revalidate, network on a miss), so leaving it out of the precache costs one
+# request later and saves the whole file on the first visit.
+DATA = ["./data/index.csv", "./data/coverage.json", "./phone-more.js"]
 IMPORT_RE = re.compile(r'(?:from|import)\s*\(?\s*"\./([A-Za-z0-9._-]+\.js)"')
 
 

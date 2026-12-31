@@ -139,3 +139,14 @@ html[data-theme=dark],body[data-theme=dark],
   }
   .lec-more-btn span[aria-hidden] { font-size: 16px; line-height: 1; }
 }
+
+/* build 649: the touch targets. Apple's minimum is 44 and this is a phone site used on a bus in
+   the week before a paper, so every control is at least 44 in both directions and the ones that
+   were 38 or 40 grow to 44 without moving anything around them. The more control keeps its own
+   compact size, because it sits over the header line. */
+@media (max-width: 480px) {
+  button:not(.lec-more-btn), [role="button"], a.btn, .chip, .track {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
