@@ -29,7 +29,6 @@
     b.type = 'button';
     b.className = 'lec-more-btn';
     b.setAttribute('aria-expanded', 'false');
-    b.setAttribute('aria-controls', 'lec-tools-region');
     b.innerHTML = '<span aria-hidden="true">⋯</span><span class="lec-more-label">المزيد · more</span>';
     b.addEventListener('click', function () {
       var open = document.body.classList.toggle(OPEN);
