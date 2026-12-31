@@ -875,3 +875,22 @@ The test navigated to #/l/R41, which is not a route. The lecture route is #/l/L0
 
 The inline critical block now comes from scripts/patch_693_critical.py, one ordered string, skeleton rules
 included, dark palette last. It had been hand-edited twice without reaching a build; that is the rule now.
+## Slide deep links are zero-based (recorded 31 Dec 2026)
+
+`/#/l/<LECTURE>?tab=slides&s=N` - N is a zero-based index, not the printed slide number: s=0 is slide 1 and
+s=9 is slide 10, and the page then prints "Slide N+1 of 10". A citation link built on the printed number lands
+one slide late. The question deep link is different: `?q=<id>` takes the question id, not a position, and lands
+correctly for anything in the lecture's practice set; a question held out of practice falls back to question 1
+and shows a notice naming it.
+
+## R42's ten slides rebuilt from the handout the owner sent (31 Dec 2026)
+
+The replacement file is the 34-page Lecture 42 deck (landscape). The site keeps ten slides; each one is a
+contiguous run of handout pages, stacked into one image at 902 px wide so every page stays as legible as the
+old pages did. The images are therefore taller than the old 902x1274 pages (1362 to 4106 px).
+Mapping: slide 1 <- pages 1-2, 2 <- 3-7, 3 <- 8-10, 4 <- 11-13, 5 <- 14-19, 6 <- 19-20, 7 <- 22-25,
+8 <- 26-28, 9 <- 29-30 and 33 (references), 10 <- 31-32.
+Slide 7's slideText now carries the sentence the old page cut at: "...transferred into colostrum, from which
+passive acquired immunity is conferred on the breast-fed newborn" (handout page 25). The ten old image files
+were deleted and the asset map in the four chunks updated; no citation moved, and the ten explain sections with
+their audio still map to slides 1-10.
