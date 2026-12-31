@@ -145,7 +145,10 @@ def main(argv):
     for where in incomplete:
         stem, n = where.split(":", 1)
         q = next((x for x in (dm.load().get(stem, {}).get("questions") or []) if x.get("n") == n), None)
-        if q is not None and not (q.get("details") or q.get("sourceNote")):
+        # A hold has to say why it is a hold. The item's own explanation is not a reason:
+        # an item can be explained perfectly and still be held for a pasted stem or a missing
+        # figure, and the next person cannot review a hold whose reason nobody wrote down.
+        if q is not None and not q.get("holdReason"):
             warnings.append(f"{where}: incomplete item carries no written reason for the hold")
 
     gradable = index_now["total"] - index_now["counts"]["incomplete"]
