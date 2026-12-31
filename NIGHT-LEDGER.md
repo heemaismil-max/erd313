@@ -844,3 +844,34 @@ held item carries a written reason. Full run: no errors.
 8 warnings: held items with no reason line - L03 2573, L07 2571, L28 2708, L29 1356, P01 2587, P48 2828, R63 2927,
 R63 3893. These belong on the writers' list (one sentence each).
 Unused slide files (16) stay on disk and out of the build, by the parent's decision.
+
+### Builds 692-693: loading, speed, small defects (wave 4, held for one push)
+Stack held, nothing pushed: 854614b (live, v669) -> e56ad6e (held-question panel) -> ed6822b (stylesheet
+split) -> b8ff1b2 (critical block from a script).
+
+What the split does and does not buy. It does NOT buy a faster first paint. It buys the styled failure frame
+when main.css cannot load, and on the real site it keeps the 929 kB worker install off the first screen.
+It costs about 33 ms of first paint and 2.2 kB. That trade was made deliberately, with the true number written
+down rather than a flattering one: a page that degrades properly on a bad connection is worth 33 ms.
+Cause, measured: Chrome's first paint waits for any stylesheet the document is holding, so taking main.css out
+of the head does not move the paint. Inserting it a frame later (rAF + setTimeout) changed nothing measurable,
+so that was reverted and the simple insertion kept.
+
+Cold load, old tree (854614b) against new (b8ff1b2), interleaved so drift hits both, same Chrome 159,
+412x900 dpr2, gzip on, cache disabled, slow3g (400 kbps, 400 ms latency, CPU 4x), local server, two rounds:
+  round 2: old fcp 4567 / list 5312 / 155,184 B    new fcp 4597 / list 5259 / 157,350 B
+  round 3: old fcp 4564 / list 5304 / 155,184 B    new fcp 4600 / list 5375 / 157,350 B
+This harness cannot show the precache saving: the old tree never fetched the precache inside the measured
+window either (155,184 B at list time and after 1.2 s idle in both rounds), so the 929 kB install saving is
+real only on the deployed site and is not part of these numbers. What these numbers show is the cost.
+
+Skeleton as the route's own first frame: proven with the route chunk held 6 s by a local server, opening
+#/l/L01 cold. Skeleton on screen at 457 ms, 412x291, "Opening this lecture..." with 7 lines and 4 option rows;
+content at 6340 ms. Under plain throttling with no held chunk (cold cache, 400 kbps) it does not appear: shell
+at 5236 ms, route content at 5618 ms, because the route chunk is preloaded alongside main.js and was already
+resolved. That is fine for the user, but the item is proven only with the chunk held.
+CORRECTION worth remembering: the earlier finding "the skeleton never renders" was a bad test, not a defect.
+The test navigated to #/l/R41, which is not a route. The lecture route is #/l/L01.
+
+The inline critical block now comes from scripts/patch_693_critical.py, one ordered string, skeleton rules
+included, dark palette last. It had been hand-edited twice without reaching a build; that is the rule now.
