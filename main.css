@@ -270,3 +270,7 @@ section:has(> .plan-table){overflow-x:auto;overscroll-behavior-x:contain}
    allowing it. Using one declaration for both would fix one case and break the other. */
 .stem,.opts,.q-source,.details,.why p,.lec-title,.opt,.ex-text{overflow-wrap:anywhere}
 .ar,.ex-ar,[dir=rtl] .q-source{word-break:keep-all;overflow-wrap:normal}
+
+/* build 683: the next control sat at the bottom of a 1.5-screen question, so every question
+   cost a hunt. It now rides the bottom of the screen. */
+.quiz-nav{position:sticky;bottom:0;z-index:6;background:var(--ds-white);padding:8px 0;margin:12px 0}
