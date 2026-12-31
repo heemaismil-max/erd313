@@ -27,6 +27,15 @@ Every deleted row is copied into `progress_events_archive` with its original rec
 `archived_at` stamp before it is deleted, in the same transaction. Retention on the archive is a
 separate decision; nothing prunes it yet.
 
+## Status 31 Dec 14:35 — superseded draft, see below
+
+The script below was replaced. It picked the surviving row by `received_at` and then
+wrote a new row with a fresh timestamp, which is wrong twice: the fold is by
+`client_at`, so a row that arrived later but carries an older client time is not the
+one the app ends up with, and a fresh row is a new event no device has seen. The
+version that shipped is `scripts/sync/compact_progress_events.sql`; it keeps the row
+the fold would end on, unchanged. See `scripts/sync/README.md`.
+
 ## Status 30 Dec 19:15
 Function written, NOT executed. The dashboard is reachable (second config, signed in, SQL editor
 works), the schema above is read from the live database, and nothing has been created or changed:
