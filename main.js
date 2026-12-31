@@ -49,3 +49,44 @@ function __drillCount(st, fallback) {
     return Number.isFinite(n) ? n : fallback;
   } catch (e) { return fallback; }
 }
+
+/* build 694: the page is declared lang="en" and nothing in it said otherwise, so 201 Arabic runs in
+   the الشرح tab and the تفريغ notes were announced and font-matched as English. Any leaf element
+   whose own text is at least half Arabic now carries lang="ar", including content added later. */
+(function () {
+  if (window.__erdLangMark) return;
+  window.__erdLangMark = 1;
+  var AR = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/g;
+  function share(t) {
+    var ar = (t.match(AR) || []).length;
+    var letters = (t.match(/[A-Za-z\u0600-\u06FF]/g) || []).length;
+    return letters ? ar / letters : 0;
+  }
+  function mark(el) {
+    if (!el || el.nodeType !== 1 || !el.hasAttribute || el.hasAttribute("lang")) return;
+    if (el.children && el.children.length) return;
+    var t = el.textContent || "";
+    if (t.length < 2) return;
+    if (share(t) >= 0.5) el.setAttribute("lang", "ar");
+  }
+  function scan(root) {
+    if (!root || root.nodeType !== 1) return;
+    mark(root);
+    if (!root.querySelectorAll) return;
+    var list = root.querySelectorAll("p,li,span,div,td,th,h1,h2,h3,h4,h5,h6,em,strong,b,i,button,a,figcaption,blockquote,dd,dt,label,option,summary");
+    for (var i = 0; i < list.length; i++) mark(list[i]);
+  }
+  function start() {
+    if (!document.body) return;
+    scan(document.body);
+    new MutationObserver(function (ms) {
+      for (var i = 0; i < ms.length; i++) {
+        var m = ms[i];
+        if (m.type === "childList") { for (var j = 0; j < m.addedNodes.length; j++) scan(m.addedNodes[j]); }
+        else if (m.type === "characterData") { mark(m.target.parentElement); }
+      }
+    }).observe(document.body, { childList: true, subtree: true, characterData: true });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
+})();
