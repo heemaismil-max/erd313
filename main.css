@@ -109,3 +109,10 @@ html[data-theme=dark],body[data-theme=dark],
 @media (max-width: 480px) {
   .row-btns .file-button { white-space: normal; height: auto; min-height: 34px; padding: 4px 8px; line-height: 1.15; text-align: center; }
 }
+
+/* build 638: the empty bar goes. It measured 48 px of a 390 px screen holding one control, and the
+   header line underneath it already carries the way back, so on a phone inside a lecture it is removed
+   rather than shrunk. Every other screen keeps it, because that is where it is the only way back. */
+@media (max-width: 480px) {
+  body:has(.lec-head) .backbar { display: none; }
+}
