@@ -7,7 +7,7 @@
 //   The question data keeps stable names but is scoped to the build by the cache name itself: a new
 //   build starts an empty cache and refetches, so within a build the cached copy is always the
 //   right one and needs no request at all.
-const CACHE = 'erd313-v681';
+const CACHE = 'erd313-v682';
 // The recordings live in their own cache, whose name does not carry the build number: a new build
 // must not make him download yesterday's lecture again. Their URL carries the recording's own size
 // in bytes, so a re-recorded file is a different URL and finds an empty slot by itself.
@@ -15,7 +15,7 @@ const AUDIO = CACHE.replace(/-v[0-9]+$/, '-audio');
 // The routes: fetched after the first screen is up, not before it. Same cache, so a lecture
 // read once is offline either way; this list is what fills in while he reads.
 const DEFER = ["./AccountPage-C59E1083.js","./Certs-8F5D556F.js","./Exam-3FD3EFAE.js","./ExplainTab-BAF8BC89.js","./Lecture-E95B3E15.js","./Model3D-4B9D455A.js","./Paper-59EE9EB5.js","./Print-1DB813BA.js","./PrivacyPage-716F327C.js","./Save-BBAEED1D.js","./Week-646892FE.js","./browse-7495F1D9.js","./chunk-5CF53ABC.js","./chunk-7C8409FF.js","./chunk-AFE9F4FF.js","./chunk-B9B98983.js","./corrections-8E20987E.js","./keep-4566780F.js","./progress-B9D5B0CC.js","./reports-A0E3AB57.js"];
-const CORE = ["./main.js?v=681","./main.css?v=681","./boot-css.js?v=681","./chunk-038A60BB.js","./chunk-1398E23B.js","./chunk-1D0CC762.js","./chunk-4B241852.js","./chunk-4CCF64DB.js","./chunk-51E3B7CF.js","./chunk-59355C49.js","./chunk-820EEC13.js","./chunk-C4622D46.js","./chunk-F5E63B2E.js","./chunk-FC67E20D.js","./phone-more.js","./data/index.csv","./data/coverage.json","./phone-more.js","./manifest.json"];
+const CORE = ["./main.js?v=682","./main.css?v=682","./boot-css.js?v=682","./chunk-038A60BB.js","./chunk-1398E23B.js","./chunk-1D0CC762.js","./chunk-4B241852.js","./chunk-4CCF64DB.js","./chunk-51E3B7CF.js","./chunk-59355C49.js","./chunk-820EEC13.js","./chunk-C4622D46.js","./chunk-F5E63B2E.js","./chunk-FC67E20D.js","./phone-more.js","./data/index.csv","./data/coverage.json","./phone-more.js","./manifest.json"];
 
 // A sign-in return, a magic link, a recovery link: never cached, never answered from a cache. These
 // are one-time secrets, and a cached copy of one is a link that has already been used.

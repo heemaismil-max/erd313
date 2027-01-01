@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:02:27+02:00",
+ "updated": "2027-01-01T11:30:11+02:00",
  "note": "L01 was wired by me from the parent's Gemini takes on 2026-12-29; every other lecture's audio is written by the recorder task agents with edge-tts (ar-SA-HamedNeural lecturer, ar-SA-ZariyahNeural student). Gemini replaces edge-tts lecture by lecture as the parent records. \"stale\" lists sections whose text changed after their take was made.",
  "lectures": {
   "A01": {
@@ -1545,17 +1545,17 @@
     {
      "section": 1,
      "file": "L15-s01.mp3",
-     "sha": "b582478814f5",
-     "durationSeconds": 146.48,
-     "bytes": 586413,
+     "sha": "982c1235575a",
+     "durationSeconds": 133.71,
+     "bytes": 535341,
      "textSha": "38eb8165b788"
     },
     {
      "section": 2,
      "file": "L15-s02.mp3",
-     "sha": "dda20399d9aa",
-     "durationSeconds": 119.5,
-     "bytes": 478509,
+     "sha": "daf0680c1ac3",
+     "durationSeconds": 121.52,
+     "bytes": 486573,
      "textSha": "15e3ec10d2db"
     },
     {
@@ -2873,17 +2873,17 @@
     {
      "section": 5,
      "file": "M59-s05.mp3",
-     "sha": "0477ba255073",
-     "durationSeconds": 134.3,
-     "bytes": 537741,
-     "textSha": "c2f2fbbdd26c"
+     "sha": "c506c23bf80d",
+     "durationSeconds": 127.78,
+     "bytes": 511629,
+     "textSha": "9ad264ecade6"
     },
     {
      "section": 6,
      "file": "M59-s06.mp3",
-     "sha": "787b68d5b446",
-     "durationSeconds": 131.4,
-     "bytes": 526221,
+     "sha": "53ab67b8e846",
+     "durationSeconds": 128.62,
+     "bytes": 514989,
      "textSha": "86390cf62538"
     },
     {
@@ -4477,9 +4477,9 @@
     {
      "section": 8,
      "file": "R40-s08.mp3",
-     "sha": "59cdde7ff1f5",
-     "durationSeconds": 99.6,
-     "bytes": 398829,
+     "sha": "dc4626397b44",
+     "durationSeconds": 108.69,
+     "bytes": 435213,
      "textSha": "c608d91829e0"
     },
     {
@@ -5319,9 +5319,9 @@
     {
      "section": 9,
      "file": "R51-s09.mp3",
-     "sha": "32f69a77f47b",
-     "durationSeconds": 144.0,
-     "bytes": 576429,
+     "sha": "ced9cc375235",
+     "durationSeconds": 144.38,
+     "bytes": 577965,
      "textSha": "da083765e35c"
     }
    ]
@@ -5362,9 +5362,9 @@
     {
      "section": 3,
      "file": "R52-s03.mp3",
-     "sha": "f98b45d97983",
-     "durationSeconds": 94.2,
-     "bytes": 377229,
+     "sha": "798cdb9b219d",
+     "durationSeconds": 101.28,
+     "bytes": 405549,
      "textSha": "1a56862661c5"
     },
     {
