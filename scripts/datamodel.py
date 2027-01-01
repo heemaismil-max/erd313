@@ -115,16 +115,27 @@ def build_index(bank):
 
     "counts" carries the numbers the header and the coverage page print, so the
     page never has to guess them before the questions have finished loading.
+
+    Two membership rules, because the site asks two different questions and the
+    answers are not the same number:
+
+      sets / bySrc  a SET (quiz, formative, GD, written, exam) is the questions whose
+                    own source is that set. The /set/ route serves exactly that, with
+                    no de-duplication, so this is the count the set screens print.
+
+      byPaper / bySrcIds  a PAPER is every question that was in it: its own source, or
+                    any paper in its "papers" list (where else it appeared). One
+                    question counts once however many lectures hold a copy, and a
+                    held-out question counts nowhere. This is exactly what the app's
+                    kf() builds for the paper page, so the home list, the paper page
+                    and the certificates page all print one number.
+
+    byPaper and bySrcIds are written together from one pass, and the build fails if
+    they ever disagree: they are the same fact in two shapes.
     """
-    paper_labels = _paper_labels(bank)
-    src_labels = {q.get("src") or "" for _, q in questions(bank, skip_incomplete=True)}
-    all_labels = sorted(paper_labels | src_labels)
     lectures = {}
     sets = {}
     by_src = {}
-    by_src_ids = {}
-    _seen_ids = {}
-    by_paper = {}
     total = 0
     for stem in sorted(bank):
         qs = [q for q in (bank[stem].get("questions") or []) if not q.get("meta") and not q.get("incomplete")]
@@ -136,51 +147,58 @@ def build_index(bank):
             sets[src] = sets.get(src, 0) + 1
             by_src.setdefault(src, {})
             by_src[src][stem] = by_src[src].get(stem, 0) + 1
-            pass
-            papers = q.get("papers") or []
-            for label in all_labels:
-                # One rule, the same one the app's set page uses: a question belongs
-                # to a set when that set is its own source. Where else it appeared is
-                # provenance (its papers list), shown under the question.
-                if label == src:
-                    by_paper.setdefault(label, {})
-                    by_paper[label][stem] = by_paper[label].get(stem, 0) + 1
 
     def order(counts):
         return sorted(counts, key=lambda k: (-counts[k], k))
 
-    # The certificates page needs the question numbers behind each source, so it can count
-    # answered questions from the index instead of loading every lecture file. One number per
-    # question, not per row: a question that appears in two lectures is still one question to
-    # answer, which is what the page has always counted. The build fails rather than writing a
-    # map that disagrees with the row counts it sits beside.
-    for _src, _ids in by_src_ids.items():
-        if not _ids:
-            raise SystemExit("build_index: bySrcIds wrote an empty list for %r" % (_src,))
-        if len(set(_ids)) != len(_ids):
-            raise SystemExit("build_index: bySrcIds repeats a question for %r" % (_src,))
-
-    # The certificates page labels a question by its papers (provenance), falling back to its
-    # own source, and counts one question once per label however many lectures it appears in.
-    # It also counts the held-out questions, because they are still questions in the bank. This
-    # map is built the same way, from every non-meta question, so the page can print the same
-    # numbers without loading a single lecture file.
-    for _stem in sorted(bank):
-        for _q in (bank[_stem].get("questions") or []):
-            if _q.get("meta"):
+    # A paper holds every question that was in it. The label set is the question's own
+    # source plus every paper in its provenance list; a question counts once per label
+    # however many lectures hold a copy, and where two copies differ the one that carries
+    # a key is the one kept, which is the copy the app's kf() runs.
+    kept = {}  # label -> {identity: (lecture, question number, has key)}
+    for stem in sorted(bank):
+        for q in (bank[stem].get("questions") or []):
+            if q.get("meta") or q.get("incomplete"):
                 continue
-            _src = _q.get("src") or ""
-            _labels = _q.get("papers") if _q.get("papers") is not None else ([_src] if _src else [])
-            _key = question_identity(_q)
-            for _label in _labels:
-                _label = str(_label or "").strip()
-                if not _label or _label in PAGE_SKIP_LABELS:
-                    continue
-                _ids = by_src_ids.setdefault(_label, [])
-                _seen = _seen_ids.setdefault(_label, set())
-                if _key not in _seen:
-                    _seen.add(_key)
-                    _ids.append(int(_q.get("n")))
+            src = str(q.get("src") or "").strip()
+            # The empty label is the site's own practice set: it has no name, and it is the
+            # label of every question that came from no paper at all.
+            labels = {src}
+            for paper in (q.get("papers") or []):
+                paper = str(paper or "").strip()
+                if paper:
+                    labels.add(paper)
+            key = question_identity(q)
+            has_key = isinstance(q.get("c"), int) and q.get("c") >= 0
+            for label in labels:
+                slot = kept.setdefault(label, {})
+                held = slot.get(key)
+                if held is None or (not held[2] and has_key):
+                    slot[key] = (stem, int(q.get("n")), has_key)
+
+    by_paper = {}
+    by_src_ids = {}
+    for label in sorted(kept):
+        for stem, number, _has_key in kept[label].values():
+            by_paper.setdefault(label, {})
+            by_paper[label][stem] = by_paper[label].get(stem, 0) + 1
+            if label and label not in PAGE_SKIP_LABELS:
+                by_src_ids.setdefault(label, []).append(number)
+
+    # One fact, two shapes: the per-lecture row counts and the list of question numbers
+    # behind them. The certificates page reads the list, the home list and the paper page
+    # read the rows, and the two must never say different things again.
+    for label, ids in by_src_ids.items():
+        if not ids:
+            raise SystemExit("build_index: bySrcIds wrote an empty list for %r" % (label,))
+        if len(set(ids)) != len(ids):
+            raise SystemExit("build_index: bySrcIds repeats a question for %r" % (label,))
+        rows = sum((by_paper.get(label) or {}).values())
+        if rows != len(ids):
+            raise SystemExit(
+                "build_index: %r has %d questions in byPaper and %d in bySrcIds; "
+                "the paper page and the certificates page would print different numbers"
+                % (label, rows, len(ids)))
 
     set_order = order(sets)
     paper_counts = {k: sum(v.values()) for k, v in by_paper.items()}

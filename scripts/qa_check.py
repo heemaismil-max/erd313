@@ -105,6 +105,25 @@ vs_html = set(re.findall(r"\?v=(\d+)", index_html))
 if m_sw and vs_html and (m_sw.group(1) not in vs_html):
     errors.append(f"Version mismatch: sw.js=v{m_sw.group(1)} vs index.html={sorted(vs_html)}")
 
+# 4b. One build number for the whole site. The footer used to read it from the page's own ?v=
+# query, so a bundle built later still called itself by the number the page carried. The number
+# now lives in main.js, which is the code a student is actually running, and everything else has
+# to agree with it: the pages' script query, the service worker's cache name, and the precache
+# list inside that worker. A build that carries two numbers cannot say what it is.
+main_js = (ROOT / "main.js").read_text(encoding="utf-8") if (ROOT / "main.js").exists() else ""
+m_app = re.search(r'__ERD_SITE_VERSION\s*=\s*"(\d+)"', main_js)
+if not m_app:
+    errors.append("main.js carries no __ERD_SITE_VERSION, so the footer cannot name the build")
+else:
+    app_v = m_app.group(1)
+    if vs_html and app_v not in vs_html:
+        errors.append(f"Version mismatch: main.js={app_v} vs index.html={sorted(vs_html)}")
+    if m_sw and app_v != m_sw.group(1):
+        errors.append(f"Version mismatch: main.js={app_v} vs sw.js cache=v{m_sw.group(1)}")
+    vs_core = set(re.findall(r"\?v=(\d+)", sw_js))
+    if vs_core and vs_core != {app_v}:
+        errors.append(f"Version mismatch: sw.js precache list={sorted(vs_core)} vs main.js={app_v}")
+
 # 5. Check for unreferenced/stale JS files in root
 import re as _re
 js_files = {p.name: p.read_text(encoding="utf-8", errors="ignore") for p in ROOT.glob("*.js")}
