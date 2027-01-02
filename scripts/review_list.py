@@ -20,14 +20,13 @@ import datamodel as dm
 # checked against its lecture's slides; none is settled enough to rewrite without
 # the paper in front of us, so they are listed rather than guessed.
 NEEDS_HUMAN = {
-    "L04:2573": "the prompt is a whole page of numbered fill-ins, and the five options (Pancreas, Pituitary, Thyroid, Parathyroid) belong to one of them; the slide does not say which",
+    "L03:2573": "the prompt is a whole page of numbered fill-ins, and the five options (Pancreas, Pituitary, Thyroid, Parathyroid) belong to one of them; the slide does not say which",
     "L15:2631": "the prompt is the fragment 'scalloped margins' and the four options describe thyroid histology; the stem that would connect them is not on the slide",
     "L15:2634": "same fragment as L15:2631 with the options in another order; one of the two is a stray copy",
     "L28:2708": "the prompt is the fragment 'in skeletal muscle and adipose tissues'; slide 3 of the lecture says insulin raises GLUT4 there and 'increases uptake of glucose by accelerating transmembrane transporter', which points at the option about carrying glucose across the membrane, but that option calls insulin itself a transport protein, which the slide does not say",
     "M58:2892": "the prompt is a written paper question (name one sexually transmitted bacterial infection...) and the options are organisms; they do not belong together",
     "P48:2828": "the prompt is a list of four written questions about BPH, and the options are drug classes; they do not belong together",
     "L29:2455": "a real MCQ, but one option reads 'Both a and c' with no b in play, so the printed option set is corrupt; the medical answer is Diabetes mellitus",
-    "P02:3029": "the option texts are cut mid-sentence ('It blocks the release of hormones from the'); the lecture says thioamides block iodination and coupling of tyrosines, which points at that option, but the printed text has to be restored first",
 }
 
 
